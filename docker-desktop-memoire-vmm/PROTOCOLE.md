@@ -82,3 +82,9 @@ ses 4 Gio en mémoire (Shmem à 4,00 Gio côté VM) : macOS sort de la mémoire 
 pendant la charge, compressible ou non. Le RSS du processus ne suit donc pas fidèlement la mémoire occupée dans la VM ;
 seuls les passages au pic d'au moins +3 Gio servent à dater le retour, et la synthèse donne aussi, à part, le délai de
 retour sur tous les passages complets.
+
+## Rejouer
+
+Préparation (une fois) du volume de la variante `cache-volume`, retiré après la série :
+`docker run --rm -v vmm-banc-donnees:/v alpine:3.24 sh -c 'dd if=/dev/urandom of=/v/gros.bin bs=1M count=4096'`.
+Puis `./lancer.sh` (ou `./lancer-serie2.sh`), `python3 synthese.py`, et `docker volume rm vmm-banc-donnees`.
