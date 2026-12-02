@@ -1,0 +1,9 @@
+ProductName:		macOS
+ProductVersion:		27.2.1
+BuildVersion:		26B131
+Mac16,9
+38654705664
+4.101.0
+Engine 29.10.1
+VM: 16745750528 octets, 10 CPU, noyau 7.0.14-linuxkit
+alpine:3.24 arm64 sha256:abbc135a7d3909a5eb6a56aac4c769cf15be025e3c9e226b8660f2b2b378158b

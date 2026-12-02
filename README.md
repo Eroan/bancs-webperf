@@ -18,6 +18,7 @@ qui en tire chaque chiffre.
 | [`animations-thread-principal/`](animations-thread-principal/) | Une animation continue-t-elle pendant un blocage du thread principal ? CSS (`transform`, `left`, `@property`), Web Animations API, boucle `requestAnimationFrame`, GSAP 3.15 et Motion 14.14, position relevée image par image (Chrome) |
 | [`minification-html-compression/`](minification-html-compression/) | Minification du HTML (projet Minifier Benchmarks, 127 pages réelles) : gain brut, après gzip 6 et Brotli 5 et 11, octets gagnés par page, éléments et texte perdus (icônes et liens vides retirés), part de `removeEmptyElements` et `removeUnusedCSS` |
 | [`scripts-document-en-flux/`](scripts-document-en-flux/) | Document HTML envoyé en flux : un script `defer`, `async`, `type="module"` ou module `async` s'exécute-t-il avant la suite du document ? Report des scripts async par WebKit tant que la page n'a pas été peinte (Chrome, Firefox, WebKit) |
+| [`docker-desktop-memoire-vmm/`](docker-desktop-memoire-vmm/) | Docker Desktop sous Docker VMM (4.101, Mac Apple Silicon) rend-il à l'hôte la mémoire d'un conteneur terminé ? Allocation en tmpfs et cache de pages d'un volume, mémoire résidente de la VM et `/proc/meminfo`, limites de la mémoire résidente comme instrument |
 
 ## Principes communs
 

@@ -1,0 +1,15 @@
+avant	MemTotal:	16353272
+avant	MemFree:	15375752
+avant	MemAvailable:	15798648
+avant	Cached:	564148
+avant	Shmem:	1028
+fin-charge	MemTotal:	16353272
+fin-charge	MemFree:	11201588
+fin-charge	MemAvailable:	15818988
+fin-charge	Cached:	4758452
+fin-charge	Shmem:	1028
+apres	MemTotal:	16353272
+apres	MemFree:	11185504
+apres	MemAvailable:	15803736
+apres	Cached:	4758976
+apres	Shmem:	956
