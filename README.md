@@ -33,6 +33,7 @@ qui en tire chaque chiffre.
 | [`fonttools-table-name-defaut/`](fonttools-table-name-defaut/) | Table `name` gardée par défaut par fontTools 4.69 (identifiants 0 à 255) : octets ajoutés au woff2 d'une recette de sous-ensemble de police variable, face à `--name-IDs=0-6`, horodatage réellement figé |
 | [`loaf-attribution-crossorigin-iframe/`](loaf-attribution-crossorigin-iframe/) | Long Animation Frames : fonction et position d'un script tiers sans `crossorigin`, et frame longue d'un iframe d'un autre site ou du même site, lue dans la page parente ou dans l'iframe, sites isolés ou non (Chrome 159) |
 | [`chargeur-intersection-composant/`](chargeur-intersection-composant/) | Chargeur AwpIntersectionLoader (script d'un composant chargé à l'approche du viewport) : marge de 200 px, cible de 20 000 px, ordre d'exécution, nonce CSP, cible absente (Chrome 159) |
+| [`uptime-kuma-alertes/`](uptime-kuma-alertes/) | Uptime Kuma 2.5.13 face à une page servie en 200 mais tronquée, une page en 500 et des battements de tâche arrêtés ou en échec : quelles sondes alertent (mot-clé de fin de document, code HTTP seul, mot-clé en tête, Push), après combien de temps, une notification par changement d'état |
 
 ## Principes communs
 

@@ -1,0 +1,9 @@
+{
+  "name": "banc-uptime-kuma-alertes",
+  "private": true,
+  "description": "Banc uptime-kuma-alertes : création des sondes par l'API socket.io d'Uptime Kuma",
+  "license": "MIT",
+  "dependencies": {
+    "socket.io-client": "4.8.4"
+  }
+}

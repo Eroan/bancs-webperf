@@ -1,0 +1,20 @@
+{"t": 1796576577.344, "phase": "ok", "mode": "ok"}
+{"t": 1796576577.398, "push": "status=up&msg=OK", "reponse": "{\"ok\":true}"}
+{"t": 1796576587.48, "push": "status=up&msg=OK", "reponse": "{\"ok\":true}"}
+{"t": 1796576597.569, "push": "status=up&msg=OK", "reponse": "{\"ok\":true}"}
+{"t": 1796576607.657, "push": "status=up&msg=OK", "reponse": "{\"ok\":true}"}
+{"t": 1796576617.747, "push": "status=up&msg=OK", "reponse": "{\"ok\":true}"}
+{"t": 1796576627.836, "push": "status=up&msg=OK", "reponse": "{\"ok\":true}"}
+{"t": 1796576637.88, "phase": "tronque", "mode": "tronque"}
+{"t": 1796576727.934, "phase": "ok2", "mode": "ok"}
+{"t": 1796576728.011, "push": "status=up&msg=OK", "reponse": "{\"ok\":true}"}
+{"t": 1796576738.093, "push": "status=up&msg=OK", "reponse": "{\"ok\":true}"}
+{"t": 1796576748.182, "push": "status=up&msg=OK", "reponse": "{\"ok\":true}"}
+{"t": 1796576758.274, "push": "status=up&msg=OK", "reponse": "{\"ok\":true}"}
+{"t": 1796576768.372, "push": "status=up&msg=OK", "reponse": "{\"ok\":true}"}
+{"t": 1796576778.417, "phase": "push-down"}
+{"t": 1796576778.499, "push": "status=down&msg=sauvegarde%20en%20echec%20code%201", "reponse": "{\"ok\":true}"}
+{"t": 1796576788.55, "phase": "erreur", "mode": "erreur"}
+{"t": 1796576848.598, "phase": "ok3", "mode": "ok"}
+{"t": 1796576848.667, "push": "status=up&msg=OK", "reponse": "{\"ok\":true}"}
+{"t": 1796576893.698, "phase": "fin"}
