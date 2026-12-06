@@ -1,0 +1,10 @@
+{"cas":"image simple","entree":"<img src=\"a.jpg\" alt=\"x\">","attendu":"<img src=\"a.jpg\" alt=\"x\" loading=\"lazy\">","limite":false,"obtenu":"<img src=\"a.jpg\" alt=\"x\" loading=\"lazy\">"}
+{"cas":"auto-fermante","entree":"<img src=\"a.jpg\" />","attendu":"<img src=\"a.jpg\" loading=\"lazy\"/>","limite":false,"obtenu":"<img src=\"a.jpg\" loading=\"lazy\"/>"}
+{"cas":"loading déjà posé","entree":"<img src=\"a.jpg\" loading=\"eager\">","attendu":"<img src=\"a.jpg\" loading=\"eager\">","limite":false,"obtenu":"<img src=\"a.jpg\" loading=\"eager\">"}
+{"cas":"data-loading seul","entree":"<img data-loading=\"x\" src=\"a.jpg\">","attendu":"<img data-loading=\"x\" src=\"a.jpg\" loading=\"lazy\">","limite":false,"obtenu":"<img data-loading=\"x\" src=\"a.jpg\" loading=\"lazy\">"}
+{"cas":"apostrophe dans le texte voisin","entree":"<p>L'offre</p><img src=\"b.png\">","attendu":"<p>L'offre</p><img src=\"b.png\" loading=\"lazy\">","limite":false,"obtenu":"<p>L'offre</p><img src=\"b.png\" loading=\"lazy\">"}
+{"cas":"deux images","entree":"<img src=\"a.jpg\"><img src=\"b.jpg\" loading=\"lazy\">","attendu":"<img src=\"a.jpg\" loading=\"lazy\"><img src=\"b.jpg\" loading=\"lazy\">","limite":false,"obtenu":"<img src=\"a.jpg\" loading=\"lazy\"><img src=\"b.jpg\" loading=\"lazy\">"}
+{"cas":"majuscules (IMG)","entree":"<IMG SRC=\"a.jpg\">","attendu":"<IMG SRC=\"a.jpg\" loading=\"lazy\">","limite":false,"obtenu":"<IMG SRC=\"a.jpg\" loading=\"lazy\">"}
+{"cas":"témoin négatif : aucune image","entree":"<p>texte</p><picture></picture>","attendu":"<p>texte</p><picture></picture>","limite":false,"obtenu":"<p>texte</p><picture></picture>"}
+{"cas":"limite connue : > dans une valeur d'attribut","entree":"<img alt=\"a>b\" src=\"c.jpg\">","attendu":"<img alt=\"a loading=\"lazy\">b\" src=\"c.jpg\">","limite":true,"obtenu":"<img alt=\"a loading=\"lazy\">b\" src=\"c.jpg\">"}
+{"smarty":"5.9.1","php":"8.5.13"}
