@@ -1,0 +1,488 @@
+{
+ "date": "2026-12-06T16:30:00.991Z",
+ "navigateur": "HeadlessChrome/159.0.8154.59",
+ "isolation": "défaut de chrome-headless-shell",
+ "charge": "inactivité médiane 88.8 %",
+ "origines": {
+  "A": "http://127.0.0.1:<port A>",
+  "B": "http://localhost:<port B>",
+  "C": "http://127.0.0.1:<port C>"
+ },
+ "passages": [
+  {
+   "passage": 1,
+   "/sans": {
+    "page": {
+     "clics": 1,
+     "frames": [
+      {
+       "duree": 151,
+       "scripts": [
+        {
+         "sourceURL": "http://localhost:<port B>/tiers.js",
+         "sourceFunctionName": "",
+         "sourceCharPosition": -1,
+         "invoker": "BUTTON#bouton.onclick",
+         "invokerType": "event-listener",
+         "duree": 150
+        }
+       ]
+      }
+     ]
+    }
+   },
+   "/avec": {
+    "page": {
+     "clics": 1,
+     "frames": [
+      {
+       "duree": 151,
+       "scripts": [
+        {
+         "sourceURL": "http://localhost:<port B>/tiers.js",
+         "sourceFunctionName": "traiterClic",
+         "sourceCharPosition": 35,
+         "invoker": "BUTTON#bouton.onclick",
+         "invokerType": "event-listener",
+         "duree": 151
+        }
+       ]
+      }
+     ]
+    }
+   },
+   "/meme-origine": {
+    "page": {
+     "clics": 1,
+     "frames": [
+      {
+       "duree": 151,
+       "scripts": [
+        {
+         "sourceURL": "http://127.0.0.1:<port A>/tiers.js",
+         "sourceFunctionName": "traiterClic",
+         "sourceCharPosition": 35,
+         "invoker": "BUTTON#bouton.onclick",
+         "invokerType": "event-listener",
+         "duree": 150
+        }
+       ]
+      }
+     ]
+    }
+   },
+   "/parent": {
+    "page": {
+     "clics": null,
+     "frames": [
+      {
+       "duree": 151,
+       "scripts": []
+      }
+     ]
+    },
+    "iframe_lue_par": "contexte de la même page (Runtime.executionContextCreated)",
+    "iframe": {
+     "clics": 1,
+     "frames": []
+    }
+   },
+   "/parent-meme-site": {
+    "page": {
+     "clics": null,
+     "frames": [
+      {
+       "duree": 151,
+       "scripts": []
+      }
+     ]
+    },
+    "iframe_lue_par": "contexte de la même page (Runtime.executionContextCreated)",
+    "iframe": {
+     "clics": 1,
+     "frames": []
+    }
+   }
+  },
+  {
+   "passage": 2,
+   "/sans": {
+    "page": {
+     "clics": 1,
+     "frames": [
+      {
+       "duree": 150,
+       "scripts": [
+        {
+         "sourceURL": "http://localhost:<port B>/tiers.js",
+         "sourceFunctionName": "",
+         "sourceCharPosition": -1,
+         "invoker": "BUTTON#bouton.onclick",
+         "invokerType": "event-listener",
+         "duree": 150
+        }
+       ]
+      }
+     ]
+    }
+   },
+   "/avec": {
+    "page": {
+     "clics": 1,
+     "frames": [
+      {
+       "duree": 150,
+       "scripts": [
+        {
+         "sourceURL": "http://localhost:<port B>/tiers.js",
+         "sourceFunctionName": "traiterClic",
+         "sourceCharPosition": 35,
+         "invoker": "BUTTON#bouton.onclick",
+         "invokerType": "event-listener",
+         "duree": 150
+        }
+       ]
+      }
+     ]
+    }
+   },
+   "/meme-origine": {
+    "page": {
+     "clics": 1,
+     "frames": [
+      {
+       "duree": 151,
+       "scripts": [
+        {
+         "sourceURL": "http://127.0.0.1:<port A>/tiers.js",
+         "sourceFunctionName": "traiterClic",
+         "sourceCharPosition": 35,
+         "invoker": "BUTTON#bouton.onclick",
+         "invokerType": "event-listener",
+         "duree": 151
+        }
+       ]
+      }
+     ]
+    }
+   },
+   "/parent": {
+    "page": {
+     "clics": null,
+     "frames": [
+      {
+       "duree": 151,
+       "scripts": []
+      }
+     ]
+    },
+    "iframe_lue_par": "contexte de la même page (Runtime.executionContextCreated)",
+    "iframe": {
+     "clics": 1,
+     "frames": []
+    }
+   },
+   "/parent-meme-site": {
+    "page": {
+     "clics": null,
+     "frames": [
+      {
+       "duree": 151,
+       "scripts": []
+      }
+     ]
+    },
+    "iframe_lue_par": "contexte de la même page (Runtime.executionContextCreated)",
+    "iframe": {
+     "clics": 1,
+     "frames": []
+    }
+   }
+  },
+  {
+   "passage": 3,
+   "/sans": {
+    "page": {
+     "clics": 1,
+     "frames": [
+      {
+       "duree": 150,
+       "scripts": [
+        {
+         "sourceURL": "http://localhost:<port B>/tiers.js",
+         "sourceFunctionName": "",
+         "sourceCharPosition": -1,
+         "invoker": "BUTTON#bouton.onclick",
+         "invokerType": "event-listener",
+         "duree": 150
+        }
+       ]
+      }
+     ]
+    }
+   },
+   "/avec": {
+    "page": {
+     "clics": 1,
+     "frames": [
+      {
+       "duree": 151,
+       "scripts": [
+        {
+         "sourceURL": "http://localhost:<port B>/tiers.js",
+         "sourceFunctionName": "traiterClic",
+         "sourceCharPosition": 35,
+         "invoker": "BUTTON#bouton.onclick",
+         "invokerType": "event-listener",
+         "duree": 151
+        }
+       ]
+      }
+     ]
+    }
+   },
+   "/meme-origine": {
+    "page": {
+     "clics": 1,
+     "frames": [
+      {
+       "duree": 151,
+       "scripts": [
+        {
+         "sourceURL": "http://127.0.0.1:<port A>/tiers.js",
+         "sourceFunctionName": "traiterClic",
+         "sourceCharPosition": 35,
+         "invoker": "BUTTON#bouton.onclick",
+         "invokerType": "event-listener",
+         "duree": 151
+        }
+       ]
+      }
+     ]
+    }
+   },
+   "/parent": {
+    "page": {
+     "clics": null,
+     "frames": [
+      {
+       "duree": 151,
+       "scripts": []
+      }
+     ]
+    },
+    "iframe_lue_par": "contexte de la même page (Runtime.executionContextCreated)",
+    "iframe": {
+     "clics": 1,
+     "frames": []
+    }
+   },
+   "/parent-meme-site": {
+    "page": {
+     "clics": null,
+     "frames": [
+      {
+       "duree": 151,
+       "scripts": []
+      }
+     ]
+    },
+    "iframe_lue_par": "contexte de la même page (Runtime.executionContextCreated)",
+    "iframe": {
+     "clics": 1,
+     "frames": []
+    }
+   }
+  },
+  {
+   "passage": 4,
+   "/sans": {
+    "page": {
+     "clics": 1,
+     "frames": [
+      {
+       "duree": 151,
+       "scripts": [
+        {
+         "sourceURL": "http://localhost:<port B>/tiers.js",
+         "sourceFunctionName": "",
+         "sourceCharPosition": -1,
+         "invoker": "BUTTON#bouton.onclick",
+         "invokerType": "event-listener",
+         "duree": 150
+        }
+       ]
+      }
+     ]
+    }
+   },
+   "/avec": {
+    "page": {
+     "clics": 1,
+     "frames": [
+      {
+       "duree": 151,
+       "scripts": [
+        {
+         "sourceURL": "http://localhost:<port B>/tiers.js",
+         "sourceFunctionName": "traiterClic",
+         "sourceCharPosition": 35,
+         "invoker": "BUTTON#bouton.onclick",
+         "invokerType": "event-listener",
+         "duree": 151
+        }
+       ]
+      }
+     ]
+    }
+   },
+   "/meme-origine": {
+    "page": {
+     "clics": 1,
+     "frames": [
+      {
+       "duree": 151,
+       "scripts": [
+        {
+         "sourceURL": "http://127.0.0.1:<port A>/tiers.js",
+         "sourceFunctionName": "traiterClic",
+         "sourceCharPosition": 35,
+         "invoker": "BUTTON#bouton.onclick",
+         "invokerType": "event-listener",
+         "duree": 151
+        }
+       ]
+      }
+     ]
+    }
+   },
+   "/parent": {
+    "page": {
+     "clics": null,
+     "frames": [
+      {
+       "duree": 151,
+       "scripts": []
+      }
+     ]
+    },
+    "iframe_lue_par": "contexte de la même page (Runtime.executionContextCreated)",
+    "iframe": {
+     "clics": 1,
+     "frames": []
+    }
+   },
+   "/parent-meme-site": {
+    "page": {
+     "clics": null,
+     "frames": [
+      {
+       "duree": 150,
+       "scripts": []
+      }
+     ]
+    },
+    "iframe_lue_par": "contexte de la même page (Runtime.executionContextCreated)",
+    "iframe": {
+     "clics": 1,
+     "frames": []
+    }
+   }
+  },
+  {
+   "passage": 5,
+   "/sans": {
+    "page": {
+     "clics": 1,
+     "frames": [
+      {
+       "duree": 151,
+       "scripts": [
+        {
+         "sourceURL": "http://localhost:<port B>/tiers.js",
+         "sourceFunctionName": "",
+         "sourceCharPosition": -1,
+         "invoker": "BUTTON#bouton.onclick",
+         "invokerType": "event-listener",
+         "duree": 150
+        }
+       ]
+      }
+     ]
+    }
+   },
+   "/avec": {
+    "page": {
+     "clics": 1,
+     "frames": [
+      {
+       "duree": 151,
+       "scripts": [
+        {
+         "sourceURL": "http://localhost:<port B>/tiers.js",
+         "sourceFunctionName": "traiterClic",
+         "sourceCharPosition": 35,
+         "invoker": "BUTTON#bouton.onclick",
+         "invokerType": "event-listener",
+         "duree": 151
+        }
+       ]
+      }
+     ]
+    }
+   },
+   "/meme-origine": {
+    "page": {
+     "clics": 1,
+     "frames": [
+      {
+       "duree": 151,
+       "scripts": [
+        {
+         "sourceURL": "http://127.0.0.1:<port A>/tiers.js",
+         "sourceFunctionName": "traiterClic",
+         "sourceCharPosition": 35,
+         "invoker": "BUTTON#bouton.onclick",
+         "invokerType": "event-listener",
+         "duree": 151
+        }
+       ]
+      }
+     ]
+    }
+   },
+   "/parent": {
+    "page": {
+     "clics": null,
+     "frames": [
+      {
+       "duree": 151,
+       "scripts": []
+      }
+     ]
+    },
+    "iframe_lue_par": "contexte de la même page (Runtime.executionContextCreated)",
+    "iframe": {
+     "clics": 1,
+     "frames": []
+    }
+   },
+   "/parent-meme-site": {
+    "page": {
+     "clics": null,
+     "frames": [
+      {
+       "duree": 151,
+       "scripts": []
+      }
+     ]
+    },
+    "iframe_lue_par": "contexte de la même page (Runtime.executionContextCreated)",
+    "iframe": {
+     "clics": 1,
+     "frames": []
+    }
+   }
+  }
+ ]
+}

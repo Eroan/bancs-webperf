@@ -1,0 +1,518 @@
+{
+ "date": "2026-12-06T16:34:25.481Z",
+ "navigateur": "HeadlessChrome/159.0.8154.59",
+ "charge": "inactivité médiane 92.0 %",
+ "origine": "http://127.0.0.1:<port>",
+ "passages": [
+  {
+   "passage": 1,
+   "/marge?e=190": {
+    "lu": {
+     "journal": [
+      "marge-190"
+     ],
+     "scrollY": 0,
+     "hauteur": 800
+    },
+    "requetes": {
+     "/marge?e=190": 1,
+     "/awp.js": 1,
+     "/s/marge-190.js": 1
+    }
+   },
+   "/marge?e=210": {
+    "lu": {
+     "journal": [],
+     "scrollY": 0,
+     "hauteur": 800
+    },
+    "requetes": {
+     "/marge?e=210": 1,
+     "/awp.js": 1
+    }
+   },
+   "/grande": {
+    "lu": {
+     "journal": [],
+     "scrollY": 0,
+     "hauteur": 800
+    },
+    "requetes": {
+     "/grande": 1,
+     "/awp.js": 1
+    },
+    "apres_defilement": {
+     "lu": {
+      "journal": [
+       "grande"
+      ],
+      "scrollY": 900,
+      "hauteur": 800
+     },
+     "requetes": {
+      "/grande": 1,
+      "/awp.js": 1,
+      "/s/grande.js": 1
+     }
+    }
+   },
+   "/ordre": {
+    "lu": {
+     "journal": [
+      "inline",
+      "lent",
+      "evt:lent.js",
+      "rapide:lib",
+      "evt:rapide.js"
+     ],
+     "scrollY": 0,
+     "hauteur": 800
+    },
+    "requetes": {
+     "/ordre": 1,
+     "/awp.js": 1,
+     "/s/lent.js": 1,
+     "/s/rapide.js": 1
+    }
+   },
+   "/nonce": {
+    "lu": {
+     "journal": [
+      "attribut-origine:\"\"",
+      "propriete-origine:true",
+      "inline-nonce",
+      "attribut:\"\"",
+      "violation:sans-nonce.js",
+      "nonce"
+     ],
+     "scrollY": 0,
+     "hauteur": 800
+    },
+    "requetes": {
+     "/nonce": 1,
+     "/awp.js": 1,
+     "/s/nonce.js": 1
+    }
+   },
+   "/absente": {
+    "lu": {
+     "journal": [],
+     "scrollY": 0,
+     "hauteur": 800
+    },
+    "requetes": {
+     "/absente": 1,
+     "/awp.js": 1
+    }
+   }
+  },
+  {
+   "passage": 2,
+   "/marge?e=190": {
+    "lu": {
+     "journal": [
+      "marge-190"
+     ],
+     "scrollY": 0,
+     "hauteur": 800
+    },
+    "requetes": {
+     "/marge?e=190": 1,
+     "/awp.js": 1,
+     "/s/marge-190.js": 1
+    }
+   },
+   "/marge?e=210": {
+    "lu": {
+     "journal": [],
+     "scrollY": 0,
+     "hauteur": 800
+    },
+    "requetes": {
+     "/marge?e=210": 1,
+     "/awp.js": 1
+    }
+   },
+   "/grande": {
+    "lu": {
+     "journal": [],
+     "scrollY": 0,
+     "hauteur": 800
+    },
+    "requetes": {
+     "/grande": 1,
+     "/awp.js": 1
+    },
+    "apres_defilement": {
+     "lu": {
+      "journal": [
+       "grande"
+      ],
+      "scrollY": 900,
+      "hauteur": 800
+     },
+     "requetes": {
+      "/grande": 1,
+      "/awp.js": 1,
+      "/s/grande.js": 1
+     }
+    }
+   },
+   "/ordre": {
+    "lu": {
+     "journal": [
+      "inline",
+      "lent",
+      "evt:lent.js",
+      "rapide:lib",
+      "evt:rapide.js"
+     ],
+     "scrollY": 0,
+     "hauteur": 800
+    },
+    "requetes": {
+     "/ordre": 1,
+     "/awp.js": 1,
+     "/s/lent.js": 1,
+     "/s/rapide.js": 1
+    }
+   },
+   "/nonce": {
+    "lu": {
+     "journal": [
+      "attribut-origine:\"\"",
+      "propriete-origine:true",
+      "inline-nonce",
+      "attribut:\"\"",
+      "violation:sans-nonce.js",
+      "nonce"
+     ],
+     "scrollY": 0,
+     "hauteur": 800
+    },
+    "requetes": {
+     "/nonce": 1,
+     "/awp.js": 1,
+     "/s/nonce.js": 1
+    }
+   },
+   "/absente": {
+    "lu": {
+     "journal": [],
+     "scrollY": 0,
+     "hauteur": 800
+    },
+    "requetes": {
+     "/absente": 1,
+     "/awp.js": 1
+    }
+   }
+  },
+  {
+   "passage": 3,
+   "/marge?e=190": {
+    "lu": {
+     "journal": [
+      "marge-190"
+     ],
+     "scrollY": 0,
+     "hauteur": 800
+    },
+    "requetes": {
+     "/marge?e=190": 1,
+     "/awp.js": 1,
+     "/s/marge-190.js": 1
+    }
+   },
+   "/marge?e=210": {
+    "lu": {
+     "journal": [],
+     "scrollY": 0,
+     "hauteur": 800
+    },
+    "requetes": {
+     "/marge?e=210": 1,
+     "/awp.js": 1
+    }
+   },
+   "/grande": {
+    "lu": {
+     "journal": [],
+     "scrollY": 0,
+     "hauteur": 800
+    },
+    "requetes": {
+     "/grande": 1,
+     "/awp.js": 1
+    },
+    "apres_defilement": {
+     "lu": {
+      "journal": [
+       "grande"
+      ],
+      "scrollY": 900,
+      "hauteur": 800
+     },
+     "requetes": {
+      "/grande": 1,
+      "/awp.js": 1,
+      "/s/grande.js": 1
+     }
+    }
+   },
+   "/ordre": {
+    "lu": {
+     "journal": [
+      "inline",
+      "lent",
+      "evt:lent.js",
+      "rapide:lib",
+      "evt:rapide.js"
+     ],
+     "scrollY": 0,
+     "hauteur": 800
+    },
+    "requetes": {
+     "/ordre": 1,
+     "/awp.js": 1,
+     "/s/lent.js": 1,
+     "/s/rapide.js": 1
+    }
+   },
+   "/nonce": {
+    "lu": {
+     "journal": [
+      "attribut-origine:\"\"",
+      "propriete-origine:true",
+      "inline-nonce",
+      "attribut:\"\"",
+      "violation:sans-nonce.js",
+      "nonce"
+     ],
+     "scrollY": 0,
+     "hauteur": 800
+    },
+    "requetes": {
+     "/nonce": 1,
+     "/awp.js": 1,
+     "/s/nonce.js": 1
+    }
+   },
+   "/absente": {
+    "lu": {
+     "journal": [],
+     "scrollY": 0,
+     "hauteur": 800
+    },
+    "requetes": {
+     "/absente": 1,
+     "/awp.js": 1
+    }
+   }
+  },
+  {
+   "passage": 4,
+   "/marge?e=190": {
+    "lu": {
+     "journal": [
+      "marge-190"
+     ],
+     "scrollY": 0,
+     "hauteur": 800
+    },
+    "requetes": {
+     "/marge?e=190": 1,
+     "/awp.js": 1,
+     "/s/marge-190.js": 1
+    }
+   },
+   "/marge?e=210": {
+    "lu": {
+     "journal": [],
+     "scrollY": 0,
+     "hauteur": 800
+    },
+    "requetes": {
+     "/marge?e=210": 1,
+     "/awp.js": 1
+    }
+   },
+   "/grande": {
+    "lu": {
+     "journal": [],
+     "scrollY": 0,
+     "hauteur": 800
+    },
+    "requetes": {
+     "/grande": 1,
+     "/awp.js": 1
+    },
+    "apres_defilement": {
+     "lu": {
+      "journal": [
+       "grande"
+      ],
+      "scrollY": 900,
+      "hauteur": 800
+     },
+     "requetes": {
+      "/grande": 1,
+      "/awp.js": 1,
+      "/s/grande.js": 1
+     }
+    }
+   },
+   "/ordre": {
+    "lu": {
+     "journal": [
+      "inline",
+      "lent",
+      "evt:lent.js",
+      "rapide:lib",
+      "evt:rapide.js"
+     ],
+     "scrollY": 0,
+     "hauteur": 800
+    },
+    "requetes": {
+     "/ordre": 1,
+     "/awp.js": 1,
+     "/s/lent.js": 1,
+     "/s/rapide.js": 1
+    }
+   },
+   "/nonce": {
+    "lu": {
+     "journal": [
+      "attribut-origine:\"\"",
+      "propriete-origine:true",
+      "inline-nonce",
+      "attribut:\"\"",
+      "violation:sans-nonce.js",
+      "nonce"
+     ],
+     "scrollY": 0,
+     "hauteur": 800
+    },
+    "requetes": {
+     "/nonce": 1,
+     "/awp.js": 1,
+     "/s/nonce.js": 1
+    }
+   },
+   "/absente": {
+    "lu": {
+     "journal": [],
+     "scrollY": 0,
+     "hauteur": 800
+    },
+    "requetes": {
+     "/absente": 1,
+     "/awp.js": 1
+    }
+   }
+  },
+  {
+   "passage": 5,
+   "/marge?e=190": {
+    "lu": {
+     "journal": [
+      "marge-190"
+     ],
+     "scrollY": 0,
+     "hauteur": 800
+    },
+    "requetes": {
+     "/marge?e=190": 1,
+     "/awp.js": 1,
+     "/s/marge-190.js": 1
+    }
+   },
+   "/marge?e=210": {
+    "lu": {
+     "journal": [],
+     "scrollY": 0,
+     "hauteur": 800
+    },
+    "requetes": {
+     "/marge?e=210": 1,
+     "/awp.js": 1
+    }
+   },
+   "/grande": {
+    "lu": {
+     "journal": [],
+     "scrollY": 0,
+     "hauteur": 800
+    },
+    "requetes": {
+     "/grande": 1,
+     "/awp.js": 1
+    },
+    "apres_defilement": {
+     "lu": {
+      "journal": [
+       "grande"
+      ],
+      "scrollY": 900,
+      "hauteur": 800
+     },
+     "requetes": {
+      "/grande": 1,
+      "/awp.js": 1,
+      "/s/grande.js": 1
+     }
+    }
+   },
+   "/ordre": {
+    "lu": {
+     "journal": [
+      "inline",
+      "lent",
+      "evt:lent.js",
+      "rapide:lib",
+      "evt:rapide.js"
+     ],
+     "scrollY": 0,
+     "hauteur": 800
+    },
+    "requetes": {
+     "/ordre": 1,
+     "/awp.js": 1,
+     "/s/lent.js": 1,
+     "/s/rapide.js": 1
+    }
+   },
+   "/nonce": {
+    "lu": {
+     "journal": [
+      "attribut-origine:\"\"",
+      "propriete-origine:true",
+      "inline-nonce",
+      "attribut:\"\"",
+      "violation:sans-nonce.js",
+      "nonce"
+     ],
+     "scrollY": 0,
+     "hauteur": 800
+    },
+    "requetes": {
+     "/nonce": 1,
+     "/awp.js": 1,
+     "/s/nonce.js": 1
+    }
+   },
+   "/absente": {
+    "lu": {
+     "journal": [],
+     "scrollY": 0,
+     "hauteur": 800
+    },
+    "requetes": {
+     "/absente": 1,
+     "/awp.js": 1
+    }
+   }
+  }
+ ]
+}
