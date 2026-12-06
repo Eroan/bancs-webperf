@@ -1,0 +1,17 @@
+{"docker": "29.10.1", "image": "redis:8.12.1", "condensat": "sha256:0bcd6f821eb9c2f05eb90b2442f3dde12785a76d006f57b1c524a2ced486ff96", "redis": "8.12.1", "systeme": "macOS 27.2.1"}
+{"conteneur": "a", "publication": "-p 6379", "ports": "6379/tcp -> 0.0.0.0:<port> 6379/tcp -> [::]:<port>"}
+{"conteneur": "b", "publication": "-p 127.0.0.1::6379", "ports": "6379/tcp -> 127.0.0.1:<port>"}
+{"acces": "a depuis 127.0.0.1 (témoin)", "reponse": "+PONG"}
+{"acces": "a depuis l'adresse IP du poste", "reponse": "+PONG"}
+{"acces": "b depuis 127.0.0.1 (témoin)", "reponse": "+PONG"}
+{"acces": "b depuis l'adresse IP du poste", "reponse": ""}
+{"parametre": "protected-mode", "valeur": "no"}
+{"parametre": "bind", "valeur": "* -::*"}
+{"parametre": "requirepass", "valeur": ""}
+{"parametre": "maxmemory", "valeur": "0"}
+{"parametre": "maxmemory-policy", "valeur": "noeviction"}
+{"parametre": "save", "valeur": "3600 1 300 100 60 10000"}
+{"parametre": "appendonly", "valeur": "no"}
+{"commande": "CONFIG REWRITE", "reponse": "ERR The server is running without a config file"}
+{"avertissement_au_demarrage": "WARNING: Redis does not require authentication and is not protected by network restrictions. Redis will accept connections from any IP address on any network interface."}
+{"redis_conf_livre": "88:bind 127.0.0.1 -::1", "protected_mode": "112:protected-mode yes"}
