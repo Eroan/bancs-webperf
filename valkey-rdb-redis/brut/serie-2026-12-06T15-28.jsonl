@@ -1,0 +1,7 @@
+{"docker": "29.10.1", "valkey_condensat": "sha256:1b0f8bddc9e92cfb06880738844dcfab84133c7b6a4825f5379cfcd7b8d53c70"}
+{"ecrit_par": "redis:8.12.1", "version": "8.12.1", "entete": "REDIS0017"}
+{"ecrit_par": "redis:7.2.17", "version": "7.2.17", "entete": "REDIS0011"}
+{"ecrit_par": "valkey/valkey:9.2.1", "version": "9.2.1", "entete": "VALKEY081"}
+{"lu_par": "valkey/valkey:9.2.1", "provenance": "dump écrit par Valkey 9.2.1 (témoin positif)", "etat": "running code 0", "cle_relue": "valeur", "journal": "Loading RDB produced by Valkey version 9.2.1|DB loaded from disk: 0.000 seconds"}
+{"lu_par": "valkey/valkey:9.2.1", "provenance": "dump écrit par Redis 7.2.17 (témoin positif)", "etat": "running code 0", "cle_relue": "valeur", "journal": "Loading RDB produced by Redis version 7.2.17|DB loaded from disk: 0.000 seconds"}
+{"lu_par": "valkey/valkey:9.2.1", "provenance": "dump écrit par Redis 8.12.1", "etat": "exited code 1", "cle_relue": "", "journal": "Can't handle RDB format version 17|Fatal error loading the DB, check server logs. Exiting."}
