@@ -30,6 +30,7 @@ qui en tire chaque chiffre.
 | [`resource-hints-ecarts/`](resource-hints-ecarts/) | Écarts de resource hints (`preload` sans `as`, police sans `crossorigin`, module en `preload`, script `async` préchargé, `preconnect` et `dns-prefetch` inutiles) : requêtes comptées, avertissements de la console, extrait de contrôle (Chrome 159) |
 | [`robots-txt-analyseurs/`](robots-txt-analyseurs/) | Analyseurs de robots.txt face à la RFC 9309 (règle la plus longue, jeton exact, fusion des groupes) : google/robotstxt, robots-parser, Protego, `urllib.robotparser` de Python 3.13.13 à 3.15.2 |
 | [`plages-ip-robots-releve/`](plages-ip-robots-releve/) | Relevé daté des plages d'adresses publiées par les opérateurs de robots (OpenAI, Google, Perplexity, Apple, Amazon, Mistral, Anthropic) et contrôle DNS inverse puis direct |
+| [`fonttools-table-name-defaut/`](fonttools-table-name-defaut/) | Table `name` gardée par défaut par fontTools 4.69 (identifiants 0 à 255) : octets ajoutés au woff2 d'une recette de sous-ensemble de police variable, face à `--name-IDs=0-6`, horodatage réellement figé |
 
 ## Principes communs
 
