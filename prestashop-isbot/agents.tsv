@@ -1,0 +1,16 @@
+# nom	agent (ou @fichier:constante, lu dans vendor/)	attendu (robot = true)
+Lighthouse 13.7.0 mobile (agent par défaut)	@lighthouse-13.7.0-constants.js:MOTOG4_USERAGENT	false
+Lighthouse 13.7.0 bureau (agent par défaut)	@lighthouse-13.7.0-constants.js:DESKTOP_USERAGENT	false
+Lighthouse 9.6.8 mobile (agent par défaut)	@lighthouse-9.6.8-constants.js:MOTOG4_USERAGENT	true
+Lighthouse 9.6.8 bureau (agent par défaut)	@lighthouse-9.6.8-constants.js:DESKTOP_USERAGENT	true
+GPTBot	Mozilla/5.0 AppleWebKit/537.36 (KHTML, like Gecko; compatible; GPTBot/1.3; +https://openai.com/gptbot)	true
+OAI-SearchBot	Mozilla/5.0 AppleWebKit/537.36 (KHTML, like Gecko); compatible; OAI-SearchBot/1.3; +https://openai.com/searchbot	false
+ChatGPT-User	Mozilla/5.0 AppleWebKit/537.36 (KHTML, like Gecko); compatible; ChatGPT-User/1.0; +https://openai.com/bot	false
+ClaudeBot	Mozilla/5.0 AppleWebKit/537.36 (KHTML, like Gecko; compatible; ClaudeBot/1.0; +claudebot@anthropic.com)	true
+Claude-User	Mozilla/5.0 AppleWebKit/537.36 (KHTML, like Gecko; compatible; Claude-User/1.0; +Claude-User@anthropic.com)	false
+Claude-SearchBot	Mozilla/5.0 AppleWebKit/537.36 (KHTML, like Gecko; compatible; Claude-SearchBot/1.0; +Claude-SearchBot@anthropic.com)	false
+Meta-ExternalAgent	meta-externalagent/1.1 (+https://developers.facebook.com/docs/sharing/webmasters/crawler)	false
+GTmetrix	Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/134.0.0.0 Safari/537.36 GTmetrix	false
+Chrome ordinaire (témoin négatif)	Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36	false
+Googlebot (témoin positif)	Mozilla/5.0 (compatible; Googlebot/2.1; +http://www.google.com/bot.html)	true
+Agent fabriqué terminé par « /none »	Mozilla/5.0 (Linux; Android 14) AppleWebKit/537.36 Chrome/159.0.0.0 Mobile Safari/537.36 PhoneApp/none	true

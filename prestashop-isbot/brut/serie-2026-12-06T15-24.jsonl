@@ -1,0 +1,16 @@
+{"nom":"Lighthouse 13.7.0 mobile (agent par défaut)","agent":"Mozilla/5.0 (Linux; Android 11; moto g power (2022)) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/136.0.0.0 Mobile Safari/537.36","attendu":false,"obtenu":false}
+{"nom":"Lighthouse 13.7.0 bureau (agent par défaut)","agent":"Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/136.0.0.0 Safari/537.36","attendu":false,"obtenu":false}
+{"nom":"Lighthouse 9.6.8 mobile (agent par défaut)","agent":"Mozilla/5.0 (Linux; Android 7.0; Moto G (4)) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/98.0.4695.0 Mobile Safari/537.36 Chrome-Lighthouse","attendu":true,"obtenu":true}
+{"nom":"Lighthouse 9.6.8 bureau (agent par défaut)","agent":"Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/98.0.4695.0 Safari/537.36 Chrome-Lighthouse","attendu":true,"obtenu":true}
+{"nom":"GPTBot","agent":"Mozilla/5.0 AppleWebKit/537.36 (KHTML, like Gecko; compatible; GPTBot/1.3; +https://openai.com/gptbot)","attendu":true,"obtenu":true}
+{"nom":"OAI-SearchBot","agent":"Mozilla/5.0 AppleWebKit/537.36 (KHTML, like Gecko); compatible; OAI-SearchBot/1.3; +https://openai.com/searchbot","attendu":false,"obtenu":false}
+{"nom":"ChatGPT-User","agent":"Mozilla/5.0 AppleWebKit/537.36 (KHTML, like Gecko); compatible; ChatGPT-User/1.0; +https://openai.com/bot","attendu":false,"obtenu":false}
+{"nom":"ClaudeBot","agent":"Mozilla/5.0 AppleWebKit/537.36 (KHTML, like Gecko; compatible; ClaudeBot/1.0; +claudebot@anthropic.com)","attendu":true,"obtenu":true}
+{"nom":"Claude-User","agent":"Mozilla/5.0 AppleWebKit/537.36 (KHTML, like Gecko; compatible; Claude-User/1.0; +Claude-User@anthropic.com)","attendu":false,"obtenu":false}
+{"nom":"Claude-SearchBot","agent":"Mozilla/5.0 AppleWebKit/537.36 (KHTML, like Gecko; compatible; Claude-SearchBot/1.0; +Claude-SearchBot@anthropic.com)","attendu":false,"obtenu":false}
+{"nom":"Meta-ExternalAgent","agent":"meta-externalagent/1.1 (+https://developers.facebook.com/docs/sharing/webmasters/crawler)","attendu":false,"obtenu":false}
+{"nom":"GTmetrix","agent":"Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/134.0.0.0 Safari/537.36 GTmetrix","attendu":false,"obtenu":false}
+{"nom":"Chrome ordinaire (témoin négatif)","agent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36","attendu":false,"obtenu":false}
+{"nom":"Googlebot (témoin positif)","agent":"Mozilla/5.0 (compatible; Googlebot/2.1; +http://www.google.com/bot.html)","attendu":true,"obtenu":true}
+{"nom":"Agent fabriqué terminé par « /none »","agent":"Mozilla/5.0 (Linux; Android 14) AppleWebKit/537.36 Chrome/159.0.0.0 Mobile Safari/537.36 PhoneApp/none","attendu":true,"obtenu":true}
+{"php":"8.5.13","commentaire_liste":"2026-04"}
