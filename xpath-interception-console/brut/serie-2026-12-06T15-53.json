@@ -1,0 +1,199 @@
+{
+ "date": "2026-12-06T15:53:52.602Z",
+ "navigateur": "HeadlessChrome/159.0.8154.59",
+ "charge": "inactivité médiane 66.6 %",
+ "passages": 5,
+ "xpath": "//div[@id='zone']",
+ "mesures": [
+  {
+   "passage": 1,
+   "cas": "evaluate",
+   "api": "evaluate",
+   "pose": "avant",
+   "xpath_releves": [
+    "//div[@id='zone']"
+   ],
+   "erreur": null,
+   "place": true
+  },
+  {
+   "passage": 1,
+   "cas": "XPathEvaluator",
+   "api": "XPathEvaluator",
+   "pose": "avant",
+   "xpath_releves": [],
+   "erreur": null,
+   "place": true
+  },
+  {
+   "passage": 1,
+   "cas": "createExpression",
+   "api": "createExpression",
+   "pose": "avant",
+   "xpath_releves": [],
+   "erreur": null,
+   "place": true
+  },
+  {
+   "passage": 1,
+   "cas": "evaluate-pose-tardive",
+   "api": "evaluate",
+   "pose": "apres",
+   "xpath_releves": [],
+   "erreur": null,
+   "place": true
+  },
+  {
+   "passage": 2,
+   "cas": "evaluate-pose-tardive",
+   "api": "evaluate",
+   "pose": "apres",
+   "xpath_releves": [],
+   "erreur": null,
+   "place": true
+  },
+  {
+   "passage": 2,
+   "cas": "createExpression",
+   "api": "createExpression",
+   "pose": "avant",
+   "xpath_releves": [],
+   "erreur": null,
+   "place": true
+  },
+  {
+   "passage": 2,
+   "cas": "XPathEvaluator",
+   "api": "XPathEvaluator",
+   "pose": "avant",
+   "xpath_releves": [],
+   "erreur": null,
+   "place": true
+  },
+  {
+   "passage": 2,
+   "cas": "evaluate",
+   "api": "evaluate",
+   "pose": "avant",
+   "xpath_releves": [
+    "//div[@id='zone']"
+   ],
+   "erreur": null,
+   "place": true
+  },
+  {
+   "passage": 3,
+   "cas": "evaluate",
+   "api": "evaluate",
+   "pose": "avant",
+   "xpath_releves": [
+    "//div[@id='zone']"
+   ],
+   "erreur": null,
+   "place": true
+  },
+  {
+   "passage": 3,
+   "cas": "XPathEvaluator",
+   "api": "XPathEvaluator",
+   "pose": "avant",
+   "xpath_releves": [],
+   "erreur": null,
+   "place": true
+  },
+  {
+   "passage": 3,
+   "cas": "createExpression",
+   "api": "createExpression",
+   "pose": "avant",
+   "xpath_releves": [],
+   "erreur": null,
+   "place": true
+  },
+  {
+   "passage": 3,
+   "cas": "evaluate-pose-tardive",
+   "api": "evaluate",
+   "pose": "apres",
+   "xpath_releves": [],
+   "erreur": null,
+   "place": true
+  },
+  {
+   "passage": 4,
+   "cas": "evaluate-pose-tardive",
+   "api": "evaluate",
+   "pose": "apres",
+   "xpath_releves": [],
+   "erreur": null,
+   "place": true
+  },
+  {
+   "passage": 4,
+   "cas": "createExpression",
+   "api": "createExpression",
+   "pose": "avant",
+   "xpath_releves": [],
+   "erreur": null,
+   "place": true
+  },
+  {
+   "passage": 4,
+   "cas": "XPathEvaluator",
+   "api": "XPathEvaluator",
+   "pose": "avant",
+   "xpath_releves": [],
+   "erreur": null,
+   "place": true
+  },
+  {
+   "passage": 4,
+   "cas": "evaluate",
+   "api": "evaluate",
+   "pose": "avant",
+   "xpath_releves": [
+    "//div[@id='zone']"
+   ],
+   "erreur": null,
+   "place": true
+  },
+  {
+   "passage": 5,
+   "cas": "evaluate",
+   "api": "evaluate",
+   "pose": "avant",
+   "xpath_releves": [
+    "//div[@id='zone']"
+   ],
+   "erreur": null,
+   "place": true
+  },
+  {
+   "passage": 5,
+   "cas": "XPathEvaluator",
+   "api": "XPathEvaluator",
+   "pose": "avant",
+   "xpath_releves": [],
+   "erreur": null,
+   "place": true
+  },
+  {
+   "passage": 5,
+   "cas": "createExpression",
+   "api": "createExpression",
+   "pose": "avant",
+   "xpath_releves": [],
+   "erreur": null,
+   "place": true
+  },
+  {
+   "passage": 5,
+   "cas": "evaluate-pose-tardive",
+   "api": "evaluate",
+   "pose": "apres",
+   "xpath_releves": [],
+   "erreur": null,
+   "place": true
+  }
+ ]
+}
