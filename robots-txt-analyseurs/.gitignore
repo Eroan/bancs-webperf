@@ -1,0 +1,3 @@
+vendor/cpython/
+vendor/venv/
+node_modules/

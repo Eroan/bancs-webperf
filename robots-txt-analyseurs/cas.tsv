@@ -1,0 +1,13 @@
+# fichier	jeton	chemin	attendu RFC 9309 (ALLOWED / DISALLOWED)
+plus-longue.txt	Robot-Temoin	/page/	ALLOWED
+plus-longue.txt	Robot-Temoin	/autre/	DISALLOWED
+jeton-exact.txt	Applebot	/page/	DISALLOWED
+jeton-exact.txt	Applebot-Extended	/page/	ALLOWED
+fusion-etoile-d-abord.txt	OAI-SearchBot	/x/	DISALLOWED
+fusion-etoile-d-abord.txt	OAI-SearchBot	/y/	DISALLOWED
+fusion-etoile-d-abord.txt	Robot-Temoin	/x/	DISALLOWED
+fusion-etoile-d-abord.txt	Robot-Temoin	/y/	ALLOWED
+fusion-robot-d-abord.txt	OAI-SearchBot	/x/	DISALLOWED
+fusion-robot-d-abord.txt	OAI-SearchBot	/y/	DISALLOWED
+fusion-robot-d-abord.txt	Robot-Temoin	/x/	DISALLOWED
+fusion-robot-d-abord.txt	Robot-Temoin	/y/	ALLOWED

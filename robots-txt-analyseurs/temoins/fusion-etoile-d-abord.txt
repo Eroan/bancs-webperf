@@ -1,0 +1,6 @@
+User-agent: *
+User-agent: OAI-SearchBot
+Disallow: /x/
+
+User-agent: OAI-SearchBot
+Disallow: /y/

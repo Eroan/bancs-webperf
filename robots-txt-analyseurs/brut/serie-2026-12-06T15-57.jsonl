@@ -1,0 +1,121 @@
+{"analyseur": "urllib.robotparser 3.13.13", "fichier": "plus-longue.txt", "jeton": "Robot-Temoin", "chemin": "/page/", "verdict": "DISALLOWED"}
+{"analyseur": "urllib.robotparser 3.13.13", "fichier": "plus-longue.txt", "jeton": "Robot-Temoin", "chemin": "/autre/", "verdict": "DISALLOWED"}
+{"analyseur": "urllib.robotparser 3.13.13", "fichier": "jeton-exact.txt", "jeton": "Applebot", "chemin": "/page/", "verdict": "DISALLOWED"}
+{"analyseur": "urllib.robotparser 3.13.13", "fichier": "jeton-exact.txt", "jeton": "Applebot-Extended", "chemin": "/page/", "verdict": "DISALLOWED"}
+{"analyseur": "urllib.robotparser 3.13.13", "fichier": "fusion-etoile-d-abord.txt", "jeton": "OAI-SearchBot", "chemin": "/x/", "verdict": "ALLOWED"}
+{"analyseur": "urllib.robotparser 3.13.13", "fichier": "fusion-etoile-d-abord.txt", "jeton": "OAI-SearchBot", "chemin": "/y/", "verdict": "DISALLOWED"}
+{"analyseur": "urllib.robotparser 3.13.13", "fichier": "fusion-etoile-d-abord.txt", "jeton": "Robot-Temoin", "chemin": "/x/", "verdict": "DISALLOWED"}
+{"analyseur": "urllib.robotparser 3.13.13", "fichier": "fusion-etoile-d-abord.txt", "jeton": "Robot-Temoin", "chemin": "/y/", "verdict": "ALLOWED"}
+{"analyseur": "urllib.robotparser 3.13.13", "fichier": "fusion-robot-d-abord.txt", "jeton": "OAI-SearchBot", "chemin": "/x/", "verdict": "ALLOWED"}
+{"analyseur": "urllib.robotparser 3.13.13", "fichier": "fusion-robot-d-abord.txt", "jeton": "OAI-SearchBot", "chemin": "/y/", "verdict": "DISALLOWED"}
+{"analyseur": "urllib.robotparser 3.13.13", "fichier": "fusion-robot-d-abord.txt", "jeton": "Robot-Temoin", "chemin": "/x/", "verdict": "DISALLOWED"}
+{"analyseur": "urllib.robotparser 3.13.13", "fichier": "fusion-robot-d-abord.txt", "jeton": "Robot-Temoin", "chemin": "/y/", "verdict": "ALLOWED"}
+{"analyseur": "urllib.robotparser 3.13.14", "fichier": "plus-longue.txt", "jeton": "Robot-Temoin", "chemin": "/page/", "verdict": "ALLOWED"}
+{"analyseur": "urllib.robotparser 3.13.14", "fichier": "plus-longue.txt", "jeton": "Robot-Temoin", "chemin": "/autre/", "verdict": "DISALLOWED"}
+{"analyseur": "urllib.robotparser 3.13.14", "fichier": "jeton-exact.txt", "jeton": "Applebot", "chemin": "/page/", "verdict": "DISALLOWED"}
+{"analyseur": "urllib.robotparser 3.13.14", "fichier": "jeton-exact.txt", "jeton": "Applebot-Extended", "chemin": "/page/", "verdict": "DISALLOWED"}
+{"analyseur": "urllib.robotparser 3.13.14", "fichier": "fusion-etoile-d-abord.txt", "jeton": "OAI-SearchBot", "chemin": "/x/", "verdict": "DISALLOWED"}
+{"analyseur": "urllib.robotparser 3.13.14", "fichier": "fusion-etoile-d-abord.txt", "jeton": "OAI-SearchBot", "chemin": "/y/", "verdict": "DISALLOWED"}
+{"analyseur": "urllib.robotparser 3.13.14", "fichier": "fusion-etoile-d-abord.txt", "jeton": "Robot-Temoin", "chemin": "/x/", "verdict": "DISALLOWED"}
+{"analyseur": "urllib.robotparser 3.13.14", "fichier": "fusion-etoile-d-abord.txt", "jeton": "Robot-Temoin", "chemin": "/y/", "verdict": "ALLOWED"}
+{"analyseur": "urllib.robotparser 3.13.14", "fichier": "fusion-robot-d-abord.txt", "jeton": "OAI-SearchBot", "chemin": "/x/", "verdict": "DISALLOWED"}
+{"analyseur": "urllib.robotparser 3.13.14", "fichier": "fusion-robot-d-abord.txt", "jeton": "OAI-SearchBot", "chemin": "/y/", "verdict": "DISALLOWED"}
+{"analyseur": "urllib.robotparser 3.13.14", "fichier": "fusion-robot-d-abord.txt", "jeton": "Robot-Temoin", "chemin": "/x/", "verdict": "DISALLOWED"}
+{"analyseur": "urllib.robotparser 3.13.14", "fichier": "fusion-robot-d-abord.txt", "jeton": "Robot-Temoin", "chemin": "/y/", "verdict": "ALLOWED"}
+{"analyseur": "urllib.robotparser 3.13.18", "fichier": "plus-longue.txt", "jeton": "Robot-Temoin", "chemin": "/page/", "verdict": "ALLOWED"}
+{"analyseur": "urllib.robotparser 3.13.18", "fichier": "plus-longue.txt", "jeton": "Robot-Temoin", "chemin": "/autre/", "verdict": "DISALLOWED"}
+{"analyseur": "urllib.robotparser 3.13.18", "fichier": "jeton-exact.txt", "jeton": "Applebot", "chemin": "/page/", "verdict": "DISALLOWED"}
+{"analyseur": "urllib.robotparser 3.13.18", "fichier": "jeton-exact.txt", "jeton": "Applebot-Extended", "chemin": "/page/", "verdict": "DISALLOWED"}
+{"analyseur": "urllib.robotparser 3.13.18", "fichier": "fusion-etoile-d-abord.txt", "jeton": "OAI-SearchBot", "chemin": "/x/", "verdict": "DISALLOWED"}
+{"analyseur": "urllib.robotparser 3.13.18", "fichier": "fusion-etoile-d-abord.txt", "jeton": "OAI-SearchBot", "chemin": "/y/", "verdict": "DISALLOWED"}
+{"analyseur": "urllib.robotparser 3.13.18", "fichier": "fusion-etoile-d-abord.txt", "jeton": "Robot-Temoin", "chemin": "/x/", "verdict": "DISALLOWED"}
+{"analyseur": "urllib.robotparser 3.13.18", "fichier": "fusion-etoile-d-abord.txt", "jeton": "Robot-Temoin", "chemin": "/y/", "verdict": "ALLOWED"}
+{"analyseur": "urllib.robotparser 3.13.18", "fichier": "fusion-robot-d-abord.txt", "jeton": "OAI-SearchBot", "chemin": "/x/", "verdict": "DISALLOWED"}
+{"analyseur": "urllib.robotparser 3.13.18", "fichier": "fusion-robot-d-abord.txt", "jeton": "OAI-SearchBot", "chemin": "/y/", "verdict": "DISALLOWED"}
+{"analyseur": "urllib.robotparser 3.13.18", "fichier": "fusion-robot-d-abord.txt", "jeton": "Robot-Temoin", "chemin": "/x/", "verdict": "DISALLOWED"}
+{"analyseur": "urllib.robotparser 3.13.18", "fichier": "fusion-robot-d-abord.txt", "jeton": "Robot-Temoin", "chemin": "/y/", "verdict": "ALLOWED"}
+{"analyseur": "urllib.robotparser 3.14.4", "fichier": "plus-longue.txt", "jeton": "Robot-Temoin", "chemin": "/page/", "verdict": "DISALLOWED"}
+{"analyseur": "urllib.robotparser 3.14.4", "fichier": "plus-longue.txt", "jeton": "Robot-Temoin", "chemin": "/autre/", "verdict": "DISALLOWED"}
+{"analyseur": "urllib.robotparser 3.14.4", "fichier": "jeton-exact.txt", "jeton": "Applebot", "chemin": "/page/", "verdict": "DISALLOWED"}
+{"analyseur": "urllib.robotparser 3.14.4", "fichier": "jeton-exact.txt", "jeton": "Applebot-Extended", "chemin": "/page/", "verdict": "DISALLOWED"}
+{"analyseur": "urllib.robotparser 3.14.4", "fichier": "fusion-etoile-d-abord.txt", "jeton": "OAI-SearchBot", "chemin": "/x/", "verdict": "ALLOWED"}
+{"analyseur": "urllib.robotparser 3.14.4", "fichier": "fusion-etoile-d-abord.txt", "jeton": "OAI-SearchBot", "chemin": "/y/", "verdict": "DISALLOWED"}
+{"analyseur": "urllib.robotparser 3.14.4", "fichier": "fusion-etoile-d-abord.txt", "jeton": "Robot-Temoin", "chemin": "/x/", "verdict": "DISALLOWED"}
+{"analyseur": "urllib.robotparser 3.14.4", "fichier": "fusion-etoile-d-abord.txt", "jeton": "Robot-Temoin", "chemin": "/y/", "verdict": "ALLOWED"}
+{"analyseur": "urllib.robotparser 3.14.4", "fichier": "fusion-robot-d-abord.txt", "jeton": "OAI-SearchBot", "chemin": "/x/", "verdict": "ALLOWED"}
+{"analyseur": "urllib.robotparser 3.14.4", "fichier": "fusion-robot-d-abord.txt", "jeton": "OAI-SearchBot", "chemin": "/y/", "verdict": "DISALLOWED"}
+{"analyseur": "urllib.robotparser 3.14.4", "fichier": "fusion-robot-d-abord.txt", "jeton": "Robot-Temoin", "chemin": "/x/", "verdict": "DISALLOWED"}
+{"analyseur": "urllib.robotparser 3.14.4", "fichier": "fusion-robot-d-abord.txt", "jeton": "Robot-Temoin", "chemin": "/y/", "verdict": "ALLOWED"}
+{"analyseur": "urllib.robotparser 3.14.5", "fichier": "plus-longue.txt", "jeton": "Robot-Temoin", "chemin": "/page/", "verdict": "ALLOWED"}
+{"analyseur": "urllib.robotparser 3.14.5", "fichier": "plus-longue.txt", "jeton": "Robot-Temoin", "chemin": "/autre/", "verdict": "DISALLOWED"}
+{"analyseur": "urllib.robotparser 3.14.5", "fichier": "jeton-exact.txt", "jeton": "Applebot", "chemin": "/page/", "verdict": "DISALLOWED"}
+{"analyseur": "urllib.robotparser 3.14.5", "fichier": "jeton-exact.txt", "jeton": "Applebot-Extended", "chemin": "/page/", "verdict": "DISALLOWED"}
+{"analyseur": "urllib.robotparser 3.14.5", "fichier": "fusion-etoile-d-abord.txt", "jeton": "OAI-SearchBot", "chemin": "/x/", "verdict": "DISALLOWED"}
+{"analyseur": "urllib.robotparser 3.14.5", "fichier": "fusion-etoile-d-abord.txt", "jeton": "OAI-SearchBot", "chemin": "/y/", "verdict": "DISALLOWED"}
+{"analyseur": "urllib.robotparser 3.14.5", "fichier": "fusion-etoile-d-abord.txt", "jeton": "Robot-Temoin", "chemin": "/x/", "verdict": "DISALLOWED"}
+{"analyseur": "urllib.robotparser 3.14.5", "fichier": "fusion-etoile-d-abord.txt", "jeton": "Robot-Temoin", "chemin": "/y/", "verdict": "ALLOWED"}
+{"analyseur": "urllib.robotparser 3.14.5", "fichier": "fusion-robot-d-abord.txt", "jeton": "OAI-SearchBot", "chemin": "/x/", "verdict": "DISALLOWED"}
+{"analyseur": "urllib.robotparser 3.14.5", "fichier": "fusion-robot-d-abord.txt", "jeton": "OAI-SearchBot", "chemin": "/y/", "verdict": "DISALLOWED"}
+{"analyseur": "urllib.robotparser 3.14.5", "fichier": "fusion-robot-d-abord.txt", "jeton": "Robot-Temoin", "chemin": "/x/", "verdict": "DISALLOWED"}
+{"analyseur": "urllib.robotparser 3.14.5", "fichier": "fusion-robot-d-abord.txt", "jeton": "Robot-Temoin", "chemin": "/y/", "verdict": "ALLOWED"}
+{"analyseur": "urllib.robotparser 3.14.10", "fichier": "plus-longue.txt", "jeton": "Robot-Temoin", "chemin": "/page/", "verdict": "ALLOWED"}
+{"analyseur": "urllib.robotparser 3.14.10", "fichier": "plus-longue.txt", "jeton": "Robot-Temoin", "chemin": "/autre/", "verdict": "DISALLOWED"}
+{"analyseur": "urllib.robotparser 3.14.10", "fichier": "jeton-exact.txt", "jeton": "Applebot", "chemin": "/page/", "verdict": "DISALLOWED"}
+{"analyseur": "urllib.robotparser 3.14.10", "fichier": "jeton-exact.txt", "jeton": "Applebot-Extended", "chemin": "/page/", "verdict": "DISALLOWED"}
+{"analyseur": "urllib.robotparser 3.14.10", "fichier": "fusion-etoile-d-abord.txt", "jeton": "OAI-SearchBot", "chemin": "/x/", "verdict": "DISALLOWED"}
+{"analyseur": "urllib.robotparser 3.14.10", "fichier": "fusion-etoile-d-abord.txt", "jeton": "OAI-SearchBot", "chemin": "/y/", "verdict": "DISALLOWED"}
+{"analyseur": "urllib.robotparser 3.14.10", "fichier": "fusion-etoile-d-abord.txt", "jeton": "Robot-Temoin", "chemin": "/x/", "verdict": "DISALLOWED"}
+{"analyseur": "urllib.robotparser 3.14.10", "fichier": "fusion-etoile-d-abord.txt", "jeton": "Robot-Temoin", "chemin": "/y/", "verdict": "ALLOWED"}
+{"analyseur": "urllib.robotparser 3.14.10", "fichier": "fusion-robot-d-abord.txt", "jeton": "OAI-SearchBot", "chemin": "/x/", "verdict": "DISALLOWED"}
+{"analyseur": "urllib.robotparser 3.14.10", "fichier": "fusion-robot-d-abord.txt", "jeton": "OAI-SearchBot", "chemin": "/y/", "verdict": "DISALLOWED"}
+{"analyseur": "urllib.robotparser 3.14.10", "fichier": "fusion-robot-d-abord.txt", "jeton": "Robot-Temoin", "chemin": "/x/", "verdict": "DISALLOWED"}
+{"analyseur": "urllib.robotparser 3.14.10", "fichier": "fusion-robot-d-abord.txt", "jeton": "Robot-Temoin", "chemin": "/y/", "verdict": "ALLOWED"}
+{"analyseur": "urllib.robotparser 3.15.2", "fichier": "plus-longue.txt", "jeton": "Robot-Temoin", "chemin": "/page/", "verdict": "ALLOWED"}
+{"analyseur": "urllib.robotparser 3.15.2", "fichier": "plus-longue.txt", "jeton": "Robot-Temoin", "chemin": "/autre/", "verdict": "DISALLOWED"}
+{"analyseur": "urllib.robotparser 3.15.2", "fichier": "jeton-exact.txt", "jeton": "Applebot", "chemin": "/page/", "verdict": "DISALLOWED"}
+{"analyseur": "urllib.robotparser 3.15.2", "fichier": "jeton-exact.txt", "jeton": "Applebot-Extended", "chemin": "/page/", "verdict": "DISALLOWED"}
+{"analyseur": "urllib.robotparser 3.15.2", "fichier": "fusion-etoile-d-abord.txt", "jeton": "OAI-SearchBot", "chemin": "/x/", "verdict": "DISALLOWED"}
+{"analyseur": "urllib.robotparser 3.15.2", "fichier": "fusion-etoile-d-abord.txt", "jeton": "OAI-SearchBot", "chemin": "/y/", "verdict": "DISALLOWED"}
+{"analyseur": "urllib.robotparser 3.15.2", "fichier": "fusion-etoile-d-abord.txt", "jeton": "Robot-Temoin", "chemin": "/x/", "verdict": "DISALLOWED"}
+{"analyseur": "urllib.robotparser 3.15.2", "fichier": "fusion-etoile-d-abord.txt", "jeton": "Robot-Temoin", "chemin": "/y/", "verdict": "ALLOWED"}
+{"analyseur": "urllib.robotparser 3.15.2", "fichier": "fusion-robot-d-abord.txt", "jeton": "OAI-SearchBot", "chemin": "/x/", "verdict": "DISALLOWED"}
+{"analyseur": "urllib.robotparser 3.15.2", "fichier": "fusion-robot-d-abord.txt", "jeton": "OAI-SearchBot", "chemin": "/y/", "verdict": "DISALLOWED"}
+{"analyseur": "urllib.robotparser 3.15.2", "fichier": "fusion-robot-d-abord.txt", "jeton": "Robot-Temoin", "chemin": "/x/", "verdict": "DISALLOWED"}
+{"analyseur": "urllib.robotparser 3.15.2", "fichier": "fusion-robot-d-abord.txt", "jeton": "Robot-Temoin", "chemin": "/y/", "verdict": "ALLOWED"}
+{"analyseur": "Protego 0.7.0", "fichier": "plus-longue.txt", "jeton": "Robot-Temoin", "chemin": "/page/", "verdict": "ALLOWED"}
+{"analyseur": "Protego 0.7.0", "fichier": "plus-longue.txt", "jeton": "Robot-Temoin", "chemin": "/autre/", "verdict": "DISALLOWED"}
+{"analyseur": "Protego 0.7.0", "fichier": "jeton-exact.txt", "jeton": "Applebot", "chemin": "/page/", "verdict": "DISALLOWED"}
+{"analyseur": "Protego 0.7.0", "fichier": "jeton-exact.txt", "jeton": "Applebot-Extended", "chemin": "/page/", "verdict": "DISALLOWED"}
+{"analyseur": "Protego 0.7.0", "fichier": "fusion-etoile-d-abord.txt", "jeton": "OAI-SearchBot", "chemin": "/x/", "verdict": "DISALLOWED"}
+{"analyseur": "Protego 0.7.0", "fichier": "fusion-etoile-d-abord.txt", "jeton": "OAI-SearchBot", "chemin": "/y/", "verdict": "DISALLOWED"}
+{"analyseur": "Protego 0.7.0", "fichier": "fusion-etoile-d-abord.txt", "jeton": "Robot-Temoin", "chemin": "/x/", "verdict": "DISALLOWED"}
+{"analyseur": "Protego 0.7.0", "fichier": "fusion-etoile-d-abord.txt", "jeton": "Robot-Temoin", "chemin": "/y/", "verdict": "ALLOWED"}
+{"analyseur": "Protego 0.7.0", "fichier": "fusion-robot-d-abord.txt", "jeton": "OAI-SearchBot", "chemin": "/x/", "verdict": "DISALLOWED"}
+{"analyseur": "Protego 0.7.0", "fichier": "fusion-robot-d-abord.txt", "jeton": "OAI-SearchBot", "chemin": "/y/", "verdict": "DISALLOWED"}
+{"analyseur": "Protego 0.7.0", "fichier": "fusion-robot-d-abord.txt", "jeton": "Robot-Temoin", "chemin": "/x/", "verdict": "DISALLOWED"}
+{"analyseur": "Protego 0.7.0", "fichier": "fusion-robot-d-abord.txt", "jeton": "Robot-Temoin", "chemin": "/y/", "verdict": "ALLOWED"}
+{"python_hote": "3.14.4"}
+{"analyseur":"robots-parser 3.1.2","fichier":"plus-longue.txt","jeton":"Robot-Temoin","chemin":"/page/","verdict":"ALLOWED"}
+{"analyseur":"robots-parser 3.1.2","fichier":"plus-longue.txt","jeton":"Robot-Temoin","chemin":"/autre/","verdict":"DISALLOWED"}
+{"analyseur":"robots-parser 3.1.2","fichier":"jeton-exact.txt","jeton":"Applebot","chemin":"/page/","verdict":"DISALLOWED"}
+{"analyseur":"robots-parser 3.1.2","fichier":"jeton-exact.txt","jeton":"Applebot-Extended","chemin":"/page/","verdict":"ALLOWED"}
+{"analyseur":"robots-parser 3.1.2","fichier":"fusion-etoile-d-abord.txt","jeton":"OAI-SearchBot","chemin":"/x/","verdict":"DISALLOWED"}
+{"analyseur":"robots-parser 3.1.2","fichier":"fusion-etoile-d-abord.txt","jeton":"OAI-SearchBot","chemin":"/y/","verdict":"DISALLOWED"}
+{"analyseur":"robots-parser 3.1.2","fichier":"fusion-etoile-d-abord.txt","jeton":"Robot-Temoin","chemin":"/x/","verdict":"DISALLOWED"}
+{"analyseur":"robots-parser 3.1.2","fichier":"fusion-etoile-d-abord.txt","jeton":"Robot-Temoin","chemin":"/y/","verdict":"ALLOWED"}
+{"analyseur":"robots-parser 3.1.2","fichier":"fusion-robot-d-abord.txt","jeton":"OAI-SearchBot","chemin":"/x/","verdict":"DISALLOWED"}
+{"analyseur":"robots-parser 3.1.2","fichier":"fusion-robot-d-abord.txt","jeton":"OAI-SearchBot","chemin":"/y/","verdict":"DISALLOWED"}
+{"analyseur":"robots-parser 3.1.2","fichier":"fusion-robot-d-abord.txt","jeton":"Robot-Temoin","chemin":"/x/","verdict":"DISALLOWED"}
+{"analyseur":"robots-parser 3.1.2","fichier":"fusion-robot-d-abord.txt","jeton":"Robot-Temoin","chemin":"/y/","verdict":"ALLOWED"}
+{"analyseur": "google/robotstxt 22b355f", "fichier": "plus-longue.txt", "jeton": "Robot-Temoin", "chemin": "/page/", "verdict": "ALLOWED"}
+{"analyseur": "google/robotstxt 22b355f", "fichier": "plus-longue.txt", "jeton": "Robot-Temoin", "chemin": "/autre/", "verdict": "DISALLOWED"}
+{"analyseur": "google/robotstxt 22b355f", "fichier": "jeton-exact.txt", "jeton": "Applebot", "chemin": "/page/", "verdict": "DISALLOWED"}
+{"analyseur": "google/robotstxt 22b355f", "fichier": "jeton-exact.txt", "jeton": "Applebot-Extended", "chemin": "/page/", "verdict": "ALLOWED"}
+{"analyseur": "google/robotstxt 22b355f", "fichier": "fusion-etoile-d-abord.txt", "jeton": "OAI-SearchBot", "chemin": "/x/", "verdict": "DISALLOWED"}
+{"analyseur": "google/robotstxt 22b355f", "fichier": "fusion-etoile-d-abord.txt", "jeton": "OAI-SearchBot", "chemin": "/y/", "verdict": "DISALLOWED"}
+{"analyseur": "google/robotstxt 22b355f", "fichier": "fusion-etoile-d-abord.txt", "jeton": "Robot-Temoin", "chemin": "/x/", "verdict": "DISALLOWED"}
+{"analyseur": "google/robotstxt 22b355f", "fichier": "fusion-etoile-d-abord.txt", "jeton": "Robot-Temoin", "chemin": "/y/", "verdict": "ALLOWED"}
+{"analyseur": "google/robotstxt 22b355f", "fichier": "fusion-robot-d-abord.txt", "jeton": "OAI-SearchBot", "chemin": "/x/", "verdict": "DISALLOWED"}
+{"analyseur": "google/robotstxt 22b355f", "fichier": "fusion-robot-d-abord.txt", "jeton": "OAI-SearchBot", "chemin": "/y/", "verdict": "DISALLOWED"}
+{"analyseur": "google/robotstxt 22b355f", "fichier": "fusion-robot-d-abord.txt", "jeton": "Robot-Temoin", "chemin": "/x/", "verdict": "DISALLOWED"}
+{"analyseur": "google/robotstxt 22b355f", "fichier": "fusion-robot-d-abord.txt", "jeton": "Robot-Temoin", "chemin": "/y/", "verdict": "ALLOWED"}
