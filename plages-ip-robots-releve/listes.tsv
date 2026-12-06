@@ -1,0 +1,19 @@
+# opérateur	robot	URL	forme (json ou html-amazon)
+OpenAI	GPTBot	https://openai.com/gptbot.json	json
+OpenAI	OAI-SearchBot	https://openai.com/searchbot.json	json
+OpenAI	ChatGPT-User	https://openai.com/chatgpt-user.json	json
+OpenAI	OAI-AdsBot	https://openai.com/adsbot.json	json
+Google	robots courants (Googlebot…)	https://developers.google.com/static/crawling/ipranges/common-crawlers.json	json
+Google	robots spéciaux	https://developers.google.com/static/crawling/ipranges/special-crawlers.json	json
+Google	récupérateurs déclenchés par un utilisateur	https://developers.google.com/static/crawling/ipranges/user-triggered-fetchers.json	json
+Google	récupérateurs déclenchés par un utilisateur, Google	https://developers.google.com/static/crawling/ipranges/user-triggered-fetchers-google.json	json
+Google	Google-Agent	https://developers.google.com/static/crawling/ipranges/user-triggered-agents.json	json
+Perplexity	PerplexityBot	https://perplexity.com/perplexitybot.json	json
+Perplexity	Perplexity-User	https://perplexity.com/perplexity-user.json	json
+Apple	Applebot	https://search.developer.apple.com/applebot.json	json
+Amazon	Amazonbot	https://developer.amazon.com/amazonbot/ip-addresses/	html-amazon
+Amazon	Amzn-SearchBot	https://developer.amazon.com/amazonbot/searchbot-ip-addresses/	html-amazon
+Amazon	Amzn-User	https://developer.amazon.com/amazonbot/live-ip-addresses/	html-amazon
+Mistral	MistralAI-Index	https://mistral.ai/mistralai-index-ips.json	json
+Mistral	MistralAI-User	https://mistral.ai/mistralai-user-ips.json	json
+Anthropic	ClaudeBot, Claude-User, Claude-SearchBot	https://claude.com/crawling/bots.json	json
