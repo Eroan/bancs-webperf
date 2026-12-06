@@ -1,0 +1,221 @@
+{
+ "date": "2026-12-06T15:56:05.206Z",
+ "navigateur": "HeadlessChrome/159.0.8154.59",
+ "charge": "inactivité médiane 73.9 %",
+ "origines": {
+  "A": "http://127.0.0.1:<port A>",
+  "B": "http://localhost:<port B>"
+ },
+ "passages": [
+  {
+   "passage": 1,
+   "requetes": {
+    "A/": 1,
+    "A/r/module.js": 2,
+    "B/r/police.woff2": 2,
+    "B/r/police-ok.woff2": 1,
+    "A/r/ok.css": 1,
+    "A/r/async.js": 1,
+    "A/r/inutile.png": 1
+   },
+   "messages": [
+    "warning: <link rel=preload> must have a valid `as` value",
+    "warning: A preload for 'http://127.0.0.1:<port A>/r/module.js' is found, but is not used because the request credentials mode does not match. Consider taking a look at crossorigin attribute.",
+    "warning: A preload for 'http://localhost:<port B>/r/police.woff2' is found, but is not used because the request credentials mode does not match. Consider taking a look at crossorigin attribute.",
+    "warning: Failed to decode downloaded font: http://localhost:<port B>/r/police-ok.woff2",
+    "warning: OTS parsing error: invalid sfntVersion: 0",
+    "warning: Failed to decode downloaded font: http://localhost:<port B>/r/police.woff2",
+    "warning: OTS parsing error: invalid sfntVersion: 0",
+    "warning: The resource http://localhost:<port B>/r/police.woff2 was preloaded using link preload but not used within a few seconds from the window's load event. Please make sure it has an appropriate `as` value and it is preloaded intentionally.",
+    "warning: The resource http://127.0.0.1:<port A>/r/module.js was preloaded using link preload but not used within a few seconds from the window's load event. Please make sure it has an appropriate `as` value and it is preloaded intentionally.",
+    "warning: The resource http://127.0.0.1:<port A>/r/inutile.png was preloaded using link preload but not used within a few seconds from the window's load event. Please make sure it has an appropriate `as` value and it is preloaded intentionally."
+   ],
+   "extrait": {
+    "preloadSansAs": [
+     "http://127.0.0.1:<port A>/r/sans-as.js"
+    ],
+    "sansCrossorigin": [
+     "http://localhost:<port B>/",
+     "http://localhost:<port B>/r/police.woff2"
+    ],
+    "nbPreconnect": 1,
+    "scriptsPrecharges": [
+     "module, modulepreload attendu : http://127.0.0.1:<port A>/r/module.js",
+     "async ou defer : http://127.0.0.1:<port A>/r/async.js"
+    ],
+    "indicesInutiles": [
+     "http://inutile.test/"
+    ]
+   },
+   "erreur": null
+  },
+  {
+   "passage": 2,
+   "requetes": {
+    "A/": 1,
+    "A/r/module.js": 2,
+    "B/r/police.woff2": 2,
+    "B/r/police-ok.woff2": 1,
+    "A/r/ok.css": 1,
+    "A/r/async.js": 1,
+    "A/r/inutile.png": 1
+   },
+   "messages": [
+    "warning: <link rel=preload> must have a valid `as` value",
+    "warning: A preload for 'http://127.0.0.1:<port A>/r/module.js' is found, but is not used because the request credentials mode does not match. Consider taking a look at crossorigin attribute.",
+    "warning: A preload for 'http://localhost:<port B>/r/police.woff2' is found, but is not used because the request credentials mode does not match. Consider taking a look at crossorigin attribute.",
+    "warning: Failed to decode downloaded font: http://localhost:<port B>/r/police-ok.woff2",
+    "warning: OTS parsing error: invalid sfntVersion: 0",
+    "warning: Failed to decode downloaded font: http://localhost:<port B>/r/police.woff2",
+    "warning: OTS parsing error: invalid sfntVersion: 0",
+    "warning: The resource http://localhost:<port B>/r/police.woff2 was preloaded using link preload but not used within a few seconds from the window's load event. Please make sure it has an appropriate `as` value and it is preloaded intentionally.",
+    "warning: The resource http://127.0.0.1:<port A>/r/module.js was preloaded using link preload but not used within a few seconds from the window's load event. Please make sure it has an appropriate `as` value and it is preloaded intentionally.",
+    "warning: The resource http://127.0.0.1:<port A>/r/inutile.png was preloaded using link preload but not used within a few seconds from the window's load event. Please make sure it has an appropriate `as` value and it is preloaded intentionally."
+   ],
+   "extrait": {
+    "preloadSansAs": [
+     "http://127.0.0.1:<port A>/r/sans-as.js"
+    ],
+    "sansCrossorigin": [
+     "http://localhost:<port B>/",
+     "http://localhost:<port B>/r/police.woff2"
+    ],
+    "nbPreconnect": 1,
+    "scriptsPrecharges": [
+     "module, modulepreload attendu : http://127.0.0.1:<port A>/r/module.js",
+     "async ou defer : http://127.0.0.1:<port A>/r/async.js"
+    ],
+    "indicesInutiles": [
+     "http://inutile.test/"
+    ]
+   },
+   "erreur": null
+  },
+  {
+   "passage": 3,
+   "requetes": {
+    "A/": 1,
+    "A/r/module.js": 2,
+    "B/r/police.woff2": 2,
+    "B/r/police-ok.woff2": 1,
+    "A/r/ok.css": 1,
+    "A/r/async.js": 1,
+    "A/r/inutile.png": 1
+   },
+   "messages": [
+    "warning: <link rel=preload> must have a valid `as` value",
+    "warning: A preload for 'http://127.0.0.1:<port A>/r/module.js' is found, but is not used because the request credentials mode does not match. Consider taking a look at crossorigin attribute.",
+    "warning: A preload for 'http://localhost:<port B>/r/police.woff2' is found, but is not used because the request credentials mode does not match. Consider taking a look at crossorigin attribute.",
+    "warning: Failed to decode downloaded font: http://localhost:<port B>/r/police-ok.woff2",
+    "warning: OTS parsing error: invalid sfntVersion: 0",
+    "warning: Failed to decode downloaded font: http://localhost:<port B>/r/police.woff2",
+    "warning: OTS parsing error: invalid sfntVersion: 0",
+    "warning: The resource http://localhost:<port B>/r/police.woff2 was preloaded using link preload but not used within a few seconds from the window's load event. Please make sure it has an appropriate `as` value and it is preloaded intentionally.",
+    "warning: The resource http://127.0.0.1:<port A>/r/module.js was preloaded using link preload but not used within a few seconds from the window's load event. Please make sure it has an appropriate `as` value and it is preloaded intentionally.",
+    "warning: The resource http://127.0.0.1:<port A>/r/inutile.png was preloaded using link preload but not used within a few seconds from the window's load event. Please make sure it has an appropriate `as` value and it is preloaded intentionally."
+   ],
+   "extrait": {
+    "preloadSansAs": [
+     "http://127.0.0.1:<port A>/r/sans-as.js"
+    ],
+    "sansCrossorigin": [
+     "http://localhost:<port B>/",
+     "http://localhost:<port B>/r/police.woff2"
+    ],
+    "nbPreconnect": 1,
+    "scriptsPrecharges": [
+     "module, modulepreload attendu : http://127.0.0.1:<port A>/r/module.js",
+     "async ou defer : http://127.0.0.1:<port A>/r/async.js"
+    ],
+    "indicesInutiles": [
+     "http://inutile.test/"
+    ]
+   },
+   "erreur": null
+  },
+  {
+   "passage": 4,
+   "requetes": {
+    "A/": 1,
+    "A/r/module.js": 2,
+    "B/r/police.woff2": 2,
+    "B/r/police-ok.woff2": 1,
+    "A/r/async.js": 1,
+    "A/r/ok.css": 1,
+    "A/r/inutile.png": 1
+   },
+   "messages": [
+    "warning: <link rel=preload> must have a valid `as` value",
+    "warning: A preload for 'http://127.0.0.1:<port A>/r/module.js' is found, but is not used because the request credentials mode does not match. Consider taking a look at crossorigin attribute.",
+    "warning: A preload for 'http://localhost:<port B>/r/police.woff2' is found, but is not used because the request credentials mode does not match. Consider taking a look at crossorigin attribute.",
+    "warning: Failed to decode downloaded font: http://localhost:<port B>/r/police-ok.woff2",
+    "warning: OTS parsing error: invalid sfntVersion: 0",
+    "warning: Failed to decode downloaded font: http://localhost:<port B>/r/police.woff2",
+    "warning: OTS parsing error: invalid sfntVersion: 0",
+    "warning: The resource http://localhost:<port B>/r/police.woff2 was preloaded using link preload but not used within a few seconds from the window's load event. Please make sure it has an appropriate `as` value and it is preloaded intentionally.",
+    "warning: The resource http://127.0.0.1:<port A>/r/module.js was preloaded using link preload but not used within a few seconds from the window's load event. Please make sure it has an appropriate `as` value and it is preloaded intentionally.",
+    "warning: The resource http://127.0.0.1:<port A>/r/inutile.png was preloaded using link preload but not used within a few seconds from the window's load event. Please make sure it has an appropriate `as` value and it is preloaded intentionally."
+   ],
+   "extrait": {
+    "preloadSansAs": [
+     "http://127.0.0.1:<port A>/r/sans-as.js"
+    ],
+    "sansCrossorigin": [
+     "http://localhost:<port B>/",
+     "http://localhost:<port B>/r/police.woff2"
+    ],
+    "nbPreconnect": 1,
+    "scriptsPrecharges": [
+     "module, modulepreload attendu : http://127.0.0.1:<port A>/r/module.js",
+     "async ou defer : http://127.0.0.1:<port A>/r/async.js"
+    ],
+    "indicesInutiles": [
+     "http://inutile.test/"
+    ]
+   },
+   "erreur": null
+  },
+  {
+   "passage": 5,
+   "requetes": {
+    "A/": 1,
+    "A/r/module.js": 2,
+    "B/r/police.woff2": 2,
+    "B/r/police-ok.woff2": 1,
+    "A/r/ok.css": 1,
+    "A/r/async.js": 1,
+    "A/r/inutile.png": 1
+   },
+   "messages": [
+    "warning: <link rel=preload> must have a valid `as` value",
+    "warning: A preload for 'http://127.0.0.1:<port A>/r/module.js' is found, but is not used because the request credentials mode does not match. Consider taking a look at crossorigin attribute.",
+    "warning: A preload for 'http://localhost:<port B>/r/police.woff2' is found, but is not used because the request credentials mode does not match. Consider taking a look at crossorigin attribute.",
+    "warning: Failed to decode downloaded font: http://localhost:<port B>/r/police-ok.woff2",
+    "warning: OTS parsing error: invalid sfntVersion: 0",
+    "warning: Failed to decode downloaded font: http://localhost:<port B>/r/police.woff2",
+    "warning: OTS parsing error: invalid sfntVersion: 0",
+    "warning: The resource http://localhost:<port B>/r/police.woff2 was preloaded using link preload but not used within a few seconds from the window's load event. Please make sure it has an appropriate `as` value and it is preloaded intentionally.",
+    "warning: The resource http://127.0.0.1:<port A>/r/module.js was preloaded using link preload but not used within a few seconds from the window's load event. Please make sure it has an appropriate `as` value and it is preloaded intentionally.",
+    "warning: The resource http://127.0.0.1:<port A>/r/inutile.png was preloaded using link preload but not used within a few seconds from the window's load event. Please make sure it has an appropriate `as` value and it is preloaded intentionally."
+   ],
+   "extrait": {
+    "preloadSansAs": [
+     "http://127.0.0.1:<port A>/r/sans-as.js"
+    ],
+    "sansCrossorigin": [
+     "http://localhost:<port B>/",
+     "http://localhost:<port B>/r/police.woff2"
+    ],
+    "nbPreconnect": 1,
+    "scriptsPrecharges": [
+     "module, modulepreload attendu : http://127.0.0.1:<port A>/r/module.js",
+     "async ou defer : http://127.0.0.1:<port A>/r/async.js"
+    ],
+    "indicesInutiles": [
+     "http://inutile.test/"
+    ]
+   },
+   "erreur": null
+  }
+ ]
+}
