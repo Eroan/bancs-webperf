@@ -17,3 +17,4 @@ Amazon	Amzn-User	https://developer.amazon.com/amazonbot/live-ip-addresses/	html-
 Mistral	MistralAI-Index	https://mistral.ai/mistralai-index-ips.json	json
 Mistral	MistralAI-User	https://mistral.ai/mistralai-user-ips.json	json
 Anthropic	ClaudeBot, Claude-User, Claude-SearchBot	https://claude.com/crawling/bots.json	json
+Anthropic	Claude-Agent (navigateur hébergé)	https://claude.com/.well-known/sail	sail-toml

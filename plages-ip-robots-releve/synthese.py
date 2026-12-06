@@ -14,7 +14,7 @@ for x in listes:
     if "erreur" in x:
         L.append(f"| {x['operateur']} | {x['robot']} | `{x['url']}` | | erreur : {x['erreur']} | | | | |")
     else:
-        L.append(f"| {x['operateur']} | {x['robot']} | `{x['url']}` | {('`'+fin+'`') if fin else ''} | {x['prefixes']} | {x['ipv4']} | {x['ipv6']} | {x['creationTime'] or '-'} | {', '.join('`'+k+'`' for k in x['cles_prefixes'])} |")
+        L.append(f"| {x['operateur']} | {x['robot']} | `{x['url']}` | {('`'+fin+'`') if fin else ''} | {x['prefixes']} | {x['ipv4']} | {x['ipv6']} | {x['creationTime'] or '-'} | {', '.join('`'+k+'`' for k in x['cles_prefixes'])}{(' ; schéma `'+x['schema']+'`, services '+', '.join('`'+v+'`' for v in x['services'])+(' (exhaustif)' if all(x.get('exhaustif') or []) else '')) if x.get('schema') else ''} |")
 L += ["", "## DNS inverse puis direct, et présence dans la liste de l'opérateur\n", "| Adresse | Nom inverse | Nom direct → adresses | Vérifiée par le DNS | Dans la liste |", "|---|---|---|---|---|"]
 for x in dns:
     L.append(f"| `{x['dns']}` | `{x.get('inverse', '-')}` | {', '.join('`'+a+'`' for a in x.get('direct', []))} | {'oui' if x.get('verifie') else 'non'} | {'oui' if x['dans_la_liste'] else 'non'} (`{x['liste'].split('/')[-1]}`) |")

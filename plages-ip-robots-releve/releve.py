@@ -2,7 +2,7 @@
 """Relevé des plages d'adresses publiées par les opérateurs de robots (listes.tsv) : code HTTP, adresse finale après
 redirections, nombre de préfixes IPv4 et IPv6, champ creationTime. Une ligne JSON par liste sur la sortie standard.
 Ajoute deux contrôles DNS (inverse puis direct) sur les adresses d'exemple de Google et d'Apple."""
-import ipaddress, json, re, socket, sys, urllib.request, datetime
+import ipaddress, json, re, socket, sys, tomllib, urllib.request, datetime
 from pathlib import Path
 
 UA = {"User-Agent": "Mozilla/5.0 (banc bancs-webperf ; relevé de listes publiques)"}
@@ -31,6 +31,12 @@ for l in (Path(__file__).parent / "listes.tsv").read_text().splitlines():
             d = json.loads(m.group(1)) if m else {}
             e["json_embarque"] = bool(m)
             cles = sorted({k for p in d.get("prefixes", []) for k in p})
+        elif forme == "sail-toml":
+            t = tomllib.loads(corps)
+            d = {"creationTime": str(t.get("modified")), "prefixes": [{"ipv4Prefix": x} for s in t.get("prefix_sets", []) for x in s.get("ipv4_prefixes", [])]
+                 + [{"ipv6Prefix": x} for s in t.get("prefix_sets", []) for x in s.get("ipv6_prefixes", [])]}
+            cles = sorted({k for s in t.get("prefix_sets", []) for k in s if k.endswith("_prefixes")})
+            e.update(schema=t.get("schema"), services=[s.get("name") for s in t.get("services", [])], exhaustif=[s.get("exhaustive") for s in t.get("services", [])])
         else:
             d = json.loads(corps); cles = sorted({k for p in d.get("prefixes", []) for k in p})
         n = prefixes(d); listes[url] = n

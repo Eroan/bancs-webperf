@@ -12,8 +12,10 @@ exemple par Google et Apple passent-elles le DNS inverse puis direct, et figuren
 
 ## Montage
 
-- `listes.tsv` : 18 listes (OpenAI, Google, Perplexity, Apple, Amazon, Mistral, Anthropic), avec leur forme : JSON
-  direct ou page HTML d'Amazon qui embarque le JSON.
+- `listes.tsv` : 19 listes (OpenAI, Google, Perplexity, Apple, Amazon, Mistral, Anthropic), avec leur forme : JSON
+  direct, page HTML d'Amazon qui embarque le JSON, ou fichier TOML au format SAIL (`draft-kelley-webbotauth-sail-00`,
+  `claude.com/.well-known/sail`, ajouté le 2026-12-06 au second relevé : date `modified`, préfixes `ipv4_prefixes` et
+  `ipv6_prefixes` des ensembles nommés, services qui s'en réclament).
 - `releve.py` : téléchargement de chaque liste (bibliothèque standard de Python, user-agent de navigateur suivi de la
   mention du banc ; certaines listes refusent le user-agent par défaut de `urllib`), redirections suivies et adresse
   finale notée ; préfixes lus sous les clés `ipv4Prefix`, `ipv6Prefix` ou `ip_prefix`, comptés par famille ;

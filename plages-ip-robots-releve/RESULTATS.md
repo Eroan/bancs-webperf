@@ -1,6 +1,6 @@
 # Résultats : plages d'adresses publiées par les opérateurs de robots
 
-Relevé `releve-2026-12-06T15-59.jsonl` du 2026-12-06 (15:59 UTC), Python 3.14.4. Protocole : `PROTOCOLE.md`.
+Relevé `releve-2026-12-06T16-03.jsonl` du 2026-12-06 (16:03 UTC), Python 3.14.4. Protocole : `PROTOCOLE.md`.
 
 ## Témoin
 
@@ -28,6 +28,7 @@ Relevé `releve-2026-12-06T15-59.jsonl` du 2026-12-06 (15:59 UTC), Python 3.14.4
 | Mistral | MistralAI-Index | `https://mistral.ai/mistralai-index-ips.json` |  | 2 | 2 | 0 | 2026-04-19T12:00:00.000000 | `ipv4Prefix` |
 | Mistral | MistralAI-User | `https://mistral.ai/mistralai-user-ips.json` |  | 4 | 4 | 0 | 2025-02-19T12:00:00.000000 | `ipv4Prefix` |
 | Anthropic | ClaudeBot, Claude-User, Claude-SearchBot | `https://claude.com/crawling/bots.json` |  | 14 | 14 | 0 | 2026-10-20T00:00:00Z | `ipv4Prefix` |
+| Anthropic | Claude-Agent (navigateur hébergé) | `https://claude.com/.well-known/sail` |  | 10 | 10 | 0 | 2026-11-14 02:20:00+00:00 | `ipv4_prefixes`, `ipv6_prefixes` ; schéma `draft-kelley-webbotauth-sail-00`, services `Claude-Agent` (exhaustif) |
 
 ## DNS inverse puis direct, et présence dans la liste de l'opérateur
 
