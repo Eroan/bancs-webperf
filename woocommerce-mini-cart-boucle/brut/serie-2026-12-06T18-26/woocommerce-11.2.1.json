@@ -1,0 +1,306 @@
+{
+ "date": "2026-12-06T18:30:24.278Z",
+ "woocommerce": "11.2.1",
+ "navigateur": "HeadlessChrome/159.0.8154.59",
+ "duree_s": 40,
+ "charge": "inactivité médiane 85.4 %",
+ "passages": [
+  {
+   "passage": 1,
+   "/cart/": {
+    "statut_document": 200,
+    "store": [
+     {
+      "t": 0.2,
+      "statut": 404,
+      "url": "/cart/undefinedwc/store/v1/cart"
+     },
+     {
+      "t": 0.6,
+      "statut": 207,
+      "url": "/wp-json/wc/store/v1/batch?_locale=site"
+     },
+     {
+      "t": 0.6,
+      "statut": 404,
+      "url": "/cart/undefinedwc/store/v1/cart"
+     },
+     {
+      "t": 3.3,
+      "statut": 404,
+      "url": "/cart/undefinedwc/store/v1/cart"
+     },
+     {
+      "t": 6.7,
+      "statut": 404,
+      "url": "/cart/undefinedwc/store/v1/cart"
+     },
+     {
+      "t": 15.4,
+      "statut": 404,
+      "url": "/cart/undefinedwc/store/v1/cart"
+     },
+     {
+      "t": 30.8,
+      "statut": 404,
+      "url": "/cart/undefinedwc/store/v1/cart"
+     }
+    ],
+    "page": {
+     "modules_mini_cart": [
+      "/wp-content/plugins/woocommerce/assets/client/blocks/woocommerce/mini-cart.js"
+     ],
+     "mini_cart_dans_html": true,
+     "etat_woocommerce": null,
+     "restUrl_pose": false
+    }
+   },
+   "/checkout/": {
+    "statut_document": 200,
+    "store": [
+     {
+      "t": 0.2,
+      "statut": 404,
+      "url": "/cart/undefinedwc/store/v1/cart"
+     },
+     {
+      "t": 0.5,
+      "statut": 207,
+      "url": "/wp-json/wc/store/v1/batch?_locale=site"
+     },
+     {
+      "t": 0.5,
+      "statut": 404,
+      "url": "/cart/undefinedwc/store/v1/cart"
+     },
+     {
+      "t": 3.3,
+      "statut": 404,
+      "url": "/cart/undefinedwc/store/v1/cart"
+     },
+     {
+      "t": 6.6,
+      "statut": 404,
+      "url": "/cart/undefinedwc/store/v1/cart"
+     },
+     {
+      "t": 15.3,
+      "statut": 404,
+      "url": "/cart/undefinedwc/store/v1/cart"
+     },
+     {
+      "t": 30.7,
+      "statut": 404,
+      "url": "/cart/undefinedwc/store/v1/cart"
+     }
+    ],
+    "page": {
+     "modules_mini_cart": [
+      "/wp-content/plugins/woocommerce/assets/client/blocks/woocommerce/mini-cart.js"
+     ],
+     "mini_cart_dans_html": true,
+     "etat_woocommerce": null,
+     "restUrl_pose": false
+    }
+   }
+  },
+  {
+   "passage": 2,
+   "/cart/": {
+    "statut_document": 200,
+    "store": [
+     {
+      "t": 0.2,
+      "statut": 404,
+      "url": "/cart/undefinedwc/store/v1/cart"
+     },
+     {
+      "t": 0.5,
+      "statut": 207,
+      "url": "/wp-json/wc/store/v1/batch?_locale=site"
+     },
+     {
+      "t": 0.5,
+      "statut": 404,
+      "url": "/cart/undefinedwc/store/v1/cart"
+     },
+     {
+      "t": 3.3,
+      "statut": 404,
+      "url": "/cart/undefinedwc/store/v1/cart"
+     },
+     {
+      "t": 6.6,
+      "statut": 404,
+      "url": "/cart/undefinedwc/store/v1/cart"
+     },
+     {
+      "t": 15.4,
+      "statut": 404,
+      "url": "/cart/undefinedwc/store/v1/cart"
+     },
+     {
+      "t": 30.7,
+      "statut": 404,
+      "url": "/cart/undefinedwc/store/v1/cart"
+     }
+    ],
+    "page": {
+     "modules_mini_cart": [
+      "/wp-content/plugins/woocommerce/assets/client/blocks/woocommerce/mini-cart.js"
+     ],
+     "mini_cart_dans_html": true,
+     "etat_woocommerce": null,
+     "restUrl_pose": false
+    }
+   },
+   "/checkout/": {
+    "statut_document": 200,
+    "store": [
+     {
+      "t": 0.2,
+      "statut": 404,
+      "url": "/cart/undefinedwc/store/v1/cart"
+     },
+     {
+      "t": 0.5,
+      "statut": 207,
+      "url": "/wp-json/wc/store/v1/batch?_locale=site"
+     },
+     {
+      "t": 0.5,
+      "statut": 404,
+      "url": "/cart/undefinedwc/store/v1/cart"
+     },
+     {
+      "t": 3.2,
+      "statut": 404,
+      "url": "/cart/undefinedwc/store/v1/cart"
+     },
+     {
+      "t": 6.6,
+      "statut": 404,
+      "url": "/cart/undefinedwc/store/v1/cart"
+     },
+     {
+      "t": 15.3,
+      "statut": 404,
+      "url": "/cart/undefinedwc/store/v1/cart"
+     },
+     {
+      "t": 30.7,
+      "statut": 404,
+      "url": "/cart/undefinedwc/store/v1/cart"
+     }
+    ],
+    "page": {
+     "modules_mini_cart": [
+      "/wp-content/plugins/woocommerce/assets/client/blocks/woocommerce/mini-cart.js"
+     ],
+     "mini_cart_dans_html": true,
+     "etat_woocommerce": null,
+     "restUrl_pose": false
+    }
+   }
+  },
+  {
+   "passage": 3,
+   "/cart/": {
+    "statut_document": 200,
+    "store": [
+     {
+      "t": 0.2,
+      "statut": 404,
+      "url": "/cart/undefinedwc/store/v1/cart"
+     },
+     {
+      "t": 0.5,
+      "statut": 207,
+      "url": "/wp-json/wc/store/v1/batch?_locale=site"
+     },
+     {
+      "t": 0.5,
+      "statut": 404,
+      "url": "/cart/undefinedwc/store/v1/cart"
+     },
+     {
+      "t": 3.3,
+      "statut": 404,
+      "url": "/cart/undefinedwc/store/v1/cart"
+     },
+     {
+      "t": 6.6,
+      "statut": 404,
+      "url": "/cart/undefinedwc/store/v1/cart"
+     },
+     {
+      "t": 15.4,
+      "statut": 404,
+      "url": "/cart/undefinedwc/store/v1/cart"
+     },
+     {
+      "t": 30.7,
+      "statut": 404,
+      "url": "/cart/undefinedwc/store/v1/cart"
+     }
+    ],
+    "page": {
+     "modules_mini_cart": [
+      "/wp-content/plugins/woocommerce/assets/client/blocks/woocommerce/mini-cart.js"
+     ],
+     "mini_cart_dans_html": true,
+     "etat_woocommerce": null,
+     "restUrl_pose": false
+    }
+   },
+   "/checkout/": {
+    "statut_document": 200,
+    "store": [
+     {
+      "t": 0.2,
+      "statut": 404,
+      "url": "/cart/undefinedwc/store/v1/cart"
+     },
+     {
+      "t": 0.5,
+      "statut": 207,
+      "url": "/wp-json/wc/store/v1/batch?_locale=site"
+     },
+     {
+      "t": 0.5,
+      "statut": 404,
+      "url": "/cart/undefinedwc/store/v1/cart"
+     },
+     {
+      "t": 3.2,
+      "statut": 404,
+      "url": "/cart/undefinedwc/store/v1/cart"
+     },
+     {
+      "t": 6.6,
+      "statut": 404,
+      "url": "/cart/undefinedwc/store/v1/cart"
+     },
+     {
+      "t": 15.3,
+      "statut": 404,
+      "url": "/cart/undefinedwc/store/v1/cart"
+     },
+     {
+      "t": 30.7,
+      "statut": 404,
+      "url": "/cart/undefinedwc/store/v1/cart"
+     }
+    ],
+    "page": {
+     "modules_mini_cart": [
+      "/wp-content/plugins/woocommerce/assets/client/blocks/woocommerce/mini-cart.js"
+     ],
+     "mini_cart_dans_html": true,
+     "etat_woocommerce": null,
+     "restUrl_pose": false
+    }
+   }
+  }
+ ]
+}

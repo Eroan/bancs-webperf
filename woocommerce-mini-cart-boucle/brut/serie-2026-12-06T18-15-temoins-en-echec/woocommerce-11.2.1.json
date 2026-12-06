@@ -1,0 +1,114 @@
+{
+ "date": "2026-12-06T18:19:17.751Z",
+ "woocommerce": "11.2.1",
+ "navigateur": "HeadlessChrome/159.0.8154.59",
+ "duree_s": 40,
+ "charge": "inactivité médiane 89.5 %",
+ "passages": [
+  {
+   "passage": 1,
+   "/cart/": {
+    "statut_document": 200,
+    "store": [
+     {
+      "t": 0.7,
+      "statut": 207,
+      "url": "/wp-json/wc/store/v1/batch?_locale=site"
+     }
+    ],
+    "page": {
+     "modules_mini_cart": [],
+     "mini_cart_dans_html": false,
+     "etat_woocommerce": null,
+     "restUrl_pose": false
+    }
+   },
+   "/checkout/": {
+    "statut_document": 200,
+    "store": [
+     {
+      "t": 0.5,
+      "statut": 207,
+      "url": "/wp-json/wc/store/v1/batch?_locale=site"
+     }
+    ],
+    "page": {
+     "modules_mini_cart": [],
+     "mini_cart_dans_html": false,
+     "etat_woocommerce": null,
+     "restUrl_pose": false
+    }
+   }
+  },
+  {
+   "passage": 2,
+   "/cart/": {
+    "statut_document": 200,
+    "store": [
+     {
+      "t": 0.5,
+      "statut": 207,
+      "url": "/wp-json/wc/store/v1/batch?_locale=site"
+     }
+    ],
+    "page": {
+     "modules_mini_cart": [],
+     "mini_cart_dans_html": false,
+     "etat_woocommerce": null,
+     "restUrl_pose": false
+    }
+   },
+   "/checkout/": {
+    "statut_document": 200,
+    "store": [
+     {
+      "t": 0.5,
+      "statut": 207,
+      "url": "/wp-json/wc/store/v1/batch?_locale=site"
+     }
+    ],
+    "page": {
+     "modules_mini_cart": [],
+     "mini_cart_dans_html": false,
+     "etat_woocommerce": null,
+     "restUrl_pose": false
+    }
+   }
+  },
+  {
+   "passage": 3,
+   "/cart/": {
+    "statut_document": 200,
+    "store": [
+     {
+      "t": 0.5,
+      "statut": 207,
+      "url": "/wp-json/wc/store/v1/batch?_locale=site"
+     }
+    ],
+    "page": {
+     "modules_mini_cart": [],
+     "mini_cart_dans_html": false,
+     "etat_woocommerce": null,
+     "restUrl_pose": false
+    }
+   },
+   "/checkout/": {
+    "statut_document": 200,
+    "store": [
+     {
+      "t": 0.5,
+      "statut": 207,
+      "url": "/wp-json/wc/store/v1/batch?_locale=site"
+     }
+    ],
+    "page": {
+     "modules_mini_cart": [],
+     "mini_cart_dans_html": false,
+     "etat_woocommerce": null,
+     "restUrl_pose": false
+    }
+   }
+  }
+ ]
+}

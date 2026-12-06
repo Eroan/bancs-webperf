@@ -1,0 +1,78 @@
+{
+ "date": "2026-12-06T18:23:37.486Z",
+ "woocommerce": "11.3.1",
+ "navigateur": "HeadlessChrome/159.0.8154.59",
+ "duree_s": 40,
+ "charge": "inactivité médiane 89.5 %",
+ "passages": [
+  {
+   "passage": 1,
+   "/cart/": {
+    "statut_document": 200,
+    "store": [],
+    "page": {
+     "modules_mini_cart": [],
+     "mini_cart_dans_html": false,
+     "etat_woocommerce": null,
+     "restUrl_pose": false
+    }
+   },
+   "/checkout/": {
+    "statut_document": 200,
+    "store": [],
+    "page": {
+     "modules_mini_cart": [],
+     "mini_cart_dans_html": false,
+     "etat_woocommerce": null,
+     "restUrl_pose": false
+    }
+   }
+  },
+  {
+   "passage": 2,
+   "/cart/": {
+    "statut_document": 200,
+    "store": [],
+    "page": {
+     "modules_mini_cart": [],
+     "mini_cart_dans_html": false,
+     "etat_woocommerce": null,
+     "restUrl_pose": false
+    }
+   },
+   "/checkout/": {
+    "statut_document": 200,
+    "store": [],
+    "page": {
+     "modules_mini_cart": [],
+     "mini_cart_dans_html": false,
+     "etat_woocommerce": null,
+     "restUrl_pose": false
+    }
+   }
+  },
+  {
+   "passage": 3,
+   "/cart/": {
+    "statut_document": 200,
+    "store": [],
+    "page": {
+     "modules_mini_cart": [],
+     "mini_cart_dans_html": false,
+     "etat_woocommerce": null,
+     "restUrl_pose": false
+    }
+   },
+   "/checkout/": {
+    "statut_document": 200,
+    "store": [],
+    "page": {
+     "modules_mini_cart": [],
+     "mini_cart_dans_html": false,
+     "etat_woocommerce": null,
+     "restUrl_pose": false
+    }
+   }
+  }
+ ]
+}

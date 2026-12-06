@@ -34,6 +34,7 @@ qui en tire chaque chiffre.
 | [`loaf-attribution-crossorigin-iframe/`](loaf-attribution-crossorigin-iframe/) | Long Animation Frames : fonction et position d'un script tiers sans `crossorigin`, et frame longue d'un iframe d'un autre site ou du même site, lue dans la page parente ou dans l'iframe, sites isolés ou non (Chrome 159) |
 | [`chargeur-intersection-composant/`](chargeur-intersection-composant/) | Chargeur AwpIntersectionLoader (script d'un composant chargé à l'approche du viewport) : marge de 200 px, cible de 20 000 px, ordre d'exécution, nonce CSP, cible absente (Chrome 159) |
 | [`uptime-kuma-alertes/`](uptime-kuma-alertes/) | Uptime Kuma 2.5.13 face à une page servie en 200 mais tronquée, une page en 500 et des battements de tâche arrêtés ou en échec : quelles sondes alertent (mot-clé de fin de document, code HTTP seul, mot-clé en tête, Push), après combien de temps, une notification par changement d'état |
+| [`woocommerce-mini-cart-boucle/`](woocommerce-mini-cart-boucle/) | Boucle de requêtes `…/undefinedwc/store/v1/cart` du Mini-Cart sur les pages panier et commande : WooCommerce 11.2.1 contre 11.3.1 (PR woocommerce#66951), Twenty Twenty-Five, Chrome 159 ; série aux témoins en échec gardée |
 
 ## Principes communs
 
