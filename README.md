@@ -26,6 +26,10 @@ qui en tire chaque chiffre.
 | [`redis-docker-exposition/`](redis-docker-exposition/) | Image officielle Redis 8.12.1 sous Docker : port publié sans adresse joignable depuis le réseau, réglages en vigueur sans fichier de configuration (`protected-mode`, `bind`, mot de passe, mémoire, sauvegardes) |
 | [`redis-object-cache-acl-info/`](redis-object-cache-acl-info/) | Redis Object Cache 3.0.0 et 3.0.2 avec un utilisateur ACL limité à son préfixe et privé de `INFO` : page servie ou erreur 500, cache rempli, commandes refusées (WordPress 7.1.5, Redis 8.12.1) |
 | [`valkey-rdb-redis/`](valkey-rdb-redis/) | Valkey 9.2.1 démarré sur le `dump.rdb` de Redis 8.12.1, de Redis 7.2.17 et le sien : format RDB accepté ou refusé |
+| [`xpath-interception-console/`](xpath-interception-console/) | Relever depuis la console le XPath qu'un SDK de placement publicitaire évalue : `document.evaluate` intercepté, `XPathEvaluator` et `createExpression` non vus, pose tardive (Chrome 159) |
+| [`resource-hints-ecarts/`](resource-hints-ecarts/) | Écarts de resource hints (`preload` sans `as`, police sans `crossorigin`, module en `preload`, script `async` préchargé, `preconnect` et `dns-prefetch` inutiles) : requêtes comptées, avertissements de la console, extrait de contrôle (Chrome 159) |
+| [`robots-txt-analyseurs/`](robots-txt-analyseurs/) | Analyseurs de robots.txt face à la RFC 9309 (règle la plus longue, jeton exact, fusion des groupes) : google/robotstxt, robots-parser, Protego, `urllib.robotparser` de Python 3.13.13 à 3.15.2 |
+| [`plages-ip-robots-releve/`](plages-ip-robots-releve/) | Relevé daté des plages d'adresses publiées par les opérateurs de robots (OpenAI, Google, Perplexity, Apple, Amazon, Mistral, Anthropic) et contrôle DNS inverse puis direct |
 
 ## Principes communs
 
