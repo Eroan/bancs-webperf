@@ -19,6 +19,13 @@ qui en tire chaque chiffre.
 | [`minification-html-compression/`](minification-html-compression/) | Minification du HTML (projet Minifier Benchmarks, 127 pages réelles) : gain brut, après gzip 6 et Brotli 5 et 11, octets gagnés par page, éléments et texte perdus (icônes et liens vides retirés), part de `removeEmptyElements` et `removeUnusedCSS` |
 | [`scripts-document-en-flux/`](scripts-document-en-flux/) | Document HTML envoyé en flux : un script `defer`, `async`, `type="module"` ou module `async` s'exécute-t-il avant la suite du document ? Report des scripts async par WebKit tant que la page n'a pas été peinte (Chrome, Firefox, WebKit) |
 | [`docker-desktop-memoire-vmm/`](docker-desktop-memoire-vmm/) | Docker Desktop sous Docker VMM (4.101, Mac Apple Silicon) rend-il à l'hôte la mémoire d'un conteneur terminé ? Allocation en tmpfs et cache de pages d'un volume, mémoire résidente de la VM et `/proc/meminfo`, limites de la mémoire résidente comme instrument |
+| [`client-hints-preferences/`](client-hints-preferences/) | Client hints de préférence utilisateur (`Sec-CH-Prefers-*`, `Sec-CH-Forced-Colors`) demandés par `Accept-CH` et `Critical-CH` : lesquels Chrome 159 envoie, valeur littérale, requête relancée |
+| [`redirection-cross-origin-tao/`](redirection-cross-origin-tao/) | Redirection venue d'une autre origine et `Timing-Allow-Origin` : `redirectCount` et durée dans Navigation Timing sous Chrome 159, selon l'en-tête et la façon dont la navigation part (URL ouverte, page, `no-referrer`) |
+| [`prestashop-isbot/`](prestashop-isbot/) | `Connection::isBot()` de PrestaShop 9.2.1 face aux agents de Lighthouse 13.7.0 et 9.6.8, aux robots et agents d'IA récents, à GTmetrix et au faux positif `none` |
+| [`smarty-regex-replace-loading/`](smarty-regex-replace-loading/) | Filtre Smarty `regex_replace` qui pose `loading="lazy"` sur les images d'un bloc HTML : formes de balises, attribut déjà posé, limite d'un `>` dans une valeur (Smarty 5.9.1) |
+| [`redis-docker-exposition/`](redis-docker-exposition/) | Image officielle Redis 8.12.1 sous Docker : port publié sans adresse joignable depuis le réseau, réglages en vigueur sans fichier de configuration (`protected-mode`, `bind`, mot de passe, mémoire, sauvegardes) |
+| [`redis-object-cache-acl-info/`](redis-object-cache-acl-info/) | Redis Object Cache 3.0.0 et 3.0.2 avec un utilisateur ACL limité à son préfixe et privé de `INFO` : page servie ou erreur 500, cache rempli, commandes refusées (WordPress 7.1.5, Redis 8.12.1) |
+| [`valkey-rdb-redis/`](valkey-rdb-redis/) | Valkey 9.2.1 démarré sur le `dump.rdb` de Redis 8.12.1, de Redis 7.2.17 et le sien : format RDB accepté ou refusé |
 
 ## Principes communs
 
