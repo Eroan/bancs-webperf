@@ -150,7 +150,7 @@ Chiffres : `RESULTATS.md`. Chaque écart est rapporté à une ligne de code lue,
   deux cas sur cette page surchargée exprès.
 - **Série B, gain supérieur à l'attendu** (3,9 à 5,8 s par page en simulé, attendu environ 1 s) : il se compose de la
   navigation raccourcie (environ 1,15 s, PR 17600), de la capture pleine page qui ne patiente plus quand la page tient
-  dans l'écran (environ 1 s sur `texte-preload`, PR 17602), et d'environ 3,4 s hors de `timing.total` : en 13.6.0 et
+  dans l'écran (environ 1 s sur `texte-preload`, PR 17602), et d'environ 3,3 s hors de `timing.total` : en 13.6.0 et
   13.7.0, `full-page-screenshot.js` lance dans un `Promise.race` un `setTimeout` de 5 s jamais annulé, qui retient le
   processus Node après le rapport ; la 13.8.0 l'annule (`raceNetworkIdleTimeout`, même PR). Durée du processus moins
   `timing.total` : 4,4 s en 13.6.0 et 13.7.0, 1,0 s en 13.8.0.
