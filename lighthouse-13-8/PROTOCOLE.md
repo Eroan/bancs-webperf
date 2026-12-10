@@ -161,3 +161,7 @@ Chiffres : `RESULTATS.md`. Chaque écart est rapporté à une ligne de code lue,
 - **Série C, `lcp-tardif` en bridage réel** : à `d` = 3 000 ms, l'image arrive vers `load` + 9,9 s et la 13.8.0 prolonge
   la trace jusqu'à elle (requête critique suivie en continu) ; à `d` = 7 000 ms, aucune version ne la voit, la 13.6.0
   s'arrêtant avant la fin de son téléchargement.
+- **Série D, `frame-title-unique`** : attendu « audit présent, échec » faux. L'audit est déclaré informatif
+  (`scoreDisplayMode` `informative`, `core/audits/accessibility/frame-title-unique.js` de la 13.8.0) : score 1 et un
+  élément listé pour les deux iframes au même titre ; il ne fait jamais échouer la catégorie. Aucun témoin négatif (page
+  sans titre en double) n'a été passé : le nombre d'éléments listés n'est pas validé comme indicateur.
