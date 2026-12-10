@@ -1,0 +1,5357 @@
+{
+ "date": "2026-12-10T17:26:29.485Z",
+ "configuration": "7.2.0 twentytwentyfive blocs",
+ "navigateur": "HeadlessChrome/159.0.8154.59",
+ "charge": "inactivité médiane 79.8 %",
+ "passages": [
+  {
+   "passage": 1,
+   "ajout": 200,
+   "panier": {
+    "chemin": "/cart/",
+    "statut": 200,
+    "js": [
+     {
+      "chemin": "/wp-includes/js/jquery/jquery.min.js",
+      "transfert": 30668,
+      "encode": 30368,
+      "decode": 87553
+     },
+     {
+      "chemin": "/wp-content/plugins/woocommerce/assets/client/blocks/woocommerce/customer-account.js",
+      "transfert": 1137,
+      "encode": 837,
+      "decode": 1878
+     },
+     {
+      "chemin": "/wp-includes/js/jquery/jquery-migrate.min.js",
+      "transfert": 6816,
+      "encode": 6516,
+      "decode": 19346
+     },
+     {
+      "chemin": "/wp-includes/js/dist/script-modules/interactivity/index.min.js",
+      "transfert": 17661,
+      "encode": 17361,
+      "decode": 46447
+     },
+     {
+      "chemin": "/wp-content/plugins/woocommerce/assets/js/frontend/add-to-cart.min.js",
+      "transfert": 1739,
+      "encode": 1439,
+      "decode": 4350
+     },
+     {
+      "chemin": "/wp-content/plugins/woocommerce/assets/js/jquery-blockui/jquery.blockUI.min.js",
+      "transfert": 3836,
+      "encode": 3536,
+      "decode": 9591
+     },
+     {
+      "chemin": "/wp-content/plugins/woocommerce/assets/js/frontend/woocommerce.min.js",
+      "transfert": 2095,
+      "encode": 1795,
+      "decode": 4688
+     },
+     {
+      "chemin": "/wp-content/plugins/woocommerce/assets/js/js-cookie/js.cookie.min.js",
+      "transfert": 1133,
+      "encode": 833,
+      "decode": 1720
+     },
+     {
+      "chemin": "/wp-includes/js/dist/vendor/wp-polyfill.min.js",
+      "transfert": 11016,
+      "encode": 10716,
+      "decode": 29874
+     },
+     {
+      "chemin": "/wp-includes/js/dist/script-modules/block-library/navigation/view.min.js",
+      "transfert": 1436,
+      "encode": 1136,
+      "decode": 3053
+     },
+     {
+      "chemin": "/wp-includes/js/dist/hooks.min.js",
+      "transfert": 2160,
+      "encode": 1860,
+      "decode": 5107
+     },
+     {
+      "chemin": "/wp-includes/js/dist/vendor/react-jsx-runtime.min.js",
+      "transfert": 976,
+      "encode": 676,
+      "decode": 1169
+     },
+     {
+      "chemin": "/wp-includes/js/dist/i18n.min.js",
+      "transfert": 2792,
+      "encode": 2492,
+      "decode": 5791
+     },
+     {
+      "chemin": "/wp-includes/js/dist/vendor/react.min.js",
+      "transfert": 4563,
+      "encode": 4263,
+      "decode": 10751
+     },
+     {
+      "chemin": "/wp-includes/js/dist/private-apis.min.js",
+      "transfert": 1467,
+      "encode": 1167,
+      "decode": 3033
+     },
+     {
+      "chemin": "/wp-content/plugins/woocommerce/assets/client/blocks/wc-types.js",
+      "transfert": 1962,
+      "encode": 1662,
+      "decode": 4480
+     },
+     {
+      "chemin": "/wp-content/plugins/woocommerce/assets/client/blocks/blocks-checkout-events.js",
+      "transfert": 1068,
+      "encode": 768,
+      "decode": 1664
+     },
+     {
+      "chemin": "/wp-content/plugins/woocommerce/assets/client/blocks/wc-cart-checkout-vendors-frontend.js",
+      "transfert": 48544,
+      "encode": 48244,
+      "decode": 136230
+     },
+     {
+      "chemin": "/wp-includes/js/dist/vendor/react-dom.min.js",
+      "transfert": 43294,
+      "encode": 42994,
+      "decode": 131835
+     },
+     {
+      "chemin": "/wp-content/plugins/woocommerce/assets/client/blocks/wc-cart-checkout-base-frontend.js",
+      "transfert": 61778,
+      "encode": 61478,
+      "decode": 216623
+     },
+     {
+      "chemin": "/wp-includes/js/dist/deprecated.min.js",
+      "transfert": 1063,
+      "encode": 763,
+      "decode": 1382
+     },
+     {
+      "chemin": "/wp-includes/js/dist/api-fetch.min.js",
+      "transfert": 3768,
+      "encode": 3468,
+      "decode": 7865
+     },
+     {
+      "chemin": "/wp-includes/js/dist/url.min.js",
+      "transfert": 3923,
+      "encode": 3623,
+      "decode": 9185
+     },
+     {
+      "chemin": "/wp-content/plugins/woocommerce/assets/client/blocks/wc-settings.js",
+      "transfert": 2933,
+      "encode": 2633,
+      "decode": 6532
+     },
+     {
+      "chemin": "/wp-includes/js/dist/dom.min.js",
+      "transfert": 5622,
+      "encode": 5322,
+      "decode": 14050
+     },
+     {
+      "chemin": "/wp-includes/js/dist/is-shallow-equal.min.js",
+      "transfert": 896,
+      "encode": 596,
+      "decode": 1197
+     },
+     {
+      "chemin": "/wp-includes/js/dist/priority-queue.min.js",
+      "transfert": 1926,
+      "encode": 1626,
+      "decode": 3505
+     },
+     {
+      "chemin": "/wp-includes/js/dist/keycodes.min.js",
+      "transfert": 1998,
+      "encode": 1698,
+      "decode": 3325
+     },
+     {
+      "chemin": "/wp-includes/js/dist/undo-manager.min.js",
+      "transfert": 1242,
+      "encode": 942,
+      "decode": 1808
+     },
+     {
+      "chemin": "/wp-includes/js/dist/escape-html.min.js",
+      "transfert": 913,
+      "encode": 613,
+      "decode": 1158
+     },
+     {
+      "chemin": "/wp-includes/js/dist/element.min.js",
+      "transfert": 5581,
+      "encode": 5281,
+      "decode": 12635
+     },
+     {
+      "chemin": "/wp-includes/js/dist/html-entities.min.js",
+      "transfert": 821,
+      "encode": 521,
+      "decode": 950
+     },
+     {
+      "chemin": "/wp-includes/js/dist/data-controls.min.js",
+      "transfert": 1119,
+      "encode": 819,
+      "decode": 1885
+     },
+     {
+      "chemin": "/wp-content/plugins/woocommerce/assets/client/blocks/wc-blocks-registry.js",
+      "transfert": 5346,
+      "encode": 5046,
+      "decode": 18049
+     },
+     {
+      "chemin": "/wp-includes/js/dist/redux-routine.min.js",
+      "transfert": 3685,
+      "encode": 3385,
+      "decode": 9952
+     },
+     {
+      "chemin": "/wp-includes/js/dist/data.min.js",
+      "transfert": 10439,
+      "encode": 10139,
+      "decode": 27611
+     },
+     {
+      "chemin": "/wp-includes/js/dist/compose.min.js",
+      "transfert": 11845,
+      "encode": 11545,
+      "decode": 29798
+     },
+     {
+      "chemin": "/wp-includes/js/dist/a11y.min.js",
+      "transfert": 1389,
+      "encode": 1089,
+      "decode": 2616
+     },
+     {
+      "chemin": "/wp-includes/js/dist/dom-ready.min.js",
+      "transfert": 798,
+      "encode": 498,
+      "decode": 881
+     },
+     {
+      "chemin": "/wp-includes/js/dist/vendor/moment.min.js",
+      "transfert": 19644,
+      "encode": 19344,
+      "decode": 60798
+     },
+     {
+      "chemin": "/wp-includes/js/dist/primitives.min.js",
+      "transfert": 1333,
+      "encode": 1033,
+      "decode": 2093
+     },
+     {
+      "chemin": "/wp-includes/js/dist/warning.min.js",
+      "transfert": 774,
+      "encode": 474,
+      "decode": 816
+     },
+     {
+      "chemin": "/wp-includes/js/dist/rich-text.min.js",
+      "transfert": 15695,
+      "encode": 15395,
+      "decode": 44489
+     },
+     {
+      "chemin": "/wp-includes/js/dist/date.min.js",
+      "transfert": 24377,
+      "encode": 24077,
+      "decode": 144759
+     },
+     {
+      "chemin": "/wp-content/plugins/woocommerce/assets/client/blocks/wc-blocks-middleware.js",
+      "transfert": 1047,
+      "encode": 747,
+      "decode": 1570
+     },
+     {
+      "chemin": "/wp-includes/js/dist/theme.min.js",
+      "transfert": 27209,
+      "encode": 26909,
+      "decode": 72428
+     },
+     {
+      "chemin": "/wp-content/plugins/woocommerce/assets/client/admin/sanitize/index.js",
+      "transfert": 11450,
+      "encode": 11150,
+      "decode": 30177
+     },
+     {
+      "chemin": "/wp-content/plugins/woocommerce/assets/client/blocks/wc-blocks-data.js",
+      "transfert": 25007,
+      "encode": 24707,
+      "decode": 88552
+     },
+     {
+      "chemin": "/wp-includes/js/dist/notices.min.js",
+      "transfert": 53099,
+      "encode": 52799,
+      "decode": 219239
+     },
+     {
+      "chemin": "/wp-includes/js/dist/components.min.js",
+      "transfert": 370184,
+      "encode": 369884,
+      "decode": 1805380
+     },
+     {
+      "chemin": "/wp-content/plugins/woocommerce/assets/client/blocks/blocks-components.js",
+      "transfert": 2126,
+      "encode": 1826,
+      "decode": 4506
+     },
+     {
+      "chemin": "/wp-content/plugins/woocommerce/assets/client/blocks/blocks-checkout.js",
+      "transfert": 2189,
+      "encode": 1889,
+      "decode": 4736
+     },
+     {
+      "chemin": "/wp-content/plugins/woocommerce/assets/client/blocks/wc-blocks-shared-context.js",
+      "transfert": 1382,
+      "encode": 1082,
+      "decode": 2420
+     },
+     {
+      "chemin": "/wp-content/plugins/woocommerce/assets/client/blocks/wc-blocks-shared-hocs.js",
+      "transfert": 1803,
+      "encode": 1503,
+      "decode": 3313
+     },
+     {
+      "chemin": "/wp-content/plugins/woocommerce/assets/client/blocks/price-format.js",
+      "transfert": 1133,
+      "encode": 833,
+      "decode": 1629
+     },
+     {
+      "chemin": "/wp-includes/js/dist/wordcount.min.js",
+      "transfert": 1355,
+      "encode": 1055,
+      "decode": 2570
+     },
+     {
+      "chemin": "/wp-includes/js/dist/autop.min.js",
+      "transfert": 2488,
+      "encode": 2188,
+      "decode": 5704
+     },
+     {
+      "chemin": "/wp-includes/js/dist/plugins.min.js",
+      "transfert": 3478,
+      "encode": 3178,
+      "decode": 7575
+     },
+     {
+      "chemin": "/wp-includes/js/dist/style-engine.min.js",
+      "transfert": 2965,
+      "encode": 2665,
+      "decode": 7511
+     },
+     {
+      "chemin": "/wp-content/plugins/woocommerce/assets/client/blocks/cart-frontend.js",
+      "transfert": 11567,
+      "encode": 11267,
+      "decode": 42425
+     },
+     {
+      "chemin": "/wp-content/plugins/woocommerce/assets/js/frontend/order-attribution.min.js",
+      "transfert": 1485,
+      "encode": 1185,
+      "decode": 2512
+     },
+     {
+      "chemin": "/wp-content/plugins/woocommerce/assets/js/sourcebuster/sourcebuster.min.js",
+      "transfert": 5090,
+      "encode": 4790,
+      "decode": 14996
+     },
+     {
+      "chemin": "/wp-content/plugins/woocommerce/assets/client/blocks/checkout-frontend.js",
+      "transfert": 15254,
+      "encode": 14954,
+      "decode": 62438
+     },
+     {
+      "chemin": "/wp-includes/js/dist/i18n.min.js",
+      "transfert": 2792,
+      "encode": 2492,
+      "decode": 5791
+     },
+     {
+      "chemin": "/wp-includes/js/dist/hooks.min.js",
+      "transfert": 2160,
+      "encode": 1860,
+      "decode": 5107
+     },
+     {
+      "chemin": "/wp-includes/js/dist/vendor/wp-polyfill.min.js",
+      "transfert": 11016,
+      "encode": 10716,
+      "decode": 29874
+     },
+     {
+      "chemin": "/wp-includes/js/dist/vendor/react.min.js",
+      "transfert": 4563,
+      "encode": 4263,
+      "decode": 10751
+     },
+     {
+      "chemin": "/wp-includes/js/dist/vendor/react-jsx-runtime.min.js",
+      "transfert": 976,
+      "encode": 676,
+      "decode": 1169
+     },
+     {
+      "chemin": "/wp-content/plugins/woocommerce/assets/client/blocks/blocks-checkout.js",
+      "transfert": 2189,
+      "encode": 1889,
+      "decode": 4736
+     },
+     {
+      "chemin": "/wp-content/plugins/woocommerce/assets/client/blocks/blocks-checkout-events.js",
+      "transfert": 1068,
+      "encode": 768,
+      "decode": 1664
+     },
+     {
+      "chemin": "/wp-content/plugins/woocommerce/assets/client/blocks/wc-cart-checkout-vendors-frontend.js",
+      "transfert": 48544,
+      "encode": 48244,
+      "decode": 136230
+     },
+     {
+      "chemin": "/wp-content/plugins/woocommerce/assets/client/blocks/blocks-components.js",
+      "transfert": 2126,
+      "encode": 1826,
+      "decode": 4506
+     },
+     {
+      "chemin": "/wp-content/plugins/woocommerce/assets/client/blocks/wc-types.js",
+      "transfert": 1962,
+      "encode": 1662,
+      "decode": 4480
+     },
+     {
+      "chemin": "/wp-content/plugins/woocommerce/assets/client/blocks/wc-cart-checkout-base-frontend.js",
+      "transfert": 61778,
+      "encode": 61478,
+      "decode": 216623
+     },
+     {
+      "chemin": "/wp-includes/js/dist/vendor/react-dom.min.js",
+      "transfert": 43294,
+      "encode": 42994,
+      "decode": 131835
+     },
+     {
+      "chemin": "/wp-content/plugins/woocommerce/assets/client/blocks/wc-blocks-data.js",
+      "transfert": 25007,
+      "encode": 24707,
+      "decode": 88552
+     },
+     {
+      "chemin": "/wp-content/plugins/woocommerce/assets/client/blocks/wc-settings.js",
+      "transfert": 2933,
+      "encode": 2633,
+      "decode": 6532
+     },
+     {
+      "chemin": "/wp-content/plugins/woocommerce/assets/client/blocks/wc-blocks-registry.js",
+      "transfert": 5346,
+      "encode": 5046,
+      "decode": 18049
+     },
+     {
+      "chemin": "/wp-includes/js/dist/api-fetch.min.js",
+      "transfert": 3768,
+      "encode": 3468,
+      "decode": 7865
+     },
+     {
+      "chemin": "/wp-includes/js/dist/private-apis.min.js",
+      "transfert": 1467,
+      "encode": 1167,
+      "decode": 3033
+     },
+     {
+      "chemin": "/wp-includes/js/dist/url.min.js",
+      "transfert": 3923,
+      "encode": 3623,
+      "decode": 9185
+     },
+     {
+      "chemin": "/wp-includes/js/dist/data.min.js",
+      "transfert": 10439,
+      "encode": 10139,
+      "decode": 27611
+     },
+     {
+      "chemin": "/wp-includes/js/dist/compose.min.js",
+      "transfert": 11845,
+      "encode": 11545,
+      "decode": 29798
+     },
+     {
+      "chemin": "/wp-includes/js/dist/deprecated.min.js",
+      "transfert": 1063,
+      "encode": 763,
+      "decode": 1382
+     },
+     {
+      "chemin": "/wp-includes/js/dist/element.min.js",
+      "transfert": 5581,
+      "encode": 5281,
+      "decode": 12635
+     },
+     {
+      "chemin": "/wp-includes/js/dist/dom.min.js",
+      "transfert": 5622,
+      "encode": 5322,
+      "decode": 14050
+     },
+     {
+      "chemin": "/wp-includes/js/dist/escape-html.min.js",
+      "transfert": 913,
+      "encode": 613,
+      "decode": 1158
+     },
+     {
+      "chemin": "/wp-includes/js/dist/is-shallow-equal.min.js",
+      "transfert": 896,
+      "encode": 596,
+      "decode": 1197
+     },
+     {
+      "chemin": "/wp-includes/js/dist/keycodes.min.js",
+      "transfert": 1998,
+      "encode": 1698,
+      "decode": 3325
+     },
+     {
+      "chemin": "/wp-includes/js/dist/undo-manager.min.js",
+      "transfert": 1242,
+      "encode": 942,
+      "decode": 1808
+     },
+     {
+      "chemin": "/wp-includes/js/dist/priority-queue.min.js",
+      "transfert": 1926,
+      "encode": 1626,
+      "decode": 3505
+     },
+     {
+      "chemin": "/wp-includes/js/dist/html-entities.min.js",
+      "transfert": 821,
+      "encode": 521,
+      "decode": 950
+     },
+     {
+      "chemin": "/wp-includes/js/dist/data-controls.min.js",
+      "transfert": 1119,
+      "encode": 819,
+      "decode": 1885
+     },
+     {
+      "chemin": "/wp-includes/js/dist/redux-routine.min.js",
+      "transfert": 3685,
+      "encode": 3385,
+      "decode": 9952
+     },
+     {
+      "chemin": "/wp-includes/js/dist/dom-ready.min.js",
+      "transfert": 798,
+      "encode": 498,
+      "decode": 881
+     },
+     {
+      "chemin": "/wp-includes/js/dist/a11y.min.js",
+      "transfert": 1389,
+      "encode": 1089,
+      "decode": 2616
+     },
+     {
+      "chemin": "/wp-includes/js/dist/notices.min.js",
+      "transfert": 53099,
+      "encode": 52799,
+      "decode": 219239
+     },
+     {
+      "chemin": "/wp-includes/js/dist/components.min.js",
+      "transfert": 370184,
+      "encode": 369884,
+      "decode": 1805380
+     },
+     {
+      "chemin": "/wp-includes/js/dist/primitives.min.js",
+      "transfert": 1333,
+      "encode": 1033,
+      "decode": 2093
+     },
+     {
+      "chemin": "/wp-includes/js/dist/date.min.js",
+      "transfert": 24377,
+      "encode": 24077,
+      "decode": 144759
+     },
+     {
+      "chemin": "/wp-includes/js/dist/rich-text.min.js",
+      "transfert": 15695,
+      "encode": 15395,
+      "decode": 44489
+     },
+     {
+      "chemin": "/wp-includes/js/dist/vendor/moment.min.js",
+      "transfert": 19644,
+      "encode": 19344,
+      "decode": 60798
+     },
+     {
+      "chemin": "/wp-includes/js/dist/warning.min.js",
+      "transfert": 774,
+      "encode": 474,
+      "decode": 816
+     },
+     {
+      "chemin": "/wp-content/plugins/woocommerce/assets/client/blocks/wc-blocks-middleware.js",
+      "transfert": 1047,
+      "encode": 747,
+      "decode": 1570
+     },
+     {
+      "chemin": "/wp-includes/js/dist/theme.min.js",
+      "transfert": 27209,
+      "encode": 26909,
+      "decode": 72428
+     },
+     {
+      "chemin": "/wp-content/plugins/woocommerce/assets/client/blocks/wc-blocks-shared-context.js",
+      "transfert": 1382,
+      "encode": 1082,
+      "decode": 2420
+     },
+     {
+      "chemin": "/wp-content/plugins/woocommerce/assets/client/blocks/wc-blocks-shared-hocs.js",
+      "transfert": 1803,
+      "encode": 1503,
+      "decode": 3313
+     },
+     {
+      "chemin": "/wp-content/plugins/woocommerce/assets/client/blocks/price-format.js",
+      "transfert": 1133,
+      "encode": 833,
+      "decode": 1629
+     },
+     {
+      "chemin": "/wp-content/plugins/woocommerce/assets/client/admin/sanitize/index.js",
+      "transfert": 11450,
+      "encode": 11150,
+      "decode": 30177
+     },
+     {
+      "chemin": "/wp-includes/js/dist/wordcount.min.js",
+      "transfert": 1355,
+      "encode": 1055,
+      "decode": 2570
+     },
+     {
+      "chemin": "/wp-includes/js/dist/plugins.min.js",
+      "transfert": 3478,
+      "encode": 3178,
+      "decode": 7575
+     },
+     {
+      "chemin": "/wp-includes/js/dist/autop.min.js",
+      "transfert": 2488,
+      "encode": 2188,
+      "decode": 5704
+     }
+    ],
+    "marqueurs": {
+     "bloc_panier": true,
+     "bloc_commande": false,
+     "form_panier": false,
+     "form_commande": false,
+     "produit": true
+    }
+   },
+   "commande": {
+    "chemin": "/checkout/",
+    "statut": 200,
+    "js": [
+     {
+      "chemin": "/wp-includes/js/jquery/jquery-migrate.min.js",
+      "transfert": 6816,
+      "encode": 6516,
+      "decode": 19346
+     },
+     {
+      "chemin": "/wp-includes/js/jquery/jquery.min.js",
+      "transfert": 30668,
+      "encode": 30368,
+      "decode": 87553
+     },
+     {
+      "chemin": "/wp-content/plugins/woocommerce/assets/js/jquery-blockui/jquery.blockUI.min.js",
+      "transfert": 3836,
+      "encode": 3536,
+      "decode": 9591
+     },
+     {
+      "chemin": "/wp-content/plugins/woocommerce/assets/js/js-cookie/js.cookie.min.js",
+      "transfert": 1133,
+      "encode": 833,
+      "decode": 1720
+     },
+     {
+      "chemin": "/wp-content/plugins/woocommerce/assets/js/frontend/add-to-cart.min.js",
+      "transfert": 1739,
+      "encode": 1439,
+      "decode": 4350
+     },
+     {
+      "chemin": "/wp-includes/js/dist/hooks.min.js",
+      "transfert": 2160,
+      "encode": 1860,
+      "decode": 5107
+     },
+     {
+      "chemin": "/wp-includes/js/dist/vendor/wp-polyfill.min.js",
+      "transfert": 11016,
+      "encode": 10716,
+      "decode": 29874
+     },
+     {
+      "chemin": "/wp-content/plugins/woocommerce/assets/js/frontend/woocommerce.min.js",
+      "transfert": 2095,
+      "encode": 1795,
+      "decode": 4688
+     },
+     {
+      "chemin": "/wp-includes/js/dist/i18n.min.js",
+      "transfert": 2792,
+      "encode": 2492,
+      "decode": 5791
+     },
+     {
+      "chemin": "/wp-includes/js/dist/vendor/react.min.js",
+      "transfert": 4563,
+      "encode": 4263,
+      "decode": 10751
+     },
+     {
+      "chemin": "/wp-content/plugins/woocommerce/assets/client/blocks/wc-cart-checkout-vendors-frontend.js",
+      "transfert": 48544,
+      "encode": 48244,
+      "decode": 136230
+     },
+     {
+      "chemin": "/wp-content/plugins/woocommerce/assets/client/blocks/wc-cart-checkout-base-frontend.js",
+      "transfert": 61778,
+      "encode": 61478,
+      "decode": 216623
+     },
+     {
+      "chemin": "/wp-includes/js/dist/vendor/react-jsx-runtime.min.js",
+      "transfert": 976,
+      "encode": 676,
+      "decode": 1169
+     },
+     {
+      "chemin": "/wp-content/plugins/woocommerce/assets/client/blocks/wc-types.js",
+      "transfert": 1962,
+      "encode": 1662,
+      "decode": 4480
+     },
+     {
+      "chemin": "/wp-includes/js/dist/vendor/react-dom.min.js",
+      "transfert": 43294,
+      "encode": 42994,
+      "decode": 131835
+     },
+     {
+      "chemin": "/wp-includes/js/dist/private-apis.min.js",
+      "transfert": 1467,
+      "encode": 1167,
+      "decode": 3033
+     },
+     {
+      "chemin": "/wp-content/plugins/woocommerce/assets/client/blocks/blocks-checkout-events.js",
+      "transfert": 1068,
+      "encode": 768,
+      "decode": 1664
+     },
+     {
+      "chemin": "/wp-includes/js/dist/api-fetch.min.js",
+      "transfert": 3768,
+      "encode": 3468,
+      "decode": 7865
+     },
+     {
+      "chemin": "/wp-includes/js/dist/url.min.js",
+      "transfert": 3923,
+      "encode": 3623,
+      "decode": 9185
+     },
+     {
+      "chemin": "/wp-content/plugins/woocommerce/assets/client/blocks/wc-settings.js",
+      "transfert": 2933,
+      "encode": 2633,
+      "decode": 6532
+     },
+     {
+      "chemin": "/wp-includes/js/dist/deprecated.min.js",
+      "transfert": 1063,
+      "encode": 763,
+      "decode": 1382
+     },
+     {
+      "chemin": "/wp-includes/js/dist/dom.min.js",
+      "transfert": 5622,
+      "encode": 5322,
+      "decode": 14050
+     },
+     {
+      "chemin": "/wp-includes/js/dist/escape-html.min.js",
+      "transfert": 913,
+      "encode": 613,
+      "decode": 1158
+     },
+     {
+      "chemin": "/wp-includes/js/dist/element.min.js",
+      "transfert": 5581,
+      "encode": 5281,
+      "decode": 12635
+     },
+     {
+      "chemin": "/wp-includes/js/dist/is-shallow-equal.min.js",
+      "transfert": 896,
+      "encode": 596,
+      "decode": 1197
+     },
+     {
+      "chemin": "/wp-includes/js/dist/priority-queue.min.js",
+      "transfert": 1926,
+      "encode": 1626,
+      "decode": 3505
+     },
+     {
+      "chemin": "/wp-includes/js/dist/keycodes.min.js",
+      "transfert": 1998,
+      "encode": 1698,
+      "decode": 3325
+     },
+     {
+      "chemin": "/wp-includes/js/dist/undo-manager.min.js",
+      "transfert": 1242,
+      "encode": 942,
+      "decode": 1808
+     },
+     {
+      "chemin": "/wp-includes/js/dist/compose.min.js",
+      "transfert": 11845,
+      "encode": 11545,
+      "decode": 29798
+     },
+     {
+      "chemin": "/wp-includes/js/dist/redux-routine.min.js",
+      "transfert": 3685,
+      "encode": 3385,
+      "decode": 9952
+     },
+     {
+      "chemin": "/wp-includes/js/dist/data.min.js",
+      "transfert": 10439,
+      "encode": 10139,
+      "decode": 27611
+     },
+     {
+      "chemin": "/wp-content/plugins/woocommerce/assets/client/blocks/wc-blocks-registry.js",
+      "transfert": 5346,
+      "encode": 5046,
+      "decode": 18049
+     },
+     {
+      "chemin": "/wp-includes/js/dist/dom-ready.min.js",
+      "transfert": 798,
+      "encode": 498,
+      "decode": 881
+     },
+     {
+      "chemin": "/wp-includes/js/dist/html-entities.min.js",
+      "transfert": 821,
+      "encode": 521,
+      "decode": 950
+     },
+     {
+      "chemin": "/wp-includes/js/dist/data-controls.min.js",
+      "transfert": 1119,
+      "encode": 819,
+      "decode": 1885
+     },
+     {
+      "chemin": "/wp-includes/js/dist/a11y.min.js",
+      "transfert": 1389,
+      "encode": 1089,
+      "decode": 2616
+     },
+     {
+      "chemin": "/wp-includes/js/dist/primitives.min.js",
+      "transfert": 1333,
+      "encode": 1033,
+      "decode": 2093
+     },
+     {
+      "chemin": "/wp-includes/js/dist/rich-text.min.js",
+      "transfert": 15695,
+      "encode": 15395,
+      "decode": 44489
+     },
+     {
+      "chemin": "/wp-includes/js/dist/vendor/moment.min.js",
+      "transfert": 19644,
+      "encode": 19344,
+      "decode": 60798
+     },
+     {
+      "chemin": "/wp-includes/js/dist/date.min.js",
+      "transfert": 24377,
+      "encode": 24077,
+      "decode": 144759
+     },
+     {
+      "chemin": "/wp-includes/js/dist/warning.min.js",
+      "transfert": 774,
+      "encode": 474,
+      "decode": 816
+     },
+     {
+      "chemin": "/wp-includes/js/dist/theme.min.js",
+      "transfert": 27209,
+      "encode": 26909,
+      "decode": 72428
+     },
+     {
+      "chemin": "/wp-includes/js/dist/notices.min.js",
+      "transfert": 53099,
+      "encode": 52799,
+      "decode": 219239
+     },
+     {
+      "chemin": "/wp-includes/js/dist/components.min.js",
+      "transfert": 370184,
+      "encode": 369884,
+      "decode": 1805380
+     },
+     {
+      "chemin": "/wp-content/plugins/woocommerce/assets/client/blocks/wc-blocks-middleware.js",
+      "transfert": 1047,
+      "encode": 747,
+      "decode": 1570
+     },
+     {
+      "chemin": "/wp-content/plugins/woocommerce/assets/client/admin/sanitize/index.js",
+      "transfert": 11450,
+      "encode": 11150,
+      "decode": 30177
+     },
+     {
+      "chemin": "/wp-content/plugins/woocommerce/assets/client/blocks/wc-blocks-data.js",
+      "transfert": 25007,
+      "encode": 24707,
+      "decode": 88552
+     },
+     {
+      "chemin": "/wp-content/plugins/woocommerce/assets/client/blocks/blocks-components.js",
+      "transfert": 2126,
+      "encode": 1826,
+      "decode": 4506
+     },
+     {
+      "chemin": "/wp-content/plugins/woocommerce/assets/client/blocks/blocks-checkout.js",
+      "transfert": 2189,
+      "encode": 1889,
+      "decode": 4736
+     },
+     {
+      "chemin": "/wp-content/plugins/woocommerce/assets/client/blocks/wc-blocks-shared-hocs.js",
+      "transfert": 1803,
+      "encode": 1503,
+      "decode": 3313
+     },
+     {
+      "chemin": "/wp-content/plugins/woocommerce/assets/client/blocks/wc-blocks-shared-context.js",
+      "transfert": 1382,
+      "encode": 1082,
+      "decode": 2420
+     },
+     {
+      "chemin": "/wp-content/plugins/woocommerce/assets/client/blocks/price-format.js",
+      "transfert": 1133,
+      "encode": 833,
+      "decode": 1629
+     },
+     {
+      "chemin": "/wp-includes/js/dist/autop.min.js",
+      "transfert": 2488,
+      "encode": 2188,
+      "decode": 5704
+     },
+     {
+      "chemin": "/wp-includes/js/dist/wordcount.min.js",
+      "transfert": 1355,
+      "encode": 1055,
+      "decode": 2570
+     },
+     {
+      "chemin": "/wp-includes/js/dist/plugins.min.js",
+      "transfert": 3478,
+      "encode": 3178,
+      "decode": 7575
+     },
+     {
+      "chemin": "/wp-content/plugins/woocommerce/assets/client/blocks/checkout-frontend.js",
+      "transfert": 15254,
+      "encode": 14954,
+      "decode": 62438
+     },
+     {
+      "chemin": "/wp-content/plugins/woocommerce/assets/js/frontend/order-attribution.min.js",
+      "transfert": 1485,
+      "encode": 1185,
+      "decode": 2512
+     },
+     {
+      "chemin": "/wp-content/plugins/woocommerce/assets/js/sourcebuster/sourcebuster.min.js",
+      "transfert": 5090,
+      "encode": 4790,
+      "decode": 14996
+     },
+     {
+      "chemin": "/wp-content/plugins/woocommerce/assets/client/blocks/cart-frontend.js",
+      "transfert": 11567,
+      "encode": 11267,
+      "decode": 42425
+     },
+     {
+      "chemin": "/wp-content/plugins/woocommerce/assets/client/blocks/wc-cart-checkout-vendors-frontend.js",
+      "transfert": 48544,
+      "encode": 48244,
+      "decode": 136230
+     },
+     {
+      "chemin": "/wp-includes/js/dist/hooks.min.js",
+      "transfert": 2160,
+      "encode": 1860,
+      "decode": 5107
+     },
+     {
+      "chemin": "/wp-includes/js/dist/i18n.min.js",
+      "transfert": 2792,
+      "encode": 2492,
+      "decode": 5791
+     },
+     {
+      "chemin": "/wp-includes/js/dist/vendor/wp-polyfill.min.js",
+      "transfert": 11016,
+      "encode": 10716,
+      "decode": 29874
+     },
+     {
+      "chemin": "/wp-includes/js/dist/vendor/react.min.js",
+      "transfert": 4563,
+      "encode": 4263,
+      "decode": 10751
+     },
+     {
+      "chemin": "/wp-includes/js/dist/vendor/react-jsx-runtime.min.js",
+      "transfert": 976,
+      "encode": 676,
+      "decode": 1169
+     },
+     {
+      "chemin": "/wp-content/plugins/woocommerce/assets/client/blocks/blocks-checkout.js",
+      "transfert": 2189,
+      "encode": 1889,
+      "decode": 4736
+     },
+     {
+      "chemin": "/wp-content/plugins/woocommerce/assets/client/blocks/blocks-checkout-events.js",
+      "transfert": 1068,
+      "encode": 768,
+      "decode": 1664
+     },
+     {
+      "chemin": "/wp-content/plugins/woocommerce/assets/client/blocks/wc-types.js",
+      "transfert": 1962,
+      "encode": 1662,
+      "decode": 4480
+     },
+     {
+      "chemin": "/wp-includes/js/dist/vendor/react-dom.min.js",
+      "transfert": 43294,
+      "encode": 42994,
+      "decode": 131835
+     },
+     {
+      "chemin": "/wp-content/plugins/woocommerce/assets/client/blocks/wc-cart-checkout-base-frontend.js",
+      "transfert": 61778,
+      "encode": 61478,
+      "decode": 216623
+     },
+     {
+      "chemin": "/wp-content/plugins/woocommerce/assets/client/blocks/blocks-components.js",
+      "transfert": 2126,
+      "encode": 1826,
+      "decode": 4506
+     },
+     {
+      "chemin": "/wp-content/plugins/woocommerce/assets/client/blocks/wc-settings.js",
+      "transfert": 2933,
+      "encode": 2633,
+      "decode": 6532
+     },
+     {
+      "chemin": "/wp-content/plugins/woocommerce/assets/client/blocks/wc-blocks-data.js",
+      "transfert": 25007,
+      "encode": 24707,
+      "decode": 88552
+     },
+     {
+      "chemin": "/wp-content/plugins/woocommerce/assets/client/blocks/wc-blocks-registry.js",
+      "transfert": 5346,
+      "encode": 5046,
+      "decode": 18049
+     },
+     {
+      "chemin": "/wp-includes/js/dist/private-apis.min.js",
+      "transfert": 1467,
+      "encode": 1167,
+      "decode": 3033
+     },
+     {
+      "chemin": "/wp-includes/js/dist/api-fetch.min.js",
+      "transfert": 3768,
+      "encode": 3468,
+      "decode": 7865
+     },
+     {
+      "chemin": "/wp-includes/js/dist/url.min.js",
+      "transfert": 3923,
+      "encode": 3623,
+      "decode": 9185
+     },
+     {
+      "chemin": "/wp-includes/js/dist/data.min.js",
+      "transfert": 10439,
+      "encode": 10139,
+      "decode": 27611
+     },
+     {
+      "chemin": "/wp-includes/js/dist/compose.min.js",
+      "transfert": 11845,
+      "encode": 11545,
+      "decode": 29798
+     },
+     {
+      "chemin": "/wp-includes/js/dist/is-shallow-equal.min.js",
+      "transfert": 896,
+      "encode": 596,
+      "decode": 1197
+     },
+     {
+      "chemin": "/wp-includes/js/dist/escape-html.min.js",
+      "transfert": 913,
+      "encode": 613,
+      "decode": 1158
+     },
+     {
+      "chemin": "/wp-includes/js/dist/deprecated.min.js",
+      "transfert": 1063,
+      "encode": 763,
+      "decode": 1382
+     },
+     {
+      "chemin": "/wp-includes/js/dist/element.min.js",
+      "transfert": 5581,
+      "encode": 5281,
+      "decode": 12635
+     },
+     {
+      "chemin": "/wp-includes/js/dist/dom.min.js",
+      "transfert": 5622,
+      "encode": 5322,
+      "decode": 14050
+     },
+     {
+      "chemin": "/wp-includes/js/dist/undo-manager.min.js",
+      "transfert": 1242,
+      "encode": 942,
+      "decode": 1808
+     },
+     {
+      "chemin": "/wp-includes/js/dist/data-controls.min.js",
+      "transfert": 1119,
+      "encode": 819,
+      "decode": 1885
+     },
+     {
+      "chemin": "/wp-includes/js/dist/priority-queue.min.js",
+      "transfert": 1926,
+      "encode": 1626,
+      "decode": 3505
+     },
+     {
+      "chemin": "/wp-includes/js/dist/keycodes.min.js",
+      "transfert": 1998,
+      "encode": 1698,
+      "decode": 3325
+     },
+     {
+      "chemin": "/wp-includes/js/dist/redux-routine.min.js",
+      "transfert": 3685,
+      "encode": 3385,
+      "decode": 9952
+     },
+     {
+      "chemin": "/wp-includes/js/dist/html-entities.min.js",
+      "transfert": 821,
+      "encode": 521,
+      "decode": 950
+     },
+     {
+      "chemin": "/wp-includes/js/dist/a11y.min.js",
+      "transfert": 1389,
+      "encode": 1089,
+      "decode": 2616
+     },
+     {
+      "chemin": "/wp-includes/js/dist/dom-ready.min.js",
+      "transfert": 798,
+      "encode": 498,
+      "decode": 881
+     },
+     {
+      "chemin": "/wp-includes/js/dist/primitives.min.js",
+      "transfert": 1333,
+      "encode": 1033,
+      "decode": 2093
+     },
+     {
+      "chemin": "/wp-includes/js/dist/notices.min.js",
+      "transfert": 53099,
+      "encode": 52799,
+      "decode": 219239
+     },
+     {
+      "chemin": "/wp-includes/js/dist/rich-text.min.js",
+      "transfert": 15695,
+      "encode": 15395,
+      "decode": 44489
+     },
+     {
+      "chemin": "/wp-includes/js/dist/vendor/moment.min.js",
+      "transfert": 19644,
+      "encode": 19344,
+      "decode": 60798
+     },
+     {
+      "chemin": "/wp-includes/js/dist/date.min.js",
+      "transfert": 24377,
+      "encode": 24077,
+      "decode": 144759
+     },
+     {
+      "chemin": "/wp-includes/js/dist/theme.min.js",
+      "transfert": 27209,
+      "encode": 26909,
+      "decode": 72428
+     },
+     {
+      "chemin": "/wp-includes/js/dist/warning.min.js",
+      "transfert": 774,
+      "encode": 474,
+      "decode": 816
+     },
+     {
+      "chemin": "/wp-includes/js/dist/components.min.js",
+      "transfert": 370184,
+      "encode": 369884,
+      "decode": 1805380
+     },
+     {
+      "chemin": "/wp-content/plugins/woocommerce/assets/client/blocks/wc-blocks-middleware.js",
+      "transfert": 1047,
+      "encode": 747,
+      "decode": 1570
+     },
+     {
+      "chemin": "/wp-content/plugins/woocommerce/assets/client/blocks/wc-blocks-shared-context.js",
+      "transfert": 1382,
+      "encode": 1082,
+      "decode": 2420
+     },
+     {
+      "chemin": "/wp-content/plugins/woocommerce/assets/client/admin/sanitize/index.js",
+      "transfert": 11450,
+      "encode": 11150,
+      "decode": 30177
+     },
+     {
+      "chemin": "/wp-content/plugins/woocommerce/assets/client/blocks/wc-blocks-shared-hocs.js",
+      "transfert": 1803,
+      "encode": 1503,
+      "decode": 3313
+     },
+     {
+      "chemin": "/wp-content/plugins/woocommerce/assets/client/blocks/price-format.js",
+      "transfert": 1133,
+      "encode": 833,
+      "decode": 1629
+     },
+     {
+      "chemin": "/wp-includes/js/dist/autop.min.js",
+      "transfert": 2488,
+      "encode": 2188,
+      "decode": 5704
+     },
+     {
+      "chemin": "/wp-includes/js/dist/plugins.min.js",
+      "transfert": 3478,
+      "encode": 3178,
+      "decode": 7575
+     },
+     {
+      "chemin": "/wp-includes/js/dist/style-engine.min.js",
+      "transfert": 2965,
+      "encode": 2665,
+      "decode": 7511
+     },
+     {
+      "chemin": "/wp-includes/js/dist/wordcount.min.js",
+      "transfert": 1355,
+      "encode": 1055,
+      "decode": 2570
+     }
+    ],
+    "marqueurs": {
+     "bloc_panier": true,
+     "bloc_commande": true,
+     "form_panier": false,
+     "form_commande": false,
+     "produit": true
+    }
+   },
+   "article": {
+    "chemin": "/hello-world/",
+    "statut": 200,
+    "js": [
+     {
+      "chemin": "/wp-includes/js/jquery/jquery.min.js",
+      "transfert": 30668,
+      "encode": 30368,
+      "decode": 87553
+     },
+     {
+      "chemin": "/wp-includes/js/jquery/jquery-migrate.min.js",
+      "transfert": 6816,
+      "encode": 6516,
+      "decode": 19346
+     },
+     {
+      "chemin": "/wp-content/plugins/woocommerce/assets/js/frontend/add-to-cart.min.js",
+      "transfert": 1739,
+      "encode": 1439,
+      "decode": 4350
+     },
+     {
+      "chemin": "/wp-content/plugins/woocommerce/assets/js/js-cookie/js.cookie.min.js",
+      "transfert": 1133,
+      "encode": 833,
+      "decode": 1720
+     },
+     {
+      "chemin": "/wp-content/plugins/woocommerce/assets/js/frontend/woocommerce.min.js",
+      "transfert": 2095,
+      "encode": 1795,
+      "decode": 4688
+     },
+     {
+      "chemin": "/wp-content/plugins/woocommerce/assets/js/jquery-blockui/jquery.blockUI.min.js",
+      "transfert": 3836,
+      "encode": 3536,
+      "decode": 9591
+     },
+     {
+      "chemin": "/wp-content/plugins/woocommerce/assets/client/blocks/woocommerce/customer-account.js",
+      "transfert": 1137,
+      "encode": 837,
+      "decode": 1878
+     },
+     {
+      "chemin": "/wp-content/plugins/woocommerce/assets/client/blocks/woocommerce/mini-cart.js",
+      "transfert": 4712,
+      "encode": 4412,
+      "decode": 13797
+     },
+     {
+      "chemin": "/wp-content/plugins/woocommerce/assets/client/blocks/@woocommerce/stores/store-notices.js",
+      "transfert": 1382,
+      "encode": 1082,
+      "decode": 2289
+     },
+     {
+      "chemin": "/wp-content/plugins/woocommerce/assets/client/blocks/@woocommerce/stores/woocommerce/products.js",
+      "transfert": 960,
+      "encode": 660,
+      "decode": 1387
+     },
+     {
+      "chemin": "/wp-includes/js/dist/script-modules/interactivity/index.min.js",
+      "transfert": 17661,
+      "encode": 17361,
+      "decode": 46447
+     },
+     {
+      "chemin": "/wp-content/plugins/woocommerce/assets/client/blocks/@woocommerce/stores/woocommerce/cart.js",
+      "transfert": 4572,
+      "encode": 4272,
+      "decode": 11089
+     },
+     {
+      "chemin": "/wp-includes/js/dist/hooks.min.js",
+      "transfert": 2160,
+      "encode": 1860,
+      "decode": 5107
+     },
+     {
+      "chemin": "/wp-content/plugins/woocommerce/assets/js/sourcebuster/sourcebuster.min.js",
+      "transfert": 5090,
+      "encode": 4790,
+      "decode": 14996
+     },
+     {
+      "chemin": "/wp-includes/js/dist/script-modules/block-library/navigation/view.min.js",
+      "transfert": 1436,
+      "encode": 1136,
+      "decode": 3053
+     },
+     {
+      "chemin": "/wp-includes/js/comment-reply.min.js",
+      "transfert": 1650,
+      "encode": 1350,
+      "decode": 2950
+     },
+     {
+      "chemin": "/wp-content/plugins/woocommerce/assets/js/frontend/order-attribution.min.js",
+      "transfert": 1485,
+      "encode": 1185,
+      "decode": 2512
+     },
+     {
+      "chemin": "/wp-content/plugins/woocommerce/assets/client/blocks/cart-frontend.js",
+      "transfert": 11567,
+      "encode": 11267,
+      "decode": 42425
+     },
+     {
+      "chemin": "/wp-includes/js/dist/vendor/wp-polyfill.min.js",
+      "transfert": 11016,
+      "encode": 10716,
+      "decode": 29874
+     },
+     {
+      "chemin": "/wp-content/plugins/woocommerce/assets/client/blocks/wc-cart-checkout-vendors-frontend.js",
+      "transfert": 48544,
+      "encode": 48244,
+      "decode": 136230
+     },
+     {
+      "chemin": "/wp-includes/js/dist/i18n.min.js",
+      "transfert": 2792,
+      "encode": 2492,
+      "decode": 5791
+     },
+     {
+      "chemin": "/wp-includes/js/dist/hooks.min.js",
+      "transfert": 2160,
+      "encode": 1860,
+      "decode": 5107
+     },
+     {
+      "chemin": "/wp-includes/js/dist/vendor/react.min.js",
+      "transfert": 4563,
+      "encode": 4263,
+      "decode": 10751
+     },
+     {
+      "chemin": "/wp-includes/js/dist/vendor/react-jsx-runtime.min.js",
+      "transfert": 976,
+      "encode": 676,
+      "decode": 1169
+     },
+     {
+      "chemin": "/wp-content/plugins/woocommerce/assets/client/blocks/blocks-checkout.js",
+      "transfert": 2189,
+      "encode": 1889,
+      "decode": 4736
+     },
+     {
+      "chemin": "/wp-content/plugins/woocommerce/assets/client/blocks/blocks-checkout-events.js",
+      "transfert": 1068,
+      "encode": 768,
+      "decode": 1664
+     },
+     {
+      "chemin": "/wp-content/plugins/woocommerce/assets/client/blocks/wc-types.js",
+      "transfert": 1962,
+      "encode": 1662,
+      "decode": 4480
+     },
+     {
+      "chemin": "/wp-content/plugins/woocommerce/assets/client/blocks/blocks-components.js",
+      "transfert": 2126,
+      "encode": 1826,
+      "decode": 4506
+     },
+     {
+      "chemin": "/wp-content/plugins/woocommerce/assets/client/blocks/wc-cart-checkout-base-frontend.js",
+      "transfert": 61778,
+      "encode": 61478,
+      "decode": 216623
+     },
+     {
+      "chemin": "/wp-content/plugins/woocommerce/assets/client/blocks/wc-blocks-data.js",
+      "transfert": 25007,
+      "encode": 24707,
+      "decode": 88552
+     },
+     {
+      "chemin": "/wp-includes/js/dist/vendor/react-dom.min.js",
+      "transfert": 43294,
+      "encode": 42994,
+      "decode": 131835
+     },
+     {
+      "chemin": "/wp-content/plugins/woocommerce/assets/client/blocks/wc-blocks-registry.js",
+      "transfert": 5346,
+      "encode": 5046,
+      "decode": 18049
+     },
+     {
+      "chemin": "/wp-content/plugins/woocommerce/assets/client/blocks/wc-settings.js",
+      "transfert": 2933,
+      "encode": 2633,
+      "decode": 6532
+     },
+     {
+      "chemin": "/wp-includes/js/dist/api-fetch.min.js",
+      "transfert": 3768,
+      "encode": 3468,
+      "decode": 7865
+     },
+     {
+      "chemin": "/wp-includes/js/dist/private-apis.min.js",
+      "transfert": 1467,
+      "encode": 1167,
+      "decode": 3033
+     },
+     {
+      "chemin": "/wp-includes/js/dist/url.min.js",
+      "transfert": 3923,
+      "encode": 3623,
+      "decode": 9185
+     },
+     {
+      "chemin": "/wp-includes/js/dist/deprecated.min.js",
+      "transfert": 1063,
+      "encode": 763,
+      "decode": 1382
+     },
+     {
+      "chemin": "/wp-includes/js/dist/data.min.js",
+      "transfert": 10439,
+      "encode": 10139,
+      "decode": 27611
+     },
+     {
+      "chemin": "/wp-includes/js/dist/compose.min.js",
+      "transfert": 11845,
+      "encode": 11545,
+      "decode": 29798
+     },
+     {
+      "chemin": "/wp-includes/js/dist/is-shallow-equal.min.js",
+      "transfert": 896,
+      "encode": 596,
+      "decode": 1197
+     },
+     {
+      "chemin": "/wp-includes/js/dist/escape-html.min.js",
+      "transfert": 913,
+      "encode": 613,
+      "decode": 1158
+     },
+     {
+      "chemin": "/wp-includes/js/dist/dom.min.js",
+      "transfert": 5622,
+      "encode": 5322,
+      "decode": 14050
+     },
+     {
+      "chemin": "/wp-includes/js/dist/element.min.js",
+      "transfert": 5581,
+      "encode": 5281,
+      "decode": 12635
+     },
+     {
+      "chemin": "/wp-includes/js/dist/keycodes.min.js",
+      "transfert": 1998,
+      "encode": 1698,
+      "decode": 3325
+     },
+     {
+      "chemin": "/wp-includes/js/dist/priority-queue.min.js",
+      "transfert": 1926,
+      "encode": 1626,
+      "decode": 3505
+     },
+     {
+      "chemin": "/wp-includes/js/dist/undo-manager.min.js",
+      "transfert": 1242,
+      "encode": 942,
+      "decode": 1808
+     },
+     {
+      "chemin": "/wp-includes/js/dist/redux-routine.min.js",
+      "transfert": 3685,
+      "encode": 3385,
+      "decode": 9952
+     },
+     {
+      "chemin": "/wp-includes/js/dist/html-entities.min.js",
+      "transfert": 821,
+      "encode": 521,
+      "decode": 950
+     },
+     {
+      "chemin": "/wp-includes/js/dist/data-controls.min.js",
+      "transfert": 1119,
+      "encode": 819,
+      "decode": 1885
+     },
+     {
+      "chemin": "/wp-includes/js/dist/a11y.min.js",
+      "transfert": 1389,
+      "encode": 1089,
+      "decode": 2616
+     },
+     {
+      "chemin": "/wp-includes/js/dist/dom-ready.min.js",
+      "transfert": 798,
+      "encode": 498,
+      "decode": 881
+     },
+     {
+      "chemin": "/wp-includes/js/dist/vendor/moment.min.js",
+      "transfert": 19644,
+      "encode": 19344,
+      "decode": 60798
+     },
+     {
+      "chemin": "/wp-includes/js/dist/date.min.js",
+      "transfert": 24377,
+      "encode": 24077,
+      "decode": 144759
+     },
+     {
+      "chemin": "/wp-includes/js/dist/notices.min.js",
+      "transfert": 53099,
+      "encode": 52799,
+      "decode": 219239
+     },
+     {
+      "chemin": "/wp-includes/js/dist/components.min.js",
+      "transfert": 370184,
+      "encode": 369884,
+      "decode": 1805380
+     },
+     {
+      "chemin": "/wp-includes/js/dist/primitives.min.js",
+      "transfert": 1333,
+      "encode": 1033,
+      "decode": 2093
+     },
+     {
+      "chemin": "/wp-includes/js/dist/rich-text.min.js",
+      "transfert": 15695,
+      "encode": 15395,
+      "decode": 44489
+     },
+     {
+      "chemin": "/wp-includes/js/dist/theme.min.js",
+      "transfert": 27209,
+      "encode": 26909,
+      "decode": 72428
+     },
+     {
+      "chemin": "/wp-content/plugins/woocommerce/assets/client/blocks/wc-blocks-middleware.js",
+      "transfert": 1047,
+      "encode": 747,
+      "decode": 1570
+     },
+     {
+      "chemin": "/wp-includes/js/dist/warning.min.js",
+      "transfert": 774,
+      "encode": 474,
+      "decode": 816
+     },
+     {
+      "chemin": "/wp-content/plugins/woocommerce/assets/client/blocks/wc-blocks-shared-context.js",
+      "transfert": 1382,
+      "encode": 1082,
+      "decode": 2420
+     },
+     {
+      "chemin": "/wp-content/plugins/woocommerce/assets/client/admin/sanitize/index.js",
+      "transfert": 11450,
+      "encode": 11150,
+      "decode": 30177
+     },
+     {
+      "chemin": "/wp-content/plugins/woocommerce/assets/client/blocks/wc-blocks-shared-hocs.js",
+      "transfert": 1803,
+      "encode": 1503,
+      "decode": 3313
+     },
+     {
+      "chemin": "/wp-content/plugins/woocommerce/assets/client/blocks/price-format.js",
+      "transfert": 1133,
+      "encode": 833,
+      "decode": 1629
+     },
+     {
+      "chemin": "/wp-includes/js/dist/autop.min.js",
+      "transfert": 2488,
+      "encode": 2188,
+      "decode": 5704
+     },
+     {
+      "chemin": "/wp-includes/js/dist/style-engine.min.js",
+      "transfert": 2965,
+      "encode": 2665,
+      "decode": 7511
+     },
+     {
+      "chemin": "/wp-includes/js/dist/wordcount.min.js",
+      "transfert": 1355,
+      "encode": 1055,
+      "decode": 2570
+     },
+     {
+      "chemin": "/wp-includes/js/dist/plugins.min.js",
+      "transfert": 3478,
+      "encode": 3178,
+      "decode": 7575
+     },
+     {
+      "chemin": "/wp-content/plugins/woocommerce/assets/client/blocks/checkout-frontend.js",
+      "transfert": 15254,
+      "encode": 14954,
+      "decode": 62438
+     }
+    ],
+    "marqueurs": {
+     "bloc_panier": false,
+     "bloc_commande": false,
+     "form_panier": false,
+     "form_commande": false,
+     "produit": true
+    }
+   }
+  },
+  {
+   "passage": 2,
+   "ajout": 200,
+   "panier": {
+    "chemin": "/cart/",
+    "statut": 200,
+    "js": [
+     {
+      "chemin": "/wp-includes/js/jquery/jquery-migrate.min.js",
+      "transfert": 6816,
+      "encode": 6516,
+      "decode": 19346
+     },
+     {
+      "chemin": "/wp-includes/js/jquery/jquery.min.js",
+      "transfert": 30668,
+      "encode": 30368,
+      "decode": 87553
+     },
+     {
+      "chemin": "/wp-content/plugins/woocommerce/assets/js/jquery-blockui/jquery.blockUI.min.js",
+      "transfert": 3836,
+      "encode": 3536,
+      "decode": 9591
+     },
+     {
+      "chemin": "/wp-content/plugins/woocommerce/assets/js/frontend/add-to-cart.min.js",
+      "transfert": 1739,
+      "encode": 1439,
+      "decode": 4350
+     },
+     {
+      "chemin": "/wp-content/plugins/woocommerce/assets/js/js-cookie/js.cookie.min.js",
+      "transfert": 1133,
+      "encode": 833,
+      "decode": 1720
+     },
+     {
+      "chemin": "/wp-content/plugins/woocommerce/assets/client/blocks/woocommerce/customer-account.js",
+      "transfert": 1137,
+      "encode": 837,
+      "decode": 1878
+     },
+     {
+      "chemin": "/wp-includes/js/dist/script-modules/interactivity/index.min.js",
+      "transfert": 17661,
+      "encode": 17361,
+      "decode": 46447
+     },
+     {
+      "chemin": "/wp-includes/js/dist/script-modules/block-library/navigation/view.min.js",
+      "transfert": 1436,
+      "encode": 1136,
+      "decode": 3053
+     },
+     {
+      "chemin": "/wp-content/plugins/woocommerce/assets/js/frontend/woocommerce.min.js",
+      "transfert": 2095,
+      "encode": 1795,
+      "decode": 4688
+     },
+     {
+      "chemin": "/wp-includes/js/dist/hooks.min.js",
+      "transfert": 2160,
+      "encode": 1860,
+      "decode": 5107
+     },
+     {
+      "chemin": "/wp-includes/js/dist/vendor/wp-polyfill.min.js",
+      "transfert": 11016,
+      "encode": 10716,
+      "decode": 29874
+     },
+     {
+      "chemin": "/wp-includes/js/dist/i18n.min.js",
+      "transfert": 2792,
+      "encode": 2492,
+      "decode": 5791
+     },
+     {
+      "chemin": "/wp-content/plugins/woocommerce/assets/client/blocks/wc-cart-checkout-vendors-frontend.js",
+      "transfert": 48544,
+      "encode": 48244,
+      "decode": 136230
+     },
+     {
+      "chemin": "/wp-content/plugins/woocommerce/assets/client/blocks/wc-cart-checkout-base-frontend.js",
+      "transfert": 61778,
+      "encode": 61478,
+      "decode": 216623
+     },
+     {
+      "chemin": "/wp-includes/js/dist/vendor/react-jsx-runtime.min.js",
+      "transfert": 976,
+      "encode": 676,
+      "decode": 1169
+     },
+     {
+      "chemin": "/wp-content/plugins/woocommerce/assets/client/blocks/wc-types.js",
+      "transfert": 1962,
+      "encode": 1662,
+      "decode": 4480
+     },
+     {
+      "chemin": "/wp-includes/js/dist/vendor/react.min.js",
+      "transfert": 4563,
+      "encode": 4263,
+      "decode": 10751
+     },
+     {
+      "chemin": "/wp-content/plugins/woocommerce/assets/client/blocks/blocks-checkout-events.js",
+      "transfert": 1068,
+      "encode": 768,
+      "decode": 1664
+     },
+     {
+      "chemin": "/wp-includes/js/dist/vendor/react-dom.min.js",
+      "transfert": 43294,
+      "encode": 42994,
+      "decode": 131835
+     },
+     {
+      "chemin": "/wp-includes/js/dist/private-apis.min.js",
+      "transfert": 1467,
+      "encode": 1167,
+      "decode": 3033
+     },
+     {
+      "chemin": "/wp-content/plugins/woocommerce/assets/client/blocks/wc-settings.js",
+      "transfert": 2933,
+      "encode": 2633,
+      "decode": 6532
+     },
+     {
+      "chemin": "/wp-includes/js/dist/api-fetch.min.js",
+      "transfert": 3768,
+      "encode": 3468,
+      "decode": 7865
+     },
+     {
+      "chemin": "/wp-includes/js/dist/url.min.js",
+      "transfert": 3923,
+      "encode": 3623,
+      "decode": 9185
+     },
+     {
+      "chemin": "/wp-includes/js/dist/deprecated.min.js",
+      "transfert": 1063,
+      "encode": 763,
+      "decode": 1382
+     },
+     {
+      "chemin": "/wp-includes/js/dist/escape-html.min.js",
+      "transfert": 913,
+      "encode": 613,
+      "decode": 1158
+     },
+     {
+      "chemin": "/wp-includes/js/dist/keycodes.min.js",
+      "transfert": 1998,
+      "encode": 1698,
+      "decode": 3325
+     },
+     {
+      "chemin": "/wp-includes/js/dist/dom.min.js",
+      "transfert": 5622,
+      "encode": 5322,
+      "decode": 14050
+     },
+     {
+      "chemin": "/wp-includes/js/dist/element.min.js",
+      "transfert": 5581,
+      "encode": 5281,
+      "decode": 12635
+     },
+     {
+      "chemin": "/wp-includes/js/dist/is-shallow-equal.min.js",
+      "transfert": 896,
+      "encode": 596,
+      "decode": 1197
+     },
+     {
+      "chemin": "/wp-includes/js/dist/priority-queue.min.js",
+      "transfert": 1926,
+      "encode": 1626,
+      "decode": 3505
+     },
+     {
+      "chemin": "/wp-includes/js/dist/undo-manager.min.js",
+      "transfert": 1242,
+      "encode": 942,
+      "decode": 1808
+     },
+     {
+      "chemin": "/wp-includes/js/dist/redux-routine.min.js",
+      "transfert": 3685,
+      "encode": 3385,
+      "decode": 9952
+     },
+     {
+      "chemin": "/wp-includes/js/dist/compose.min.js",
+      "transfert": 11845,
+      "encode": 11545,
+      "decode": 29798
+     },
+     {
+      "chemin": "/wp-content/plugins/woocommerce/assets/client/blocks/wc-blocks-registry.js",
+      "transfert": 5346,
+      "encode": 5046,
+      "decode": 18049
+     },
+     {
+      "chemin": "/wp-includes/js/dist/data.min.js",
+      "transfert": 10439,
+      "encode": 10139,
+      "decode": 27611
+     },
+     {
+      "chemin": "/wp-includes/js/dist/html-entities.min.js",
+      "transfert": 821,
+      "encode": 521,
+      "decode": 950
+     },
+     {
+      "chemin": "/wp-includes/js/dist/data-controls.min.js",
+      "transfert": 1119,
+      "encode": 819,
+      "decode": 1885
+     },
+     {
+      "chemin": "/wp-includes/js/dist/dom-ready.min.js",
+      "transfert": 798,
+      "encode": 498,
+      "decode": 881
+     },
+     {
+      "chemin": "/wp-includes/js/dist/a11y.min.js",
+      "transfert": 1389,
+      "encode": 1089,
+      "decode": 2616
+     },
+     {
+      "chemin": "/wp-includes/js/dist/date.min.js",
+      "transfert": 24377,
+      "encode": 24077,
+      "decode": 144759
+     },
+     {
+      "chemin": "/wp-includes/js/dist/vendor/moment.min.js",
+      "transfert": 19644,
+      "encode": 19344,
+      "decode": 60798
+     },
+     {
+      "chemin": "/wp-includes/js/dist/primitives.min.js",
+      "transfert": 1333,
+      "encode": 1033,
+      "decode": 2093
+     },
+     {
+      "chemin": "/wp-includes/js/dist/warning.min.js",
+      "transfert": 774,
+      "encode": 474,
+      "decode": 816
+     },
+     {
+      "chemin": "/wp-includes/js/dist/rich-text.min.js",
+      "transfert": 15695,
+      "encode": 15395,
+      "decode": 44489
+     },
+     {
+      "chemin": "/wp-includes/js/dist/theme.min.js",
+      "transfert": 27209,
+      "encode": 26909,
+      "decode": 72428
+     },
+     {
+      "chemin": "/wp-content/plugins/woocommerce/assets/client/blocks/wc-blocks-middleware.js",
+      "transfert": 1047,
+      "encode": 747,
+      "decode": 1570
+     },
+     {
+      "chemin": "/wp-includes/js/dist/notices.min.js",
+      "transfert": 53099,
+      "encode": 52799,
+      "decode": 219239
+     },
+     {
+      "chemin": "/wp-includes/js/dist/components.min.js",
+      "transfert": 370184,
+      "encode": 369884,
+      "decode": 1805380
+     },
+     {
+      "chemin": "/wp-content/plugins/woocommerce/assets/client/blocks/blocks-components.js",
+      "transfert": 2126,
+      "encode": 1826,
+      "decode": 4506
+     },
+     {
+      "chemin": "/wp-content/plugins/woocommerce/assets/client/blocks/wc-blocks-shared-context.js",
+      "transfert": 1382,
+      "encode": 1082,
+      "decode": 2420
+     },
+     {
+      "chemin": "/wp-content/plugins/woocommerce/assets/client/admin/sanitize/index.js",
+      "transfert": 11450,
+      "encode": 11150,
+      "decode": 30177
+     },
+     {
+      "chemin": "/wp-content/plugins/woocommerce/assets/client/blocks/blocks-checkout.js",
+      "transfert": 2189,
+      "encode": 1889,
+      "decode": 4736
+     },
+     {
+      "chemin": "/wp-content/plugins/woocommerce/assets/client/blocks/wc-blocks-data.js",
+      "transfert": 25007,
+      "encode": 24707,
+      "decode": 88552
+     },
+     {
+      "chemin": "/wp-content/plugins/woocommerce/assets/client/blocks/wc-blocks-shared-hocs.js",
+      "transfert": 1803,
+      "encode": 1503,
+      "decode": 3313
+     },
+     {
+      "chemin": "/wp-content/plugins/woocommerce/assets/client/blocks/price-format.js",
+      "transfert": 1133,
+      "encode": 833,
+      "decode": 1629
+     },
+     {
+      "chemin": "/wp-includes/js/dist/autop.min.js",
+      "transfert": 2488,
+      "encode": 2188,
+      "decode": 5704
+     },
+     {
+      "chemin": "/wp-includes/js/dist/plugins.min.js",
+      "transfert": 3478,
+      "encode": 3178,
+      "decode": 7575
+     },
+     {
+      "chemin": "/wp-includes/js/dist/wordcount.min.js",
+      "transfert": 1355,
+      "encode": 1055,
+      "decode": 2570
+     },
+     {
+      "chemin": "/wp-includes/js/dist/style-engine.min.js",
+      "transfert": 2965,
+      "encode": 2665,
+      "decode": 7511
+     },
+     {
+      "chemin": "/wp-content/plugins/woocommerce/assets/js/sourcebuster/sourcebuster.min.js",
+      "transfert": 5090,
+      "encode": 4790,
+      "decode": 14996
+     },
+     {
+      "chemin": "/wp-content/plugins/woocommerce/assets/client/blocks/cart-frontend.js",
+      "transfert": 11567,
+      "encode": 11267,
+      "decode": 42425
+     },
+     {
+      "chemin": "/wp-content/plugins/woocommerce/assets/js/frontend/order-attribution.min.js",
+      "transfert": 1485,
+      "encode": 1185,
+      "decode": 2512
+     },
+     {
+      "chemin": "/wp-content/plugins/woocommerce/assets/client/blocks/checkout-frontend.js",
+      "transfert": 15254,
+      "encode": 14954,
+      "decode": 62438
+     },
+     {
+      "chemin": "/wp-includes/js/dist/i18n.min.js",
+      "transfert": 2792,
+      "encode": 2492,
+      "decode": 5791
+     },
+     {
+      "chemin": "/wp-includes/js/dist/hooks.min.js",
+      "transfert": 2160,
+      "encode": 1860,
+      "decode": 5107
+     },
+     {
+      "chemin": "/wp-includes/js/dist/vendor/wp-polyfill.min.js",
+      "transfert": 11016,
+      "encode": 10716,
+      "decode": 29874
+     },
+     {
+      "chemin": "/wp-content/plugins/woocommerce/assets/client/blocks/wc-cart-checkout-vendors-frontend.js",
+      "transfert": 48544,
+      "encode": 48244,
+      "decode": 136230
+     },
+     {
+      "chemin": "/wp-content/plugins/woocommerce/assets/client/blocks/wc-cart-checkout-base-frontend.js",
+      "transfert": 61778,
+      "encode": 61478,
+      "decode": 216623
+     },
+     {
+      "chemin": "/wp-includes/js/dist/vendor/react-jsx-runtime.min.js",
+      "transfert": 976,
+      "encode": 676,
+      "decode": 1169
+     },
+     {
+      "chemin": "/wp-includes/js/dist/vendor/react.min.js",
+      "transfert": 4563,
+      "encode": 4263,
+      "decode": 10751
+     },
+     {
+      "chemin": "/wp-content/plugins/woocommerce/assets/client/blocks/blocks-checkout.js",
+      "transfert": 2189,
+      "encode": 1889,
+      "decode": 4736
+     },
+     {
+      "chemin": "/wp-content/plugins/woocommerce/assets/client/blocks/blocks-checkout-events.js",
+      "transfert": 1068,
+      "encode": 768,
+      "decode": 1664
+     },
+     {
+      "chemin": "/wp-includes/js/dist/vendor/react-dom.min.js",
+      "transfert": 43294,
+      "encode": 42994,
+      "decode": 131835
+     },
+     {
+      "chemin": "/wp-content/plugins/woocommerce/assets/client/blocks/wc-types.js",
+      "transfert": 1962,
+      "encode": 1662,
+      "decode": 4480
+     },
+     {
+      "chemin": "/wp-content/plugins/woocommerce/assets/client/blocks/blocks-components.js",
+      "transfert": 2126,
+      "encode": 1826,
+      "decode": 4506
+     },
+     {
+      "chemin": "/wp-content/plugins/woocommerce/assets/client/blocks/wc-blocks-registry.js",
+      "transfert": 5346,
+      "encode": 5046,
+      "decode": 18049
+     },
+     {
+      "chemin": "/wp-content/plugins/woocommerce/assets/client/blocks/wc-blocks-data.js",
+      "transfert": 25007,
+      "encode": 24707,
+      "decode": 88552
+     },
+     {
+      "chemin": "/wp-includes/js/dist/api-fetch.min.js",
+      "transfert": 3768,
+      "encode": 3468,
+      "decode": 7865
+     },
+     {
+      "chemin": "/wp-content/plugins/woocommerce/assets/client/blocks/wc-settings.js",
+      "transfert": 2933,
+      "encode": 2633,
+      "decode": 6532
+     },
+     {
+      "chemin": "/wp-includes/js/dist/private-apis.min.js",
+      "transfert": 1467,
+      "encode": 1167,
+      "decode": 3033
+     },
+     {
+      "chemin": "/wp-includes/js/dist/url.min.js",
+      "transfert": 3923,
+      "encode": 3623,
+      "decode": 9185
+     },
+     {
+      "chemin": "/wp-includes/js/dist/data.min.js",
+      "transfert": 10439,
+      "encode": 10139,
+      "decode": 27611
+     },
+     {
+      "chemin": "/wp-includes/js/dist/compose.min.js",
+      "transfert": 11845,
+      "encode": 11545,
+      "decode": 29798
+     },
+     {
+      "chemin": "/wp-includes/js/dist/deprecated.min.js",
+      "transfert": 1063,
+      "encode": 763,
+      "decode": 1382
+     },
+     {
+      "chemin": "/wp-includes/js/dist/dom.min.js",
+      "transfert": 5622,
+      "encode": 5322,
+      "decode": 14050
+     },
+     {
+      "chemin": "/wp-includes/js/dist/escape-html.min.js",
+      "transfert": 913,
+      "encode": 613,
+      "decode": 1158
+     },
+     {
+      "chemin": "/wp-includes/js/dist/is-shallow-equal.min.js",
+      "transfert": 896,
+      "encode": 596,
+      "decode": 1197
+     },
+     {
+      "chemin": "/wp-includes/js/dist/keycodes.min.js",
+      "transfert": 1998,
+      "encode": 1698,
+      "decode": 3325
+     },
+     {
+      "chemin": "/wp-includes/js/dist/element.min.js",
+      "transfert": 5581,
+      "encode": 5281,
+      "decode": 12635
+     },
+     {
+      "chemin": "/wp-includes/js/dist/priority-queue.min.js",
+      "transfert": 1926,
+      "encode": 1626,
+      "decode": 3505
+     },
+     {
+      "chemin": "/wp-includes/js/dist/undo-manager.min.js",
+      "transfert": 1242,
+      "encode": 942,
+      "decode": 1808
+     },
+     {
+      "chemin": "/wp-includes/js/dist/redux-routine.min.js",
+      "transfert": 3685,
+      "encode": 3385,
+      "decode": 9952
+     },
+     {
+      "chemin": "/wp-includes/js/dist/data-controls.min.js",
+      "transfert": 1119,
+      "encode": 819,
+      "decode": 1885
+     },
+     {
+      "chemin": "/wp-includes/js/dist/html-entities.min.js",
+      "transfert": 821,
+      "encode": 521,
+      "decode": 950
+     },
+     {
+      "chemin": "/wp-includes/js/dist/notices.min.js",
+      "transfert": 53099,
+      "encode": 52799,
+      "decode": 219239
+     },
+     {
+      "chemin": "/wp-includes/js/dist/dom-ready.min.js",
+      "transfert": 798,
+      "encode": 498,
+      "decode": 881
+     },
+     {
+      "chemin": "/wp-includes/js/dist/a11y.min.js",
+      "transfert": 1389,
+      "encode": 1089,
+      "decode": 2616
+     },
+     {
+      "chemin": "/wp-includes/js/dist/date.min.js",
+      "transfert": 24377,
+      "encode": 24077,
+      "decode": 144759
+     },
+     {
+      "chemin": "/wp-includes/js/dist/primitives.min.js",
+      "transfert": 1333,
+      "encode": 1033,
+      "decode": 2093
+     },
+     {
+      "chemin": "/wp-includes/js/dist/vendor/moment.min.js",
+      "transfert": 19644,
+      "encode": 19344,
+      "decode": 60798
+     },
+     {
+      "chemin": "/wp-includes/js/dist/rich-text.min.js",
+      "transfert": 15695,
+      "encode": 15395,
+      "decode": 44489
+     },
+     {
+      "chemin": "/wp-includes/js/dist/components.min.js",
+      "transfert": 370184,
+      "encode": 369884,
+      "decode": 1805380
+     },
+     {
+      "chemin": "/wp-content/plugins/woocommerce/assets/client/blocks/wc-blocks-middleware.js",
+      "transfert": 1047,
+      "encode": 747,
+      "decode": 1570
+     },
+     {
+      "chemin": "/wp-includes/js/dist/warning.min.js",
+      "transfert": 774,
+      "encode": 474,
+      "decode": 816
+     },
+     {
+      "chemin": "/wp-includes/js/dist/theme.min.js",
+      "transfert": 27209,
+      "encode": 26909,
+      "decode": 72428
+     },
+     {
+      "chemin": "/wp-content/plugins/woocommerce/assets/client/admin/sanitize/index.js",
+      "transfert": 11450,
+      "encode": 11150,
+      "decode": 30177
+     },
+     {
+      "chemin": "/wp-content/plugins/woocommerce/assets/client/blocks/wc-blocks-shared-hocs.js",
+      "transfert": 1803,
+      "encode": 1503,
+      "decode": 3313
+     },
+     {
+      "chemin": "/wp-content/plugins/woocommerce/assets/client/blocks/price-format.js",
+      "transfert": 1133,
+      "encode": 833,
+      "decode": 1629
+     },
+     {
+      "chemin": "/wp-content/plugins/woocommerce/assets/client/blocks/wc-blocks-shared-context.js",
+      "transfert": 1382,
+      "encode": 1082,
+      "decode": 2420
+     },
+     {
+      "chemin": "/wp-includes/js/dist/plugins.min.js",
+      "transfert": 3478,
+      "encode": 3178,
+      "decode": 7575
+     },
+     {
+      "chemin": "/wp-includes/js/dist/autop.min.js",
+      "transfert": 2488,
+      "encode": 2188,
+      "decode": 5704
+     },
+     {
+      "chemin": "/wp-includes/js/dist/wordcount.min.js",
+      "transfert": 1355,
+      "encode": 1055,
+      "decode": 2570
+     }
+    ],
+    "marqueurs": {
+     "bloc_panier": true,
+     "bloc_commande": false,
+     "form_panier": false,
+     "form_commande": false,
+     "produit": true
+    }
+   },
+   "commande": {
+    "chemin": "/checkout/",
+    "statut": 200,
+    "js": [
+     {
+      "chemin": "/wp-includes/js/jquery/jquery-migrate.min.js",
+      "transfert": 6816,
+      "encode": 6516,
+      "decode": 19346
+     },
+     {
+      "chemin": "/wp-includes/js/jquery/jquery.min.js",
+      "transfert": 30668,
+      "encode": 30368,
+      "decode": 87553
+     },
+     {
+      "chemin": "/wp-content/plugins/woocommerce/assets/js/jquery-blockui/jquery.blockUI.min.js",
+      "transfert": 3836,
+      "encode": 3536,
+      "decode": 9591
+     },
+     {
+      "chemin": "/wp-content/plugins/woocommerce/assets/js/frontend/add-to-cart.min.js",
+      "transfert": 1739,
+      "encode": 1439,
+      "decode": 4350
+     },
+     {
+      "chemin": "/wp-content/plugins/woocommerce/assets/js/js-cookie/js.cookie.min.js",
+      "transfert": 1133,
+      "encode": 833,
+      "decode": 1720
+     },
+     {
+      "chemin": "/wp-content/plugins/woocommerce/assets/js/frontend/woocommerce.min.js",
+      "transfert": 2095,
+      "encode": 1795,
+      "decode": 4688
+     },
+     {
+      "chemin": "/wp-includes/js/dist/hooks.min.js",
+      "transfert": 2160,
+      "encode": 1860,
+      "decode": 5107
+     },
+     {
+      "chemin": "/wp-includes/js/dist/vendor/wp-polyfill.min.js",
+      "transfert": 11016,
+      "encode": 10716,
+      "decode": 29874
+     },
+     {
+      "chemin": "/wp-includes/js/dist/i18n.min.js",
+      "transfert": 2792,
+      "encode": 2492,
+      "decode": 5791
+     },
+     {
+      "chemin": "/wp-includes/js/dist/vendor/react-jsx-runtime.min.js",
+      "transfert": 976,
+      "encode": 676,
+      "decode": 1169
+     },
+     {
+      "chemin": "/wp-includes/js/dist/vendor/react.min.js",
+      "transfert": 4563,
+      "encode": 4263,
+      "decode": 10751
+     },
+     {
+      "chemin": "/wp-content/plugins/woocommerce/assets/client/blocks/wc-cart-checkout-vendors-frontend.js",
+      "transfert": 48544,
+      "encode": 48244,
+      "decode": 136230
+     },
+     {
+      "chemin": "/wp-includes/js/dist/vendor/react-dom.min.js",
+      "transfert": 43294,
+      "encode": 42994,
+      "decode": 131835
+     },
+     {
+      "chemin": "/wp-content/plugins/woocommerce/assets/client/blocks/wc-cart-checkout-base-frontend.js",
+      "transfert": 61778,
+      "encode": 61478,
+      "decode": 216623
+     },
+     {
+      "chemin": "/wp-content/plugins/woocommerce/assets/client/blocks/wc-types.js",
+      "transfert": 1962,
+      "encode": 1662,
+      "decode": 4480
+     },
+     {
+      "chemin": "/wp-content/plugins/woocommerce/assets/client/blocks/blocks-checkout-events.js",
+      "transfert": 1068,
+      "encode": 768,
+      "decode": 1664
+     },
+     {
+      "chemin": "/wp-includes/js/dist/url.min.js",
+      "transfert": 3923,
+      "encode": 3623,
+      "decode": 9185
+     },
+     {
+      "chemin": "/wp-includes/js/dist/api-fetch.min.js",
+      "transfert": 3768,
+      "encode": 3468,
+      "decode": 7865
+     },
+     {
+      "chemin": "/wp-includes/js/dist/private-apis.min.js",
+      "transfert": 1467,
+      "encode": 1167,
+      "decode": 3033
+     },
+     {
+      "chemin": "/wp-includes/js/dist/deprecated.min.js",
+      "transfert": 1063,
+      "encode": 763,
+      "decode": 1382
+     },
+     {
+      "chemin": "/wp-content/plugins/woocommerce/assets/client/blocks/wc-settings.js",
+      "transfert": 2933,
+      "encode": 2633,
+      "decode": 6532
+     },
+     {
+      "chemin": "/wp-includes/js/dist/dom.min.js",
+      "transfert": 5622,
+      "encode": 5322,
+      "decode": 14050
+     },
+     {
+      "chemin": "/wp-includes/js/dist/escape-html.min.js",
+      "transfert": 913,
+      "encode": 613,
+      "decode": 1158
+     },
+     {
+      "chemin": "/wp-includes/js/dist/is-shallow-equal.min.js",
+      "transfert": 896,
+      "encode": 596,
+      "decode": 1197
+     },
+     {
+      "chemin": "/wp-includes/js/dist/element.min.js",
+      "transfert": 5581,
+      "encode": 5281,
+      "decode": 12635
+     },
+     {
+      "chemin": "/wp-includes/js/dist/keycodes.min.js",
+      "transfert": 1998,
+      "encode": 1698,
+      "decode": 3325
+     },
+     {
+      "chemin": "/wp-includes/js/dist/priority-queue.min.js",
+      "transfert": 1926,
+      "encode": 1626,
+      "decode": 3505
+     },
+     {
+      "chemin": "/wp-includes/js/dist/undo-manager.min.js",
+      "transfert": 1242,
+      "encode": 942,
+      "decode": 1808
+     },
+     {
+      "chemin": "/wp-includes/js/dist/compose.min.js",
+      "transfert": 11845,
+      "encode": 11545,
+      "decode": 29798
+     },
+     {
+      "chemin": "/wp-includes/js/dist/data.min.js",
+      "transfert": 10439,
+      "encode": 10139,
+      "decode": 27611
+     },
+     {
+      "chemin": "/wp-includes/js/dist/redux-routine.min.js",
+      "transfert": 3685,
+      "encode": 3385,
+      "decode": 9952
+     },
+     {
+      "chemin": "/wp-content/plugins/woocommerce/assets/client/blocks/wc-blocks-registry.js",
+      "transfert": 5346,
+      "encode": 5046,
+      "decode": 18049
+     },
+     {
+      "chemin": "/wp-includes/js/dist/data-controls.min.js",
+      "transfert": 1119,
+      "encode": 819,
+      "decode": 1885
+     },
+     {
+      "chemin": "/wp-includes/js/dist/html-entities.min.js",
+      "transfert": 821,
+      "encode": 521,
+      "decode": 950
+     },
+     {
+      "chemin": "/wp-includes/js/dist/a11y.min.js",
+      "transfert": 1389,
+      "encode": 1089,
+      "decode": 2616
+     },
+     {
+      "chemin": "/wp-includes/js/dist/dom-ready.min.js",
+      "transfert": 798,
+      "encode": 498,
+      "decode": 881
+     },
+     {
+      "chemin": "/wp-includes/js/dist/primitives.min.js",
+      "transfert": 1333,
+      "encode": 1033,
+      "decode": 2093
+     },
+     {
+      "chemin": "/wp-includes/js/dist/vendor/moment.min.js",
+      "transfert": 19644,
+      "encode": 19344,
+      "decode": 60798
+     },
+     {
+      "chemin": "/wp-includes/js/dist/date.min.js",
+      "transfert": 24377,
+      "encode": 24077,
+      "decode": 144759
+     },
+     {
+      "chemin": "/wp-includes/js/dist/rich-text.min.js",
+      "transfert": 15695,
+      "encode": 15395,
+      "decode": 44489
+     },
+     {
+      "chemin": "/wp-includes/js/dist/warning.min.js",
+      "transfert": 774,
+      "encode": 474,
+      "decode": 816
+     },
+     {
+      "chemin": "/wp-includes/js/dist/theme.min.js",
+      "transfert": 27209,
+      "encode": 26909,
+      "decode": 72428
+     },
+     {
+      "chemin": "/wp-content/plugins/woocommerce/assets/client/blocks/wc-blocks-middleware.js",
+      "transfert": 1047,
+      "encode": 747,
+      "decode": 1570
+     },
+     {
+      "chemin": "/wp-content/plugins/woocommerce/assets/client/blocks/wc-blocks-data.js",
+      "transfert": 25007,
+      "encode": 24707,
+      "decode": 88552
+     },
+     {
+      "chemin": "/wp-includes/js/dist/notices.min.js",
+      "transfert": 53099,
+      "encode": 52799,
+      "decode": 219239
+     },
+     {
+      "chemin": "/wp-includes/js/dist/components.min.js",
+      "transfert": 370184,
+      "encode": 369884,
+      "decode": 1805380
+     },
+     {
+      "chemin": "/wp-content/plugins/woocommerce/assets/client/blocks/blocks-components.js",
+      "transfert": 2126,
+      "encode": 1826,
+      "decode": 4506
+     },
+     {
+      "chemin": "/wp-content/plugins/woocommerce/assets/client/admin/sanitize/index.js",
+      "transfert": 11450,
+      "encode": 11150,
+      "decode": 30177
+     },
+     {
+      "chemin": "/wp-content/plugins/woocommerce/assets/client/blocks/blocks-checkout.js",
+      "transfert": 2189,
+      "encode": 1889,
+      "decode": 4736
+     },
+     {
+      "chemin": "/wp-content/plugins/woocommerce/assets/client/blocks/wc-blocks-shared-hocs.js",
+      "transfert": 1803,
+      "encode": 1503,
+      "decode": 3313
+     },
+     {
+      "chemin": "/wp-content/plugins/woocommerce/assets/client/blocks/price-format.js",
+      "transfert": 1133,
+      "encode": 833,
+      "decode": 1629
+     },
+     {
+      "chemin": "/wp-content/plugins/woocommerce/assets/client/blocks/wc-blocks-shared-context.js",
+      "transfert": 1382,
+      "encode": 1082,
+      "decode": 2420
+     },
+     {
+      "chemin": "/wp-includes/js/dist/autop.min.js",
+      "transfert": 2488,
+      "encode": 2188,
+      "decode": 5704
+     },
+     {
+      "chemin": "/wp-includes/js/dist/wordcount.min.js",
+      "transfert": 1355,
+      "encode": 1055,
+      "decode": 2570
+     },
+     {
+      "chemin": "/wp-includes/js/dist/plugins.min.js",
+      "transfert": 3478,
+      "encode": 3178,
+      "decode": 7575
+     },
+     {
+      "chemin": "/wp-content/plugins/woocommerce/assets/js/sourcebuster/sourcebuster.min.js",
+      "transfert": 5090,
+      "encode": 4790,
+      "decode": 14996
+     },
+     {
+      "chemin": "/wp-content/plugins/woocommerce/assets/client/blocks/checkout-frontend.js",
+      "transfert": 15254,
+      "encode": 14954,
+      "decode": 62438
+     },
+     {
+      "chemin": "/wp-content/plugins/woocommerce/assets/js/frontend/order-attribution.min.js",
+      "transfert": 1485,
+      "encode": 1185,
+      "decode": 2512
+     },
+     {
+      "chemin": "/wp-content/plugins/woocommerce/assets/client/blocks/cart-frontend.js",
+      "transfert": 11567,
+      "encode": 11267,
+      "decode": 42425
+     },
+     {
+      "chemin": "/wp-includes/js/dist/i18n.min.js",
+      "transfert": 2792,
+      "encode": 2492,
+      "decode": 5791
+     },
+     {
+      "chemin": "/wp-includes/js/dist/hooks.min.js",
+      "transfert": 2160,
+      "encode": 1860,
+      "decode": 5107
+     },
+     {
+      "chemin": "/wp-includes/js/dist/vendor/wp-polyfill.min.js",
+      "transfert": 11016,
+      "encode": 10716,
+      "decode": 29874
+     },
+     {
+      "chemin": "/wp-includes/js/dist/vendor/react-jsx-runtime.min.js",
+      "transfert": 976,
+      "encode": 676,
+      "decode": 1169
+     },
+     {
+      "chemin": "/wp-content/plugins/woocommerce/assets/client/blocks/blocks-checkout.js",
+      "transfert": 2189,
+      "encode": 1889,
+      "decode": 4736
+     },
+     {
+      "chemin": "/wp-includes/js/dist/vendor/react.min.js",
+      "transfert": 4563,
+      "encode": 4263,
+      "decode": 10751
+     },
+     {
+      "chemin": "/wp-content/plugins/woocommerce/assets/client/blocks/wc-cart-checkout-vendors-frontend.js",
+      "transfert": 48544,
+      "encode": 48244,
+      "decode": 136230
+     },
+     {
+      "chemin": "/wp-content/plugins/woocommerce/assets/client/blocks/wc-cart-checkout-base-frontend.js",
+      "transfert": 61778,
+      "encode": 61478,
+      "decode": 216623
+     },
+     {
+      "chemin": "/wp-content/plugins/woocommerce/assets/client/blocks/blocks-checkout-events.js",
+      "transfert": 1068,
+      "encode": 768,
+      "decode": 1664
+     },
+     {
+      "chemin": "/wp-content/plugins/woocommerce/assets/client/blocks/wc-types.js",
+      "transfert": 1962,
+      "encode": 1662,
+      "decode": 4480
+     },
+     {
+      "chemin": "/wp-content/plugins/woocommerce/assets/client/blocks/blocks-components.js",
+      "transfert": 2126,
+      "encode": 1826,
+      "decode": 4506
+     },
+     {
+      "chemin": "/wp-includes/js/dist/vendor/react-dom.min.js",
+      "transfert": 43294,
+      "encode": 42994,
+      "decode": 131835
+     },
+     {
+      "chemin": "/wp-content/plugins/woocommerce/assets/client/blocks/wc-blocks-data.js",
+      "transfert": 25007,
+      "encode": 24707,
+      "decode": 88552
+     },
+     {
+      "chemin": "/wp-content/plugins/woocommerce/assets/client/blocks/wc-blocks-registry.js",
+      "transfert": 5346,
+      "encode": 5046,
+      "decode": 18049
+     },
+     {
+      "chemin": "/wp-includes/js/dist/api-fetch.min.js",
+      "transfert": 3768,
+      "encode": 3468,
+      "decode": 7865
+     },
+     {
+      "chemin": "/wp-content/plugins/woocommerce/assets/client/blocks/wc-settings.js",
+      "transfert": 2933,
+      "encode": 2633,
+      "decode": 6532
+     },
+     {
+      "chemin": "/wp-includes/js/dist/private-apis.min.js",
+      "transfert": 1467,
+      "encode": 1167,
+      "decode": 3033
+     },
+     {
+      "chemin": "/wp-includes/js/dist/url.min.js",
+      "transfert": 3923,
+      "encode": 3623,
+      "decode": 9185
+     },
+     {
+      "chemin": "/wp-includes/js/dist/deprecated.min.js",
+      "transfert": 1063,
+      "encode": 763,
+      "decode": 1382
+     },
+     {
+      "chemin": "/wp-includes/js/dist/data.min.js",
+      "transfert": 10439,
+      "encode": 10139,
+      "decode": 27611
+     },
+     {
+      "chemin": "/wp-includes/js/dist/compose.min.js",
+      "transfert": 11845,
+      "encode": 11545,
+      "decode": 29798
+     },
+     {
+      "chemin": "/wp-includes/js/dist/dom.min.js",
+      "transfert": 5622,
+      "encode": 5322,
+      "decode": 14050
+     },
+     {
+      "chemin": "/wp-includes/js/dist/escape-html.min.js",
+      "transfert": 913,
+      "encode": 613,
+      "decode": 1158
+     },
+     {
+      "chemin": "/wp-includes/js/dist/keycodes.min.js",
+      "transfert": 1998,
+      "encode": 1698,
+      "decode": 3325
+     },
+     {
+      "chemin": "/wp-includes/js/dist/is-shallow-equal.min.js",
+      "transfert": 896,
+      "encode": 596,
+      "decode": 1197
+     },
+     {
+      "chemin": "/wp-includes/js/dist/element.min.js",
+      "transfert": 5581,
+      "encode": 5281,
+      "decode": 12635
+     },
+     {
+      "chemin": "/wp-includes/js/dist/redux-routine.min.js",
+      "transfert": 3685,
+      "encode": 3385,
+      "decode": 9952
+     },
+     {
+      "chemin": "/wp-includes/js/dist/undo-manager.min.js",
+      "transfert": 1242,
+      "encode": 942,
+      "decode": 1808
+     },
+     {
+      "chemin": "/wp-includes/js/dist/priority-queue.min.js",
+      "transfert": 1926,
+      "encode": 1626,
+      "decode": 3505
+     },
+     {
+      "chemin": "/wp-includes/js/dist/data-controls.min.js",
+      "transfert": 1119,
+      "encode": 819,
+      "decode": 1885
+     },
+     {
+      "chemin": "/wp-includes/js/dist/html-entities.min.js",
+      "transfert": 821,
+      "encode": 521,
+      "decode": 950
+     },
+     {
+      "chemin": "/wp-includes/js/dist/dom-ready.min.js",
+      "transfert": 798,
+      "encode": 498,
+      "decode": 881
+     },
+     {
+      "chemin": "/wp-includes/js/dist/a11y.min.js",
+      "transfert": 1389,
+      "encode": 1089,
+      "decode": 2616
+     },
+     {
+      "chemin": "/wp-includes/js/dist/primitives.min.js",
+      "transfert": 1333,
+      "encode": 1033,
+      "decode": 2093
+     },
+     {
+      "chemin": "/wp-includes/js/dist/date.min.js",
+      "transfert": 24377,
+      "encode": 24077,
+      "decode": 144759
+     },
+     {
+      "chemin": "/wp-includes/js/dist/vendor/moment.min.js",
+      "transfert": 19644,
+      "encode": 19344,
+      "decode": 60798
+     },
+     {
+      "chemin": "/wp-includes/js/dist/notices.min.js",
+      "transfert": 53099,
+      "encode": 52799,
+      "decode": 219239
+     },
+     {
+      "chemin": "/wp-includes/js/dist/rich-text.min.js",
+      "transfert": 15695,
+      "encode": 15395,
+      "decode": 44489
+     },
+     {
+      "chemin": "/wp-includes/js/dist/theme.min.js",
+      "transfert": 27209,
+      "encode": 26909,
+      "decode": 72428
+     },
+     {
+      "chemin": "/wp-includes/js/dist/components.min.js",
+      "transfert": 370184,
+      "encode": 369884,
+      "decode": 1805380
+     },
+     {
+      "chemin": "/wp-includes/js/dist/warning.min.js",
+      "transfert": 774,
+      "encode": 474,
+      "decode": 816
+     },
+     {
+      "chemin": "/wp-content/plugins/woocommerce/assets/client/blocks/wc-blocks-middleware.js",
+      "transfert": 1047,
+      "encode": 747,
+      "decode": 1570
+     },
+     {
+      "chemin": "/wp-content/plugins/woocommerce/assets/client/blocks/wc-blocks-shared-context.js",
+      "transfert": 1382,
+      "encode": 1082,
+      "decode": 2420
+     },
+     {
+      "chemin": "/wp-content/plugins/woocommerce/assets/client/admin/sanitize/index.js",
+      "transfert": 11450,
+      "encode": 11150,
+      "decode": 30177
+     },
+     {
+      "chemin": "/wp-content/plugins/woocommerce/assets/client/blocks/wc-blocks-shared-hocs.js",
+      "transfert": 1803,
+      "encode": 1503,
+      "decode": 3313
+     },
+     {
+      "chemin": "/wp-content/plugins/woocommerce/assets/client/blocks/price-format.js",
+      "transfert": 1133,
+      "encode": 833,
+      "decode": 1629
+     },
+     {
+      "chemin": "/wp-includes/js/dist/autop.min.js",
+      "transfert": 2488,
+      "encode": 2188,
+      "decode": 5704
+     },
+     {
+      "chemin": "/wp-includes/js/dist/style-engine.min.js",
+      "transfert": 2965,
+      "encode": 2665,
+      "decode": 7511
+     },
+     {
+      "chemin": "/wp-includes/js/dist/plugins.min.js",
+      "transfert": 3478,
+      "encode": 3178,
+      "decode": 7575
+     },
+     {
+      "chemin": "/wp-includes/js/dist/wordcount.min.js",
+      "transfert": 1355,
+      "encode": 1055,
+      "decode": 2570
+     }
+    ],
+    "marqueurs": {
+     "bloc_panier": true,
+     "bloc_commande": true,
+     "form_panier": false,
+     "form_commande": false,
+     "produit": true
+    }
+   },
+   "article": {
+    "chemin": "/hello-world/",
+    "statut": 200,
+    "js": [
+     {
+      "chemin": "/wp-includes/js/jquery/jquery-migrate.min.js",
+      "transfert": 6816,
+      "encode": 6516,
+      "decode": 19346
+     },
+     {
+      "chemin": "/wp-includes/js/jquery/jquery.min.js",
+      "transfert": 30668,
+      "encode": 30368,
+      "decode": 87553
+     },
+     {
+      "chemin": "/wp-content/plugins/woocommerce/assets/js/jquery-blockui/jquery.blockUI.min.js",
+      "transfert": 3836,
+      "encode": 3536,
+      "decode": 9591
+     },
+     {
+      "chemin": "/wp-content/plugins/woocommerce/assets/client/blocks/woocommerce/customer-account.js",
+      "transfert": 1137,
+      "encode": 837,
+      "decode": 1878
+     },
+     {
+      "chemin": "/wp-content/plugins/woocommerce/assets/js/js-cookie/js.cookie.min.js",
+      "transfert": 1133,
+      "encode": 833,
+      "decode": 1720
+     },
+     {
+      "chemin": "/wp-content/plugins/woocommerce/assets/js/frontend/add-to-cart.min.js",
+      "transfert": 1739,
+      "encode": 1439,
+      "decode": 4350
+     },
+     {
+      "chemin": "/wp-content/plugins/woocommerce/assets/js/frontend/woocommerce.min.js",
+      "transfert": 2095,
+      "encode": 1795,
+      "decode": 4688
+     },
+     {
+      "chemin": "/wp-content/plugins/woocommerce/assets/client/blocks/woocommerce/mini-cart.js",
+      "transfert": 4712,
+      "encode": 4412,
+      "decode": 13797
+     },
+     {
+      "chemin": "/wp-content/plugins/woocommerce/assets/client/blocks/@woocommerce/stores/woocommerce/products.js",
+      "transfert": 960,
+      "encode": 660,
+      "decode": 1387
+     },
+     {
+      "chemin": "/wp-content/plugins/woocommerce/assets/client/blocks/@woocommerce/stores/store-notices.js",
+      "transfert": 1382,
+      "encode": 1082,
+      "decode": 2289
+     },
+     {
+      "chemin": "/wp-includes/js/dist/script-modules/interactivity/index.min.js",
+      "transfert": 17661,
+      "encode": 17361,
+      "decode": 46447
+     },
+     {
+      "chemin": "/wp-content/plugins/woocommerce/assets/client/blocks/@woocommerce/stores/woocommerce/cart.js",
+      "transfert": 4572,
+      "encode": 4272,
+      "decode": 11089
+     },
+     {
+      "chemin": "/wp-includes/js/dist/script-modules/block-library/navigation/view.min.js",
+      "transfert": 1436,
+      "encode": 1136,
+      "decode": 3053
+     },
+     {
+      "chemin": "/wp-includes/js/dist/hooks.min.js",
+      "transfert": 2160,
+      "encode": 1860,
+      "decode": 5107
+     },
+     {
+      "chemin": "/wp-content/plugins/woocommerce/assets/js/sourcebuster/sourcebuster.min.js",
+      "transfert": 5090,
+      "encode": 4790,
+      "decode": 14996
+     },
+     {
+      "chemin": "/wp-includes/js/comment-reply.min.js",
+      "transfert": 1650,
+      "encode": 1350,
+      "decode": 2950
+     },
+     {
+      "chemin": "/wp-content/plugins/woocommerce/assets/js/frontend/order-attribution.min.js",
+      "transfert": 1485,
+      "encode": 1185,
+      "decode": 2512
+     },
+     {
+      "chemin": "/wp-content/plugins/woocommerce/assets/client/blocks/cart-frontend.js",
+      "transfert": 11567,
+      "encode": 11267,
+      "decode": 42425
+     },
+     {
+      "chemin": "/wp-content/plugins/woocommerce/assets/client/blocks/wc-cart-checkout-vendors-frontend.js",
+      "transfert": 48544,
+      "encode": 48244,
+      "decode": 136230
+     },
+     {
+      "chemin": "/wp-includes/js/dist/i18n.min.js",
+      "transfert": 2792,
+      "encode": 2492,
+      "decode": 5791
+     },
+     {
+      "chemin": "/wp-includes/js/dist/vendor/wp-polyfill.min.js",
+      "transfert": 11016,
+      "encode": 10716,
+      "decode": 29874
+     },
+     {
+      "chemin": "/wp-includes/js/dist/hooks.min.js",
+      "transfert": 2160,
+      "encode": 1860,
+      "decode": 5107
+     },
+     {
+      "chemin": "/wp-includes/js/dist/vendor/react.min.js",
+      "transfert": 4563,
+      "encode": 4263,
+      "decode": 10751
+     },
+     {
+      "chemin": "/wp-includes/js/dist/vendor/react-jsx-runtime.min.js",
+      "transfert": 976,
+      "encode": 676,
+      "decode": 1169
+     },
+     {
+      "chemin": "/wp-content/plugins/woocommerce/assets/client/blocks/blocks-checkout.js",
+      "transfert": 2189,
+      "encode": 1889,
+      "decode": 4736
+     },
+     {
+      "chemin": "/wp-content/plugins/woocommerce/assets/client/blocks/wc-cart-checkout-base-frontend.js",
+      "transfert": 61778,
+      "encode": 61478,
+      "decode": 216623
+     },
+     {
+      "chemin": "/wp-content/plugins/woocommerce/assets/client/blocks/blocks-checkout-events.js",
+      "transfert": 1068,
+      "encode": 768,
+      "decode": 1664
+     },
+     {
+      "chemin": "/wp-includes/js/dist/vendor/react-dom.min.js",
+      "transfert": 43294,
+      "encode": 42994,
+      "decode": 131835
+     },
+     {
+      "chemin": "/wp-content/plugins/woocommerce/assets/client/blocks/wc-types.js",
+      "transfert": 1962,
+      "encode": 1662,
+      "decode": 4480
+     },
+     {
+      "chemin": "/wp-content/plugins/woocommerce/assets/client/blocks/blocks-components.js",
+      "transfert": 2126,
+      "encode": 1826,
+      "decode": 4506
+     },
+     {
+      "chemin": "/wp-content/plugins/woocommerce/assets/client/blocks/wc-blocks-data.js",
+      "transfert": 25007,
+      "encode": 24707,
+      "decode": 88552
+     },
+     {
+      "chemin": "/wp-content/plugins/woocommerce/assets/client/blocks/wc-settings.js",
+      "transfert": 2933,
+      "encode": 2633,
+      "decode": 6532
+     },
+     {
+      "chemin": "/wp-includes/js/dist/api-fetch.min.js",
+      "transfert": 3768,
+      "encode": 3468,
+      "decode": 7865
+     },
+     {
+      "chemin": "/wp-content/plugins/woocommerce/assets/client/blocks/wc-blocks-registry.js",
+      "transfert": 5346,
+      "encode": 5046,
+      "decode": 18049
+     },
+     {
+      "chemin": "/wp-includes/js/dist/private-apis.min.js",
+      "transfert": 1467,
+      "encode": 1167,
+      "decode": 3033
+     },
+     {
+      "chemin": "/wp-includes/js/dist/deprecated.min.js",
+      "transfert": 1063,
+      "encode": 763,
+      "decode": 1382
+     },
+     {
+      "chemin": "/wp-includes/js/dist/url.min.js",
+      "transfert": 3923,
+      "encode": 3623,
+      "decode": 9185
+     },
+     {
+      "chemin": "/wp-includes/js/dist/data.min.js",
+      "transfert": 10439,
+      "encode": 10139,
+      "decode": 27611
+     },
+     {
+      "chemin": "/wp-includes/js/dist/compose.min.js",
+      "transfert": 11845,
+      "encode": 11545,
+      "decode": 29798
+     },
+     {
+      "chemin": "/wp-includes/js/dist/element.min.js",
+      "transfert": 5581,
+      "encode": 5281,
+      "decode": 12635
+     },
+     {
+      "chemin": "/wp-includes/js/dist/dom.min.js",
+      "transfert": 5622,
+      "encode": 5322,
+      "decode": 14050
+     },
+     {
+      "chemin": "/wp-includes/js/dist/is-shallow-equal.min.js",
+      "transfert": 896,
+      "encode": 596,
+      "decode": 1197
+     },
+     {
+      "chemin": "/wp-includes/js/dist/keycodes.min.js",
+      "transfert": 1998,
+      "encode": 1698,
+      "decode": 3325
+     },
+     {
+      "chemin": "/wp-includes/js/dist/priority-queue.min.js",
+      "transfert": 1926,
+      "encode": 1626,
+      "decode": 3505
+     },
+     {
+      "chemin": "/wp-includes/js/dist/escape-html.min.js",
+      "transfert": 913,
+      "encode": 613,
+      "decode": 1158
+     },
+     {
+      "chemin": "/wp-includes/js/dist/undo-manager.min.js",
+      "transfert": 1242,
+      "encode": 942,
+      "decode": 1808
+     },
+     {
+      "chemin": "/wp-includes/js/dist/redux-routine.min.js",
+      "transfert": 3685,
+      "encode": 3385,
+      "decode": 9952
+     },
+     {
+      "chemin": "/wp-includes/js/dist/data-controls.min.js",
+      "transfert": 1119,
+      "encode": 819,
+      "decode": 1885
+     },
+     {
+      "chemin": "/wp-includes/js/dist/html-entities.min.js",
+      "transfert": 821,
+      "encode": 521,
+      "decode": 950
+     },
+     {
+      "chemin": "/wp-includes/js/dist/dom-ready.min.js",
+      "transfert": 798,
+      "encode": 498,
+      "decode": 881
+     },
+     {
+      "chemin": "/wp-includes/js/dist/a11y.min.js",
+      "transfert": 1389,
+      "encode": 1089,
+      "decode": 2616
+     },
+     {
+      "chemin": "/wp-includes/js/dist/date.min.js",
+      "transfert": 24377,
+      "encode": 24077,
+      "decode": 144759
+     },
+     {
+      "chemin": "/wp-includes/js/dist/notices.min.js",
+      "transfert": 53099,
+      "encode": 52799,
+      "decode": 219239
+     },
+     {
+      "chemin": "/wp-includes/js/dist/components.min.js",
+      "transfert": 370184,
+      "encode": 369884,
+      "decode": 1805380
+     },
+     {
+      "chemin": "/wp-includes/js/dist/primitives.min.js",
+      "transfert": 1333,
+      "encode": 1033,
+      "decode": 2093
+     },
+     {
+      "chemin": "/wp-includes/js/dist/rich-text.min.js",
+      "transfert": 15695,
+      "encode": 15395,
+      "decode": 44489
+     },
+     {
+      "chemin": "/wp-includes/js/dist/vendor/moment.min.js",
+      "transfert": 19644,
+      "encode": 19344,
+      "decode": 60798
+     },
+     {
+      "chemin": "/wp-content/plugins/woocommerce/assets/client/blocks/wc-blocks-middleware.js",
+      "transfert": 1047,
+      "encode": 747,
+      "decode": 1570
+     },
+     {
+      "chemin": "/wp-includes/js/dist/theme.min.js",
+      "transfert": 27209,
+      "encode": 26909,
+      "decode": 72428
+     },
+     {
+      "chemin": "/wp-includes/js/dist/warning.min.js",
+      "transfert": 774,
+      "encode": 474,
+      "decode": 816
+     },
+     {
+      "chemin": "/wp-content/plugins/woocommerce/assets/client/blocks/wc-blocks-shared-hocs.js",
+      "transfert": 1803,
+      "encode": 1503,
+      "decode": 3313
+     },
+     {
+      "chemin": "/wp-content/plugins/woocommerce/assets/client/blocks/wc-blocks-shared-context.js",
+      "transfert": 1382,
+      "encode": 1082,
+      "decode": 2420
+     },
+     {
+      "chemin": "/wp-content/plugins/woocommerce/assets/client/admin/sanitize/index.js",
+      "transfert": 11450,
+      "encode": 11150,
+      "decode": 30177
+     },
+     {
+      "chemin": "/wp-includes/js/dist/autop.min.js",
+      "transfert": 2488,
+      "encode": 2188,
+      "decode": 5704
+     },
+     {
+      "chemin": "/wp-content/plugins/woocommerce/assets/client/blocks/price-format.js",
+      "transfert": 1133,
+      "encode": 833,
+      "decode": 1629
+     },
+     {
+      "chemin": "/wp-includes/js/dist/plugins.min.js",
+      "transfert": 3478,
+      "encode": 3178,
+      "decode": 7575
+     },
+     {
+      "chemin": "/wp-includes/js/dist/wordcount.min.js",
+      "transfert": 1355,
+      "encode": 1055,
+      "decode": 2570
+     },
+     {
+      "chemin": "/wp-includes/js/dist/style-engine.min.js",
+      "transfert": 2965,
+      "encode": 2665,
+      "decode": 7511
+     },
+     {
+      "chemin": "/wp-content/plugins/woocommerce/assets/client/blocks/checkout-frontend.js",
+      "transfert": 15254,
+      "encode": 14954,
+      "decode": 62438
+     }
+    ],
+    "marqueurs": {
+     "bloc_panier": false,
+     "bloc_commande": false,
+     "form_panier": false,
+     "form_commande": false,
+     "produit": true
+    }
+   }
+  },
+  {
+   "passage": 3,
+   "ajout": 200,
+   "panier": {
+    "chemin": "/cart/",
+    "statut": 200,
+    "js": [
+     {
+      "chemin": "/wp-includes/js/jquery/jquery-migrate.min.js",
+      "transfert": 6816,
+      "encode": 6516,
+      "decode": 19346
+     },
+     {
+      "chemin": "/wp-includes/js/jquery/jquery.min.js",
+      "transfert": 30668,
+      "encode": 30368,
+      "decode": 87553
+     },
+     {
+      "chemin": "/wp-content/plugins/woocommerce/assets/js/frontend/add-to-cart.min.js",
+      "transfert": 1739,
+      "encode": 1439,
+      "decode": 4350
+     },
+     {
+      "chemin": "/wp-content/plugins/woocommerce/assets/js/frontend/woocommerce.min.js",
+      "transfert": 2095,
+      "encode": 1795,
+      "decode": 4688
+     },
+     {
+      "chemin": "/wp-content/plugins/woocommerce/assets/js/js-cookie/js.cookie.min.js",
+      "transfert": 1133,
+      "encode": 833,
+      "decode": 1720
+     },
+     {
+      "chemin": "/wp-content/plugins/woocommerce/assets/js/jquery-blockui/jquery.blockUI.min.js",
+      "transfert": 3836,
+      "encode": 3536,
+      "decode": 9591
+     },
+     {
+      "chemin": "/wp-content/plugins/woocommerce/assets/client/blocks/woocommerce/customer-account.js",
+      "transfert": 1137,
+      "encode": 837,
+      "decode": 1878
+     },
+     {
+      "chemin": "/wp-includes/js/dist/script-modules/interactivity/index.min.js",
+      "transfert": 17661,
+      "encode": 17361,
+      "decode": 46447
+     },
+     {
+      "chemin": "/wp-includes/js/dist/hooks.min.js",
+      "transfert": 2160,
+      "encode": 1860,
+      "decode": 5107
+     },
+     {
+      "chemin": "/wp-includes/js/dist/vendor/wp-polyfill.min.js",
+      "transfert": 11016,
+      "encode": 10716,
+      "decode": 29874
+     },
+     {
+      "chemin": "/wp-includes/js/dist/i18n.min.js",
+      "transfert": 2792,
+      "encode": 2492,
+      "decode": 5791
+     },
+     {
+      "chemin": "/wp-includes/js/dist/script-modules/block-library/navigation/view.min.js",
+      "transfert": 1436,
+      "encode": 1136,
+      "decode": 3053
+     },
+     {
+      "chemin": "/wp-content/plugins/woocommerce/assets/client/blocks/wc-cart-checkout-vendors-frontend.js",
+      "transfert": 48544,
+      "encode": 48244,
+      "decode": 136230
+     },
+     {
+      "chemin": "/wp-content/plugins/woocommerce/assets/client/blocks/wc-cart-checkout-base-frontend.js",
+      "transfert": 61778,
+      "encode": 61478,
+      "decode": 216623
+     },
+     {
+      "chemin": "/wp-includes/js/dist/vendor/react-jsx-runtime.min.js",
+      "transfert": 976,
+      "encode": 676,
+      "decode": 1169
+     },
+     {
+      "chemin": "/wp-includes/js/dist/vendor/react.min.js",
+      "transfert": 4563,
+      "encode": 4263,
+      "decode": 10751
+     },
+     {
+      "chemin": "/wp-includes/js/dist/vendor/react-dom.min.js",
+      "transfert": 43294,
+      "encode": 42994,
+      "decode": 131835
+     },
+     {
+      "chemin": "/wp-content/plugins/woocommerce/assets/client/blocks/blocks-checkout-events.js",
+      "transfert": 1068,
+      "encode": 768,
+      "decode": 1664
+     },
+     {
+      "chemin": "/wp-content/plugins/woocommerce/assets/client/blocks/wc-types.js",
+      "transfert": 1962,
+      "encode": 1662,
+      "decode": 4480
+     },
+     {
+      "chemin": "/wp-includes/js/dist/private-apis.min.js",
+      "transfert": 1467,
+      "encode": 1167,
+      "decode": 3033
+     },
+     {
+      "chemin": "/wp-includes/js/dist/url.min.js",
+      "transfert": 3923,
+      "encode": 3623,
+      "decode": 9185
+     },
+     {
+      "chemin": "/wp-includes/js/dist/api-fetch.min.js",
+      "transfert": 3768,
+      "encode": 3468,
+      "decode": 7865
+     },
+     {
+      "chemin": "/wp-content/plugins/woocommerce/assets/client/blocks/wc-settings.js",
+      "transfert": 2933,
+      "encode": 2633,
+      "decode": 6532
+     },
+     {
+      "chemin": "/wp-includes/js/dist/deprecated.min.js",
+      "transfert": 1063,
+      "encode": 763,
+      "decode": 1382
+     },
+     {
+      "chemin": "/wp-includes/js/dist/escape-html.min.js",
+      "transfert": 913,
+      "encode": 613,
+      "decode": 1158
+     },
+     {
+      "chemin": "/wp-includes/js/dist/dom.min.js",
+      "transfert": 5622,
+      "encode": 5322,
+      "decode": 14050
+     },
+     {
+      "chemin": "/wp-includes/js/dist/is-shallow-equal.min.js",
+      "transfert": 896,
+      "encode": 596,
+      "decode": 1197
+     },
+     {
+      "chemin": "/wp-includes/js/dist/element.min.js",
+      "transfert": 5581,
+      "encode": 5281,
+      "decode": 12635
+     },
+     {
+      "chemin": "/wp-includes/js/dist/keycodes.min.js",
+      "transfert": 1998,
+      "encode": 1698,
+      "decode": 3325
+     },
+     {
+      "chemin": "/wp-includes/js/dist/undo-manager.min.js",
+      "transfert": 1242,
+      "encode": 942,
+      "decode": 1808
+     },
+     {
+      "chemin": "/wp-includes/js/dist/priority-queue.min.js",
+      "transfert": 1926,
+      "encode": 1626,
+      "decode": 3505
+     },
+     {
+      "chemin": "/wp-includes/js/dist/redux-routine.min.js",
+      "transfert": 3685,
+      "encode": 3385,
+      "decode": 9952
+     },
+     {
+      "chemin": "/wp-includes/js/dist/compose.min.js",
+      "transfert": 11845,
+      "encode": 11545,
+      "decode": 29798
+     },
+     {
+      "chemin": "/wp-includes/js/dist/data.min.js",
+      "transfert": 10439,
+      "encode": 10139,
+      "decode": 27611
+     },
+     {
+      "chemin": "/wp-includes/js/dist/data-controls.min.js",
+      "transfert": 1119,
+      "encode": 819,
+      "decode": 1885
+     },
+     {
+      "chemin": "/wp-includes/js/dist/html-entities.min.js",
+      "transfert": 821,
+      "encode": 521,
+      "decode": 950
+     },
+     {
+      "chemin": "/wp-content/plugins/woocommerce/assets/client/blocks/wc-blocks-registry.js",
+      "transfert": 5346,
+      "encode": 5046,
+      "decode": 18049
+     },
+     {
+      "chemin": "/wp-includes/js/dist/dom-ready.min.js",
+      "transfert": 798,
+      "encode": 498,
+      "decode": 881
+     },
+     {
+      "chemin": "/wp-includes/js/dist/a11y.min.js",
+      "transfert": 1389,
+      "encode": 1089,
+      "decode": 2616
+     },
+     {
+      "chemin": "/wp-includes/js/dist/primitives.min.js",
+      "transfert": 1333,
+      "encode": 1033,
+      "decode": 2093
+     },
+     {
+      "chemin": "/wp-includes/js/dist/rich-text.min.js",
+      "transfert": 15695,
+      "encode": 15395,
+      "decode": 44489
+     },
+     {
+      "chemin": "/wp-includes/js/dist/vendor/moment.min.js",
+      "transfert": 19644,
+      "encode": 19344,
+      "decode": 60798
+     },
+     {
+      "chemin": "/wp-includes/js/dist/date.min.js",
+      "transfert": 24377,
+      "encode": 24077,
+      "decode": 144759
+     },
+     {
+      "chemin": "/wp-includes/js/dist/warning.min.js",
+      "transfert": 774,
+      "encode": 474,
+      "decode": 816
+     },
+     {
+      "chemin": "/wp-includes/js/dist/theme.min.js",
+      "transfert": 27209,
+      "encode": 26909,
+      "decode": 72428
+     },
+     {
+      "chemin": "/wp-includes/js/dist/components.min.js",
+      "transfert": 370184,
+      "encode": 369884,
+      "decode": 1805380
+     },
+     {
+      "chemin": "/wp-content/plugins/woocommerce/assets/client/blocks/wc-blocks-middleware.js",
+      "transfert": 1047,
+      "encode": 747,
+      "decode": 1570
+     },
+     {
+      "chemin": "/wp-content/plugins/woocommerce/assets/client/blocks/blocks-components.js",
+      "transfert": 2126,
+      "encode": 1826,
+      "decode": 4506
+     },
+     {
+      "chemin": "/wp-content/plugins/woocommerce/assets/client/blocks/wc-blocks-data.js",
+      "transfert": 25007,
+      "encode": 24707,
+      "decode": 88552
+     },
+     {
+      "chemin": "/wp-content/plugins/woocommerce/assets/client/admin/sanitize/index.js",
+      "transfert": 11450,
+      "encode": 11150,
+      "decode": 30177
+     },
+     {
+      "chemin": "/wp-includes/js/dist/notices.min.js",
+      "transfert": 53099,
+      "encode": 52799,
+      "decode": 219239
+     },
+     {
+      "chemin": "/wp-content/plugins/woocommerce/assets/client/blocks/blocks-checkout.js",
+      "transfert": 2189,
+      "encode": 1889,
+      "decode": 4736
+     },
+     {
+      "chemin": "/wp-content/plugins/woocommerce/assets/client/blocks/wc-blocks-shared-hocs.js",
+      "transfert": 1803,
+      "encode": 1503,
+      "decode": 3313
+     },
+     {
+      "chemin": "/wp-content/plugins/woocommerce/assets/client/blocks/wc-blocks-shared-context.js",
+      "transfert": 1382,
+      "encode": 1082,
+      "decode": 2420
+     },
+     {
+      "chemin": "/wp-content/plugins/woocommerce/assets/client/blocks/price-format.js",
+      "transfert": 1133,
+      "encode": 833,
+      "decode": 1629
+     },
+     {
+      "chemin": "/wp-includes/js/dist/autop.min.js",
+      "transfert": 2488,
+      "encode": 2188,
+      "decode": 5704
+     },
+     {
+      "chemin": "/wp-includes/js/dist/wordcount.min.js",
+      "transfert": 1355,
+      "encode": 1055,
+      "decode": 2570
+     },
+     {
+      "chemin": "/wp-includes/js/dist/plugins.min.js",
+      "transfert": 3478,
+      "encode": 3178,
+      "decode": 7575
+     },
+     {
+      "chemin": "/wp-includes/js/dist/style-engine.min.js",
+      "transfert": 2965,
+      "encode": 2665,
+      "decode": 7511
+     },
+     {
+      "chemin": "/wp-content/plugins/woocommerce/assets/js/sourcebuster/sourcebuster.min.js",
+      "transfert": 5090,
+      "encode": 4790,
+      "decode": 14996
+     },
+     {
+      "chemin": "/wp-content/plugins/woocommerce/assets/client/blocks/cart-frontend.js",
+      "transfert": 11567,
+      "encode": 11267,
+      "decode": 42425
+     },
+     {
+      "chemin": "/wp-content/plugins/woocommerce/assets/js/frontend/order-attribution.min.js",
+      "transfert": 1485,
+      "encode": 1185,
+      "decode": 2512
+     },
+     {
+      "chemin": "/wp-includes/js/dist/i18n.min.js",
+      "transfert": 2792,
+      "encode": 2492,
+      "decode": 5791
+     },
+     {
+      "chemin": "/wp-includes/js/dist/vendor/wp-polyfill.min.js",
+      "transfert": 11016,
+      "encode": 10716,
+      "decode": 29874
+     },
+     {
+      "chemin": "/wp-content/plugins/woocommerce/assets/client/blocks/checkout-frontend.js",
+      "transfert": 15254,
+      "encode": 14954,
+      "decode": 62438
+     },
+     {
+      "chemin": "/wp-includes/js/dist/hooks.min.js",
+      "transfert": 2160,
+      "encode": 1860,
+      "decode": 5107
+     },
+     {
+      "chemin": "/wp-content/plugins/woocommerce/assets/client/blocks/wc-cart-checkout-vendors-frontend.js",
+      "transfert": 48544,
+      "encode": 48244,
+      "decode": 136230
+     },
+     {
+      "chemin": "/wp-includes/js/dist/vendor/react.min.js",
+      "transfert": 4563,
+      "encode": 4263,
+      "decode": 10751
+     },
+     {
+      "chemin": "/wp-content/plugins/woocommerce/assets/client/blocks/wc-cart-checkout-base-frontend.js",
+      "transfert": 61778,
+      "encode": 61478,
+      "decode": 216623
+     },
+     {
+      "chemin": "/wp-includes/js/dist/vendor/react-jsx-runtime.min.js",
+      "transfert": 976,
+      "encode": 676,
+      "decode": 1169
+     },
+     {
+      "chemin": "/wp-content/plugins/woocommerce/assets/client/blocks/blocks-checkout.js",
+      "transfert": 2189,
+      "encode": 1889,
+      "decode": 4736
+     },
+     {
+      "chemin": "/wp-content/plugins/woocommerce/assets/client/blocks/blocks-checkout-events.js",
+      "transfert": 1068,
+      "encode": 768,
+      "decode": 1664
+     },
+     {
+      "chemin": "/wp-content/plugins/woocommerce/assets/client/blocks/wc-types.js",
+      "transfert": 1962,
+      "encode": 1662,
+      "decode": 4480
+     },
+     {
+      "chemin": "/wp-includes/js/dist/vendor/react-dom.min.js",
+      "transfert": 43294,
+      "encode": 42994,
+      "decode": 131835
+     },
+     {
+      "chemin": "/wp-content/plugins/woocommerce/assets/client/blocks/blocks-components.js",
+      "transfert": 2126,
+      "encode": 1826,
+      "decode": 4506
+     },
+     {
+      "chemin": "/wp-content/plugins/woocommerce/assets/client/blocks/wc-settings.js",
+      "transfert": 2933,
+      "encode": 2633,
+      "decode": 6532
+     },
+     {
+      "chemin": "/wp-content/plugins/woocommerce/assets/client/blocks/wc-blocks-registry.js",
+      "transfert": 5346,
+      "encode": 5046,
+      "decode": 18049
+     },
+     {
+      "chemin": "/wp-content/plugins/woocommerce/assets/client/blocks/wc-blocks-data.js",
+      "transfert": 25007,
+      "encode": 24707,
+      "decode": 88552
+     },
+     {
+      "chemin": "/wp-includes/js/dist/api-fetch.min.js",
+      "transfert": 3768,
+      "encode": 3468,
+      "decode": 7865
+     },
+     {
+      "chemin": "/wp-includes/js/dist/private-apis.min.js",
+      "transfert": 1467,
+      "encode": 1167,
+      "decode": 3033
+     },
+     {
+      "chemin": "/wp-includes/js/dist/url.min.js",
+      "transfert": 3923,
+      "encode": 3623,
+      "decode": 9185
+     },
+     {
+      "chemin": "/wp-includes/js/dist/data.min.js",
+      "transfert": 10439,
+      "encode": 10139,
+      "decode": 27611
+     },
+     {
+      "chemin": "/wp-includes/js/dist/deprecated.min.js",
+      "transfert": 1063,
+      "encode": 763,
+      "decode": 1382
+     },
+     {
+      "chemin": "/wp-includes/js/dist/compose.min.js",
+      "transfert": 11845,
+      "encode": 11545,
+      "decode": 29798
+     },
+     {
+      "chemin": "/wp-includes/js/dist/escape-html.min.js",
+      "transfert": 913,
+      "encode": 613,
+      "decode": 1158
+     },
+     {
+      "chemin": "/wp-includes/js/dist/dom.min.js",
+      "transfert": 5622,
+      "encode": 5322,
+      "decode": 14050
+     },
+     {
+      "chemin": "/wp-includes/js/dist/element.min.js",
+      "transfert": 5581,
+      "encode": 5281,
+      "decode": 12635
+     },
+     {
+      "chemin": "/wp-includes/js/dist/keycodes.min.js",
+      "transfert": 1998,
+      "encode": 1698,
+      "decode": 3325
+     },
+     {
+      "chemin": "/wp-includes/js/dist/is-shallow-equal.min.js",
+      "transfert": 896,
+      "encode": 596,
+      "decode": 1197
+     },
+     {
+      "chemin": "/wp-includes/js/dist/priority-queue.min.js",
+      "transfert": 1926,
+      "encode": 1626,
+      "decode": 3505
+     },
+     {
+      "chemin": "/wp-includes/js/dist/undo-manager.min.js",
+      "transfert": 1242,
+      "encode": 942,
+      "decode": 1808
+     },
+     {
+      "chemin": "/wp-includes/js/dist/data-controls.min.js",
+      "transfert": 1119,
+      "encode": 819,
+      "decode": 1885
+     },
+     {
+      "chemin": "/wp-includes/js/dist/redux-routine.min.js",
+      "transfert": 3685,
+      "encode": 3385,
+      "decode": 9952
+     },
+     {
+      "chemin": "/wp-includes/js/dist/html-entities.min.js",
+      "transfert": 821,
+      "encode": 521,
+      "decode": 950
+     },
+     {
+      "chemin": "/wp-includes/js/dist/dom-ready.min.js",
+      "transfert": 798,
+      "encode": 498,
+      "decode": 881
+     },
+     {
+      "chemin": "/wp-includes/js/dist/a11y.min.js",
+      "transfert": 1389,
+      "encode": 1089,
+      "decode": 2616
+     },
+     {
+      "chemin": "/wp-includes/js/dist/date.min.js",
+      "transfert": 24377,
+      "encode": 24077,
+      "decode": 144759
+     },
+     {
+      "chemin": "/wp-includes/js/dist/notices.min.js",
+      "transfert": 53099,
+      "encode": 52799,
+      "decode": 219239
+     },
+     {
+      "chemin": "/wp-includes/js/dist/components.min.js",
+      "transfert": 370184,
+      "encode": 369884,
+      "decode": 1805380
+     },
+     {
+      "chemin": "/wp-includes/js/dist/primitives.min.js",
+      "transfert": 1333,
+      "encode": 1033,
+      "decode": 2093
+     },
+     {
+      "chemin": "/wp-includes/js/dist/rich-text.min.js",
+      "transfert": 15695,
+      "encode": 15395,
+      "decode": 44489
+     },
+     {
+      "chemin": "/wp-includes/js/dist/vendor/moment.min.js",
+      "transfert": 19644,
+      "encode": 19344,
+      "decode": 60798
+     },
+     {
+      "chemin": "/wp-includes/js/dist/theme.min.js",
+      "transfert": 27209,
+      "encode": 26909,
+      "decode": 72428
+     },
+     {
+      "chemin": "/wp-includes/js/dist/warning.min.js",
+      "transfert": 774,
+      "encode": 474,
+      "decode": 816
+     },
+     {
+      "chemin": "/wp-content/plugins/woocommerce/assets/client/blocks/wc-blocks-middleware.js",
+      "transfert": 1047,
+      "encode": 747,
+      "decode": 1570
+     },
+     {
+      "chemin": "/wp-content/plugins/woocommerce/assets/client/admin/sanitize/index.js",
+      "transfert": 11450,
+      "encode": 11150,
+      "decode": 30177
+     },
+     {
+      "chemin": "/wp-content/plugins/woocommerce/assets/client/blocks/wc-blocks-shared-hocs.js",
+      "transfert": 1803,
+      "encode": 1503,
+      "decode": 3313
+     },
+     {
+      "chemin": "/wp-includes/js/dist/wordcount.min.js",
+      "transfert": 1355,
+      "encode": 1055,
+      "decode": 2570
+     },
+     {
+      "chemin": "/wp-includes/js/dist/autop.min.js",
+      "transfert": 2488,
+      "encode": 2188,
+      "decode": 5704
+     },
+     {
+      "chemin": "/wp-content/plugins/woocommerce/assets/client/blocks/price-format.js",
+      "transfert": 1133,
+      "encode": 833,
+      "decode": 1629
+     },
+     {
+      "chemin": "/wp-includes/js/dist/plugins.min.js",
+      "transfert": 3478,
+      "encode": 3178,
+      "decode": 7575
+     },
+     {
+      "chemin": "/wp-content/plugins/woocommerce/assets/client/blocks/wc-blocks-shared-context.js",
+      "transfert": 1382,
+      "encode": 1082,
+      "decode": 2420
+     }
+    ],
+    "marqueurs": {
+     "bloc_panier": true,
+     "bloc_commande": false,
+     "form_panier": false,
+     "form_commande": false,
+     "produit": true
+    }
+   },
+   "commande": {
+    "chemin": "/checkout/",
+    "statut": 200,
+    "js": [
+     {
+      "chemin": "/wp-includes/js/jquery/jquery-migrate.min.js",
+      "transfert": 6816,
+      "encode": 6516,
+      "decode": 19346
+     },
+     {
+      "chemin": "/wp-includes/js/jquery/jquery.min.js",
+      "transfert": 30668,
+      "encode": 30368,
+      "decode": 87553
+     },
+     {
+      "chemin": "/wp-includes/js/dist/hooks.min.js",
+      "transfert": 2160,
+      "encode": 1860,
+      "decode": 5107
+     },
+     {
+      "chemin": "/wp-includes/js/dist/i18n.min.js",
+      "transfert": 2792,
+      "encode": 2492,
+      "decode": 5791
+     },
+     {
+      "chemin": "/wp-includes/js/dist/vendor/wp-polyfill.min.js",
+      "transfert": 11016,
+      "encode": 10716,
+      "decode": 29874
+     },
+     {
+      "chemin": "/wp-content/plugins/woocommerce/assets/client/blocks/wc-cart-checkout-vendors-frontend.js",
+      "transfert": 48544,
+      "encode": 48244,
+      "decode": 136230
+     },
+     {
+      "chemin": "/wp-content/plugins/woocommerce/assets/client/blocks/wc-cart-checkout-base-frontend.js",
+      "transfert": 61778,
+      "encode": 61478,
+      "decode": 216623
+     },
+     {
+      "chemin": "/wp-content/plugins/woocommerce/assets/js/frontend/add-to-cart.min.js",
+      "transfert": 1739,
+      "encode": 1439,
+      "decode": 4350
+     },
+     {
+      "chemin": "/wp-content/plugins/woocommerce/assets/js/frontend/woocommerce.min.js",
+      "transfert": 2095,
+      "encode": 1795,
+      "decode": 4688
+     },
+     {
+      "chemin": "/wp-content/plugins/woocommerce/assets/js/jquery-blockui/jquery.blockUI.min.js",
+      "transfert": 3836,
+      "encode": 3536,
+      "decode": 9591
+     },
+     {
+      "chemin": "/wp-content/plugins/woocommerce/assets/js/js-cookie/js.cookie.min.js",
+      "transfert": 1133,
+      "encode": 833,
+      "decode": 1720
+     },
+     {
+      "chemin": "/wp-includes/js/dist/vendor/react.min.js",
+      "transfert": 4563,
+      "encode": 4263,
+      "decode": 10751
+     },
+     {
+      "chemin": "/wp-includes/js/dist/vendor/react-jsx-runtime.min.js",
+      "transfert": 976,
+      "encode": 676,
+      "decode": 1169
+     },
+     {
+      "chemin": "/wp-content/plugins/woocommerce/assets/client/blocks/wc-types.js",
+      "transfert": 1962,
+      "encode": 1662,
+      "decode": 4480
+     },
+     {
+      "chemin": "/wp-content/plugins/woocommerce/assets/client/blocks/blocks-checkout-events.js",
+      "transfert": 1068,
+      "encode": 768,
+      "decode": 1664
+     },
+     {
+      "chemin": "/wp-includes/js/dist/private-apis.min.js",
+      "transfert": 1467,
+      "encode": 1167,
+      "decode": 3033
+     },
+     {
+      "chemin": "/wp-includes/js/dist/url.min.js",
+      "transfert": 3923,
+      "encode": 3623,
+      "decode": 9185
+     },
+     {
+      "chemin": "/wp-content/plugins/woocommerce/assets/client/blocks/wc-settings.js",
+      "transfert": 2933,
+      "encode": 2633,
+      "decode": 6532
+     },
+     {
+      "chemin": "/wp-includes/js/dist/api-fetch.min.js",
+      "transfert": 3768,
+      "encode": 3468,
+      "decode": 7865
+     },
+     {
+      "chemin": "/wp-includes/js/dist/deprecated.min.js",
+      "transfert": 1063,
+      "encode": 763,
+      "decode": 1382
+     },
+     {
+      "chemin": "/wp-includes/js/dist/dom.min.js",
+      "transfert": 5622,
+      "encode": 5322,
+      "decode": 14050
+     },
+     {
+      "chemin": "/wp-includes/js/dist/vendor/react-dom.min.js",
+      "transfert": 43294,
+      "encode": 42994,
+      "decode": 131835
+     },
+     {
+      "chemin": "/wp-includes/js/dist/escape-html.min.js",
+      "transfert": 913,
+      "encode": 613,
+      "decode": 1158
+     },
+     {
+      "chemin": "/wp-includes/js/dist/is-shallow-equal.min.js",
+      "transfert": 896,
+      "encode": 596,
+      "decode": 1197
+     },
+     {
+      "chemin": "/wp-includes/js/dist/keycodes.min.js",
+      "transfert": 1998,
+      "encode": 1698,
+      "decode": 3325
+     },
+     {
+      "chemin": "/wp-includes/js/dist/element.min.js",
+      "transfert": 5581,
+      "encode": 5281,
+      "decode": 12635
+     },
+     {
+      "chemin": "/wp-includes/js/dist/priority-queue.min.js",
+      "transfert": 1926,
+      "encode": 1626,
+      "decode": 3505
+     },
+     {
+      "chemin": "/wp-includes/js/dist/undo-manager.min.js",
+      "transfert": 1242,
+      "encode": 942,
+      "decode": 1808
+     },
+     {
+      "chemin": "/wp-includes/js/dist/compose.min.js",
+      "transfert": 11845,
+      "encode": 11545,
+      "decode": 29798
+     },
+     {
+      "chemin": "/wp-includes/js/dist/redux-routine.min.js",
+      "transfert": 3685,
+      "encode": 3385,
+      "decode": 9952
+     },
+     {
+      "chemin": "/wp-content/plugins/woocommerce/assets/client/blocks/wc-blocks-registry.js",
+      "transfert": 5346,
+      "encode": 5046,
+      "decode": 18049
+     },
+     {
+      "chemin": "/wp-includes/js/dist/data-controls.min.js",
+      "transfert": 1119,
+      "encode": 819,
+      "decode": 1885
+     },
+     {
+      "chemin": "/wp-includes/js/dist/data.min.js",
+      "transfert": 10439,
+      "encode": 10139,
+      "decode": 27611
+     },
+     {
+      "chemin": "/wp-includes/js/dist/html-entities.min.js",
+      "transfert": 821,
+      "encode": 521,
+      "decode": 950
+     },
+     {
+      "chemin": "/wp-includes/js/dist/dom-ready.min.js",
+      "transfert": 798,
+      "encode": 498,
+      "decode": 881
+     },
+     {
+      "chemin": "/wp-includes/js/dist/a11y.min.js",
+      "transfert": 1389,
+      "encode": 1089,
+      "decode": 2616
+     },
+     {
+      "chemin": "/wp-includes/js/dist/primitives.min.js",
+      "transfert": 1333,
+      "encode": 1033,
+      "decode": 2093
+     },
+     {
+      "chemin": "/wp-includes/js/dist/warning.min.js",
+      "transfert": 774,
+      "encode": 474,
+      "decode": 816
+     },
+     {
+      "chemin": "/wp-includes/js/dist/rich-text.min.js",
+      "transfert": 15695,
+      "encode": 15395,
+      "decode": 44489
+     },
+     {
+      "chemin": "/wp-includes/js/dist/vendor/moment.min.js",
+      "transfert": 19644,
+      "encode": 19344,
+      "decode": 60798
+     },
+     {
+      "chemin": "/wp-includes/js/dist/date.min.js",
+      "transfert": 24377,
+      "encode": 24077,
+      "decode": 144759
+     },
+     {
+      "chemin": "/wp-includes/js/dist/theme.min.js",
+      "transfert": 27209,
+      "encode": 26909,
+      "decode": 72428
+     },
+     {
+      "chemin": "/wp-includes/js/dist/components.min.js",
+      "transfert": 370184,
+      "encode": 369884,
+      "decode": 1805380
+     },
+     {
+      "chemin": "/wp-content/plugins/woocommerce/assets/client/blocks/wc-blocks-middleware.js",
+      "transfert": 1047,
+      "encode": 747,
+      "decode": 1570
+     },
+     {
+      "chemin": "/wp-content/plugins/woocommerce/assets/client/blocks/blocks-checkout.js",
+      "transfert": 2189,
+      "encode": 1889,
+      "decode": 4736
+     },
+     {
+      "chemin": "/wp-content/plugins/woocommerce/assets/client/blocks/blocks-components.js",
+      "transfert": 2126,
+      "encode": 1826,
+      "decode": 4506
+     },
+     {
+      "chemin": "/wp-content/plugins/woocommerce/assets/client/admin/sanitize/index.js",
+      "transfert": 11450,
+      "encode": 11150,
+      "decode": 30177
+     },
+     {
+      "chemin": "/wp-includes/js/dist/notices.min.js",
+      "transfert": 53099,
+      "encode": 52799,
+      "decode": 219239
+     },
+     {
+      "chemin": "/wp-content/plugins/woocommerce/assets/client/blocks/wc-blocks-data.js",
+      "transfert": 25007,
+      "encode": 24707,
+      "decode": 88552
+     },
+     {
+      "chemin": "/wp-content/plugins/woocommerce/assets/client/blocks/wc-blocks-shared-context.js",
+      "transfert": 1382,
+      "encode": 1082,
+      "decode": 2420
+     },
+     {
+      "chemin": "/wp-content/plugins/woocommerce/assets/client/blocks/wc-blocks-shared-hocs.js",
+      "transfert": 1803,
+      "encode": 1503,
+      "decode": 3313
+     },
+     {
+      "chemin": "/wp-content/plugins/woocommerce/assets/client/blocks/price-format.js",
+      "transfert": 1133,
+      "encode": 833,
+      "decode": 1629
+     },
+     {
+      "chemin": "/wp-includes/js/dist/autop.min.js",
+      "transfert": 2488,
+      "encode": 2188,
+      "decode": 5704
+     },
+     {
+      "chemin": "/wp-includes/js/dist/plugins.min.js",
+      "transfert": 3478,
+      "encode": 3178,
+      "decode": 7575
+     },
+     {
+      "chemin": "/wp-includes/js/dist/wordcount.min.js",
+      "transfert": 1355,
+      "encode": 1055,
+      "decode": 2570
+     },
+     {
+      "chemin": "/wp-content/plugins/woocommerce/assets/client/blocks/checkout-frontend.js",
+      "transfert": 15254,
+      "encode": 14954,
+      "decode": 62438
+     },
+     {
+      "chemin": "/wp-content/plugins/woocommerce/assets/js/frontend/order-attribution.min.js",
+      "transfert": 1485,
+      "encode": 1185,
+      "decode": 2512
+     },
+     {
+      "chemin": "/wp-content/plugins/woocommerce/assets/js/sourcebuster/sourcebuster.min.js",
+      "transfert": 5090,
+      "encode": 4790,
+      "decode": 14996
+     },
+     {
+      "chemin": "/wp-content/plugins/woocommerce/assets/client/blocks/cart-frontend.js",
+      "transfert": 11567,
+      "encode": 11267,
+      "decode": 42425
+     },
+     {
+      "chemin": "/wp-content/plugins/woocommerce/assets/client/blocks/wc-cart-checkout-vendors-frontend.js",
+      "transfert": 48544,
+      "encode": 48244,
+      "decode": 136230
+     },
+     {
+      "chemin": "/wp-includes/js/dist/hooks.min.js",
+      "transfert": 2160,
+      "encode": 1860,
+      "decode": 5107
+     },
+     {
+      "chemin": "/wp-includes/js/dist/i18n.min.js",
+      "transfert": 2792,
+      "encode": 2492,
+      "decode": 5791
+     },
+     {
+      "chemin": "/wp-includes/js/dist/vendor/wp-polyfill.min.js",
+      "transfert": 11016,
+      "encode": 10716,
+      "decode": 29874
+     },
+     {
+      "chemin": "/wp-includes/js/dist/vendor/react.min.js",
+      "transfert": 4563,
+      "encode": 4263,
+      "decode": 10751
+     },
+     {
+      "chemin": "/wp-includes/js/dist/vendor/react-jsx-runtime.min.js",
+      "transfert": 976,
+      "encode": 676,
+      "decode": 1169
+     },
+     {
+      "chemin": "/wp-content/plugins/woocommerce/assets/client/blocks/blocks-checkout.js",
+      "transfert": 2189,
+      "encode": 1889,
+      "decode": 4736
+     },
+     {
+      "chemin": "/wp-content/plugins/woocommerce/assets/client/blocks/blocks-checkout-events.js",
+      "transfert": 1068,
+      "encode": 768,
+      "decode": 1664
+     },
+     {
+      "chemin": "/wp-content/plugins/woocommerce/assets/client/blocks/wc-cart-checkout-base-frontend.js",
+      "transfert": 61778,
+      "encode": 61478,
+      "decode": 216623
+     },
+     {
+      "chemin": "/wp-includes/js/dist/vendor/react-dom.min.js",
+      "transfert": 43294,
+      "encode": 42994,
+      "decode": 131835
+     },
+     {
+      "chemin": "/wp-content/plugins/woocommerce/assets/client/blocks/wc-types.js",
+      "transfert": 1962,
+      "encode": 1662,
+      "decode": 4480
+     },
+     {
+      "chemin": "/wp-content/plugins/woocommerce/assets/client/blocks/blocks-components.js",
+      "transfert": 2126,
+      "encode": 1826,
+      "decode": 4506
+     },
+     {
+      "chemin": "/wp-content/plugins/woocommerce/assets/client/blocks/wc-blocks-data.js",
+      "transfert": 25007,
+      "encode": 24707,
+      "decode": 88552
+     },
+     {
+      "chemin": "/wp-content/plugins/woocommerce/assets/client/blocks/wc-blocks-registry.js",
+      "transfert": 5346,
+      "encode": 5046,
+      "decode": 18049
+     },
+     {
+      "chemin": "/wp-content/plugins/woocommerce/assets/client/blocks/wc-settings.js",
+      "transfert": 2933,
+      "encode": 2633,
+      "decode": 6532
+     },
+     {
+      "chemin": "/wp-includes/js/dist/private-apis.min.js",
+      "transfert": 1467,
+      "encode": 1167,
+      "decode": 3033
+     },
+     {
+      "chemin": "/wp-includes/js/dist/api-fetch.min.js",
+      "transfert": 3768,
+      "encode": 3468,
+      "decode": 7865
+     },
+     {
+      "chemin": "/wp-includes/js/dist/url.min.js",
+      "transfert": 3923,
+      "encode": 3623,
+      "decode": 9185
+     },
+     {
+      "chemin": "/wp-includes/js/dist/deprecated.min.js",
+      "transfert": 1063,
+      "encode": 763,
+      "decode": 1382
+     },
+     {
+      "chemin": "/wp-includes/js/dist/dom.min.js",
+      "transfert": 5622,
+      "encode": 5322,
+      "decode": 14050
+     },
+     {
+      "chemin": "/wp-includes/js/dist/compose.min.js",
+      "transfert": 11845,
+      "encode": 11545,
+      "decode": 29798
+     },
+     {
+      "chemin": "/wp-includes/js/dist/escape-html.min.js",
+      "transfert": 913,
+      "encode": 613,
+      "decode": 1158
+     },
+     {
+      "chemin": "/wp-includes/js/dist/is-shallow-equal.min.js",
+      "transfert": 896,
+      "encode": 596,
+      "decode": 1197
+     },
+     {
+      "chemin": "/wp-includes/js/dist/data.min.js",
+      "transfert": 10439,
+      "encode": 10139,
+      "decode": 27611
+     },
+     {
+      "chemin": "/wp-includes/js/dist/element.min.js",
+      "transfert": 5581,
+      "encode": 5281,
+      "decode": 12635
+     },
+     {
+      "chemin": "/wp-includes/js/dist/keycodes.min.js",
+      "transfert": 1998,
+      "encode": 1698,
+      "decode": 3325
+     },
+     {
+      "chemin": "/wp-includes/js/dist/priority-queue.min.js",
+      "transfert": 1926,
+      "encode": 1626,
+      "decode": 3505
+     },
+     {
+      "chemin": "/wp-includes/js/dist/undo-manager.min.js",
+      "transfert": 1242,
+      "encode": 942,
+      "decode": 1808
+     },
+     {
+      "chemin": "/wp-includes/js/dist/data-controls.min.js",
+      "transfert": 1119,
+      "encode": 819,
+      "decode": 1885
+     },
+     {
+      "chemin": "/wp-includes/js/dist/redux-routine.min.js",
+      "transfert": 3685,
+      "encode": 3385,
+      "decode": 9952
+     },
+     {
+      "chemin": "/wp-includes/js/dist/dom-ready.min.js",
+      "transfert": 798,
+      "encode": 498,
+      "decode": 881
+     },
+     {
+      "chemin": "/wp-includes/js/dist/a11y.min.js",
+      "transfert": 1389,
+      "encode": 1089,
+      "decode": 2616
+     },
+     {
+      "chemin": "/wp-includes/js/dist/html-entities.min.js",
+      "transfert": 821,
+      "encode": 521,
+      "decode": 950
+     },
+     {
+      "chemin": "/wp-includes/js/dist/notices.min.js",
+      "transfert": 53099,
+      "encode": 52799,
+      "decode": 219239
+     },
+     {
+      "chemin": "/wp-includes/js/dist/components.min.js",
+      "transfert": 370184,
+      "encode": 369884,
+      "decode": 1805380
+     },
+     {
+      "chemin": "/wp-includes/js/dist/primitives.min.js",
+      "transfert": 1333,
+      "encode": 1033,
+      "decode": 2093
+     },
+     {
+      "chemin": "/wp-includes/js/dist/date.min.js",
+      "transfert": 24377,
+      "encode": 24077,
+      "decode": 144759
+     },
+     {
+      "chemin": "/wp-includes/js/dist/rich-text.min.js",
+      "transfert": 15695,
+      "encode": 15395,
+      "decode": 44489
+     },
+     {
+      "chemin": "/wp-includes/js/dist/vendor/moment.min.js",
+      "transfert": 19644,
+      "encode": 19344,
+      "decode": 60798
+     },
+     {
+      "chemin": "/wp-includes/js/dist/warning.min.js",
+      "transfert": 774,
+      "encode": 474,
+      "decode": 816
+     },
+     {
+      "chemin": "/wp-content/plugins/woocommerce/assets/client/blocks/wc-blocks-middleware.js",
+      "transfert": 1047,
+      "encode": 747,
+      "decode": 1570
+     },
+     {
+      "chemin": "/wp-includes/js/dist/theme.min.js",
+      "transfert": 27209,
+      "encode": 26909,
+      "decode": 72428
+     },
+     {
+      "chemin": "/wp-content/plugins/woocommerce/assets/client/admin/sanitize/index.js",
+      "transfert": 11450,
+      "encode": 11150,
+      "decode": 30177
+     },
+     {
+      "chemin": "/wp-content/plugins/woocommerce/assets/client/blocks/wc-blocks-shared-hocs.js",
+      "transfert": 1803,
+      "encode": 1503,
+      "decode": 3313
+     },
+     {
+      "chemin": "/wp-content/plugins/woocommerce/assets/client/blocks/wc-blocks-shared-context.js",
+      "transfert": 1382,
+      "encode": 1082,
+      "decode": 2420
+     },
+     {
+      "chemin": "/wp-content/plugins/woocommerce/assets/client/blocks/price-format.js",
+      "transfert": 1133,
+      "encode": 833,
+      "decode": 1629
+     },
+     {
+      "chemin": "/wp-includes/js/dist/style-engine.min.js",
+      "transfert": 2965,
+      "encode": 2665,
+      "decode": 7511
+     },
+     {
+      "chemin": "/wp-includes/js/dist/autop.min.js",
+      "transfert": 2488,
+      "encode": 2188,
+      "decode": 5704
+     },
+     {
+      "chemin": "/wp-includes/js/dist/plugins.min.js",
+      "transfert": 3478,
+      "encode": 3178,
+      "decode": 7575
+     },
+     {
+      "chemin": "/wp-includes/js/dist/wordcount.min.js",
+      "transfert": 1355,
+      "encode": 1055,
+      "decode": 2570
+     }
+    ],
+    "marqueurs": {
+     "bloc_panier": true,
+     "bloc_commande": true,
+     "form_panier": false,
+     "form_commande": false,
+     "produit": true
+    }
+   },
+   "article": {
+    "chemin": "/hello-world/",
+    "statut": 200,
+    "js": [
+     {
+      "chemin": "/wp-includes/js/jquery/jquery-migrate.min.js",
+      "transfert": 6816,
+      "encode": 6516,
+      "decode": 19346
+     },
+     {
+      "chemin": "/wp-includes/js/jquery/jquery.min.js",
+      "transfert": 30668,
+      "encode": 30368,
+      "decode": 87553
+     },
+     {
+      "chemin": "/wp-content/plugins/woocommerce/assets/js/jquery-blockui/jquery.blockUI.min.js",
+      "transfert": 3836,
+      "encode": 3536,
+      "decode": 9591
+     },
+     {
+      "chemin": "/wp-content/plugins/woocommerce/assets/js/frontend/add-to-cart.min.js",
+      "transfert": 1739,
+      "encode": 1439,
+      "decode": 4350
+     },
+     {
+      "chemin": "/wp-content/plugins/woocommerce/assets/js/frontend/woocommerce.min.js",
+      "transfert": 2095,
+      "encode": 1795,
+      "decode": 4688
+     },
+     {
+      "chemin": "/wp-content/plugins/woocommerce/assets/js/js-cookie/js.cookie.min.js",
+      "transfert": 1133,
+      "encode": 833,
+      "decode": 1720
+     },
+     {
+      "chemin": "/wp-content/plugins/woocommerce/assets/client/blocks/woocommerce/customer-account.js",
+      "transfert": 1137,
+      "encode": 837,
+      "decode": 1878
+     },
+     {
+      "chemin": "/wp-content/plugins/woocommerce/assets/client/blocks/woocommerce/mini-cart.js",
+      "transfert": 4712,
+      "encode": 4412,
+      "decode": 13797
+     },
+     {
+      "chemin": "/wp-content/plugins/woocommerce/assets/client/blocks/@woocommerce/stores/store-notices.js",
+      "transfert": 1382,
+      "encode": 1082,
+      "decode": 2289
+     },
+     {
+      "chemin": "/wp-includes/js/dist/script-modules/interactivity/index.min.js",
+      "transfert": 17661,
+      "encode": 17361,
+      "decode": 46447
+     },
+     {
+      "chemin": "/wp-content/plugins/woocommerce/assets/client/blocks/@woocommerce/stores/woocommerce/products.js",
+      "transfert": 960,
+      "encode": 660,
+      "decode": 1387
+     },
+     {
+      "chemin": "/wp-content/plugins/woocommerce/assets/client/blocks/@woocommerce/stores/woocommerce/cart.js",
+      "transfert": 4572,
+      "encode": 4272,
+      "decode": 11089
+     },
+     {
+      "chemin": "/wp-includes/js/dist/hooks.min.js",
+      "transfert": 2160,
+      "encode": 1860,
+      "decode": 5107
+     },
+     {
+      "chemin": "/wp-includes/js/dist/script-modules/block-library/navigation/view.min.js",
+      "transfert": 1436,
+      "encode": 1136,
+      "decode": 3053
+     },
+     {
+      "chemin": "/wp-includes/js/comment-reply.min.js",
+      "transfert": 1650,
+      "encode": 1350,
+      "decode": 2950
+     },
+     {
+      "chemin": "/wp-content/plugins/woocommerce/assets/js/sourcebuster/sourcebuster.min.js",
+      "transfert": 5090,
+      "encode": 4790,
+      "decode": 14996
+     },
+     {
+      "chemin": "/wp-content/plugins/woocommerce/assets/js/frontend/order-attribution.min.js",
+      "transfert": 1485,
+      "encode": 1185,
+      "decode": 2512
+     },
+     {
+      "chemin": "/wp-content/plugins/woocommerce/assets/client/blocks/cart-frontend.js",
+      "transfert": 11567,
+      "encode": 11267,
+      "decode": 42425
+     },
+     {
+      "chemin": "/wp-includes/js/dist/vendor/wp-polyfill.min.js",
+      "transfert": 11016,
+      "encode": 10716,
+      "decode": 29874
+     },
+     {
+      "chemin": "/wp-content/plugins/woocommerce/assets/client/blocks/wc-cart-checkout-vendors-frontend.js",
+      "transfert": 48544,
+      "encode": 48244,
+      "decode": 136230
+     },
+     {
+      "chemin": "/wp-includes/js/dist/hooks.min.js",
+      "transfert": 2160,
+      "encode": 1860,
+      "decode": 5107
+     },
+     {
+      "chemin": "/wp-includes/js/dist/i18n.min.js",
+      "transfert": 2792,
+      "encode": 2492,
+      "decode": 5791
+     },
+     {
+      "chemin": "/wp-includes/js/dist/vendor/react.min.js",
+      "transfert": 4563,
+      "encode": 4263,
+      "decode": 10751
+     },
+     {
+      "chemin": "/wp-content/plugins/woocommerce/assets/client/blocks/wc-cart-checkout-base-frontend.js",
+      "transfert": 61778,
+      "encode": 61478,
+      "decode": 216623
+     },
+     {
+      "chemin": "/wp-includes/js/dist/vendor/react-jsx-runtime.min.js",
+      "transfert": 976,
+      "encode": 676,
+      "decode": 1169
+     },
+     {
+      "chemin": "/wp-content/plugins/woocommerce/assets/client/blocks/blocks-checkout.js",
+      "transfert": 2189,
+      "encode": 1889,
+      "decode": 4736
+     },
+     {
+      "chemin": "/wp-includes/js/dist/vendor/react-dom.min.js",
+      "transfert": 43294,
+      "encode": 42994,
+      "decode": 131835
+     },
+     {
+      "chemin": "/wp-content/plugins/woocommerce/assets/client/blocks/blocks-checkout-events.js",
+      "transfert": 1068,
+      "encode": 768,
+      "decode": 1664
+     },
+     {
+      "chemin": "/wp-content/plugins/woocommerce/assets/client/blocks/wc-types.js",
+      "transfert": 1962,
+      "encode": 1662,
+      "decode": 4480
+     },
+     {
+      "chemin": "/wp-content/plugins/woocommerce/assets/client/blocks/blocks-components.js",
+      "transfert": 2126,
+      "encode": 1826,
+      "decode": 4506
+     },
+     {
+      "chemin": "/wp-content/plugins/woocommerce/assets/client/blocks/wc-blocks-data.js",
+      "transfert": 25007,
+      "encode": 24707,
+      "decode": 88552
+     },
+     {
+      "chemin": "/wp-content/plugins/woocommerce/assets/client/blocks/wc-settings.js",
+      "transfert": 2933,
+      "encode": 2633,
+      "decode": 6532
+     },
+     {
+      "chemin": "/wp-content/plugins/woocommerce/assets/client/blocks/wc-blocks-registry.js",
+      "transfert": 5346,
+      "encode": 5046,
+      "decode": 18049
+     },
+     {
+      "chemin": "/wp-includes/js/dist/api-fetch.min.js",
+      "transfert": 3768,
+      "encode": 3468,
+      "decode": 7865
+     },
+     {
+      "chemin": "/wp-includes/js/dist/private-apis.min.js",
+      "transfert": 1467,
+      "encode": 1167,
+      "decode": 3033
+     },
+     {
+      "chemin": "/wp-includes/js/dist/url.min.js",
+      "transfert": 3923,
+      "encode": 3623,
+      "decode": 9185
+     },
+     {
+      "chemin": "/wp-includes/js/dist/data.min.js",
+      "transfert": 10439,
+      "encode": 10139,
+      "decode": 27611
+     },
+     {
+      "chemin": "/wp-includes/js/dist/deprecated.min.js",
+      "transfert": 1063,
+      "encode": 763,
+      "decode": 1382
+     },
+     {
+      "chemin": "/wp-includes/js/dist/compose.min.js",
+      "transfert": 11845,
+      "encode": 11545,
+      "decode": 29798
+     },
+     {
+      "chemin": "/wp-includes/js/dist/dom.min.js",
+      "transfert": 5622,
+      "encode": 5322,
+      "decode": 14050
+     },
+     {
+      "chemin": "/wp-includes/js/dist/element.min.js",
+      "transfert": 5581,
+      "encode": 5281,
+      "decode": 12635
+     },
+     {
+      "chemin": "/wp-includes/js/dist/escape-html.min.js",
+      "transfert": 913,
+      "encode": 613,
+      "decode": 1158
+     },
+     {
+      "chemin": "/wp-includes/js/dist/priority-queue.min.js",
+      "transfert": 1926,
+      "encode": 1626,
+      "decode": 3505
+     },
+     {
+      "chemin": "/wp-includes/js/dist/is-shallow-equal.min.js",
+      "transfert": 896,
+      "encode": 596,
+      "decode": 1197
+     },
+     {
+      "chemin": "/wp-includes/js/dist/keycodes.min.js",
+      "transfert": 1998,
+      "encode": 1698,
+      "decode": 3325
+     },
+     {
+      "chemin": "/wp-includes/js/dist/undo-manager.min.js",
+      "transfert": 1242,
+      "encode": 942,
+      "decode": 1808
+     },
+     {
+      "chemin": "/wp-includes/js/dist/redux-routine.min.js",
+      "transfert": 3685,
+      "encode": 3385,
+      "decode": 9952
+     },
+     {
+      "chemin": "/wp-includes/js/dist/data-controls.min.js",
+      "transfert": 1119,
+      "encode": 819,
+      "decode": 1885
+     },
+     {
+      "chemin": "/wp-includes/js/dist/html-entities.min.js",
+      "transfert": 821,
+      "encode": 521,
+      "decode": 950
+     },
+     {
+      "chemin": "/wp-includes/js/dist/a11y.min.js",
+      "transfert": 1389,
+      "encode": 1089,
+      "decode": 2616
+     },
+     {
+      "chemin": "/wp-includes/js/dist/dom-ready.min.js",
+      "transfert": 798,
+      "encode": 498,
+      "decode": 881
+     },
+     {
+      "chemin": "/wp-includes/js/dist/notices.min.js",
+      "transfert": 53099,
+      "encode": 52799,
+      "decode": 219239
+     },
+     {
+      "chemin": "/wp-includes/js/dist/vendor/moment.min.js",
+      "transfert": 19644,
+      "encode": 19344,
+      "decode": 60798
+     },
+     {
+      "chemin": "/wp-includes/js/dist/primitives.min.js",
+      "transfert": 1333,
+      "encode": 1033,
+      "decode": 2093
+     },
+     {
+      "chemin": "/wp-includes/js/dist/date.min.js",
+      "transfert": 24377,
+      "encode": 24077,
+      "decode": 144759
+     },
+     {
+      "chemin": "/wp-includes/js/dist/components.min.js",
+      "transfert": 370184,
+      "encode": 369884,
+      "decode": 1805380
+     },
+     {
+      "chemin": "/wp-includes/js/dist/rich-text.min.js",
+      "transfert": 15695,
+      "encode": 15395,
+      "decode": 44489
+     },
+     {
+      "chemin": "/wp-includes/js/dist/warning.min.js",
+      "transfert": 774,
+      "encode": 474,
+      "decode": 816
+     },
+     {
+      "chemin": "/wp-content/plugins/woocommerce/assets/client/blocks/wc-blocks-middleware.js",
+      "transfert": 1047,
+      "encode": 747,
+      "decode": 1570
+     },
+     {
+      "chemin": "/wp-includes/js/dist/theme.min.js",
+      "transfert": 27209,
+      "encode": 26909,
+      "decode": 72428
+     },
+     {
+      "chemin": "/wp-content/plugins/woocommerce/assets/client/blocks/wc-blocks-shared-context.js",
+      "transfert": 1382,
+      "encode": 1082,
+      "decode": 2420
+     },
+     {
+      "chemin": "/wp-content/plugins/woocommerce/assets/client/admin/sanitize/index.js",
+      "transfert": 11450,
+      "encode": 11150,
+      "decode": 30177
+     },
+     {
+      "chemin": "/wp-content/plugins/woocommerce/assets/client/blocks/price-format.js",
+      "transfert": 1133,
+      "encode": 833,
+      "decode": 1629
+     },
+     {
+      "chemin": "/wp-content/plugins/woocommerce/assets/client/blocks/wc-blocks-shared-hocs.js",
+      "transfert": 1803,
+      "encode": 1503,
+      "decode": 3313
+     },
+     {
+      "chemin": "/wp-includes/js/dist/wordcount.min.js",
+      "transfert": 1355,
+      "encode": 1055,
+      "decode": 2570
+     },
+     {
+      "chemin": "/wp-includes/js/dist/autop.min.js",
+      "transfert": 2488,
+      "encode": 2188,
+      "decode": 5704
+     },
+     {
+      "chemin": "/wp-includes/js/dist/plugins.min.js",
+      "transfert": 3478,
+      "encode": 3178,
+      "decode": 7575
+     },
+     {
+      "chemin": "/wp-includes/js/dist/style-engine.min.js",
+      "transfert": 2965,
+      "encode": 2665,
+      "decode": 7511
+     },
+     {
+      "chemin": "/wp-content/plugins/woocommerce/assets/client/blocks/checkout-frontend.js",
+      "transfert": 15254,
+      "encode": 14954,
+      "decode": 62438
+     }
+    ],
+    "marqueurs": {
+     "bloc_panier": false,
+     "bloc_commande": false,
+     "form_panier": false,
+     "form_commande": false,
+     "produit": true
+    }
+   }
+  }
+ ]
+}

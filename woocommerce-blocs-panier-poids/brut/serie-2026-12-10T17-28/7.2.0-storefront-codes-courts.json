@@ -1,0 +1,1175 @@
+{
+ "date": "2026-12-10T17:33:52.178Z",
+ "configuration": "7.2.0 storefront codes-courts",
+ "navigateur": "HeadlessChrome/159.0.8154.59",
+ "charge": "inactivité médiane 83.5 %",
+ "passages": [
+  {
+   "passage": 1,
+   "ajout": 200,
+   "panier": {
+    "chemin": "/panier-cc/",
+    "statut": 200,
+    "js": [
+     {
+      "chemin": "/wp-includes/js/jquery/jquery-migrate.min.js",
+      "initiateur": "script",
+      "transfert": 6816,
+      "encode": 6516,
+      "decode": 19346
+     },
+     {
+      "chemin": "/wp-includes/js/jquery/jquery.min.js",
+      "initiateur": "script",
+      "transfert": 30668,
+      "encode": 30368,
+      "decode": 87553
+     },
+     {
+      "chemin": "/wp-content/plugins/woocommerce/assets/js/jquery-blockui/jquery.blockUI.min.js",
+      "initiateur": "script",
+      "transfert": 3836,
+      "encode": 3536,
+      "decode": 9591
+     },
+     {
+      "chemin": "/wp-content/plugins/woocommerce/assets/js/frontend/add-to-cart.min.js",
+      "initiateur": "script",
+      "transfert": 1739,
+      "encode": 1439,
+      "decode": 4350
+     },
+     {
+      "chemin": "/wp-content/plugins/woocommerce/assets/js/js-cookie/js.cookie.min.js",
+      "initiateur": "script",
+      "transfert": 1133,
+      "encode": 833,
+      "decode": 1720
+     },
+     {
+      "chemin": "/wp-content/plugins/woocommerce/assets/js/frontend/woocommerce.min.js",
+      "initiateur": "script",
+      "transfert": 2095,
+      "encode": 1795,
+      "decode": 4688
+     },
+     {
+      "chemin": "/wp-content/plugins/woocommerce/assets/js/frontend/country-select.min.js",
+      "initiateur": "script",
+      "transfert": 1430,
+      "encode": 1130,
+      "decode": 3494
+     },
+     {
+      "chemin": "/wp-content/plugins/woocommerce/assets/js/frontend/address-i18n.min.js",
+      "initiateur": "script",
+      "transfert": 1293,
+      "encode": 993,
+      "decode": 2683
+     },
+     {
+      "chemin": "/wp-content/plugins/woocommerce/assets/js/frontend/cart.min.js",
+      "initiateur": "script",
+      "transfert": 2837,
+      "encode": 2537,
+      "decode": 9970
+     },
+     {
+      "chemin": "/wp-content/plugins/woocommerce/assets/js/selectWoo/selectWoo.full.min.js",
+      "initiateur": "script",
+      "transfert": 22160,
+      "encode": 21860,
+      "decode": 77854
+     },
+     {
+      "chemin": "/wp-content/plugins/woocommerce/assets/js/frontend/cart-fragments.min.js",
+      "initiateur": "script",
+      "transfert": 1342,
+      "encode": 1042,
+      "decode": 2927
+     },
+     {
+      "chemin": "/wp-content/themes/storefront/assets/js/navigation.min.js",
+      "initiateur": "script",
+      "transfert": 1258,
+      "encode": 958,
+      "decode": 3018
+     },
+     {
+      "chemin": "/wp-content/plugins/woocommerce/assets/js/sourcebuster/sourcebuster.min.js",
+      "initiateur": "script",
+      "transfert": 5090,
+      "encode": 4790,
+      "decode": 14996
+     },
+     {
+      "chemin": "/wp-content/plugins/woocommerce/assets/js/frontend/order-attribution.min.js",
+      "initiateur": "script",
+      "transfert": 1485,
+      "encode": 1185,
+      "decode": 2512
+     },
+     {
+      "chemin": "/wp-content/themes/storefront/assets/js/woocommerce/header-cart.min.js",
+      "initiateur": "script",
+      "transfert": 609,
+      "encode": 309,
+      "decode": 532
+     },
+     {
+      "chemin": "/wp-content/themes/storefront/assets/js/footer.min.js",
+      "initiateur": "script",
+      "transfert": 683,
+      "encode": 383,
+      "decode": 747
+     },
+     {
+      "chemin": "/wp-content/themes/storefront/assets/js/woocommerce/extensions/brands.min.js",
+      "initiateur": "script",
+      "transfert": 611,
+      "encode": 311,
+      "decode": 499
+     }
+    ],
+    "indices": [],
+    "marqueurs": {
+     "bloc_panier": false,
+     "bloc_commande": false,
+     "form_panier": true,
+     "form_commande": false,
+     "produit": true
+    }
+   },
+   "commande": {
+    "chemin": "/commande-cc/",
+    "statut": 200,
+    "js": [
+     {
+      "chemin": "/wp-includes/js/jquery/jquery.min.js",
+      "initiateur": "script",
+      "transfert": 30668,
+      "encode": 30368,
+      "decode": 87553
+     },
+     {
+      "chemin": "/wp-includes/js/jquery/jquery-migrate.min.js",
+      "initiateur": "script",
+      "transfert": 6816,
+      "encode": 6516,
+      "decode": 19346
+     },
+     {
+      "chemin": "/wp-content/plugins/woocommerce/assets/js/jquery-blockui/jquery.blockUI.min.js",
+      "initiateur": "script",
+      "transfert": 3836,
+      "encode": 3536,
+      "decode": 9591
+     },
+     {
+      "chemin": "/wp-content/plugins/woocommerce/assets/js/frontend/add-to-cart.min.js",
+      "initiateur": "script",
+      "transfert": 1739,
+      "encode": 1439,
+      "decode": 4350
+     },
+     {
+      "chemin": "/wp-content/plugins/woocommerce/assets/js/selectWoo/selectWoo.full.min.js",
+      "initiateur": "script",
+      "transfert": 22160,
+      "encode": 21860,
+      "decode": 77854
+     },
+     {
+      "chemin": "/wp-content/themes/storefront/assets/js/navigation.min.js",
+      "initiateur": "script",
+      "transfert": 1258,
+      "encode": 958,
+      "decode": 3018
+     },
+     {
+      "chemin": "/wp-content/plugins/woocommerce/assets/js/frontend/order-attribution.min.js",
+      "initiateur": "script",
+      "transfert": 1485,
+      "encode": 1185,
+      "decode": 2512
+     },
+     {
+      "chemin": "/wp-content/plugins/woocommerce/assets/js/sourcebuster/sourcebuster.min.js",
+      "initiateur": "script",
+      "transfert": 5090,
+      "encode": 4790,
+      "decode": 14996
+     },
+     {
+      "chemin": "/wp-content/themes/storefront/assets/js/woocommerce/header-cart.min.js",
+      "initiateur": "script",
+      "transfert": 609,
+      "encode": 309,
+      "decode": 532
+     },
+     {
+      "chemin": "/wp-content/themes/storefront/assets/js/footer.min.js",
+      "initiateur": "script",
+      "transfert": 683,
+      "encode": 383,
+      "decode": 747
+     },
+     {
+      "chemin": "/wp-content/plugins/woocommerce/assets/js/js-cookie/js.cookie.min.js",
+      "initiateur": "script",
+      "transfert": 1133,
+      "encode": 833,
+      "decode": 1720
+     },
+     {
+      "chemin": "/wp-content/plugins/woocommerce/assets/js/frontend/country-select.min.js",
+      "initiateur": "script",
+      "transfert": 1430,
+      "encode": 1130,
+      "decode": 3494
+     },
+     {
+      "chemin": "/wp-content/plugins/woocommerce/assets/js/frontend/address-i18n.min.js",
+      "initiateur": "script",
+      "transfert": 1293,
+      "encode": 993,
+      "decode": 2683
+     },
+     {
+      "chemin": "/wp-content/plugins/woocommerce/assets/js/frontend/woocommerce.min.js",
+      "initiateur": "script",
+      "transfert": 2095,
+      "encode": 1795,
+      "decode": 4688
+     },
+     {
+      "chemin": "/wp-content/plugins/woocommerce/assets/js/frontend/utils/custom-place-order-button.min.js",
+      "initiateur": "script",
+      "transfert": 1222,
+      "encode": 922,
+      "decode": 2636
+     },
+     {
+      "chemin": "/wp-content/plugins/woocommerce/assets/js/frontend/checkout.min.js",
+      "initiateur": "script",
+      "transfert": 5886,
+      "encode": 5586,
+      "decode": 21661
+     },
+     {
+      "chemin": "/wp-content/plugins/woocommerce/assets/js/frontend/cart-fragments.min.js",
+      "initiateur": "script",
+      "transfert": 1342,
+      "encode": 1042,
+      "decode": 2927
+     },
+     {
+      "chemin": "/wp-content/themes/storefront/assets/js/woocommerce/extensions/brands.min.js",
+      "initiateur": "script",
+      "transfert": 611,
+      "encode": 311,
+      "decode": 499
+     }
+    ],
+    "indices": [],
+    "marqueurs": {
+     "bloc_panier": false,
+     "bloc_commande": false,
+     "form_panier": false,
+     "form_commande": true,
+     "produit": true
+    }
+   },
+   "article": {
+    "chemin": "/hello-world/",
+    "statut": 200,
+    "js": [
+     {
+      "chemin": "/wp-includes/js/jquery/jquery-migrate.min.js",
+      "initiateur": "script",
+      "transfert": 6816,
+      "encode": 6516,
+      "decode": 19346
+     },
+     {
+      "chemin": "/wp-includes/js/jquery/jquery.min.js",
+      "initiateur": "script",
+      "transfert": 30668,
+      "encode": 30368,
+      "decode": 87553
+     },
+     {
+      "chemin": "/wp-content/plugins/woocommerce/assets/js/jquery-blockui/jquery.blockUI.min.js",
+      "initiateur": "script",
+      "transfert": 3836,
+      "encode": 3536,
+      "decode": 9591
+     },
+     {
+      "chemin": "/wp-content/plugins/woocommerce/assets/js/frontend/add-to-cart.min.js",
+      "initiateur": "script",
+      "transfert": 1739,
+      "encode": 1439,
+      "decode": 4350
+     },
+     {
+      "chemin": "/wp-content/themes/storefront/assets/js/navigation.min.js",
+      "initiateur": "script",
+      "transfert": 1258,
+      "encode": 958,
+      "decode": 3018
+     },
+     {
+      "chemin": "/wp-content/plugins/woocommerce/assets/js/sourcebuster/sourcebuster.min.js",
+      "initiateur": "script",
+      "transfert": 5090,
+      "encode": 4790,
+      "decode": 14996
+     },
+     {
+      "chemin": "/wp-content/plugins/woocommerce/assets/js/frontend/order-attribution.min.js",
+      "initiateur": "script",
+      "transfert": 1485,
+      "encode": 1185,
+      "decode": 2512
+     },
+     {
+      "chemin": "/wp-content/themes/storefront/assets/js/woocommerce/header-cart.min.js",
+      "initiateur": "script",
+      "transfert": 609,
+      "encode": 309,
+      "decode": 532
+     },
+     {
+      "chemin": "/wp-content/themes/storefront/assets/js/footer.min.js",
+      "initiateur": "script",
+      "transfert": 683,
+      "encode": 383,
+      "decode": 747
+     },
+     {
+      "chemin": "/wp-content/plugins/woocommerce/assets/js/js-cookie/js.cookie.min.js",
+      "initiateur": "script",
+      "transfert": 1133,
+      "encode": 833,
+      "decode": 1720
+     },
+     {
+      "chemin": "/wp-content/plugins/woocommerce/assets/js/frontend/cart-fragments.min.js",
+      "initiateur": "script",
+      "transfert": 1342,
+      "encode": 1042,
+      "decode": 2927
+     },
+     {
+      "chemin": "/wp-content/plugins/woocommerce/assets/js/frontend/woocommerce.min.js",
+      "initiateur": "script",
+      "transfert": 2095,
+      "encode": 1795,
+      "decode": 4688
+     },
+     {
+      "chemin": "/wp-includes/js/comment-reply.min.js",
+      "initiateur": "script",
+      "transfert": 1650,
+      "encode": 1350,
+      "decode": 2950
+     },
+     {
+      "chemin": "/wp-content/themes/storefront/assets/js/woocommerce/extensions/brands.min.js",
+      "initiateur": "script",
+      "transfert": 611,
+      "encode": 311,
+      "decode": 499
+     }
+    ],
+    "indices": [],
+    "marqueurs": {
+     "bloc_panier": false,
+     "bloc_commande": false,
+     "form_panier": false,
+     "form_commande": false,
+     "produit": true
+    }
+   }
+  },
+  {
+   "passage": 2,
+   "ajout": 200,
+   "panier": {
+    "chemin": "/panier-cc/",
+    "statut": 200,
+    "js": [
+     {
+      "chemin": "/wp-includes/js/jquery/jquery-migrate.min.js",
+      "initiateur": "script",
+      "transfert": 6816,
+      "encode": 6516,
+      "decode": 19346
+     },
+     {
+      "chemin": "/wp-includes/js/jquery/jquery.min.js",
+      "initiateur": "script",
+      "transfert": 30668,
+      "encode": 30368,
+      "decode": 87553
+     },
+     {
+      "chemin": "/wp-content/plugins/woocommerce/assets/js/jquery-blockui/jquery.blockUI.min.js",
+      "initiateur": "script",
+      "transfert": 3836,
+      "encode": 3536,
+      "decode": 9591
+     },
+     {
+      "chemin": "/wp-content/plugins/woocommerce/assets/js/frontend/add-to-cart.min.js",
+      "initiateur": "script",
+      "transfert": 1739,
+      "encode": 1439,
+      "decode": 4350
+     },
+     {
+      "chemin": "/wp-content/plugins/woocommerce/assets/js/js-cookie/js.cookie.min.js",
+      "initiateur": "script",
+      "transfert": 1133,
+      "encode": 833,
+      "decode": 1720
+     },
+     {
+      "chemin": "/wp-content/plugins/woocommerce/assets/js/frontend/woocommerce.min.js",
+      "initiateur": "script",
+      "transfert": 2095,
+      "encode": 1795,
+      "decode": 4688
+     },
+     {
+      "chemin": "/wp-content/plugins/woocommerce/assets/js/frontend/country-select.min.js",
+      "initiateur": "script",
+      "transfert": 1430,
+      "encode": 1130,
+      "decode": 3494
+     },
+     {
+      "chemin": "/wp-content/plugins/woocommerce/assets/js/frontend/address-i18n.min.js",
+      "initiateur": "script",
+      "transfert": 1293,
+      "encode": 993,
+      "decode": 2683
+     },
+     {
+      "chemin": "/wp-content/plugins/woocommerce/assets/js/frontend/cart.min.js",
+      "initiateur": "script",
+      "transfert": 2837,
+      "encode": 2537,
+      "decode": 9970
+     },
+     {
+      "chemin": "/wp-content/plugins/woocommerce/assets/js/frontend/cart-fragments.min.js",
+      "initiateur": "script",
+      "transfert": 1342,
+      "encode": 1042,
+      "decode": 2927
+     },
+     {
+      "chemin": "/wp-content/plugins/woocommerce/assets/js/selectWoo/selectWoo.full.min.js",
+      "initiateur": "script",
+      "transfert": 22160,
+      "encode": 21860,
+      "decode": 77854
+     },
+     {
+      "chemin": "/wp-content/themes/storefront/assets/js/navigation.min.js",
+      "initiateur": "script",
+      "transfert": 1258,
+      "encode": 958,
+      "decode": 3018
+     },
+     {
+      "chemin": "/wp-content/plugins/woocommerce/assets/js/sourcebuster/sourcebuster.min.js",
+      "initiateur": "script",
+      "transfert": 5090,
+      "encode": 4790,
+      "decode": 14996
+     },
+     {
+      "chemin": "/wp-content/plugins/woocommerce/assets/js/frontend/order-attribution.min.js",
+      "initiateur": "script",
+      "transfert": 1485,
+      "encode": 1185,
+      "decode": 2512
+     },
+     {
+      "chemin": "/wp-content/themes/storefront/assets/js/woocommerce/header-cart.min.js",
+      "initiateur": "script",
+      "transfert": 609,
+      "encode": 309,
+      "decode": 532
+     },
+     {
+      "chemin": "/wp-content/themes/storefront/assets/js/footer.min.js",
+      "initiateur": "script",
+      "transfert": 683,
+      "encode": 383,
+      "decode": 747
+     },
+     {
+      "chemin": "/wp-content/themes/storefront/assets/js/woocommerce/extensions/brands.min.js",
+      "initiateur": "script",
+      "transfert": 611,
+      "encode": 311,
+      "decode": 499
+     }
+    ],
+    "indices": [],
+    "marqueurs": {
+     "bloc_panier": false,
+     "bloc_commande": false,
+     "form_panier": true,
+     "form_commande": false,
+     "produit": true
+    }
+   },
+   "commande": {
+    "chemin": "/commande-cc/",
+    "statut": 200,
+    "js": [
+     {
+      "chemin": "/wp-includes/js/jquery/jquery.min.js",
+      "initiateur": "script",
+      "transfert": 30668,
+      "encode": 30368,
+      "decode": 87553
+     },
+     {
+      "chemin": "/wp-includes/js/jquery/jquery-migrate.min.js",
+      "initiateur": "script",
+      "transfert": 6816,
+      "encode": 6516,
+      "decode": 19346
+     },
+     {
+      "chemin": "/wp-content/plugins/woocommerce/assets/js/jquery-blockui/jquery.blockUI.min.js",
+      "initiateur": "script",
+      "transfert": 3836,
+      "encode": 3536,
+      "decode": 9591
+     },
+     {
+      "chemin": "/wp-content/plugins/woocommerce/assets/js/frontend/add-to-cart.min.js",
+      "initiateur": "script",
+      "transfert": 1739,
+      "encode": 1439,
+      "decode": 4350
+     },
+     {
+      "chemin": "/wp-content/plugins/woocommerce/assets/js/selectWoo/selectWoo.full.min.js",
+      "initiateur": "script",
+      "transfert": 22160,
+      "encode": 21860,
+      "decode": 77854
+     },
+     {
+      "chemin": "/wp-content/plugins/woocommerce/assets/js/js-cookie/js.cookie.min.js",
+      "initiateur": "script",
+      "transfert": 1133,
+      "encode": 833,
+      "decode": 1720
+     },
+     {
+      "chemin": "/wp-content/plugins/woocommerce/assets/js/frontend/woocommerce.min.js",
+      "initiateur": "script",
+      "transfert": 2095,
+      "encode": 1795,
+      "decode": 4688
+     },
+     {
+      "chemin": "/wp-content/plugins/woocommerce/assets/js/frontend/address-i18n.min.js",
+      "initiateur": "script",
+      "transfert": 1293,
+      "encode": 993,
+      "decode": 2683
+     },
+     {
+      "chemin": "/wp-content/plugins/woocommerce/assets/js/frontend/utils/custom-place-order-button.min.js",
+      "initiateur": "script",
+      "transfert": 1222,
+      "encode": 922,
+      "decode": 2636
+     },
+     {
+      "chemin": "/wp-content/plugins/woocommerce/assets/js/frontend/country-select.min.js",
+      "initiateur": "script",
+      "transfert": 1430,
+      "encode": 1130,
+      "decode": 3494
+     },
+     {
+      "chemin": "/wp-content/plugins/woocommerce/assets/js/frontend/checkout.min.js",
+      "initiateur": "script",
+      "transfert": 5886,
+      "encode": 5586,
+      "decode": 21661
+     },
+     {
+      "chemin": "/wp-content/plugins/woocommerce/assets/js/frontend/cart-fragments.min.js",
+      "initiateur": "script",
+      "transfert": 1342,
+      "encode": 1042,
+      "decode": 2927
+     },
+     {
+      "chemin": "/wp-content/themes/storefront/assets/js/navigation.min.js",
+      "initiateur": "script",
+      "transfert": 1258,
+      "encode": 958,
+      "decode": 3018
+     },
+     {
+      "chemin": "/wp-content/plugins/woocommerce/assets/js/sourcebuster/sourcebuster.min.js",
+      "initiateur": "script",
+      "transfert": 5090,
+      "encode": 4790,
+      "decode": 14996
+     },
+     {
+      "chemin": "/wp-content/plugins/woocommerce/assets/js/frontend/order-attribution.min.js",
+      "initiateur": "script",
+      "transfert": 1485,
+      "encode": 1185,
+      "decode": 2512
+     },
+     {
+      "chemin": "/wp-content/themes/storefront/assets/js/footer.min.js",
+      "initiateur": "script",
+      "transfert": 683,
+      "encode": 383,
+      "decode": 747
+     },
+     {
+      "chemin": "/wp-content/themes/storefront/assets/js/woocommerce/extensions/brands.min.js",
+      "initiateur": "script",
+      "transfert": 611,
+      "encode": 311,
+      "decode": 499
+     },
+     {
+      "chemin": "/wp-content/themes/storefront/assets/js/woocommerce/header-cart.min.js",
+      "initiateur": "script",
+      "transfert": 609,
+      "encode": 309,
+      "decode": 532
+     }
+    ],
+    "indices": [],
+    "marqueurs": {
+     "bloc_panier": false,
+     "bloc_commande": false,
+     "form_panier": false,
+     "form_commande": true,
+     "produit": true
+    }
+   },
+   "article": {
+    "chemin": "/hello-world/",
+    "statut": 200,
+    "js": [
+     {
+      "chemin": "/wp-includes/js/jquery/jquery-migrate.min.js",
+      "initiateur": "script",
+      "transfert": 6816,
+      "encode": 6516,
+      "decode": 19346
+     },
+     {
+      "chemin": "/wp-includes/js/jquery/jquery.min.js",
+      "initiateur": "script",
+      "transfert": 30668,
+      "encode": 30368,
+      "decode": 87553
+     },
+     {
+      "chemin": "/wp-content/plugins/woocommerce/assets/js/jquery-blockui/jquery.blockUI.min.js",
+      "initiateur": "script",
+      "transfert": 3836,
+      "encode": 3536,
+      "decode": 9591
+     },
+     {
+      "chemin": "/wp-content/plugins/woocommerce/assets/js/frontend/add-to-cart.min.js",
+      "initiateur": "script",
+      "transfert": 1739,
+      "encode": 1439,
+      "decode": 4350
+     },
+     {
+      "chemin": "/wp-content/plugins/woocommerce/assets/js/js-cookie/js.cookie.min.js",
+      "initiateur": "script",
+      "transfert": 1133,
+      "encode": 833,
+      "decode": 1720
+     },
+     {
+      "chemin": "/wp-content/plugins/woocommerce/assets/js/frontend/woocommerce.min.js",
+      "initiateur": "script",
+      "transfert": 2095,
+      "encode": 1795,
+      "decode": 4688
+     },
+     {
+      "chemin": "/wp-content/themes/storefront/assets/js/navigation.min.js",
+      "initiateur": "script",
+      "transfert": 1258,
+      "encode": 958,
+      "decode": 3018
+     },
+     {
+      "chemin": "/wp-content/plugins/woocommerce/assets/js/frontend/cart-fragments.min.js",
+      "initiateur": "script",
+      "transfert": 1342,
+      "encode": 1042,
+      "decode": 2927
+     },
+     {
+      "chemin": "/wp-includes/js/comment-reply.min.js",
+      "initiateur": "script",
+      "transfert": 1650,
+      "encode": 1350,
+      "decode": 2950
+     },
+     {
+      "chemin": "/wp-content/plugins/woocommerce/assets/js/sourcebuster/sourcebuster.min.js",
+      "initiateur": "script",
+      "transfert": 5090,
+      "encode": 4790,
+      "decode": 14996
+     },
+     {
+      "chemin": "/wp-content/plugins/woocommerce/assets/js/frontend/order-attribution.min.js",
+      "initiateur": "script",
+      "transfert": 1485,
+      "encode": 1185,
+      "decode": 2512
+     },
+     {
+      "chemin": "/wp-content/themes/storefront/assets/js/woocommerce/header-cart.min.js",
+      "initiateur": "script",
+      "transfert": 609,
+      "encode": 309,
+      "decode": 532
+     },
+     {
+      "chemin": "/wp-content/themes/storefront/assets/js/footer.min.js",
+      "initiateur": "script",
+      "transfert": 683,
+      "encode": 383,
+      "decode": 747
+     },
+     {
+      "chemin": "/wp-content/themes/storefront/assets/js/woocommerce/extensions/brands.min.js",
+      "initiateur": "script",
+      "transfert": 611,
+      "encode": 311,
+      "decode": 499
+     }
+    ],
+    "indices": [],
+    "marqueurs": {
+     "bloc_panier": false,
+     "bloc_commande": false,
+     "form_panier": false,
+     "form_commande": false,
+     "produit": true
+    }
+   }
+  },
+  {
+   "passage": 3,
+   "ajout": 200,
+   "panier": {
+    "chemin": "/panier-cc/",
+    "statut": 200,
+    "js": [
+     {
+      "chemin": "/wp-includes/js/jquery/jquery-migrate.min.js",
+      "initiateur": "script",
+      "transfert": 6816,
+      "encode": 6516,
+      "decode": 19346
+     },
+     {
+      "chemin": "/wp-includes/js/jquery/jquery.min.js",
+      "initiateur": "script",
+      "transfert": 30668,
+      "encode": 30368,
+      "decode": 87553
+     },
+     {
+      "chemin": "/wp-content/plugins/woocommerce/assets/js/jquery-blockui/jquery.blockUI.min.js",
+      "initiateur": "script",
+      "transfert": 3836,
+      "encode": 3536,
+      "decode": 9591
+     },
+     {
+      "chemin": "/wp-content/plugins/woocommerce/assets/js/frontend/add-to-cart.min.js",
+      "initiateur": "script",
+      "transfert": 1739,
+      "encode": 1439,
+      "decode": 4350
+     },
+     {
+      "chemin": "/wp-content/plugins/woocommerce/assets/js/js-cookie/js.cookie.min.js",
+      "initiateur": "script",
+      "transfert": 1133,
+      "encode": 833,
+      "decode": 1720
+     },
+     {
+      "chemin": "/wp-content/plugins/woocommerce/assets/js/frontend/woocommerce.min.js",
+      "initiateur": "script",
+      "transfert": 2095,
+      "encode": 1795,
+      "decode": 4688
+     },
+     {
+      "chemin": "/wp-content/plugins/woocommerce/assets/js/frontend/country-select.min.js",
+      "initiateur": "script",
+      "transfert": 1430,
+      "encode": 1130,
+      "decode": 3494
+     },
+     {
+      "chemin": "/wp-content/plugins/woocommerce/assets/js/frontend/address-i18n.min.js",
+      "initiateur": "script",
+      "transfert": 1293,
+      "encode": 993,
+      "decode": 2683
+     },
+     {
+      "chemin": "/wp-content/plugins/woocommerce/assets/js/frontend/cart.min.js",
+      "initiateur": "script",
+      "transfert": 2837,
+      "encode": 2537,
+      "decode": 9970
+     },
+     {
+      "chemin": "/wp-content/plugins/woocommerce/assets/js/frontend/cart-fragments.min.js",
+      "initiateur": "script",
+      "transfert": 1342,
+      "encode": 1042,
+      "decode": 2927
+     },
+     {
+      "chemin": "/wp-content/plugins/woocommerce/assets/js/selectWoo/selectWoo.full.min.js",
+      "initiateur": "script",
+      "transfert": 22160,
+      "encode": 21860,
+      "decode": 77854
+     },
+     {
+      "chemin": "/wp-content/themes/storefront/assets/js/navigation.min.js",
+      "initiateur": "script",
+      "transfert": 1258,
+      "encode": 958,
+      "decode": 3018
+     },
+     {
+      "chemin": "/wp-content/plugins/woocommerce/assets/js/sourcebuster/sourcebuster.min.js",
+      "initiateur": "script",
+      "transfert": 5090,
+      "encode": 4790,
+      "decode": 14996
+     },
+     {
+      "chemin": "/wp-content/themes/storefront/assets/js/woocommerce/header-cart.min.js",
+      "initiateur": "script",
+      "transfert": 609,
+      "encode": 309,
+      "decode": 532
+     },
+     {
+      "chemin": "/wp-content/plugins/woocommerce/assets/js/frontend/order-attribution.min.js",
+      "initiateur": "script",
+      "transfert": 1485,
+      "encode": 1185,
+      "decode": 2512
+     },
+     {
+      "chemin": "/wp-content/themes/storefront/assets/js/footer.min.js",
+      "initiateur": "script",
+      "transfert": 683,
+      "encode": 383,
+      "decode": 747
+     },
+     {
+      "chemin": "/wp-content/themes/storefront/assets/js/woocommerce/extensions/brands.min.js",
+      "initiateur": "script",
+      "transfert": 611,
+      "encode": 311,
+      "decode": 499
+     }
+    ],
+    "indices": [],
+    "marqueurs": {
+     "bloc_panier": false,
+     "bloc_commande": false,
+     "form_panier": true,
+     "form_commande": false,
+     "produit": true
+    }
+   },
+   "commande": {
+    "chemin": "/commande-cc/",
+    "statut": 200,
+    "js": [
+     {
+      "chemin": "/wp-includes/js/jquery/jquery.min.js",
+      "initiateur": "script",
+      "transfert": 30668,
+      "encode": 30368,
+      "decode": 87553
+     },
+     {
+      "chemin": "/wp-includes/js/jquery/jquery-migrate.min.js",
+      "initiateur": "script",
+      "transfert": 6816,
+      "encode": 6516,
+      "decode": 19346
+     },
+     {
+      "chemin": "/wp-content/plugins/woocommerce/assets/js/jquery-blockui/jquery.blockUI.min.js",
+      "initiateur": "script",
+      "transfert": 3836,
+      "encode": 3536,
+      "decode": 9591
+     },
+     {
+      "chemin": "/wp-content/plugins/woocommerce/assets/js/frontend/add-to-cart.min.js",
+      "initiateur": "script",
+      "transfert": 1739,
+      "encode": 1439,
+      "decode": 4350
+     },
+     {
+      "chemin": "/wp-content/plugins/woocommerce/assets/js/selectWoo/selectWoo.full.min.js",
+      "initiateur": "script",
+      "transfert": 22160,
+      "encode": 21860,
+      "decode": 77854
+     },
+     {
+      "chemin": "/wp-content/plugins/woocommerce/assets/js/js-cookie/js.cookie.min.js",
+      "initiateur": "script",
+      "transfert": 1133,
+      "encode": 833,
+      "decode": 1720
+     },
+     {
+      "chemin": "/wp-content/plugins/woocommerce/assets/js/frontend/woocommerce.min.js",
+      "initiateur": "script",
+      "transfert": 2095,
+      "encode": 1795,
+      "decode": 4688
+     },
+     {
+      "chemin": "/wp-content/plugins/woocommerce/assets/js/frontend/country-select.min.js",
+      "initiateur": "script",
+      "transfert": 1430,
+      "encode": 1130,
+      "decode": 3494
+     },
+     {
+      "chemin": "/wp-content/themes/storefront/assets/js/navigation.min.js",
+      "initiateur": "script",
+      "transfert": 1258,
+      "encode": 958,
+      "decode": 3018
+     },
+     {
+      "chemin": "/wp-content/plugins/woocommerce/assets/js/frontend/address-i18n.min.js",
+      "initiateur": "script",
+      "transfert": 1293,
+      "encode": 993,
+      "decode": 2683
+     },
+     {
+      "chemin": "/wp-content/plugins/woocommerce/assets/js/frontend/utils/custom-place-order-button.min.js",
+      "initiateur": "script",
+      "transfert": 1222,
+      "encode": 922,
+      "decode": 2636
+     },
+     {
+      "chemin": "/wp-content/plugins/woocommerce/assets/js/frontend/checkout.min.js",
+      "initiateur": "script",
+      "transfert": 5886,
+      "encode": 5586,
+      "decode": 21661
+     },
+     {
+      "chemin": "/wp-content/plugins/woocommerce/assets/js/frontend/cart-fragments.min.js",
+      "initiateur": "script",
+      "transfert": 1342,
+      "encode": 1042,
+      "decode": 2927
+     },
+     {
+      "chemin": "/wp-content/themes/storefront/assets/js/woocommerce/header-cart.min.js",
+      "initiateur": "script",
+      "transfert": 609,
+      "encode": 309,
+      "decode": 532
+     },
+     {
+      "chemin": "/wp-content/plugins/woocommerce/assets/js/frontend/order-attribution.min.js",
+      "initiateur": "script",
+      "transfert": 1485,
+      "encode": 1185,
+      "decode": 2512
+     },
+     {
+      "chemin": "/wp-content/plugins/woocommerce/assets/js/sourcebuster/sourcebuster.min.js",
+      "initiateur": "script",
+      "transfert": 5090,
+      "encode": 4790,
+      "decode": 14996
+     },
+     {
+      "chemin": "/wp-content/themes/storefront/assets/js/footer.min.js",
+      "initiateur": "script",
+      "transfert": 683,
+      "encode": 383,
+      "decode": 747
+     },
+     {
+      "chemin": "/wp-content/themes/storefront/assets/js/woocommerce/extensions/brands.min.js",
+      "initiateur": "script",
+      "transfert": 611,
+      "encode": 311,
+      "decode": 499
+     }
+    ],
+    "indices": [],
+    "marqueurs": {
+     "bloc_panier": false,
+     "bloc_commande": false,
+     "form_panier": false,
+     "form_commande": true,
+     "produit": true
+    }
+   },
+   "article": {
+    "chemin": "/hello-world/",
+    "statut": 200,
+    "js": [
+     {
+      "chemin": "/wp-includes/js/jquery/jquery.min.js",
+      "initiateur": "script",
+      "transfert": 30668,
+      "encode": 30368,
+      "decode": 87553
+     },
+     {
+      "chemin": "/wp-includes/js/jquery/jquery-migrate.min.js",
+      "initiateur": "script",
+      "transfert": 6816,
+      "encode": 6516,
+      "decode": 19346
+     },
+     {
+      "chemin": "/wp-content/plugins/woocommerce/assets/js/jquery-blockui/jquery.blockUI.min.js",
+      "initiateur": "script",
+      "transfert": 3836,
+      "encode": 3536,
+      "decode": 9591
+     },
+     {
+      "chemin": "/wp-content/plugins/woocommerce/assets/js/frontend/add-to-cart.min.js",
+      "initiateur": "script",
+      "transfert": 1739,
+      "encode": 1439,
+      "decode": 4350
+     },
+     {
+      "chemin": "/wp-content/plugins/woocommerce/assets/js/js-cookie/js.cookie.min.js",
+      "initiateur": "script",
+      "transfert": 1133,
+      "encode": 833,
+      "decode": 1720
+     },
+     {
+      "chemin": "/wp-content/themes/storefront/assets/js/navigation.min.js",
+      "initiateur": "script",
+      "transfert": 1258,
+      "encode": 958,
+      "decode": 3018
+     },
+     {
+      "chemin": "/wp-content/plugins/woocommerce/assets/js/frontend/cart-fragments.min.js",
+      "initiateur": "script",
+      "transfert": 1342,
+      "encode": 1042,
+      "decode": 2927
+     },
+     {
+      "chemin": "/wp-content/plugins/woocommerce/assets/js/frontend/woocommerce.min.js",
+      "initiateur": "script",
+      "transfert": 2095,
+      "encode": 1795,
+      "decode": 4688
+     },
+     {
+      "chemin": "/wp-content/plugins/woocommerce/assets/js/sourcebuster/sourcebuster.min.js",
+      "initiateur": "script",
+      "transfert": 5090,
+      "encode": 4790,
+      "decode": 14996
+     },
+     {
+      "chemin": "/wp-content/plugins/woocommerce/assets/js/frontend/order-attribution.min.js",
+      "initiateur": "script",
+      "transfert": 1485,
+      "encode": 1185,
+      "decode": 2512
+     },
+     {
+      "chemin": "/wp-content/themes/storefront/assets/js/woocommerce/header-cart.min.js",
+      "initiateur": "script",
+      "transfert": 609,
+      "encode": 309,
+      "decode": 532
+     },
+     {
+      "chemin": "/wp-content/themes/storefront/assets/js/footer.min.js",
+      "initiateur": "script",
+      "transfert": 683,
+      "encode": 383,
+      "decode": 747
+     },
+     {
+      "chemin": "/wp-content/themes/storefront/assets/js/woocommerce/extensions/brands.min.js",
+      "initiateur": "script",
+      "transfert": 611,
+      "encode": 311,
+      "decode": 499
+     },
+     {
+      "chemin": "/wp-includes/js/comment-reply.min.js",
+      "initiateur": "script",
+      "transfert": 1650,
+      "encode": 1350,
+      "decode": 2950
+     }
+    ],
+    "indices": [],
+    "marqueurs": {
+     "bloc_panier": false,
+     "bloc_commande": false,
+     "form_panier": false,
+     "form_commande": false,
+     "produit": true
+    }
+   }
+  }
+ ]
+}

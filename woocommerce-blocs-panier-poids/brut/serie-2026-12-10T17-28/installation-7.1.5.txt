@@ -1,0 +1,8 @@
+WordPress 7.1.5 WooCommerce 11.3.1 coming_soon=no
+produit=11 pages_blocs=6,7 pages_codes_courts=12,13
+components.min.js Content-Encoding: gzip
+components.min.js Content-Type: text/javascript
+7.1.5 storefront 4.6.2 blocs panier=/cart/ commande=/checkout/
+7.1.5 storefront 4.6.2 codes-courts panier=/panier-cc/ commande=/commande-cc/
+7.1.5 twentytwentyfive 1.5 blocs panier=/cart/ commande=/checkout/
+7.1.5 twentytwentyfive 1.5 codes-courts panier=/panier-cc/ commande=/commande-cc/
