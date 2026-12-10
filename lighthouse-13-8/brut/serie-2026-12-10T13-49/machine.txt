@@ -1,0 +1,10 @@
+ProductName:		macOS
+ProductVersion:		27.2.1
+BuildVersion:		26B131
+Apple M4 Max
+Google Chrome 158.0.8127.108 
+v26.13.0
+départ 2026-12-10 13:49:42 ; processeur inactif : 89.2 %
+série lantern : début 13:49:42 ; processeur inactif : 79.5 %
+série duree : début 13:56:17 ; processeur inactif : 88.29 %
+fin 2026-12-10 14:43:51 ; processeur inactif : 85.82 %
