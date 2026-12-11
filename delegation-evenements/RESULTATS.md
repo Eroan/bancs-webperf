@@ -45,6 +45,9 @@ Série `serie-p10.json` du 2026-12-11 : 10 passages par cas et par moteur, Playw
 - firefox `span-bouton-desactive` : pointerdown reçu 10/10, mousedown reçu 0/10
 - webkit `bouton-desactive` : pointerdown reçu 10/10, mousedown reçu 0/10
 - webkit `span-bouton-desactive` : pointerdown reçu 10/10, mousedown reçu 0/10
+- chrome `focus-ne-remonte-pas`, journal : `focus-c focusin-b:champ` 10/10
+- firefox `focus-ne-remonte-pas`, journal : `focus-b:document focus-c focusin-b:champ` 10/10
+- webkit `focus-ne-remonte-pas`, journal : `focus-c focusin-b:champ` 10/10
 
 ## Écarts à l'attendu, passage par passage
 

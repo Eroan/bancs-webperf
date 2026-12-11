@@ -71,6 +71,13 @@ for mo in MOTEURS:
         CONSTATS.append(f"- {mo} `{cas}` : pointerdown reçu {pd}/{len(ms)}, mousedown reçu {md}/{len(ms)}")
 temoin('image absente en échec de chargement (complete, naturalWidth 0)', all(m['temoin'] == 'complete=true naturalWidth=0' for m in M if m['cas'] == 'erreur-image'))
 temoin('témoin positif de navigation : `temoin-navigation` navigue dans chaque passage', all(m['url'] == '/autre' for m in M if m['cas'] == 'temoin-navigation'))
+# Constat annexe : journal du cas focus par moteur (focus du document lui-même, à la cible)
+for mo in MOTEURS:
+    ms = [m for m in M if m['cas'] == 'focus-ne-remonte-pas' and m['moteur'] == mo]
+    vus = {}
+    for m in ms:
+        k = ' '.join(noms(m)); vus[k] = vus.get(k, 0) + 1
+    CONSTATS.append(f"- {mo} `focus-ne-remonte-pas`, journal : " + ' ; '.join(f"`{k}` {v}/{len(ms)}" for k, v in vus.items()))
 n_attendu = len(ATTENDUS) * len(MOTEURS) * d['passages']
 temoin(f'série complète : {n_attendu} mesures attendues', len(M) == n_attendu)
 
