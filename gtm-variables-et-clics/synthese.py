@@ -23,9 +23,26 @@ def med(v):
 print(f"# Résultats : {d.name}\n")
 print(f"- Partie A : Chrome {comptes['chrome']}, sans bridage, {len({r['passage'] for r in comptes['res']})} passages")
 print(f"- Partie B : Chrome {serie['chrome']}, processeur ×{serie['taux']}, {serie['passages']} passages par variante")
+cal = d / "calibrage.txt"
+if cal.exists():
+    for ligne in cal.read_text(encoding="utf-8").splitlines():
+        if ligne.startswith("TAUX 460 "):   # « TAUX <cible> <taux> (indice <i>) »
+            print(f"- Calibrage du même lancement : cible 460, taux ×{ligne.split()[2]}, {' '.join(ligne.split()[3:]).strip('()')}")
+        if ligne.startswith("BI_X1 "):
+            print(f"- Indice à ×1 : {ligne.split()[1]}")
+print("- Page de la partie B : 1 000 liens, boutons `#action` et `#temoin`")
 sha = (d / "SHA256SUMS-gtm")
 if sha.exists():
-    print(f"- gtm.js : `{sha.read_text().split()[0]}`")
+    empreinte = sha.read_text().split()[0]
+    print(f"- gtm.js : `{empreinte}`")
+    import hashlib
+    g = Path(__file__).parent / "vendor" / "tiers" / "gtm.js"
+    if g.exists() and hashlib.sha256(g.read_bytes()).hexdigest() == empreinte:
+        src = g.read_text(encoding="utf-8")
+        res = src[src.index('"tags":'):src.index('"predicates":')]
+        print(f"- Conteneur réel (variante `gtm-reel`) : {res.count(chr(34) + 'tag_id' + chr(34))} balises (`tag_id` de `data.resource.tags`)")
+    else:
+        print("- Conteneur réel : nombre de balises non relu (gtm.js local absent ou différent de celui de la série)")
 hotes = sorted({h for r in comptes["res"] + serie["res"] for h in r["hotes_bloques"]})
 print(f"- Hôtes externes coupés (aucun appel sorti) : {', '.join(hotes) if hotes else 'aucun'}\n")
 
@@ -74,5 +91,7 @@ for r in ret:
         ex.setdefault((r["variante"], k), set()).add(n)
 print("\nExécutions de la variable par passage (4 clics : 3 `#action` + témoin) : "
       + ", ".join(f"{v}/{k} = {sorted(n)}" for (v, k), n in ex.items()))
+vis = sorted({len(l["apres_chargement"]["evenements"]) for l in comptes["res"]})
+print(f"Partie A : événements visibles dans `dataLayer` après chargement : {vis}\n")
 evts = {r["variante"]: ",".join(r["evenements"]) for r in ret if r["variante"] != "sans-gtm"}
 print("\nÉvénements de la couche de données à `load` + 3 s : " + "; ".join(f"{v} : {e}" for v, e in evts.items()))

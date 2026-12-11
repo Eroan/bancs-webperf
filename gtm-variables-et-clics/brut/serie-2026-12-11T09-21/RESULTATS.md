@@ -2,7 +2,11 @@
 
 - Partie A : Chrome 159.0.8154.58, sans bridage, 3 passages
 - Partie B : Chrome 159.0.8154.58, processeur ×9, 10 passages par variante
+- Indice à ×1 : 4134.5
+- Calibrage du même lancement : cible 460, taux ×9, indice 434
+- Page de la partie B : 1 000 liens, boutons `#action` et `#temoin`
 - gtm.js : `e67ea938b25056f09e763d8a26ebfb73f976a873e4830d8a45b3eaccbd0b0345`
+- Conteneur réel (variante `gtm-reel`) : 42 balises (`tag_id` de `data.resource.tags`)
 - Hôtes externes coupés (aucun appel sorti) : unpkg.com, www.googletagmanager.com
 
 ## Partie A : exécutions d'une variable JavaScript personnalisée
@@ -35,5 +39,7 @@ Durées en ms, médiane [min, max] sur les passages retenus.
 | gtm-reel | 10 | 275 [256, 315] | 270 | 228 [207, 262] | 104 [98, 145] | 4 [2, 9] | 24 [16, 40] | 17 [10, 27] | 48 [45, 56] |
 
 Exécutions de la variable par passage (4 clics : 3 `#action` + témoin) : gtm-10-webview/W = [40], gtm-10-lit-page/P = [40]
+Partie A : événements visibles dans `dataLayer` après chargement : [3]
+
 
 Événements de la couche de données à `load` + 3 s : gtm-vide : gtm.js,gtm.dom,gtm.load; gtm-ecouteur : gtm.js,gtm.dom,gtm.load; gtm-10-webview : gtm.js,gtm.dom,gtm.load; gtm-10-lit-page : gtm.js,gtm.dom,gtm.load; gtm-10-datalayer : gtm.js,gtm.dom,gtm.load; gtm-reel : gtm.js,custom.navigation,gtm.dom,gtm.load

@@ -147,7 +147,7 @@ Attendus écrits avant la série :
 
 ## Constats de la série (2026-12-11)
 
-Série `brut/serie-2026-12-11T09-21`, sans fenêtre, taux ×9 (indice 438 au calibrage du même
+Série `brut/serie-2026-12-11T09-21`, sans fenêtre, taux ×9 (indice 434 au calibrage du même
 lancement ; ×1 : 4 134,5). Gardes passées à 86,3 % avant le calibrage et 87,6 % avant la série,
 après attente (relevés informatifs de `machine.txt` : 74,3 % au départ, Docker d'une autre session
 à 150 %, et 82,6 % en fin de série). 70 passages sur 70 retenus ; partie A identique sur les trois
