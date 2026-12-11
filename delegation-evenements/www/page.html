@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<title>banc délégation</title>
+<script>
+// Journal du banc, et écouteurs qui doivent exister avant le chargement (cas ordre-inscription, erreur-image)
+window.__j = [];
+window.__cas = new URLSearchParams(location.search).get('cas') || '';
+const j = (x) => window.__j.push(x);
+if (__cas === 'ordre-inscription') {
+  document.addEventListener('click', () => j('A'));
+}
+if (__cas === 'erreur-image') {
+  document.addEventListener('error', (e) => { if (e.target.id === 'absente') j('error-b'); });
+  document.addEventListener('error', (e) => { if (e.target.id === 'absente') j('error-c'); }, true);
+}
+</script>
+<script defer src="/cas.js"></script>
+<style>
+  body { margin: 0; font: 16px/1.4 sans-serif; }
+  #parent { padding: 20px; }
+  #cible, #lien, #off, #champ, svg, #hote-ouvert, #hote-ferme { display: block; margin: 12px 0; }
+  #cible { width: 200px; height: 40px; background: #ddd; }
+</style>
+</head>
+<body>
+<div id="parent">
+  <div id="cible">cible</div>
+  <a id="lien" href="/autre">lien</a>
+  <button id="off" disabled>désactivé <span id="off-span">texte du bouton</span></button>
+  <input id="champ" value="champ">
+  <svg width="120" height="40"><a id="lien-svg" href="/svg"><rect id="rect" width="120" height="40" fill="#99c"/></a></svg>
+  <div id="hote-ouvert"></div>
+  <div id="hote-ferme"></div>
+  <div id="tardif"></div>
+  <div id="non-trouvee"><img id="absente" src="/absente.png" alt="" width="1" height="1"></div>
+</div>
+</body>
+</html>

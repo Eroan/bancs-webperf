@@ -1,0 +1,692 @@
+chrome p1 ordre-inscription        temoin=cible url=/page.html?cas=ordre-inscription H A B
+chrome p1 stop-html                temoin=cible url=/page.html?cas=stop-html document-c html-b
+chrome p1 stop-immediat            temoin=cible url=/page.html?cas=stop-immediat html-1
+chrome p1 stop-simple-meme-noeud   temoin=cible url=/page.html?cas=stop-simple-meme-noeud html-1 html-2
+chrome p1 ajout-pendant-envoi      temoin=cible url=/page.html?cas=ajout-pendant-envoi document-c ajoute-cible ajoute-document-b
+chrome p1 annule-par-ancetre       temoin=lien url=/page.html?cas=annule-par-ancetre parent-annule html-defaultPrevented-true
+chrome p1 temoin-navigation        temoin=lien url=/autre (journal perdu)
+chrome p1 clic-milieu              temoin=lien url=/page.html?cas=clic-milieu {"type":"auxclick","cible":"lien","button":1,"trusted":true}
+chrome p1 clic-ctrl-meta           temoin=lien url=/page.html?cas=clic-ctrl-meta {"type":"click","cible":"lien","button":0,"detail":1,"ctrl":false,"meta":true,"shift":false,"trusted":true}
+chrome p1 clic-maj                 temoin=lien url=/page.html?cas=clic-maj {"type":"click","cible":"lien","button":0,"detail":1,"ctrl":false,"meta":false,"shift":true,"trusted":true}
+chrome p1 entree-lien              temoin=lien url=/page.html?cas=entree-lien {"type":"click","cible":"lien","button":0,"detail":0,"ctrl":false,"meta":false,"shift":false,"trusted":true}
+chrome p1 espace-lien              temoin=lien url=/page.html?cas=espace-lien 
+chrome p1 bouton-desactive         temoin=off url=/page.html?cas=bouton-desactive 
+chrome p1 span-bouton-desactive    temoin=off-span url=/page.html?cas=span-bouton-desactive 
+chrome p1 focus-ne-remonte-pas     temoin=champ url=/page.html?cas=focus-ne-remonte-pas focus-c focusin-b:champ
+chrome p1 erreur-image             temoin=complete=true naturalWidth=0 url=/page.html?cas=erreur-image error-c
+chrome p1 shadow-ouvert            temoin=hote-ouvert url=/page.html?cas=shadow-ouvert {"target":"hote-ouvert","chemin0":"interne"}
+chrome p1 shadow-ferme             temoin=hote-ferme url=/page.html?cas=shadow-ferme {"target":"hote-ferme","chemin0":"hote-ferme"}
+chrome p1 lien-svg                 temoin=rect url=/page.html?cas=lien-svg {"cible":"rect","trouve":"lien-svg","typeHref":"object","url":"lève TypeError","attr":"/svg"}
+chrome p1 lien-ajoute              temoin=lien-tardif url=/page.html?cas=lien-ajoute insere delegue-lien-tardif
+chrome p1 ordre-phases             temoin=cible url=/page.html?cas=ordre-phases window-c document-c html-c body-c parent-c cible-c cible-b parent-b body-b html-b document-b window-b
+chrome p2 stop-html                temoin=cible url=/page.html?cas=stop-html document-c html-b
+chrome p2 stop-immediat            temoin=cible url=/page.html?cas=stop-immediat html-1
+chrome p2 stop-simple-meme-noeud   temoin=cible url=/page.html?cas=stop-simple-meme-noeud html-1 html-2
+chrome p2 ajout-pendant-envoi      temoin=cible url=/page.html?cas=ajout-pendant-envoi document-c ajoute-cible ajoute-document-b
+chrome p2 annule-par-ancetre       temoin=lien url=/page.html?cas=annule-par-ancetre parent-annule html-defaultPrevented-true
+chrome p2 temoin-navigation        temoin=lien url=/autre (journal perdu)
+chrome p2 clic-milieu              temoin=lien url=/page.html?cas=clic-milieu {"type":"auxclick","cible":"lien","button":1,"trusted":true}
+chrome p2 clic-ctrl-meta           temoin=lien url=/page.html?cas=clic-ctrl-meta {"type":"click","cible":"lien","button":0,"detail":1,"ctrl":false,"meta":true,"shift":false,"trusted":true}
+chrome p2 clic-maj                 temoin=lien url=/page.html?cas=clic-maj {"type":"click","cible":"lien","button":0,"detail":1,"ctrl":false,"meta":false,"shift":true,"trusted":true}
+chrome p2 entree-lien              temoin=lien url=/page.html?cas=entree-lien {"type":"click","cible":"lien","button":0,"detail":0,"ctrl":false,"meta":false,"shift":false,"trusted":true}
+chrome p2 espace-lien              temoin=lien url=/page.html?cas=espace-lien 
+chrome p2 bouton-desactive         temoin=off url=/page.html?cas=bouton-desactive 
+chrome p2 span-bouton-desactive    temoin=off-span url=/page.html?cas=span-bouton-desactive 
+chrome p2 focus-ne-remonte-pas     temoin=champ url=/page.html?cas=focus-ne-remonte-pas focus-c focusin-b:champ
+chrome p2 erreur-image             temoin=complete=true naturalWidth=0 url=/page.html?cas=erreur-image error-c
+chrome p2 shadow-ouvert            temoin=hote-ouvert url=/page.html?cas=shadow-ouvert {"target":"hote-ouvert","chemin0":"interne"}
+chrome p2 shadow-ferme             temoin=hote-ferme url=/page.html?cas=shadow-ferme {"target":"hote-ferme","chemin0":"hote-ferme"}
+chrome p2 lien-svg                 temoin=rect url=/page.html?cas=lien-svg {"cible":"rect","trouve":"lien-svg","typeHref":"object","url":"lève TypeError","attr":"/svg"}
+chrome p2 lien-ajoute              temoin=lien-tardif url=/page.html?cas=lien-ajoute insere delegue-lien-tardif
+chrome p2 ordre-phases             temoin=cible url=/page.html?cas=ordre-phases window-c document-c html-c body-c parent-c cible-c cible-b parent-b body-b html-b document-b window-b
+chrome p2 ordre-inscription        temoin=cible url=/page.html?cas=ordre-inscription H A B
+chrome p3 stop-immediat            temoin=cible url=/page.html?cas=stop-immediat html-1
+chrome p3 stop-simple-meme-noeud   temoin=cible url=/page.html?cas=stop-simple-meme-noeud html-1 html-2
+chrome p3 ajout-pendant-envoi      temoin=cible url=/page.html?cas=ajout-pendant-envoi document-c ajoute-cible ajoute-document-b
+chrome p3 annule-par-ancetre       temoin=lien url=/page.html?cas=annule-par-ancetre parent-annule html-defaultPrevented-true
+chrome p3 temoin-navigation        temoin=lien url=/autre (journal perdu)
+chrome p3 clic-milieu              temoin=lien url=/page.html?cas=clic-milieu {"type":"auxclick","cible":"lien","button":1,"trusted":true}
+chrome p3 clic-ctrl-meta           temoin=lien url=/page.html?cas=clic-ctrl-meta {"type":"click","cible":"lien","button":0,"detail":1,"ctrl":false,"meta":true,"shift":false,"trusted":true}
+chrome p3 clic-maj                 temoin=lien url=/page.html?cas=clic-maj {"type":"click","cible":"lien","button":0,"detail":1,"ctrl":false,"meta":false,"shift":true,"trusted":true}
+chrome p3 entree-lien              temoin=lien url=/page.html?cas=entree-lien {"type":"click","cible":"lien","button":0,"detail":0,"ctrl":false,"meta":false,"shift":false,"trusted":true}
+chrome p3 espace-lien              temoin=lien url=/page.html?cas=espace-lien 
+chrome p3 bouton-desactive         temoin=off url=/page.html?cas=bouton-desactive 
+chrome p3 span-bouton-desactive    temoin=off-span url=/page.html?cas=span-bouton-desactive 
+chrome p3 focus-ne-remonte-pas     temoin=champ url=/page.html?cas=focus-ne-remonte-pas focus-c focusin-b:champ
+chrome p3 erreur-image             temoin=complete=true naturalWidth=0 url=/page.html?cas=erreur-image error-c
+chrome p3 shadow-ouvert            temoin=hote-ouvert url=/page.html?cas=shadow-ouvert {"target":"hote-ouvert","chemin0":"interne"}
+chrome p3 shadow-ferme             temoin=hote-ferme url=/page.html?cas=shadow-ferme {"target":"hote-ferme","chemin0":"hote-ferme"}
+chrome p3 lien-svg                 temoin=rect url=/page.html?cas=lien-svg {"cible":"rect","trouve":"lien-svg","typeHref":"object","url":"lève TypeError","attr":"/svg"}
+chrome p3 lien-ajoute              temoin=lien-tardif url=/page.html?cas=lien-ajoute insere delegue-lien-tardif
+chrome p3 ordre-phases             temoin=cible url=/page.html?cas=ordre-phases window-c document-c html-c body-c parent-c cible-c cible-b parent-b body-b html-b document-b window-b
+chrome p3 ordre-inscription        temoin=cible url=/page.html?cas=ordre-inscription H A B
+chrome p3 stop-html                temoin=cible url=/page.html?cas=stop-html document-c html-b
+chrome p4 stop-simple-meme-noeud   temoin=cible url=/page.html?cas=stop-simple-meme-noeud html-1 html-2
+chrome p4 ajout-pendant-envoi      temoin=cible url=/page.html?cas=ajout-pendant-envoi document-c ajoute-cible ajoute-document-b
+chrome p4 annule-par-ancetre       temoin=lien url=/page.html?cas=annule-par-ancetre parent-annule html-defaultPrevented-true
+chrome p4 temoin-navigation        temoin=lien url=/autre (journal perdu)
+chrome p4 clic-milieu              temoin=lien url=/page.html?cas=clic-milieu {"type":"auxclick","cible":"lien","button":1,"trusted":true}
+chrome p4 clic-ctrl-meta           temoin=lien url=/page.html?cas=clic-ctrl-meta {"type":"click","cible":"lien","button":0,"detail":1,"ctrl":false,"meta":true,"shift":false,"trusted":true}
+chrome p4 clic-maj                 temoin=lien url=/page.html?cas=clic-maj {"type":"click","cible":"lien","button":0,"detail":1,"ctrl":false,"meta":false,"shift":true,"trusted":true}
+chrome p4 entree-lien              temoin=lien url=/page.html?cas=entree-lien {"type":"click","cible":"lien","button":0,"detail":0,"ctrl":false,"meta":false,"shift":false,"trusted":true}
+chrome p4 espace-lien              temoin=lien url=/page.html?cas=espace-lien 
+chrome p4 bouton-desactive         temoin=off url=/page.html?cas=bouton-desactive 
+chrome p4 span-bouton-desactive    temoin=off-span url=/page.html?cas=span-bouton-desactive 
+chrome p4 focus-ne-remonte-pas     temoin=champ url=/page.html?cas=focus-ne-remonte-pas focus-c focusin-b:champ
+chrome p4 erreur-image             temoin=complete=true naturalWidth=0 url=/page.html?cas=erreur-image error-c
+chrome p4 shadow-ouvert            temoin=hote-ouvert url=/page.html?cas=shadow-ouvert {"target":"hote-ouvert","chemin0":"interne"}
+chrome p4 shadow-ferme             temoin=hote-ferme url=/page.html?cas=shadow-ferme {"target":"hote-ferme","chemin0":"hote-ferme"}
+chrome p4 lien-svg                 temoin=rect url=/page.html?cas=lien-svg {"cible":"rect","trouve":"lien-svg","typeHref":"object","url":"lève TypeError","attr":"/svg"}
+chrome p4 lien-ajoute              temoin=lien-tardif url=/page.html?cas=lien-ajoute insere delegue-lien-tardif
+chrome p4 ordre-phases             temoin=cible url=/page.html?cas=ordre-phases window-c document-c html-c body-c parent-c cible-c cible-b parent-b body-b html-b document-b window-b
+chrome p4 ordre-inscription        temoin=cible url=/page.html?cas=ordre-inscription H A B
+chrome p4 stop-html                temoin=cible url=/page.html?cas=stop-html document-c html-b
+chrome p4 stop-immediat            temoin=cible url=/page.html?cas=stop-immediat html-1
+chrome p5 ajout-pendant-envoi      temoin=cible url=/page.html?cas=ajout-pendant-envoi document-c ajoute-cible ajoute-document-b
+chrome p5 annule-par-ancetre       temoin=lien url=/page.html?cas=annule-par-ancetre parent-annule html-defaultPrevented-true
+chrome p5 temoin-navigation        temoin=lien url=/autre (journal perdu)
+chrome p5 clic-milieu              temoin=lien url=/page.html?cas=clic-milieu {"type":"auxclick","cible":"lien","button":1,"trusted":true}
+chrome p5 clic-ctrl-meta           temoin=lien url=/page.html?cas=clic-ctrl-meta {"type":"click","cible":"lien","button":0,"detail":1,"ctrl":false,"meta":true,"shift":false,"trusted":true}
+chrome p5 clic-maj                 temoin=lien url=/page.html?cas=clic-maj {"type":"click","cible":"lien","button":0,"detail":1,"ctrl":false,"meta":false,"shift":true,"trusted":true}
+chrome p5 entree-lien              temoin=lien url=/page.html?cas=entree-lien {"type":"click","cible":"lien","button":0,"detail":0,"ctrl":false,"meta":false,"shift":false,"trusted":true}
+chrome p5 espace-lien              temoin=lien url=/page.html?cas=espace-lien 
+chrome p5 bouton-desactive         temoin=off url=/page.html?cas=bouton-desactive 
+chrome p5 span-bouton-desactive    temoin=off-span url=/page.html?cas=span-bouton-desactive 
+chrome p5 focus-ne-remonte-pas     temoin=champ url=/page.html?cas=focus-ne-remonte-pas focus-c focusin-b:champ
+chrome p5 erreur-image             temoin=complete=true naturalWidth=0 url=/page.html?cas=erreur-image error-c
+chrome p5 shadow-ouvert            temoin=hote-ouvert url=/page.html?cas=shadow-ouvert {"target":"hote-ouvert","chemin0":"interne"}
+chrome p5 shadow-ferme             temoin=hote-ferme url=/page.html?cas=shadow-ferme {"target":"hote-ferme","chemin0":"hote-ferme"}
+chrome p5 lien-svg                 temoin=rect url=/page.html?cas=lien-svg {"cible":"rect","trouve":"lien-svg","typeHref":"object","url":"lève TypeError","attr":"/svg"}
+chrome p5 lien-ajoute              temoin=lien-tardif url=/page.html?cas=lien-ajoute insere delegue-lien-tardif
+chrome p5 ordre-phases             temoin=cible url=/page.html?cas=ordre-phases window-c document-c html-c body-c parent-c cible-c cible-b parent-b body-b html-b document-b window-b
+chrome p5 ordre-inscription        temoin=cible url=/page.html?cas=ordre-inscription H A B
+chrome p5 stop-html                temoin=cible url=/page.html?cas=stop-html document-c html-b
+chrome p5 stop-immediat            temoin=cible url=/page.html?cas=stop-immediat html-1
+chrome p5 stop-simple-meme-noeud   temoin=cible url=/page.html?cas=stop-simple-meme-noeud html-1 html-2
+chrome p6 annule-par-ancetre       temoin=lien url=/page.html?cas=annule-par-ancetre parent-annule html-defaultPrevented-true
+chrome p6 temoin-navigation        temoin=lien url=/autre (journal perdu)
+chrome p6 clic-milieu              temoin=lien url=/page.html?cas=clic-milieu {"type":"auxclick","cible":"lien","button":1,"trusted":true}
+chrome p6 clic-ctrl-meta           temoin=lien url=/page.html?cas=clic-ctrl-meta {"type":"click","cible":"lien","button":0,"detail":1,"ctrl":false,"meta":true,"shift":false,"trusted":true}
+chrome p6 clic-maj                 temoin=lien url=/page.html?cas=clic-maj {"type":"click","cible":"lien","button":0,"detail":1,"ctrl":false,"meta":false,"shift":true,"trusted":true}
+chrome p6 entree-lien              temoin=lien url=/page.html?cas=entree-lien {"type":"click","cible":"lien","button":0,"detail":0,"ctrl":false,"meta":false,"shift":false,"trusted":true}
+chrome p6 espace-lien              temoin=lien url=/page.html?cas=espace-lien 
+chrome p6 bouton-desactive         temoin=off url=/page.html?cas=bouton-desactive 
+chrome p6 span-bouton-desactive    temoin=off-span url=/page.html?cas=span-bouton-desactive 
+chrome p6 focus-ne-remonte-pas     temoin=champ url=/page.html?cas=focus-ne-remonte-pas focus-c focusin-b:champ
+chrome p6 erreur-image             temoin=complete=true naturalWidth=0 url=/page.html?cas=erreur-image error-c
+chrome p6 shadow-ouvert            temoin=hote-ouvert url=/page.html?cas=shadow-ouvert {"target":"hote-ouvert","chemin0":"interne"}
+chrome p6 shadow-ferme             temoin=hote-ferme url=/page.html?cas=shadow-ferme {"target":"hote-ferme","chemin0":"hote-ferme"}
+chrome p6 lien-svg                 temoin=rect url=/page.html?cas=lien-svg {"cible":"rect","trouve":"lien-svg","typeHref":"object","url":"lève TypeError","attr":"/svg"}
+chrome p6 lien-ajoute              temoin=lien-tardif url=/page.html?cas=lien-ajoute insere delegue-lien-tardif
+chrome p6 ordre-phases             temoin=cible url=/page.html?cas=ordre-phases window-c document-c html-c body-c parent-c cible-c cible-b parent-b body-b html-b document-b window-b
+chrome p6 ordre-inscription        temoin=cible url=/page.html?cas=ordre-inscription H A B
+chrome p6 stop-html                temoin=cible url=/page.html?cas=stop-html document-c html-b
+chrome p6 stop-immediat            temoin=cible url=/page.html?cas=stop-immediat html-1
+chrome p6 stop-simple-meme-noeud   temoin=cible url=/page.html?cas=stop-simple-meme-noeud html-1 html-2
+chrome p6 ajout-pendant-envoi      temoin=cible url=/page.html?cas=ajout-pendant-envoi document-c ajoute-cible ajoute-document-b
+chrome p7 temoin-navigation        temoin=lien url=/autre (journal perdu)
+chrome p7 clic-milieu              temoin=lien url=/page.html?cas=clic-milieu {"type":"auxclick","cible":"lien","button":1,"trusted":true}
+chrome p7 clic-ctrl-meta           temoin=lien url=/page.html?cas=clic-ctrl-meta {"type":"click","cible":"lien","button":0,"detail":1,"ctrl":false,"meta":true,"shift":false,"trusted":true}
+chrome p7 clic-maj                 temoin=lien url=/page.html?cas=clic-maj {"type":"click","cible":"lien","button":0,"detail":1,"ctrl":false,"meta":false,"shift":true,"trusted":true}
+chrome p7 entree-lien              temoin=lien url=/page.html?cas=entree-lien {"type":"click","cible":"lien","button":0,"detail":0,"ctrl":false,"meta":false,"shift":false,"trusted":true}
+chrome p7 espace-lien              temoin=lien url=/page.html?cas=espace-lien 
+chrome p7 bouton-desactive         temoin=off url=/page.html?cas=bouton-desactive 
+chrome p7 span-bouton-desactive    temoin=off-span url=/page.html?cas=span-bouton-desactive 
+chrome p7 focus-ne-remonte-pas     temoin=champ url=/page.html?cas=focus-ne-remonte-pas focus-c focusin-b:champ
+chrome p7 erreur-image             temoin=complete=true naturalWidth=0 url=/page.html?cas=erreur-image error-c
+chrome p7 shadow-ouvert            temoin=hote-ouvert url=/page.html?cas=shadow-ouvert {"target":"hote-ouvert","chemin0":"interne"}
+chrome p7 shadow-ferme             temoin=hote-ferme url=/page.html?cas=shadow-ferme {"target":"hote-ferme","chemin0":"hote-ferme"}
+chrome p7 lien-svg                 temoin=rect url=/page.html?cas=lien-svg {"cible":"rect","trouve":"lien-svg","typeHref":"object","url":"lève TypeError","attr":"/svg"}
+chrome p7 lien-ajoute              temoin=lien-tardif url=/page.html?cas=lien-ajoute insere delegue-lien-tardif
+chrome p7 ordre-phases             temoin=cible url=/page.html?cas=ordre-phases window-c document-c html-c body-c parent-c cible-c cible-b parent-b body-b html-b document-b window-b
+chrome p7 ordre-inscription        temoin=cible url=/page.html?cas=ordre-inscription H A B
+chrome p7 stop-html                temoin=cible url=/page.html?cas=stop-html document-c html-b
+chrome p7 stop-immediat            temoin=cible url=/page.html?cas=stop-immediat html-1
+chrome p7 stop-simple-meme-noeud   temoin=cible url=/page.html?cas=stop-simple-meme-noeud html-1 html-2
+chrome p7 ajout-pendant-envoi      temoin=cible url=/page.html?cas=ajout-pendant-envoi document-c ajoute-cible ajoute-document-b
+chrome p7 annule-par-ancetre       temoin=lien url=/page.html?cas=annule-par-ancetre parent-annule html-defaultPrevented-true
+chrome p8 clic-milieu              temoin=lien url=/page.html?cas=clic-milieu {"type":"auxclick","cible":"lien","button":1,"trusted":true}
+chrome p8 clic-ctrl-meta           temoin=lien url=/page.html?cas=clic-ctrl-meta {"type":"click","cible":"lien","button":0,"detail":1,"ctrl":false,"meta":true,"shift":false,"trusted":true}
+chrome p8 clic-maj                 temoin=lien url=/page.html?cas=clic-maj {"type":"click","cible":"lien","button":0,"detail":1,"ctrl":false,"meta":false,"shift":true,"trusted":true}
+chrome p8 entree-lien              temoin=lien url=/page.html?cas=entree-lien {"type":"click","cible":"lien","button":0,"detail":0,"ctrl":false,"meta":false,"shift":false,"trusted":true}
+chrome p8 espace-lien              temoin=lien url=/page.html?cas=espace-lien 
+chrome p8 bouton-desactive         temoin=off url=/page.html?cas=bouton-desactive 
+chrome p8 span-bouton-desactive    temoin=off-span url=/page.html?cas=span-bouton-desactive 
+chrome p8 focus-ne-remonte-pas     temoin=champ url=/page.html?cas=focus-ne-remonte-pas focus-c focusin-b:champ
+chrome p8 erreur-image             temoin=complete=true naturalWidth=0 url=/page.html?cas=erreur-image error-c
+chrome p8 shadow-ouvert            temoin=hote-ouvert url=/page.html?cas=shadow-ouvert {"target":"hote-ouvert","chemin0":"interne"}
+chrome p8 shadow-ferme             temoin=hote-ferme url=/page.html?cas=shadow-ferme {"target":"hote-ferme","chemin0":"hote-ferme"}
+chrome p8 lien-svg                 temoin=rect url=/page.html?cas=lien-svg {"cible":"rect","trouve":"lien-svg","typeHref":"object","url":"lève TypeError","attr":"/svg"}
+chrome p8 lien-ajoute              temoin=lien-tardif url=/page.html?cas=lien-ajoute insere delegue-lien-tardif
+chrome p8 ordre-phases             temoin=cible url=/page.html?cas=ordre-phases window-c document-c html-c body-c parent-c cible-c cible-b parent-b body-b html-b document-b window-b
+chrome p8 ordre-inscription        temoin=cible url=/page.html?cas=ordre-inscription H A B
+chrome p8 stop-html                temoin=cible url=/page.html?cas=stop-html document-c html-b
+chrome p8 stop-immediat            temoin=cible url=/page.html?cas=stop-immediat html-1
+chrome p8 stop-simple-meme-noeud   temoin=cible url=/page.html?cas=stop-simple-meme-noeud html-1 html-2
+chrome p8 ajout-pendant-envoi      temoin=cible url=/page.html?cas=ajout-pendant-envoi document-c ajoute-cible ajoute-document-b
+chrome p8 annule-par-ancetre       temoin=lien url=/page.html?cas=annule-par-ancetre parent-annule html-defaultPrevented-true
+chrome p8 temoin-navigation        temoin=lien url=/autre (journal perdu)
+chrome p9 clic-ctrl-meta           temoin=lien url=/page.html?cas=clic-ctrl-meta {"type":"click","cible":"lien","button":0,"detail":1,"ctrl":false,"meta":true,"shift":false,"trusted":true}
+chrome p9 clic-maj                 temoin=lien url=/page.html?cas=clic-maj {"type":"click","cible":"lien","button":0,"detail":1,"ctrl":false,"meta":false,"shift":true,"trusted":true}
+chrome p9 entree-lien              temoin=lien url=/page.html?cas=entree-lien {"type":"click","cible":"lien","button":0,"detail":0,"ctrl":false,"meta":false,"shift":false,"trusted":true}
+chrome p9 espace-lien              temoin=lien url=/page.html?cas=espace-lien 
+chrome p9 bouton-desactive         temoin=off url=/page.html?cas=bouton-desactive 
+chrome p9 span-bouton-desactive    temoin=off-span url=/page.html?cas=span-bouton-desactive 
+chrome p9 focus-ne-remonte-pas     temoin=champ url=/page.html?cas=focus-ne-remonte-pas focus-c focusin-b:champ
+chrome p9 erreur-image             temoin=complete=true naturalWidth=0 url=/page.html?cas=erreur-image error-c
+chrome p9 shadow-ouvert            temoin=hote-ouvert url=/page.html?cas=shadow-ouvert {"target":"hote-ouvert","chemin0":"interne"}
+chrome p9 shadow-ferme             temoin=hote-ferme url=/page.html?cas=shadow-ferme {"target":"hote-ferme","chemin0":"hote-ferme"}
+chrome p9 lien-svg                 temoin=rect url=/page.html?cas=lien-svg {"cible":"rect","trouve":"lien-svg","typeHref":"object","url":"lève TypeError","attr":"/svg"}
+chrome p9 lien-ajoute              temoin=lien-tardif url=/page.html?cas=lien-ajoute insere delegue-lien-tardif
+chrome p9 ordre-phases             temoin=cible url=/page.html?cas=ordre-phases window-c document-c html-c body-c parent-c cible-c cible-b parent-b body-b html-b document-b window-b
+chrome p9 ordre-inscription        temoin=cible url=/page.html?cas=ordre-inscription H A B
+chrome p9 stop-html                temoin=cible url=/page.html?cas=stop-html document-c html-b
+chrome p9 stop-immediat            temoin=cible url=/page.html?cas=stop-immediat html-1
+chrome p9 stop-simple-meme-noeud   temoin=cible url=/page.html?cas=stop-simple-meme-noeud html-1 html-2
+chrome p9 ajout-pendant-envoi      temoin=cible url=/page.html?cas=ajout-pendant-envoi document-c ajoute-cible ajoute-document-b
+chrome p9 annule-par-ancetre       temoin=lien url=/page.html?cas=annule-par-ancetre parent-annule html-defaultPrevented-true
+chrome p9 temoin-navigation        temoin=lien url=/autre (journal perdu)
+chrome p9 clic-milieu              temoin=lien url=/page.html?cas=clic-milieu {"type":"auxclick","cible":"lien","button":1,"trusted":true}
+chrome p10 clic-maj                 temoin=lien url=/page.html?cas=clic-maj {"type":"click","cible":"lien","button":0,"detail":1,"ctrl":false,"meta":false,"shift":true,"trusted":true}
+chrome p10 entree-lien              temoin=lien url=/page.html?cas=entree-lien {"type":"click","cible":"lien","button":0,"detail":0,"ctrl":false,"meta":false,"shift":false,"trusted":true}
+chrome p10 espace-lien              temoin=lien url=/page.html?cas=espace-lien 
+chrome p10 bouton-desactive         temoin=off url=/page.html?cas=bouton-desactive 
+chrome p10 span-bouton-desactive    temoin=off-span url=/page.html?cas=span-bouton-desactive 
+chrome p10 focus-ne-remonte-pas     temoin=champ url=/page.html?cas=focus-ne-remonte-pas focus-c focusin-b:champ
+chrome p10 erreur-image             temoin=complete=true naturalWidth=0 url=/page.html?cas=erreur-image error-c
+chrome p10 shadow-ouvert            temoin=hote-ouvert url=/page.html?cas=shadow-ouvert {"target":"hote-ouvert","chemin0":"interne"}
+chrome p10 shadow-ferme             temoin=hote-ferme url=/page.html?cas=shadow-ferme {"target":"hote-ferme","chemin0":"hote-ferme"}
+chrome p10 lien-svg                 temoin=rect url=/page.html?cas=lien-svg {"cible":"rect","trouve":"lien-svg","typeHref":"object","url":"lève TypeError","attr":"/svg"}
+chrome p10 lien-ajoute              temoin=lien-tardif url=/page.html?cas=lien-ajoute insere delegue-lien-tardif
+chrome p10 ordre-phases             temoin=cible url=/page.html?cas=ordre-phases window-c document-c html-c body-c parent-c cible-c cible-b parent-b body-b html-b document-b window-b
+chrome p10 ordre-inscription        temoin=cible url=/page.html?cas=ordre-inscription H A B
+chrome p10 stop-html                temoin=cible url=/page.html?cas=stop-html document-c html-b
+chrome p10 stop-immediat            temoin=cible url=/page.html?cas=stop-immediat html-1
+chrome p10 stop-simple-meme-noeud   temoin=cible url=/page.html?cas=stop-simple-meme-noeud html-1 html-2
+chrome p10 ajout-pendant-envoi      temoin=cible url=/page.html?cas=ajout-pendant-envoi document-c ajoute-cible ajoute-document-b
+chrome p10 annule-par-ancetre       temoin=lien url=/page.html?cas=annule-par-ancetre parent-annule html-defaultPrevented-true
+chrome p10 temoin-navigation        temoin=lien url=/autre (journal perdu)
+chrome p10 clic-milieu              temoin=lien url=/page.html?cas=clic-milieu {"type":"auxclick","cible":"lien","button":1,"trusted":true}
+chrome p10 clic-ctrl-meta           temoin=lien url=/page.html?cas=clic-ctrl-meta {"type":"click","cible":"lien","button":0,"detail":1,"ctrl":false,"meta":true,"shift":false,"trusted":true}
+firefox p1 ordre-inscription        temoin=cible url=/page.html?cas=ordre-inscription H A B
+firefox p1 stop-html                temoin=cible url=/page.html?cas=stop-html document-c html-b
+firefox p1 stop-immediat            temoin=cible url=/page.html?cas=stop-immediat html-1
+firefox p1 stop-simple-meme-noeud   temoin=cible url=/page.html?cas=stop-simple-meme-noeud html-1 html-2
+firefox p1 ajout-pendant-envoi      temoin=cible url=/page.html?cas=ajout-pendant-envoi document-c ajoute-cible ajoute-document-b
+firefox p1 annule-par-ancetre       temoin=lien url=/page.html?cas=annule-par-ancetre parent-annule html-defaultPrevented-true
+firefox p1 temoin-navigation        temoin=lien url=/autre (journal perdu)
+firefox p1 clic-milieu              temoin=lien url=/page.html?cas=clic-milieu {"type":"auxclick","cible":"lien","button":1,"trusted":true}
+firefox p1 clic-ctrl-meta           temoin=lien url=/page.html?cas=clic-ctrl-meta {"type":"click","cible":"lien","button":0,"detail":1,"ctrl":false,"meta":true,"shift":false,"trusted":true}
+firefox p1 clic-maj                 temoin=lien url=/page.html?cas=clic-maj {"type":"click","cible":"lien","button":0,"detail":1,"ctrl":false,"meta":false,"shift":true,"trusted":true}
+firefox p1 entree-lien              temoin=lien url=/page.html?cas=entree-lien {"type":"click","cible":"lien","button":0,"detail":1,"ctrl":false,"meta":false,"shift":false,"trusted":true}
+firefox p1 espace-lien              temoin=lien url=/page.html?cas=espace-lien 
+firefox p1 bouton-desactive         temoin=off url=/page.html?cas=bouton-desactive 
+firefox p1 span-bouton-desactive    temoin=off-span url=/page.html?cas=span-bouton-desactive 
+firefox p1 focus-ne-remonte-pas     temoin=champ url=/page.html?cas=focus-ne-remonte-pas focus-b:document focus-c focusin-b:champ
+firefox p1 erreur-image             temoin=complete=true naturalWidth=0 url=/page.html?cas=erreur-image error-c
+firefox p1 shadow-ouvert            temoin=hote-ouvert url=/page.html?cas=shadow-ouvert {"target":"hote-ouvert","chemin0":"interne"}
+firefox p1 shadow-ferme             temoin=hote-ferme url=/page.html?cas=shadow-ferme {"target":"hote-ferme","chemin0":"hote-ferme"}
+firefox p1 lien-svg                 temoin=rect url=/page.html?cas=lien-svg {"cible":"rect","trouve":"lien-svg","typeHref":"object","url":"lève TypeError","attr":"/svg"}
+firefox p1 lien-ajoute              temoin=lien-tardif url=/page.html?cas=lien-ajoute insere delegue-lien-tardif
+firefox p1 ordre-phases             temoin=cible url=/page.html?cas=ordre-phases window-c document-c html-c body-c parent-c cible-c cible-b parent-b body-b html-b document-b window-b
+firefox p2 stop-html                temoin=cible url=/page.html?cas=stop-html document-c html-b
+firefox p2 stop-immediat            temoin=cible url=/page.html?cas=stop-immediat html-1
+firefox p2 stop-simple-meme-noeud   temoin=cible url=/page.html?cas=stop-simple-meme-noeud html-1 html-2
+firefox p2 ajout-pendant-envoi      temoin=cible url=/page.html?cas=ajout-pendant-envoi document-c ajoute-cible ajoute-document-b
+firefox p2 annule-par-ancetre       temoin=lien url=/page.html?cas=annule-par-ancetre parent-annule html-defaultPrevented-true
+firefox p2 temoin-navigation        temoin=lien url=/autre (journal perdu)
+firefox p2 clic-milieu              temoin=lien url=/page.html?cas=clic-milieu {"type":"auxclick","cible":"lien","button":1,"trusted":true}
+firefox p2 clic-ctrl-meta           temoin=lien url=/page.html?cas=clic-ctrl-meta {"type":"click","cible":"lien","button":0,"detail":1,"ctrl":false,"meta":true,"shift":false,"trusted":true}
+firefox p2 clic-maj                 temoin=lien url=/page.html?cas=clic-maj {"type":"click","cible":"lien","button":0,"detail":1,"ctrl":false,"meta":false,"shift":true,"trusted":true}
+firefox p2 entree-lien              temoin=lien url=/page.html?cas=entree-lien {"type":"click","cible":"lien","button":0,"detail":1,"ctrl":false,"meta":false,"shift":false,"trusted":true}
+firefox p2 espace-lien              temoin=lien url=/page.html?cas=espace-lien 
+firefox p2 bouton-desactive         temoin=off url=/page.html?cas=bouton-desactive 
+firefox p2 span-bouton-desactive    temoin=off-span url=/page.html?cas=span-bouton-desactive 
+firefox p2 focus-ne-remonte-pas     temoin=champ url=/page.html?cas=focus-ne-remonte-pas focus-b:document focus-c focusin-b:champ
+firefox p2 erreur-image             temoin=complete=true naturalWidth=0 url=/page.html?cas=erreur-image error-c
+firefox p2 shadow-ouvert            temoin=hote-ouvert url=/page.html?cas=shadow-ouvert {"target":"hote-ouvert","chemin0":"interne"}
+firefox p2 shadow-ferme             temoin=hote-ferme url=/page.html?cas=shadow-ferme {"target":"hote-ferme","chemin0":"hote-ferme"}
+firefox p2 lien-svg                 temoin=rect url=/page.html?cas=lien-svg {"cible":"rect","trouve":"lien-svg","typeHref":"object","url":"lève TypeError","attr":"/svg"}
+firefox p2 lien-ajoute              temoin=lien-tardif url=/page.html?cas=lien-ajoute insere delegue-lien-tardif
+firefox p2 ordre-phases             temoin=cible url=/page.html?cas=ordre-phases window-c document-c html-c body-c parent-c cible-c cible-b parent-b body-b html-b document-b window-b
+firefox p2 ordre-inscription        temoin=cible url=/page.html?cas=ordre-inscription H A B
+firefox p3 stop-immediat            temoin=cible url=/page.html?cas=stop-immediat html-1
+firefox p3 stop-simple-meme-noeud   temoin=cible url=/page.html?cas=stop-simple-meme-noeud html-1 html-2
+firefox p3 ajout-pendant-envoi      temoin=cible url=/page.html?cas=ajout-pendant-envoi document-c ajoute-cible ajoute-document-b
+firefox p3 annule-par-ancetre       temoin=lien url=/page.html?cas=annule-par-ancetre parent-annule html-defaultPrevented-true
+firefox p3 temoin-navigation        temoin=lien url=/autre (journal perdu)
+firefox p3 clic-milieu              temoin=lien url=/page.html?cas=clic-milieu {"type":"auxclick","cible":"lien","button":1,"trusted":true}
+firefox p3 clic-ctrl-meta           temoin=lien url=/page.html?cas=clic-ctrl-meta {"type":"click","cible":"lien","button":0,"detail":1,"ctrl":false,"meta":true,"shift":false,"trusted":true}
+firefox p3 clic-maj                 temoin=lien url=/page.html?cas=clic-maj {"type":"click","cible":"lien","button":0,"detail":1,"ctrl":false,"meta":false,"shift":true,"trusted":true}
+firefox p3 entree-lien              temoin=lien url=/page.html?cas=entree-lien {"type":"click","cible":"lien","button":0,"detail":1,"ctrl":false,"meta":false,"shift":false,"trusted":true}
+firefox p3 espace-lien              temoin=lien url=/page.html?cas=espace-lien 
+firefox p3 bouton-desactive         temoin=off url=/page.html?cas=bouton-desactive 
+firefox p3 span-bouton-desactive    temoin=off-span url=/page.html?cas=span-bouton-desactive 
+firefox p3 focus-ne-remonte-pas     temoin=champ url=/page.html?cas=focus-ne-remonte-pas focus-b:document focus-c focusin-b:champ
+firefox p3 erreur-image             temoin=complete=true naturalWidth=0 url=/page.html?cas=erreur-image error-c
+firefox p3 shadow-ouvert            temoin=hote-ouvert url=/page.html?cas=shadow-ouvert {"target":"hote-ouvert","chemin0":"interne"}
+firefox p3 shadow-ferme             temoin=hote-ferme url=/page.html?cas=shadow-ferme {"target":"hote-ferme","chemin0":"hote-ferme"}
+firefox p3 lien-svg                 temoin=rect url=/page.html?cas=lien-svg {"cible":"rect","trouve":"lien-svg","typeHref":"object","url":"lève TypeError","attr":"/svg"}
+firefox p3 lien-ajoute              temoin=lien-tardif url=/page.html?cas=lien-ajoute insere delegue-lien-tardif
+firefox p3 ordre-phases             temoin=cible url=/page.html?cas=ordre-phases window-c document-c html-c body-c parent-c cible-c cible-b parent-b body-b html-b document-b window-b
+firefox p3 ordre-inscription        temoin=cible url=/page.html?cas=ordre-inscription H A B
+firefox p3 stop-html                temoin=cible url=/page.html?cas=stop-html document-c html-b
+firefox p4 stop-simple-meme-noeud   temoin=cible url=/page.html?cas=stop-simple-meme-noeud html-1 html-2
+firefox p4 ajout-pendant-envoi      temoin=cible url=/page.html?cas=ajout-pendant-envoi document-c ajoute-cible ajoute-document-b
+firefox p4 annule-par-ancetre       temoin=lien url=/page.html?cas=annule-par-ancetre parent-annule html-defaultPrevented-true
+firefox p4 temoin-navigation        temoin=lien url=/autre (journal perdu)
+firefox p4 clic-milieu              temoin=lien url=/page.html?cas=clic-milieu {"type":"auxclick","cible":"lien","button":1,"trusted":true}
+firefox p4 clic-ctrl-meta           temoin=lien url=/page.html?cas=clic-ctrl-meta {"type":"click","cible":"lien","button":0,"detail":1,"ctrl":false,"meta":true,"shift":false,"trusted":true}
+firefox p4 clic-maj                 temoin=lien url=/page.html?cas=clic-maj {"type":"click","cible":"lien","button":0,"detail":1,"ctrl":false,"meta":false,"shift":true,"trusted":true}
+firefox p4 entree-lien              temoin=lien url=/page.html?cas=entree-lien {"type":"click","cible":"lien","button":0,"detail":1,"ctrl":false,"meta":false,"shift":false,"trusted":true}
+firefox p4 espace-lien              temoin=lien url=/page.html?cas=espace-lien 
+firefox p4 bouton-desactive         temoin=off url=/page.html?cas=bouton-desactive 
+firefox p4 span-bouton-desactive    temoin=off-span url=/page.html?cas=span-bouton-desactive 
+firefox p4 focus-ne-remonte-pas     temoin=champ url=/page.html?cas=focus-ne-remonte-pas focus-b:document focus-c focusin-b:champ
+firefox p4 erreur-image             temoin=complete=true naturalWidth=0 url=/page.html?cas=erreur-image error-c
+firefox p4 shadow-ouvert            temoin=hote-ouvert url=/page.html?cas=shadow-ouvert {"target":"hote-ouvert","chemin0":"interne"}
+firefox p4 shadow-ferme             temoin=hote-ferme url=/page.html?cas=shadow-ferme {"target":"hote-ferme","chemin0":"hote-ferme"}
+firefox p4 lien-svg                 temoin=rect url=/page.html?cas=lien-svg {"cible":"rect","trouve":"lien-svg","typeHref":"object","url":"lève TypeError","attr":"/svg"}
+firefox p4 lien-ajoute              temoin=lien-tardif url=/page.html?cas=lien-ajoute insere delegue-lien-tardif
+firefox p4 ordre-phases             temoin=cible url=/page.html?cas=ordre-phases window-c document-c html-c body-c parent-c cible-c cible-b parent-b body-b html-b document-b window-b
+firefox p4 ordre-inscription        temoin=cible url=/page.html?cas=ordre-inscription H A B
+firefox p4 stop-html                temoin=cible url=/page.html?cas=stop-html document-c html-b
+firefox p4 stop-immediat            temoin=cible url=/page.html?cas=stop-immediat html-1
+firefox p5 ajout-pendant-envoi      temoin=cible url=/page.html?cas=ajout-pendant-envoi document-c ajoute-cible ajoute-document-b
+firefox p5 annule-par-ancetre       temoin=lien url=/page.html?cas=annule-par-ancetre parent-annule html-defaultPrevented-true
+firefox p5 temoin-navigation        temoin=lien url=/autre (journal perdu)
+firefox p5 clic-milieu              temoin=lien url=/page.html?cas=clic-milieu {"type":"auxclick","cible":"lien","button":1,"trusted":true}
+firefox p5 clic-ctrl-meta           temoin=lien url=/page.html?cas=clic-ctrl-meta {"type":"click","cible":"lien","button":0,"detail":1,"ctrl":false,"meta":true,"shift":false,"trusted":true}
+firefox p5 clic-maj                 temoin=lien url=/page.html?cas=clic-maj {"type":"click","cible":"lien","button":0,"detail":1,"ctrl":false,"meta":false,"shift":true,"trusted":true}
+firefox p5 entree-lien              temoin=lien url=/page.html?cas=entree-lien {"type":"click","cible":"lien","button":0,"detail":1,"ctrl":false,"meta":false,"shift":false,"trusted":true}
+firefox p5 espace-lien              temoin=lien url=/page.html?cas=espace-lien 
+firefox p5 bouton-desactive         temoin=off url=/page.html?cas=bouton-desactive 
+firefox p5 span-bouton-desactive    temoin=off-span url=/page.html?cas=span-bouton-desactive 
+firefox p5 focus-ne-remonte-pas     temoin=champ url=/page.html?cas=focus-ne-remonte-pas focus-b:document focus-c focusin-b:champ
+firefox p5 erreur-image             temoin=complete=true naturalWidth=0 url=/page.html?cas=erreur-image error-c
+firefox p5 shadow-ouvert            temoin=hote-ouvert url=/page.html?cas=shadow-ouvert {"target":"hote-ouvert","chemin0":"interne"}
+firefox p5 shadow-ferme             temoin=hote-ferme url=/page.html?cas=shadow-ferme {"target":"hote-ferme","chemin0":"hote-ferme"}
+firefox p5 lien-svg                 temoin=rect url=/page.html?cas=lien-svg {"cible":"rect","trouve":"lien-svg","typeHref":"object","url":"lève TypeError","attr":"/svg"}
+firefox p5 lien-ajoute              temoin=lien-tardif url=/page.html?cas=lien-ajoute insere delegue-lien-tardif
+firefox p5 ordre-phases             temoin=cible url=/page.html?cas=ordre-phases window-c document-c html-c body-c parent-c cible-c cible-b parent-b body-b html-b document-b window-b
+firefox p5 ordre-inscription        temoin=cible url=/page.html?cas=ordre-inscription H A B
+firefox p5 stop-html                temoin=cible url=/page.html?cas=stop-html document-c html-b
+firefox p5 stop-immediat            temoin=cible url=/page.html?cas=stop-immediat html-1
+firefox p5 stop-simple-meme-noeud   temoin=cible url=/page.html?cas=stop-simple-meme-noeud html-1 html-2
+firefox p6 annule-par-ancetre       temoin=lien url=/page.html?cas=annule-par-ancetre parent-annule html-defaultPrevented-true
+firefox p6 temoin-navigation        temoin=lien url=/autre (journal perdu)
+firefox p6 clic-milieu              temoin=lien url=/page.html?cas=clic-milieu {"type":"auxclick","cible":"lien","button":1,"trusted":true}
+firefox p6 clic-ctrl-meta           temoin=lien url=/page.html?cas=clic-ctrl-meta {"type":"click","cible":"lien","button":0,"detail":1,"ctrl":false,"meta":true,"shift":false,"trusted":true}
+firefox p6 clic-maj                 temoin=lien url=/page.html?cas=clic-maj {"type":"click","cible":"lien","button":0,"detail":1,"ctrl":false,"meta":false,"shift":true,"trusted":true}
+firefox p6 entree-lien              temoin=lien url=/page.html?cas=entree-lien {"type":"click","cible":"lien","button":0,"detail":1,"ctrl":false,"meta":false,"shift":false,"trusted":true}
+firefox p6 espace-lien              temoin=lien url=/page.html?cas=espace-lien 
+firefox p6 bouton-desactive         temoin=off url=/page.html?cas=bouton-desactive 
+firefox p6 span-bouton-desactive    temoin=off-span url=/page.html?cas=span-bouton-desactive 
+firefox p6 focus-ne-remonte-pas     temoin=champ url=/page.html?cas=focus-ne-remonte-pas focus-b:document focus-c focusin-b:champ
+firefox p6 erreur-image             temoin=complete=true naturalWidth=0 url=/page.html?cas=erreur-image error-c
+firefox p6 shadow-ouvert            temoin=hote-ouvert url=/page.html?cas=shadow-ouvert {"target":"hote-ouvert","chemin0":"interne"}
+firefox p6 shadow-ferme             temoin=hote-ferme url=/page.html?cas=shadow-ferme {"target":"hote-ferme","chemin0":"hote-ferme"}
+firefox p6 lien-svg                 temoin=rect url=/page.html?cas=lien-svg {"cible":"rect","trouve":"lien-svg","typeHref":"object","url":"lève TypeError","attr":"/svg"}
+firefox p6 lien-ajoute              temoin=lien-tardif url=/page.html?cas=lien-ajoute insere delegue-lien-tardif
+firefox p6 ordre-phases             temoin=cible url=/page.html?cas=ordre-phases window-c document-c html-c body-c parent-c cible-c cible-b parent-b body-b html-b document-b window-b
+firefox p6 ordre-inscription        temoin=cible url=/page.html?cas=ordre-inscription H A B
+firefox p6 stop-html                temoin=cible url=/page.html?cas=stop-html document-c html-b
+firefox p6 stop-immediat            temoin=cible url=/page.html?cas=stop-immediat html-1
+firefox p6 stop-simple-meme-noeud   temoin=cible url=/page.html?cas=stop-simple-meme-noeud html-1 html-2
+firefox p6 ajout-pendant-envoi      temoin=cible url=/page.html?cas=ajout-pendant-envoi document-c ajoute-cible ajoute-document-b
+firefox p7 temoin-navigation        temoin=lien url=/autre (journal perdu)
+firefox p7 clic-milieu              temoin=lien url=/page.html?cas=clic-milieu {"type":"auxclick","cible":"lien","button":1,"trusted":true}
+firefox p7 clic-ctrl-meta           temoin=lien url=/page.html?cas=clic-ctrl-meta {"type":"click","cible":"lien","button":0,"detail":1,"ctrl":false,"meta":true,"shift":false,"trusted":true}
+firefox p7 clic-maj                 temoin=lien url=/page.html?cas=clic-maj {"type":"click","cible":"lien","button":0,"detail":1,"ctrl":false,"meta":false,"shift":true,"trusted":true}
+firefox p7 entree-lien              temoin=lien url=/page.html?cas=entree-lien {"type":"click","cible":"lien","button":0,"detail":1,"ctrl":false,"meta":false,"shift":false,"trusted":true}
+firefox p7 espace-lien              temoin=lien url=/page.html?cas=espace-lien 
+firefox p7 bouton-desactive         temoin=off url=/page.html?cas=bouton-desactive 
+firefox p7 span-bouton-desactive    temoin=off-span url=/page.html?cas=span-bouton-desactive 
+firefox p7 focus-ne-remonte-pas     temoin=champ url=/page.html?cas=focus-ne-remonte-pas focus-b:document focus-c focusin-b:champ
+firefox p7 erreur-image             temoin=complete=true naturalWidth=0 url=/page.html?cas=erreur-image error-c
+firefox p7 shadow-ouvert            temoin=hote-ouvert url=/page.html?cas=shadow-ouvert {"target":"hote-ouvert","chemin0":"interne"}
+firefox p7 shadow-ferme             temoin=hote-ferme url=/page.html?cas=shadow-ferme {"target":"hote-ferme","chemin0":"hote-ferme"}
+firefox p7 lien-svg                 temoin=rect url=/page.html?cas=lien-svg {"cible":"rect","trouve":"lien-svg","typeHref":"object","url":"lève TypeError","attr":"/svg"}
+firefox p7 lien-ajoute              temoin=lien-tardif url=/page.html?cas=lien-ajoute insere delegue-lien-tardif
+firefox p7 ordre-phases             temoin=cible url=/page.html?cas=ordre-phases window-c document-c html-c body-c parent-c cible-c cible-b parent-b body-b html-b document-b window-b
+firefox p7 ordre-inscription        temoin=cible url=/page.html?cas=ordre-inscription H A B
+firefox p7 stop-html                temoin=cible url=/page.html?cas=stop-html document-c html-b
+firefox p7 stop-immediat            temoin=cible url=/page.html?cas=stop-immediat html-1
+firefox p7 stop-simple-meme-noeud   temoin=cible url=/page.html?cas=stop-simple-meme-noeud html-1 html-2
+firefox p7 ajout-pendant-envoi      temoin=cible url=/page.html?cas=ajout-pendant-envoi document-c ajoute-cible ajoute-document-b
+firefox p7 annule-par-ancetre       temoin=lien url=/page.html?cas=annule-par-ancetre parent-annule html-defaultPrevented-true
+firefox p8 clic-milieu              temoin=lien url=/page.html?cas=clic-milieu {"type":"auxclick","cible":"lien","button":1,"trusted":true}
+firefox p8 clic-ctrl-meta           temoin=lien url=/page.html?cas=clic-ctrl-meta {"type":"click","cible":"lien","button":0,"detail":1,"ctrl":false,"meta":true,"shift":false,"trusted":true}
+firefox p8 clic-maj                 temoin=lien url=/page.html?cas=clic-maj {"type":"click","cible":"lien","button":0,"detail":1,"ctrl":false,"meta":false,"shift":true,"trusted":true}
+firefox p8 entree-lien              temoin=lien url=/page.html?cas=entree-lien {"type":"click","cible":"lien","button":0,"detail":1,"ctrl":false,"meta":false,"shift":false,"trusted":true}
+firefox p8 espace-lien              temoin=lien url=/page.html?cas=espace-lien 
+firefox p8 bouton-desactive         temoin=off url=/page.html?cas=bouton-desactive 
+firefox p8 span-bouton-desactive    temoin=off-span url=/page.html?cas=span-bouton-desactive 
+firefox p8 focus-ne-remonte-pas     temoin=champ url=/page.html?cas=focus-ne-remonte-pas focus-b:document focus-c focusin-b:champ
+firefox p8 erreur-image             temoin=complete=true naturalWidth=0 url=/page.html?cas=erreur-image error-c
+firefox p8 shadow-ouvert            temoin=hote-ouvert url=/page.html?cas=shadow-ouvert {"target":"hote-ouvert","chemin0":"interne"}
+firefox p8 shadow-ferme             temoin=hote-ferme url=/page.html?cas=shadow-ferme {"target":"hote-ferme","chemin0":"hote-ferme"}
+firefox p8 lien-svg                 temoin=rect url=/page.html?cas=lien-svg {"cible":"rect","trouve":"lien-svg","typeHref":"object","url":"lève TypeError","attr":"/svg"}
+firefox p8 lien-ajoute              temoin=lien-tardif url=/page.html?cas=lien-ajoute insere delegue-lien-tardif
+firefox p8 ordre-phases             temoin=cible url=/page.html?cas=ordre-phases window-c document-c html-c body-c parent-c cible-c cible-b parent-b body-b html-b document-b window-b
+firefox p8 ordre-inscription        temoin=cible url=/page.html?cas=ordre-inscription H A B
+firefox p8 stop-html                temoin=cible url=/page.html?cas=stop-html document-c html-b
+firefox p8 stop-immediat            temoin=cible url=/page.html?cas=stop-immediat html-1
+firefox p8 stop-simple-meme-noeud   temoin=cible url=/page.html?cas=stop-simple-meme-noeud html-1 html-2
+firefox p8 ajout-pendant-envoi      temoin=cible url=/page.html?cas=ajout-pendant-envoi document-c ajoute-cible ajoute-document-b
+firefox p8 annule-par-ancetre       temoin=lien url=/page.html?cas=annule-par-ancetre parent-annule html-defaultPrevented-true
+firefox p8 temoin-navigation        temoin=lien url=/autre (journal perdu)
+firefox p9 clic-ctrl-meta           temoin=lien url=/page.html?cas=clic-ctrl-meta {"type":"click","cible":"lien","button":0,"detail":1,"ctrl":false,"meta":true,"shift":false,"trusted":true}
+firefox p9 clic-maj                 temoin=lien url=/page.html?cas=clic-maj {"type":"click","cible":"lien","button":0,"detail":1,"ctrl":false,"meta":false,"shift":true,"trusted":true}
+firefox p9 entree-lien              temoin=lien url=/page.html?cas=entree-lien {"type":"click","cible":"lien","button":0,"detail":1,"ctrl":false,"meta":false,"shift":false,"trusted":true}
+firefox p9 espace-lien              temoin=lien url=/page.html?cas=espace-lien 
+firefox p9 bouton-desactive         temoin=off url=/page.html?cas=bouton-desactive 
+firefox p9 span-bouton-desactive    temoin=off-span url=/page.html?cas=span-bouton-desactive 
+firefox p9 focus-ne-remonte-pas     temoin=champ url=/page.html?cas=focus-ne-remonte-pas focus-b:document focus-c focusin-b:champ
+firefox p9 erreur-image             temoin=complete=true naturalWidth=0 url=/page.html?cas=erreur-image error-c
+firefox p9 shadow-ouvert            temoin=hote-ouvert url=/page.html?cas=shadow-ouvert {"target":"hote-ouvert","chemin0":"interne"}
+firefox p9 shadow-ferme             temoin=hote-ferme url=/page.html?cas=shadow-ferme {"target":"hote-ferme","chemin0":"hote-ferme"}
+firefox p9 lien-svg                 temoin=rect url=/page.html?cas=lien-svg {"cible":"rect","trouve":"lien-svg","typeHref":"object","url":"lève TypeError","attr":"/svg"}
+firefox p9 lien-ajoute              temoin=lien-tardif url=/page.html?cas=lien-ajoute insere delegue-lien-tardif
+firefox p9 ordre-phases             temoin=cible url=/page.html?cas=ordre-phases window-c document-c html-c body-c parent-c cible-c cible-b parent-b body-b html-b document-b window-b
+firefox p9 ordre-inscription        temoin=cible url=/page.html?cas=ordre-inscription H A B
+firefox p9 stop-html                temoin=cible url=/page.html?cas=stop-html document-c html-b
+firefox p9 stop-immediat            temoin=cible url=/page.html?cas=stop-immediat html-1
+firefox p9 stop-simple-meme-noeud   temoin=cible url=/page.html?cas=stop-simple-meme-noeud html-1 html-2
+firefox p9 ajout-pendant-envoi      temoin=cible url=/page.html?cas=ajout-pendant-envoi document-c ajoute-cible ajoute-document-b
+firefox p9 annule-par-ancetre       temoin=lien url=/page.html?cas=annule-par-ancetre parent-annule html-defaultPrevented-true
+firefox p9 temoin-navigation        temoin=lien url=/autre (journal perdu)
+firefox p9 clic-milieu              temoin=lien url=/page.html?cas=clic-milieu {"type":"auxclick","cible":"lien","button":1,"trusted":true}
+firefox p10 clic-maj                 temoin=lien url=/page.html?cas=clic-maj {"type":"click","cible":"lien","button":0,"detail":1,"ctrl":false,"meta":false,"shift":true,"trusted":true}
+firefox p10 entree-lien              temoin=lien url=/page.html?cas=entree-lien {"type":"click","cible":"lien","button":0,"detail":1,"ctrl":false,"meta":false,"shift":false,"trusted":true}
+firefox p10 espace-lien              temoin=lien url=/page.html?cas=espace-lien 
+firefox p10 bouton-desactive         temoin=off url=/page.html?cas=bouton-desactive 
+firefox p10 span-bouton-desactive    temoin=off-span url=/page.html?cas=span-bouton-desactive 
+firefox p10 focus-ne-remonte-pas     temoin=champ url=/page.html?cas=focus-ne-remonte-pas focus-b:document focus-c focusin-b:champ
+firefox p10 erreur-image             temoin=complete=true naturalWidth=0 url=/page.html?cas=erreur-image error-c
+firefox p10 shadow-ouvert            temoin=hote-ouvert url=/page.html?cas=shadow-ouvert {"target":"hote-ouvert","chemin0":"interne"}
+firefox p10 shadow-ferme             temoin=hote-ferme url=/page.html?cas=shadow-ferme {"target":"hote-ferme","chemin0":"hote-ferme"}
+firefox p10 lien-svg                 temoin=rect url=/page.html?cas=lien-svg {"cible":"rect","trouve":"lien-svg","typeHref":"object","url":"lève TypeError","attr":"/svg"}
+firefox p10 lien-ajoute              temoin=lien-tardif url=/page.html?cas=lien-ajoute insere delegue-lien-tardif
+firefox p10 ordre-phases             temoin=cible url=/page.html?cas=ordre-phases window-c document-c html-c body-c parent-c cible-c cible-b parent-b body-b html-b document-b window-b
+firefox p10 ordre-inscription        temoin=cible url=/page.html?cas=ordre-inscription H A B
+firefox p10 stop-html                temoin=cible url=/page.html?cas=stop-html document-c html-b
+firefox p10 stop-immediat            temoin=cible url=/page.html?cas=stop-immediat html-1
+firefox p10 stop-simple-meme-noeud   temoin=cible url=/page.html?cas=stop-simple-meme-noeud html-1 html-2
+firefox p10 ajout-pendant-envoi      temoin=cible url=/page.html?cas=ajout-pendant-envoi document-c ajoute-cible ajoute-document-b
+firefox p10 annule-par-ancetre       temoin=lien url=/page.html?cas=annule-par-ancetre parent-annule html-defaultPrevented-true
+firefox p10 temoin-navigation        temoin=lien url=/autre (journal perdu)
+firefox p10 clic-milieu              temoin=lien url=/page.html?cas=clic-milieu {"type":"auxclick","cible":"lien","button":1,"trusted":true}
+firefox p10 clic-ctrl-meta           temoin=lien url=/page.html?cas=clic-ctrl-meta {"type":"click","cible":"lien","button":0,"detail":1,"ctrl":false,"meta":true,"shift":false,"trusted":true}
+webkit p1 ordre-inscription        temoin=cible url=/page.html?cas=ordre-inscription H A B
+webkit p1 stop-html                temoin=cible url=/page.html?cas=stop-html document-c html-b
+webkit p1 stop-immediat            temoin=cible url=/page.html?cas=stop-immediat html-1
+webkit p1 stop-simple-meme-noeud   temoin=cible url=/page.html?cas=stop-simple-meme-noeud html-1 html-2
+webkit p1 ajout-pendant-envoi      temoin=cible url=/page.html?cas=ajout-pendant-envoi document-c ajoute-cible ajoute-document-b
+webkit p1 annule-par-ancetre       temoin=lien url=/page.html?cas=annule-par-ancetre parent-annule html-defaultPrevented-true
+webkit p1 temoin-navigation        temoin=lien url=/autre (journal perdu)
+webkit p1 clic-milieu              temoin=lien url=/page.html?cas=clic-milieu {"type":"auxclick","cible":"lien","button":1,"trusted":true}
+webkit p1 clic-ctrl-meta           temoin=lien url=/page.html?cas=clic-ctrl-meta {"type":"click","cible":"lien","button":0,"detail":1,"ctrl":false,"meta":true,"shift":false,"trusted":true}
+webkit p1 clic-maj                 temoin=lien url=/page.html?cas=clic-maj {"type":"click","cible":"lien","button":0,"detail":1,"ctrl":false,"meta":false,"shift":true,"trusted":true}
+webkit p1 entree-lien              temoin=lien url=/page.html?cas=entree-lien {"type":"click","cible":"lien","button":0,"detail":0,"ctrl":false,"meta":false,"shift":false,"trusted":true}
+webkit p1 espace-lien              temoin=lien url=/page.html?cas=espace-lien 
+webkit p1 bouton-desactive         temoin=off url=/page.html?cas=bouton-desactive 
+webkit p1 span-bouton-desactive    temoin=off-span url=/page.html?cas=span-bouton-desactive 
+webkit p1 focus-ne-remonte-pas     temoin=champ url=/page.html?cas=focus-ne-remonte-pas focus-c focusin-b:champ
+webkit p1 erreur-image             temoin=complete=true naturalWidth=0 url=/page.html?cas=erreur-image error-c
+webkit p1 shadow-ouvert            temoin=hote-ouvert url=/page.html?cas=shadow-ouvert {"target":"hote-ouvert","chemin0":"interne"}
+webkit p1 shadow-ferme             temoin=hote-ferme url=/page.html?cas=shadow-ferme {"target":"hote-ferme","chemin0":"hote-ferme"}
+webkit p1 lien-svg                 temoin=rect url=/page.html?cas=lien-svg {"cible":"rect","trouve":"lien-svg","typeHref":"object","url":"lève TypeError","attr":"/svg"}
+webkit p1 lien-ajoute              temoin=lien-tardif url=/page.html?cas=lien-ajoute insere delegue-lien-tardif
+webkit p1 ordre-phases             temoin=cible url=/page.html?cas=ordre-phases window-c document-c html-c body-c parent-c cible-c cible-b parent-b body-b html-b document-b window-b
+webkit p2 stop-html                temoin=cible url=/page.html?cas=stop-html document-c html-b
+webkit p2 stop-immediat            temoin=cible url=/page.html?cas=stop-immediat html-1
+webkit p2 stop-simple-meme-noeud   temoin=cible url=/page.html?cas=stop-simple-meme-noeud html-1 html-2
+webkit p2 ajout-pendant-envoi      temoin=cible url=/page.html?cas=ajout-pendant-envoi document-c ajoute-cible ajoute-document-b
+webkit p2 annule-par-ancetre       temoin=lien url=/page.html?cas=annule-par-ancetre parent-annule html-defaultPrevented-true
+webkit p2 temoin-navigation        temoin=lien url=/autre (journal perdu)
+webkit p2 clic-milieu              temoin=lien url=/page.html?cas=clic-milieu {"type":"auxclick","cible":"lien","button":1,"trusted":true}
+webkit p2 clic-ctrl-meta           temoin=lien url=/page.html?cas=clic-ctrl-meta {"type":"click","cible":"lien","button":0,"detail":1,"ctrl":false,"meta":true,"shift":false,"trusted":true}
+webkit p2 clic-maj                 temoin=lien url=/page.html?cas=clic-maj {"type":"click","cible":"lien","button":0,"detail":1,"ctrl":false,"meta":false,"shift":true,"trusted":true}
+webkit p2 entree-lien              temoin=lien url=/page.html?cas=entree-lien {"type":"click","cible":"lien","button":0,"detail":0,"ctrl":false,"meta":false,"shift":false,"trusted":true}
+webkit p2 espace-lien              temoin=lien url=/page.html?cas=espace-lien 
+webkit p2 bouton-desactive         temoin=off url=/page.html?cas=bouton-desactive 
+webkit p2 span-bouton-desactive    temoin=off-span url=/page.html?cas=span-bouton-desactive 
+webkit p2 focus-ne-remonte-pas     temoin=champ url=/page.html?cas=focus-ne-remonte-pas focus-c focusin-b:champ
+webkit p2 erreur-image             temoin=complete=true naturalWidth=0 url=/page.html?cas=erreur-image error-c
+webkit p2 shadow-ouvert            temoin=hote-ouvert url=/page.html?cas=shadow-ouvert {"target":"hote-ouvert","chemin0":"interne"}
+webkit p2 shadow-ferme             temoin=hote-ferme url=/page.html?cas=shadow-ferme {"target":"hote-ferme","chemin0":"hote-ferme"}
+webkit p2 lien-svg                 temoin=rect url=/page.html?cas=lien-svg {"cible":"rect","trouve":"lien-svg","typeHref":"object","url":"lève TypeError","attr":"/svg"}
+webkit p2 lien-ajoute              temoin=lien-tardif url=/page.html?cas=lien-ajoute insere delegue-lien-tardif
+webkit p2 ordre-phases             temoin=cible url=/page.html?cas=ordre-phases window-c document-c html-c body-c parent-c cible-c cible-b parent-b body-b html-b document-b window-b
+webkit p2 ordre-inscription        temoin=cible url=/page.html?cas=ordre-inscription H A B
+webkit p3 stop-immediat            temoin=cible url=/page.html?cas=stop-immediat html-1
+webkit p3 stop-simple-meme-noeud   temoin=cible url=/page.html?cas=stop-simple-meme-noeud html-1 html-2
+webkit p3 ajout-pendant-envoi      temoin=cible url=/page.html?cas=ajout-pendant-envoi document-c ajoute-cible ajoute-document-b
+webkit p3 annule-par-ancetre       temoin=lien url=/page.html?cas=annule-par-ancetre parent-annule html-defaultPrevented-true
+webkit p3 temoin-navigation        temoin=lien url=/autre (journal perdu)
+webkit p3 clic-milieu              temoin=lien url=/page.html?cas=clic-milieu {"type":"auxclick","cible":"lien","button":1,"trusted":true}
+webkit p3 clic-ctrl-meta           temoin=lien url=/page.html?cas=clic-ctrl-meta {"type":"click","cible":"lien","button":0,"detail":1,"ctrl":false,"meta":true,"shift":false,"trusted":true}
+webkit p3 clic-maj                 temoin=lien url=/page.html?cas=clic-maj {"type":"click","cible":"lien","button":0,"detail":1,"ctrl":false,"meta":false,"shift":true,"trusted":true}
+webkit p3 entree-lien              temoin=lien url=/page.html?cas=entree-lien {"type":"click","cible":"lien","button":0,"detail":0,"ctrl":false,"meta":false,"shift":false,"trusted":true}
+webkit p3 espace-lien              temoin=lien url=/page.html?cas=espace-lien 
+webkit p3 bouton-desactive         temoin=off url=/page.html?cas=bouton-desactive 
+webkit p3 span-bouton-desactive    temoin=off-span url=/page.html?cas=span-bouton-desactive 
+webkit p3 focus-ne-remonte-pas     temoin=champ url=/page.html?cas=focus-ne-remonte-pas focus-c focusin-b:champ
+webkit p3 erreur-image             temoin=complete=true naturalWidth=0 url=/page.html?cas=erreur-image error-c
+webkit p3 shadow-ouvert            temoin=hote-ouvert url=/page.html?cas=shadow-ouvert {"target":"hote-ouvert","chemin0":"interne"}
+webkit p3 shadow-ferme             temoin=hote-ferme url=/page.html?cas=shadow-ferme {"target":"hote-ferme","chemin0":"hote-ferme"}
+webkit p3 lien-svg                 temoin=rect url=/page.html?cas=lien-svg {"cible":"rect","trouve":"lien-svg","typeHref":"object","url":"lève TypeError","attr":"/svg"}
+webkit p3 lien-ajoute              temoin=lien-tardif url=/page.html?cas=lien-ajoute insere delegue-lien-tardif
+webkit p3 ordre-phases             temoin=cible url=/page.html?cas=ordre-phases window-c document-c html-c body-c parent-c cible-c cible-b parent-b body-b html-b document-b window-b
+webkit p3 ordre-inscription        temoin=cible url=/page.html?cas=ordre-inscription H A B
+webkit p3 stop-html                temoin=cible url=/page.html?cas=stop-html document-c html-b
+webkit p4 stop-simple-meme-noeud   temoin=cible url=/page.html?cas=stop-simple-meme-noeud html-1 html-2
+webkit p4 ajout-pendant-envoi      temoin=cible url=/page.html?cas=ajout-pendant-envoi document-c ajoute-cible ajoute-document-b
+webkit p4 annule-par-ancetre       temoin=lien url=/page.html?cas=annule-par-ancetre parent-annule html-defaultPrevented-true
+webkit p4 temoin-navigation        temoin=lien url=/autre (journal perdu)
+webkit p4 clic-milieu              temoin=lien url=/page.html?cas=clic-milieu {"type":"auxclick","cible":"lien","button":1,"trusted":true}
+webkit p4 clic-ctrl-meta           temoin=lien url=/page.html?cas=clic-ctrl-meta {"type":"click","cible":"lien","button":0,"detail":1,"ctrl":false,"meta":true,"shift":false,"trusted":true}
+webkit p4 clic-maj                 temoin=lien url=/page.html?cas=clic-maj {"type":"click","cible":"lien","button":0,"detail":1,"ctrl":false,"meta":false,"shift":true,"trusted":true}
+webkit p4 entree-lien              temoin=lien url=/page.html?cas=entree-lien {"type":"click","cible":"lien","button":0,"detail":0,"ctrl":false,"meta":false,"shift":false,"trusted":true}
+webkit p4 espace-lien              temoin=lien url=/page.html?cas=espace-lien 
+webkit p4 bouton-desactive         temoin=off url=/page.html?cas=bouton-desactive 
+webkit p4 span-bouton-desactive    temoin=off-span url=/page.html?cas=span-bouton-desactive 
+webkit p4 focus-ne-remonte-pas     temoin=champ url=/page.html?cas=focus-ne-remonte-pas focus-c focusin-b:champ
+webkit p4 erreur-image             temoin=complete=true naturalWidth=0 url=/page.html?cas=erreur-image error-c
+webkit p4 shadow-ouvert            temoin=hote-ouvert url=/page.html?cas=shadow-ouvert {"target":"hote-ouvert","chemin0":"interne"}
+webkit p4 shadow-ferme             temoin=hote-ferme url=/page.html?cas=shadow-ferme {"target":"hote-ferme","chemin0":"hote-ferme"}
+webkit p4 lien-svg                 temoin=rect url=/page.html?cas=lien-svg {"cible":"rect","trouve":"lien-svg","typeHref":"object","url":"lève TypeError","attr":"/svg"}
+webkit p4 lien-ajoute              temoin=lien-tardif url=/page.html?cas=lien-ajoute insere delegue-lien-tardif
+webkit p4 ordre-phases             temoin=cible url=/page.html?cas=ordre-phases window-c document-c html-c body-c parent-c cible-c cible-b parent-b body-b html-b document-b window-b
+webkit p4 ordre-inscription        temoin=cible url=/page.html?cas=ordre-inscription H A B
+webkit p4 stop-html                temoin=cible url=/page.html?cas=stop-html document-c html-b
+webkit p4 stop-immediat            temoin=cible url=/page.html?cas=stop-immediat html-1
+webkit p5 ajout-pendant-envoi      temoin=cible url=/page.html?cas=ajout-pendant-envoi document-c ajoute-cible ajoute-document-b
+webkit p5 annule-par-ancetre       temoin=lien url=/page.html?cas=annule-par-ancetre parent-annule html-defaultPrevented-true
+webkit p5 temoin-navigation        temoin=lien url=/autre (journal perdu)
+webkit p5 clic-milieu              temoin=lien url=/page.html?cas=clic-milieu {"type":"auxclick","cible":"lien","button":1,"trusted":true}
+webkit p5 clic-ctrl-meta           temoin=lien url=/page.html?cas=clic-ctrl-meta {"type":"click","cible":"lien","button":0,"detail":1,"ctrl":false,"meta":true,"shift":false,"trusted":true}
+webkit p5 clic-maj                 temoin=lien url=/page.html?cas=clic-maj {"type":"click","cible":"lien","button":0,"detail":1,"ctrl":false,"meta":false,"shift":true,"trusted":true}
+webkit p5 entree-lien              temoin=lien url=/page.html?cas=entree-lien {"type":"click","cible":"lien","button":0,"detail":0,"ctrl":false,"meta":false,"shift":false,"trusted":true}
+webkit p5 espace-lien              temoin=lien url=/page.html?cas=espace-lien 
+webkit p5 bouton-desactive         temoin=off url=/page.html?cas=bouton-desactive 
+webkit p5 span-bouton-desactive    temoin=off-span url=/page.html?cas=span-bouton-desactive 
+webkit p5 focus-ne-remonte-pas     temoin=champ url=/page.html?cas=focus-ne-remonte-pas focus-c focusin-b:champ
+webkit p5 erreur-image             temoin=complete=true naturalWidth=0 url=/page.html?cas=erreur-image error-c
+webkit p5 shadow-ouvert            temoin=hote-ouvert url=/page.html?cas=shadow-ouvert {"target":"hote-ouvert","chemin0":"interne"}
+webkit p5 shadow-ferme             temoin=hote-ferme url=/page.html?cas=shadow-ferme {"target":"hote-ferme","chemin0":"hote-ferme"}
+webkit p5 lien-svg                 temoin=rect url=/page.html?cas=lien-svg {"cible":"rect","trouve":"lien-svg","typeHref":"object","url":"lève TypeError","attr":"/svg"}
+webkit p5 lien-ajoute              temoin=lien-tardif url=/page.html?cas=lien-ajoute insere delegue-lien-tardif
+webkit p5 ordre-phases             temoin=cible url=/page.html?cas=ordre-phases window-c document-c html-c body-c parent-c cible-c cible-b parent-b body-b html-b document-b window-b
+webkit p5 ordre-inscription        temoin=cible url=/page.html?cas=ordre-inscription H A B
+webkit p5 stop-html                temoin=cible url=/page.html?cas=stop-html document-c html-b
+webkit p5 stop-immediat            temoin=cible url=/page.html?cas=stop-immediat html-1
+webkit p5 stop-simple-meme-noeud   temoin=cible url=/page.html?cas=stop-simple-meme-noeud html-1 html-2
+webkit p6 annule-par-ancetre       temoin=lien url=/page.html?cas=annule-par-ancetre parent-annule html-defaultPrevented-true
+webkit p6 temoin-navigation        temoin=lien url=/autre (journal perdu)
+webkit p6 clic-milieu              temoin=lien url=/page.html?cas=clic-milieu {"type":"auxclick","cible":"lien","button":1,"trusted":true}
+webkit p6 clic-ctrl-meta           temoin=lien url=/page.html?cas=clic-ctrl-meta {"type":"click","cible":"lien","button":0,"detail":1,"ctrl":false,"meta":true,"shift":false,"trusted":true}
+webkit p6 clic-maj                 temoin=lien url=/page.html?cas=clic-maj {"type":"click","cible":"lien","button":0,"detail":1,"ctrl":false,"meta":false,"shift":true,"trusted":true}
+webkit p6 entree-lien              temoin=lien url=/page.html?cas=entree-lien {"type":"click","cible":"lien","button":0,"detail":0,"ctrl":false,"meta":false,"shift":false,"trusted":true}
+webkit p6 espace-lien              temoin=lien url=/page.html?cas=espace-lien 
+webkit p6 bouton-desactive         temoin=off url=/page.html?cas=bouton-desactive 
+webkit p6 span-bouton-desactive    temoin=off-span url=/page.html?cas=span-bouton-desactive 
+webkit p6 focus-ne-remonte-pas     temoin=champ url=/page.html?cas=focus-ne-remonte-pas focus-c focusin-b:champ
+webkit p6 erreur-image             temoin=complete=true naturalWidth=0 url=/page.html?cas=erreur-image error-c
+webkit p6 shadow-ouvert            temoin=hote-ouvert url=/page.html?cas=shadow-ouvert {"target":"hote-ouvert","chemin0":"interne"}
+webkit p6 shadow-ferme             temoin=hote-ferme url=/page.html?cas=shadow-ferme {"target":"hote-ferme","chemin0":"hote-ferme"}
+webkit p6 lien-svg                 temoin=rect url=/page.html?cas=lien-svg {"cible":"rect","trouve":"lien-svg","typeHref":"object","url":"lève TypeError","attr":"/svg"}
+webkit p6 lien-ajoute              temoin=lien-tardif url=/page.html?cas=lien-ajoute insere delegue-lien-tardif
+webkit p6 ordre-phases             temoin=cible url=/page.html?cas=ordre-phases window-c document-c html-c body-c parent-c cible-c cible-b parent-b body-b html-b document-b window-b
+webkit p6 ordre-inscription        temoin=cible url=/page.html?cas=ordre-inscription H A B
+webkit p6 stop-html                temoin=cible url=/page.html?cas=stop-html document-c html-b
+webkit p6 stop-immediat            temoin=cible url=/page.html?cas=stop-immediat html-1
+webkit p6 stop-simple-meme-noeud   temoin=cible url=/page.html?cas=stop-simple-meme-noeud html-1 html-2
+webkit p6 ajout-pendant-envoi      temoin=cible url=/page.html?cas=ajout-pendant-envoi document-c ajoute-cible ajoute-document-b
+webkit p7 temoin-navigation        temoin=lien url=/autre (journal perdu)
+webkit p7 clic-milieu              temoin=lien url=/page.html?cas=clic-milieu {"type":"auxclick","cible":"lien","button":1,"trusted":true}
+webkit p7 clic-ctrl-meta           temoin=lien url=/page.html?cas=clic-ctrl-meta {"type":"click","cible":"lien","button":0,"detail":1,"ctrl":false,"meta":true,"shift":false,"trusted":true}
+webkit p7 clic-maj                 temoin=lien url=/page.html?cas=clic-maj {"type":"click","cible":"lien","button":0,"detail":1,"ctrl":false,"meta":false,"shift":true,"trusted":true}
+webkit p7 entree-lien              temoin=lien url=/page.html?cas=entree-lien {"type":"click","cible":"lien","button":0,"detail":0,"ctrl":false,"meta":false,"shift":false,"trusted":true}
+webkit p7 espace-lien              temoin=lien url=/page.html?cas=espace-lien 
+webkit p7 bouton-desactive         temoin=off url=/page.html?cas=bouton-desactive 
+webkit p7 span-bouton-desactive    temoin=off-span url=/page.html?cas=span-bouton-desactive 
+webkit p7 focus-ne-remonte-pas     temoin=champ url=/page.html?cas=focus-ne-remonte-pas focus-c focusin-b:champ
+webkit p7 erreur-image             temoin=complete=true naturalWidth=0 url=/page.html?cas=erreur-image error-c
+webkit p7 shadow-ouvert            temoin=hote-ouvert url=/page.html?cas=shadow-ouvert {"target":"hote-ouvert","chemin0":"interne"}
+webkit p7 shadow-ferme             temoin=hote-ferme url=/page.html?cas=shadow-ferme {"target":"hote-ferme","chemin0":"hote-ferme"}
+webkit p7 lien-svg                 temoin=rect url=/page.html?cas=lien-svg {"cible":"rect","trouve":"lien-svg","typeHref":"object","url":"lève TypeError","attr":"/svg"}
+webkit p7 lien-ajoute              temoin=lien-tardif url=/page.html?cas=lien-ajoute insere delegue-lien-tardif
+webkit p7 ordre-phases             temoin=cible url=/page.html?cas=ordre-phases window-c document-c html-c body-c parent-c cible-c cible-b parent-b body-b html-b document-b window-b
+webkit p7 ordre-inscription        temoin=cible url=/page.html?cas=ordre-inscription H A B
+webkit p7 stop-html                temoin=cible url=/page.html?cas=stop-html document-c html-b
+webkit p7 stop-immediat            temoin=cible url=/page.html?cas=stop-immediat html-1
+webkit p7 stop-simple-meme-noeud   temoin=cible url=/page.html?cas=stop-simple-meme-noeud html-1 html-2
+webkit p7 ajout-pendant-envoi      temoin=cible url=/page.html?cas=ajout-pendant-envoi document-c ajoute-cible ajoute-document-b
+webkit p7 annule-par-ancetre       temoin=lien url=/page.html?cas=annule-par-ancetre parent-annule html-defaultPrevented-true
+webkit p8 clic-milieu              temoin=lien url=/page.html?cas=clic-milieu {"type":"auxclick","cible":"lien","button":1,"trusted":true}
+webkit p8 clic-ctrl-meta           temoin=lien url=/page.html?cas=clic-ctrl-meta {"type":"click","cible":"lien","button":0,"detail":1,"ctrl":false,"meta":true,"shift":false,"trusted":true}
+webkit p8 clic-maj                 temoin=lien url=/page.html?cas=clic-maj {"type":"click","cible":"lien","button":0,"detail":1,"ctrl":false,"meta":false,"shift":true,"trusted":true}
+webkit p8 entree-lien              temoin=lien url=/page.html?cas=entree-lien {"type":"click","cible":"lien","button":0,"detail":0,"ctrl":false,"meta":false,"shift":false,"trusted":true}
+webkit p8 espace-lien              temoin=lien url=/page.html?cas=espace-lien 
+webkit p8 bouton-desactive         temoin=off url=/page.html?cas=bouton-desactive 
+webkit p8 span-bouton-desactive    temoin=off-span url=/page.html?cas=span-bouton-desactive 
+webkit p8 focus-ne-remonte-pas     temoin=champ url=/page.html?cas=focus-ne-remonte-pas focus-c focusin-b:champ
+webkit p8 erreur-image             temoin=complete=true naturalWidth=0 url=/page.html?cas=erreur-image error-c
+webkit p8 shadow-ouvert            temoin=hote-ouvert url=/page.html?cas=shadow-ouvert {"target":"hote-ouvert","chemin0":"interne"}
+webkit p8 shadow-ferme             temoin=hote-ferme url=/page.html?cas=shadow-ferme {"target":"hote-ferme","chemin0":"hote-ferme"}
+webkit p8 lien-svg                 temoin=rect url=/page.html?cas=lien-svg {"cible":"rect","trouve":"lien-svg","typeHref":"object","url":"lève TypeError","attr":"/svg"}
+webkit p8 lien-ajoute              temoin=lien-tardif url=/page.html?cas=lien-ajoute insere delegue-lien-tardif
+webkit p8 ordre-phases             temoin=cible url=/page.html?cas=ordre-phases window-c document-c html-c body-c parent-c cible-c cible-b parent-b body-b html-b document-b window-b
+webkit p8 ordre-inscription        temoin=cible url=/page.html?cas=ordre-inscription H A B
+webkit p8 stop-html                temoin=cible url=/page.html?cas=stop-html document-c html-b
+webkit p8 stop-immediat            temoin=cible url=/page.html?cas=stop-immediat html-1
+webkit p8 stop-simple-meme-noeud   temoin=cible url=/page.html?cas=stop-simple-meme-noeud html-1 html-2
+webkit p8 ajout-pendant-envoi      temoin=cible url=/page.html?cas=ajout-pendant-envoi document-c ajoute-cible ajoute-document-b
+webkit p8 annule-par-ancetre       temoin=lien url=/page.html?cas=annule-par-ancetre parent-annule html-defaultPrevented-true
+webkit p8 temoin-navigation        temoin=lien url=/autre (journal perdu)
+webkit p9 clic-ctrl-meta           temoin=lien url=/page.html?cas=clic-ctrl-meta {"type":"click","cible":"lien","button":0,"detail":1,"ctrl":false,"meta":true,"shift":false,"trusted":true}
+webkit p9 clic-maj                 temoin=lien url=/page.html?cas=clic-maj {"type":"click","cible":"lien","button":0,"detail":1,"ctrl":false,"meta":false,"shift":true,"trusted":true}
+webkit p9 entree-lien              temoin=lien url=/page.html?cas=entree-lien {"type":"click","cible":"lien","button":0,"detail":0,"ctrl":false,"meta":false,"shift":false,"trusted":true}
+webkit p9 espace-lien              temoin=lien url=/page.html?cas=espace-lien 
+webkit p9 bouton-desactive         temoin=off url=/page.html?cas=bouton-desactive 
+webkit p9 span-bouton-desactive    temoin=off-span url=/page.html?cas=span-bouton-desactive 
+webkit p9 focus-ne-remonte-pas     temoin=champ url=/page.html?cas=focus-ne-remonte-pas focus-c focusin-b:champ
+webkit p9 erreur-image             temoin=complete=true naturalWidth=0 url=/page.html?cas=erreur-image error-c
+webkit p9 shadow-ouvert            temoin=hote-ouvert url=/page.html?cas=shadow-ouvert {"target":"hote-ouvert","chemin0":"interne"}
+webkit p9 shadow-ferme             temoin=hote-ferme url=/page.html?cas=shadow-ferme {"target":"hote-ferme","chemin0":"hote-ferme"}
+webkit p9 lien-svg                 temoin=rect url=/page.html?cas=lien-svg {"cible":"rect","trouve":"lien-svg","typeHref":"object","url":"lève TypeError","attr":"/svg"}
+webkit p9 lien-ajoute              temoin=lien-tardif url=/page.html?cas=lien-ajoute insere delegue-lien-tardif
+webkit p9 ordre-phases             temoin=cible url=/page.html?cas=ordre-phases window-c document-c html-c body-c parent-c cible-c cible-b parent-b body-b html-b document-b window-b
+webkit p9 ordre-inscription        temoin=cible url=/page.html?cas=ordre-inscription H A B
+webkit p9 stop-html                temoin=cible url=/page.html?cas=stop-html document-c html-b
+webkit p9 stop-immediat            temoin=cible url=/page.html?cas=stop-immediat html-1
+webkit p9 stop-simple-meme-noeud   temoin=cible url=/page.html?cas=stop-simple-meme-noeud html-1 html-2
+webkit p9 ajout-pendant-envoi      temoin=cible url=/page.html?cas=ajout-pendant-envoi document-c ajoute-cible ajoute-document-b
+webkit p9 annule-par-ancetre       temoin=lien url=/page.html?cas=annule-par-ancetre parent-annule html-defaultPrevented-true
+webkit p9 temoin-navigation        temoin=lien url=/autre (journal perdu)
+webkit p9 clic-milieu              temoin=lien url=/page.html?cas=clic-milieu {"type":"auxclick","cible":"lien","button":1,"trusted":true}
+webkit p10 clic-maj                 temoin=lien url=/page.html?cas=clic-maj {"type":"click","cible":"lien","button":0,"detail":1,"ctrl":false,"meta":false,"shift":true,"trusted":true}
+webkit p10 entree-lien              temoin=lien url=/page.html?cas=entree-lien {"type":"click","cible":"lien","button":0,"detail":0,"ctrl":false,"meta":false,"shift":false,"trusted":true}
+webkit p10 espace-lien              temoin=lien url=/page.html?cas=espace-lien 
+webkit p10 bouton-desactive         temoin=off url=/page.html?cas=bouton-desactive 
+webkit p10 span-bouton-desactive    temoin=off-span url=/page.html?cas=span-bouton-desactive 
+webkit p10 focus-ne-remonte-pas     temoin=champ url=/page.html?cas=focus-ne-remonte-pas focus-c focusin-b:champ
+webkit p10 erreur-image             temoin=complete=true naturalWidth=0 url=/page.html?cas=erreur-image error-c
+webkit p10 shadow-ouvert            temoin=hote-ouvert url=/page.html?cas=shadow-ouvert {"target":"hote-ouvert","chemin0":"interne"}
+webkit p10 shadow-ferme             temoin=hote-ferme url=/page.html?cas=shadow-ferme {"target":"hote-ferme","chemin0":"hote-ferme"}
+webkit p10 lien-svg                 temoin=rect url=/page.html?cas=lien-svg {"cible":"rect","trouve":"lien-svg","typeHref":"object","url":"lève TypeError","attr":"/svg"}
+webkit p10 lien-ajoute              temoin=lien-tardif url=/page.html?cas=lien-ajoute insere delegue-lien-tardif
+webkit p10 ordre-phases             temoin=cible url=/page.html?cas=ordre-phases window-c document-c html-c body-c parent-c cible-c cible-b parent-b body-b html-b document-b window-b
+webkit p10 ordre-inscription        temoin=cible url=/page.html?cas=ordre-inscription H A B
+webkit p10 stop-html                temoin=cible url=/page.html?cas=stop-html document-c html-b
+webkit p10 stop-immediat            temoin=cible url=/page.html?cas=stop-immediat html-1
+webkit p10 stop-simple-meme-noeud   temoin=cible url=/page.html?cas=stop-simple-meme-noeud html-1 html-2
+webkit p10 ajout-pendant-envoi      temoin=cible url=/page.html?cas=ajout-pendant-envoi document-c ajoute-cible ajoute-document-b
+webkit p10 annule-par-ancetre       temoin=lien url=/page.html?cas=annule-par-ancetre parent-annule html-defaultPrevented-true
+webkit p10 temoin-navigation        temoin=lien url=/autre (journal perdu)
+webkit p10 clic-milieu              temoin=lien url=/page.html?cas=clic-milieu {"type":"auxclick","cible":"lien","button":1,"trusted":true}
+webkit p10 clic-ctrl-meta           temoin=lien url=/page.html?cas=clic-ctrl-meta {"type":"click","cible":"lien","button":0,"detail":1,"ctrl":false,"meta":true,"shift":false,"trusted":true}
+moteurs {"chrome":"159.0.8154.58","firefox":"159.0","webkit":"27.2"} ; 630 mesures ; brut/serie-p10.json
+# Résultats : délégation d'événements, ordre de propagation, annulation et entrées réelles
+
+Série `serie-p10.json` du 2026-12-11 : 10 passages par cas et par moteur, Playwright 1.65.0, chrome 159.0.8154.58, firefox 159.0, webkit 27.2. Attendus : PROTOCOLE.md (écrits avant la série).
+
+## Témoins
+
+- OK : aucune erreur de page ni du banc
+- OK : chaque entrée souris ou clavier visait l'élément attendu (élément sous le point, ou focus)
+- OK : témoin d'entrée reçu dans chaque cas à entrée (pointerdown, mousedown ou keydown en capture sur window)
+- OK : image absente en échec de chargement (complete, naturalWidth 0)
+- OK : témoin positif de navigation : `temoin-navigation` navigue dans chaque passage
+- OK : série complète : 630 mesures attendues
+
+## Conformité aux attendus (conformes / passages)
+
+| Cas | Attendu | chrome | firefox | webkit |
+|---|---|---|---|---|
+| `ordre-phases` | ordre capture, cible (capture puis remontée), remontée | 10/10 | 10/10 | 10/10 |
+| `ordre-inscription` | `H A B` | 10/10 | 10/10 | 10/10 |
+| `stop-html` | capture de `document` seule appelée hors `html` | 10/10 | 10/10 | 10/10 |
+| `stop-immediat` | `html-1` seul | 10/10 | 10/10 | 10/10 |
+| `stop-simple-meme-noeud` | `html-1 html-2`, pas `document` | 10/10 | 10/10 | 10/10 |
+| `ajout-pendant-envoi` | `document-c ajoute-cible ajoute-document-b` | 10/10 | 10/10 | 10/10 |
+| `annule-par-ancetre` | `defaultPrevented` vrai sur `html`, pas de navigation | 10/10 | 10/10 | 10/10 |
+| `temoin-navigation` | navigation vers `/autre` | 10/10 | 10/10 | 10/10 |
+| `clic-milieu` | `auxclick` 1 (bouton 1), `click` 0 | 10/10 | 10/10 | 10/10 |
+| `clic-ctrl-meta` | `click` 1, `ctrlKey` ou `metaKey`, bouton 0 | 10/10 | 10/10 | 10/10 |
+| `clic-maj` | `click` 1, `shiftKey` | 10/10 | 10/10 | 10/10 |
+| `entree-lien` | `click` 1, bouton 0, `detail` 0, `isTrusted` | 10/10 | 0/10 | 10/10 |
+| `espace-lien` | `click` 0 | 10/10 | 10/10 | 10/10 |
+| `bouton-desactive` | `click` 0 | 10/10 | 10/10 | 10/10 |
+| `span-bouton-desactive` | (sans attendu) | constaté : click=0 [] | constaté : click=0 [] | constaté : click=0 [] |
+| `focus-ne-remonte-pas` | aucun `focus` du champ en remontée, `focusin` et `focus` en capture du champ | 10/10 | 10/10 | 10/10 |
+| `erreur-image` | `error` en capture seulement | 10/10 | 10/10 | 10/10 |
+| `shadow-ouvert` | `target` hôte, `composedPath()[0]` bouton interne | 10/10 | 10/10 | 10/10 |
+| `shadow-ferme` | `target` et `composedPath()[0]` hôte | 10/10 | 10/10 | 10/10 |
+| `lien-svg` | lien trouvé, `href` objet, `new URL` lève, attribut `/svg` | 10/10 | 10/10 | 10/10 |
+| `lien-ajoute` | écouteur délégué appelé pour le lien inséré | 10/10 | 10/10 | 10/10 |
+
+## Constats annexes (sans attendu)
+
+- chrome `bouton-desactive` : pointerdown reçu 10/10, mousedown reçu 0/10
+- chrome `span-bouton-desactive` : pointerdown reçu 10/10, mousedown reçu 0/10
+- firefox `bouton-desactive` : pointerdown reçu 10/10, mousedown reçu 0/10
+- firefox `span-bouton-desactive` : pointerdown reçu 10/10, mousedown reçu 0/10
+- webkit `bouton-desactive` : pointerdown reçu 10/10, mousedown reçu 0/10
+- webkit `span-bouton-desactive` : pointerdown reçu 10/10, mousedown reçu 0/10
+
+## Écarts à l'attendu, passage par passage
+
+- firefox p1 `entree-lien` : click=1 detail=[1]
+- firefox p2 `entree-lien` : click=1 detail=[1]
+- firefox p3 `entree-lien` : click=1 detail=[1]
+- firefox p4 `entree-lien` : click=1 detail=[1]
+- firefox p5 `entree-lien` : click=1 detail=[1]
+- firefox p6 `entree-lien` : click=1 detail=[1]
+- firefox p7 `entree-lien` : click=1 detail=[1]
+- firefox p8 `entree-lien` : click=1 detail=[1]
+- firefox p9 `entree-lien` : click=1 detail=[1]
+- firefox p10 `entree-lien` : click=1 detail=[1]
+

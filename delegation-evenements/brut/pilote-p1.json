@@ -1,0 +1,959 @@
+{
+ "date": "2026-12-11T16:33:33.241Z",
+ "passages": 1,
+ "playwright": "1.65.0",
+ "moteurs": {
+  "chrome": "159.0.8154.58",
+  "firefox": "159.0",
+  "webkit": "27.2"
+ },
+ "mesures": [
+  {
+   "moteur": "chrome",
+   "passage": 1,
+   "cas": "ordre-inscription",
+   "temoin": "cible",
+   "url": "/page.html?cas=ordre-inscription",
+   "journal": [
+    "temoin-mousedown",
+    "H",
+    "A",
+    "B"
+   ],
+   "erreurs": []
+  },
+  {
+   "moteur": "chrome",
+   "passage": 1,
+   "cas": "stop-html",
+   "temoin": "cible",
+   "url": "/page.html?cas=stop-html",
+   "journal": [
+    "temoin-mousedown",
+    "document-c",
+    "html-b"
+   ],
+   "erreurs": []
+  },
+  {
+   "moteur": "chrome",
+   "passage": 1,
+   "cas": "stop-immediat",
+   "temoin": "cible",
+   "url": "/page.html?cas=stop-immediat",
+   "journal": [
+    "temoin-mousedown",
+    "html-1"
+   ],
+   "erreurs": []
+  },
+  {
+   "moteur": "chrome",
+   "passage": 1,
+   "cas": "stop-simple-meme-noeud",
+   "temoin": "cible",
+   "url": "/page.html?cas=stop-simple-meme-noeud",
+   "journal": [
+    "temoin-mousedown",
+    "html-1",
+    "html-2"
+   ],
+   "erreurs": []
+  },
+  {
+   "moteur": "chrome",
+   "passage": 1,
+   "cas": "ajout-pendant-envoi",
+   "temoin": "cible",
+   "url": "/page.html?cas=ajout-pendant-envoi",
+   "journal": [
+    "temoin-mousedown",
+    "document-c",
+    "ajoute-cible",
+    "ajoute-document-b"
+   ],
+   "erreurs": []
+  },
+  {
+   "moteur": "chrome",
+   "passage": 1,
+   "cas": "annule-par-ancetre",
+   "temoin": "lien",
+   "url": "/page.html?cas=annule-par-ancetre",
+   "journal": [
+    "temoin-mousedown",
+    "temoin-focusin",
+    "parent-annule",
+    "html-defaultPrevented-true"
+   ],
+   "erreurs": []
+  },
+  {
+   "moteur": "chrome",
+   "passage": 1,
+   "cas": "temoin-navigation",
+   "temoin": "lien",
+   "url": "/autre",
+   "journal": null,
+   "erreurs": []
+  },
+  {
+   "moteur": "chrome",
+   "passage": 1,
+   "cas": "clic-milieu",
+   "temoin": "lien",
+   "url": "/page.html?cas=clic-milieu",
+   "journal": [
+    "temoin-mousedown",
+    "temoin-focusin",
+    {
+     "type": "auxclick",
+     "cible": "lien",
+     "button": 1,
+     "trusted": true
+    }
+   ],
+   "erreurs": []
+  },
+  {
+   "moteur": "chrome",
+   "passage": 1,
+   "cas": "clic-ctrl-meta",
+   "temoin": "lien",
+   "url": "/page.html?cas=clic-ctrl-meta",
+   "journal": [
+    "temoin-keydown",
+    "temoin-mousedown",
+    "temoin-focusin",
+    {
+     "type": "click",
+     "cible": "lien",
+     "button": 0,
+     "detail": 1,
+     "ctrl": false,
+     "meta": true,
+     "shift": false,
+     "trusted": true
+    }
+   ],
+   "erreurs": []
+  },
+  {
+   "moteur": "chrome",
+   "passage": 1,
+   "cas": "clic-maj",
+   "temoin": "lien",
+   "url": "/page.html?cas=clic-maj",
+   "journal": [
+    "temoin-keydown",
+    "temoin-mousedown",
+    "temoin-focusin",
+    {
+     "type": "click",
+     "cible": "lien",
+     "button": 0,
+     "detail": 1,
+     "ctrl": false,
+     "meta": false,
+     "shift": true,
+     "trusted": true
+    }
+   ],
+   "erreurs": []
+  },
+  {
+   "moteur": "chrome",
+   "passage": 1,
+   "cas": "entree-lien",
+   "temoin": "lien",
+   "url": "/page.html?cas=entree-lien",
+   "journal": [
+    "temoin-focusin",
+    "temoin-keydown",
+    {
+     "type": "click",
+     "cible": "lien",
+     "button": 0,
+     "detail": 0,
+     "ctrl": false,
+     "meta": false,
+     "shift": false,
+     "trusted": true
+    }
+   ],
+   "erreurs": []
+  },
+  {
+   "moteur": "chrome",
+   "passage": 1,
+   "cas": "espace-lien",
+   "temoin": "lien",
+   "url": "/page.html?cas=espace-lien",
+   "journal": [
+    "temoin-focusin",
+    "temoin-keydown"
+   ],
+   "erreurs": []
+  },
+  {
+   "moteur": "chrome",
+   "passage": 1,
+   "cas": "bouton-desactive",
+   "temoin": "off",
+   "url": "/page.html?cas=bouton-desactive",
+   "journal": [],
+   "erreurs": []
+  },
+  {
+   "moteur": "chrome",
+   "passage": 1,
+   "cas": "span-bouton-desactive",
+   "temoin": "off-span",
+   "url": "/page.html?cas=span-bouton-desactive",
+   "journal": [],
+   "erreurs": []
+  },
+  {
+   "moteur": "chrome",
+   "passage": 1,
+   "cas": "focus-ne-remonte-pas",
+   "temoin": "champ",
+   "url": "/page.html?cas=focus-ne-remonte-pas",
+   "journal": [
+    "temoin-mousedown",
+    "focus-c",
+    "temoin-focusin",
+    "focusin-b"
+   ],
+   "erreurs": []
+  },
+  {
+   "moteur": "chrome",
+   "passage": 1,
+   "cas": "erreur-image",
+   "temoin": "complete=true naturalWidth=0",
+   "url": "/page.html?cas=erreur-image",
+   "journal": [
+    "error-c"
+   ],
+   "erreurs": []
+  },
+  {
+   "moteur": "chrome",
+   "passage": 1,
+   "cas": "shadow-ouvert",
+   "temoin": "hote-ouvert",
+   "url": "/page.html?cas=shadow-ouvert",
+   "journal": [
+    "temoin-mousedown",
+    "temoin-focusin",
+    {
+     "target": "hote-ouvert",
+     "chemin0": "interne"
+    }
+   ],
+   "erreurs": []
+  },
+  {
+   "moteur": "chrome",
+   "passage": 1,
+   "cas": "shadow-ferme",
+   "temoin": "hote-ferme",
+   "url": "/page.html?cas=shadow-ferme",
+   "journal": [
+    "temoin-mousedown",
+    "temoin-focusin",
+    {
+     "target": "hote-ferme",
+     "chemin0": "hote-ferme"
+    }
+   ],
+   "erreurs": []
+  },
+  {
+   "moteur": "chrome",
+   "passage": 1,
+   "cas": "lien-svg",
+   "temoin": "rect",
+   "url": "/page.html?cas=lien-svg",
+   "journal": [
+    "temoin-mousedown",
+    "temoin-focusin",
+    {
+     "cible": "rect",
+     "trouve": "lien-svg",
+     "typeHref": "object",
+     "url": "lève TypeError",
+     "attr": "/svg"
+    }
+   ],
+   "erreurs": []
+  },
+  {
+   "moteur": "chrome",
+   "passage": 1,
+   "cas": "lien-ajoute",
+   "temoin": "lien-tardif",
+   "url": "/page.html?cas=lien-ajoute",
+   "journal": [
+    "insere",
+    "temoin-mousedown",
+    "temoin-focusin",
+    "delegue-lien-tardif"
+   ],
+   "erreurs": []
+  },
+  {
+   "moteur": "chrome",
+   "passage": 1,
+   "cas": "ordre-phases",
+   "temoin": "cible",
+   "url": "/page.html?cas=ordre-phases",
+   "journal": [
+    "temoin-mousedown",
+    "window-c",
+    "document-c",
+    "html-c",
+    "body-c",
+    "parent-c",
+    "cible-c",
+    "cible-b",
+    "parent-b",
+    "body-b",
+    "html-b",
+    "document-b",
+    "window-b"
+   ],
+   "erreurs": []
+  },
+  {
+   "moteur": "firefox",
+   "passage": 1,
+   "cas": "ordre-inscription",
+   "temoin": "cible",
+   "url": "/page.html?cas=ordre-inscription",
+   "journal": [
+    "temoin-mousedown",
+    "H",
+    "A",
+    "B"
+   ],
+   "erreurs": []
+  },
+  {
+   "moteur": "firefox",
+   "passage": 1,
+   "cas": "stop-html",
+   "temoin": "cible",
+   "url": "/page.html?cas=stop-html",
+   "journal": [
+    "temoin-mousedown",
+    "document-c",
+    "html-b"
+   ],
+   "erreurs": []
+  },
+  {
+   "moteur": "firefox",
+   "passage": 1,
+   "cas": "stop-immediat",
+   "temoin": "cible",
+   "url": "/page.html?cas=stop-immediat",
+   "journal": [
+    "temoin-mousedown",
+    "html-1"
+   ],
+   "erreurs": []
+  },
+  {
+   "moteur": "firefox",
+   "passage": 1,
+   "cas": "stop-simple-meme-noeud",
+   "temoin": "cible",
+   "url": "/page.html?cas=stop-simple-meme-noeud",
+   "journal": [
+    "temoin-mousedown",
+    "html-1",
+    "html-2"
+   ],
+   "erreurs": []
+  },
+  {
+   "moteur": "firefox",
+   "passage": 1,
+   "cas": "ajout-pendant-envoi",
+   "temoin": "cible",
+   "url": "/page.html?cas=ajout-pendant-envoi",
+   "journal": [
+    "temoin-mousedown",
+    "document-c",
+    "ajoute-cible",
+    "ajoute-document-b"
+   ],
+   "erreurs": []
+  },
+  {
+   "moteur": "firefox",
+   "passage": 1,
+   "cas": "annule-par-ancetre",
+   "temoin": "lien",
+   "url": "/page.html?cas=annule-par-ancetre",
+   "journal": [
+    "temoin-mousedown",
+    "temoin-focusin",
+    "parent-annule",
+    "html-defaultPrevented-true"
+   ],
+   "erreurs": []
+  },
+  {
+   "moteur": "firefox",
+   "passage": 1,
+   "cas": "temoin-navigation",
+   "temoin": "lien",
+   "url": "/autre",
+   "journal": null,
+   "erreurs": []
+  },
+  {
+   "moteur": "firefox",
+   "passage": 1,
+   "cas": "clic-milieu",
+   "temoin": "lien",
+   "url": "/page.html?cas=clic-milieu",
+   "journal": [
+    "temoin-mousedown",
+    "temoin-focusin",
+    {
+     "type": "auxclick",
+     "cible": "lien",
+     "button": 1,
+     "trusted": true
+    }
+   ],
+   "erreurs": []
+  },
+  {
+   "moteur": "firefox",
+   "passage": 1,
+   "cas": "clic-ctrl-meta",
+   "temoin": "lien",
+   "url": "/page.html?cas=clic-ctrl-meta",
+   "journal": [
+    "temoin-keydown",
+    "temoin-mousedown",
+    "temoin-focusin",
+    {
+     "type": "click",
+     "cible": "lien",
+     "button": 0,
+     "detail": 1,
+     "ctrl": false,
+     "meta": true,
+     "shift": false,
+     "trusted": true
+    }
+   ],
+   "erreurs": []
+  },
+  {
+   "moteur": "firefox",
+   "passage": 1,
+   "cas": "clic-maj",
+   "temoin": "lien",
+   "url": "/page.html?cas=clic-maj",
+   "journal": [
+    "temoin-keydown",
+    "temoin-mousedown",
+    "temoin-focusin",
+    {
+     "type": "click",
+     "cible": "lien",
+     "button": 0,
+     "detail": 1,
+     "ctrl": false,
+     "meta": false,
+     "shift": true,
+     "trusted": true
+    }
+   ],
+   "erreurs": []
+  },
+  {
+   "moteur": "firefox",
+   "passage": 1,
+   "cas": "entree-lien",
+   "temoin": "lien",
+   "url": "/page.html?cas=entree-lien",
+   "journal": [
+    "temoin-focusin",
+    "temoin-keydown",
+    {
+     "type": "click",
+     "cible": "lien",
+     "button": 0,
+     "detail": 1,
+     "ctrl": false,
+     "meta": false,
+     "shift": false,
+     "trusted": true
+    }
+   ],
+   "erreurs": []
+  },
+  {
+   "moteur": "firefox",
+   "passage": 1,
+   "cas": "espace-lien",
+   "temoin": "lien",
+   "url": "/page.html?cas=espace-lien",
+   "journal": [
+    "temoin-focusin",
+    "temoin-keydown"
+   ],
+   "erreurs": []
+  },
+  {
+   "moteur": "firefox",
+   "passage": 1,
+   "cas": "bouton-desactive",
+   "temoin": "off",
+   "url": "/page.html?cas=bouton-desactive",
+   "journal": [],
+   "erreurs": []
+  },
+  {
+   "moteur": "firefox",
+   "passage": 1,
+   "cas": "span-bouton-desactive",
+   "temoin": "off-span",
+   "url": "/page.html?cas=span-bouton-desactive",
+   "journal": [],
+   "erreurs": []
+  },
+  {
+   "moteur": "firefox",
+   "passage": 1,
+   "cas": "focus-ne-remonte-pas",
+   "temoin": "champ",
+   "url": "/page.html?cas=focus-ne-remonte-pas",
+   "journal": [
+    "focus-b",
+    "temoin-mousedown",
+    "focus-c",
+    "temoin-focusin",
+    "focusin-b"
+   ],
+   "erreurs": []
+  },
+  {
+   "moteur": "firefox",
+   "passage": 1,
+   "cas": "erreur-image",
+   "temoin": "complete=true naturalWidth=0",
+   "url": "/page.html?cas=erreur-image",
+   "journal": [
+    "error-c"
+   ],
+   "erreurs": []
+  },
+  {
+   "moteur": "firefox",
+   "passage": 1,
+   "cas": "shadow-ouvert",
+   "temoin": "hote-ouvert",
+   "url": "/page.html?cas=shadow-ouvert",
+   "journal": [
+    "temoin-mousedown",
+    "temoin-focusin",
+    {
+     "target": "hote-ouvert",
+     "chemin0": "interne"
+    }
+   ],
+   "erreurs": []
+  },
+  {
+   "moteur": "firefox",
+   "passage": 1,
+   "cas": "shadow-ferme",
+   "temoin": "hote-ferme",
+   "url": "/page.html?cas=shadow-ferme",
+   "journal": [
+    "temoin-mousedown",
+    "temoin-focusin",
+    {
+     "target": "hote-ferme",
+     "chemin0": "hote-ferme"
+    }
+   ],
+   "erreurs": []
+  },
+  {
+   "moteur": "firefox",
+   "passage": 1,
+   "cas": "lien-svg",
+   "temoin": "rect",
+   "url": "/page.html?cas=lien-svg",
+   "journal": [
+    "temoin-mousedown",
+    "temoin-focusin",
+    {
+     "cible": "rect",
+     "trouve": "lien-svg",
+     "typeHref": "object",
+     "url": "lève TypeError",
+     "attr": "/svg"
+    }
+   ],
+   "erreurs": []
+  },
+  {
+   "moteur": "firefox",
+   "passage": 1,
+   "cas": "lien-ajoute",
+   "temoin": "lien-tardif",
+   "url": "/page.html?cas=lien-ajoute",
+   "journal": [
+    "insere",
+    "temoin-mousedown",
+    "temoin-focusin",
+    "delegue-lien-tardif"
+   ],
+   "erreurs": []
+  },
+  {
+   "moteur": "firefox",
+   "passage": 1,
+   "cas": "ordre-phases",
+   "temoin": "cible",
+   "url": "/page.html?cas=ordre-phases",
+   "journal": [
+    "temoin-mousedown",
+    "window-c",
+    "document-c",
+    "html-c",
+    "body-c",
+    "parent-c",
+    "cible-c",
+    "cible-b",
+    "parent-b",
+    "body-b",
+    "html-b",
+    "document-b",
+    "window-b"
+   ],
+   "erreurs": []
+  },
+  {
+   "moteur": "webkit",
+   "passage": 1,
+   "cas": "ordre-inscription",
+   "temoin": "cible",
+   "url": "/page.html?cas=ordre-inscription",
+   "journal": [
+    "temoin-mousedown",
+    "H",
+    "A",
+    "B"
+   ],
+   "erreurs": []
+  },
+  {
+   "moteur": "webkit",
+   "passage": 1,
+   "cas": "stop-html",
+   "temoin": "cible",
+   "url": "/page.html?cas=stop-html",
+   "journal": [
+    "temoin-mousedown",
+    "document-c",
+    "html-b"
+   ],
+   "erreurs": []
+  },
+  {
+   "moteur": "webkit",
+   "passage": 1,
+   "cas": "stop-immediat",
+   "temoin": "cible",
+   "url": "/page.html?cas=stop-immediat",
+   "journal": [
+    "temoin-mousedown",
+    "html-1"
+   ],
+   "erreurs": []
+  },
+  {
+   "moteur": "webkit",
+   "passage": 1,
+   "cas": "stop-simple-meme-noeud",
+   "temoin": "cible",
+   "url": "/page.html?cas=stop-simple-meme-noeud",
+   "journal": [
+    "temoin-mousedown",
+    "html-1",
+    "html-2"
+   ],
+   "erreurs": []
+  },
+  {
+   "moteur": "webkit",
+   "passage": 1,
+   "cas": "ajout-pendant-envoi",
+   "temoin": "cible",
+   "url": "/page.html?cas=ajout-pendant-envoi",
+   "journal": [
+    "temoin-mousedown",
+    "document-c",
+    "ajoute-cible",
+    "ajoute-document-b"
+   ],
+   "erreurs": []
+  },
+  {
+   "moteur": "webkit",
+   "passage": 1,
+   "cas": "annule-par-ancetre",
+   "temoin": "lien",
+   "url": "/page.html?cas=annule-par-ancetre",
+   "journal": [
+    "temoin-mousedown",
+    "parent-annule",
+    "html-defaultPrevented-true"
+   ],
+   "erreurs": []
+  },
+  {
+   "moteur": "webkit",
+   "passage": 1,
+   "cas": "temoin-navigation",
+   "temoin": "lien",
+   "url": "/autre",
+   "journal": null,
+   "erreurs": []
+  },
+  {
+   "moteur": "webkit",
+   "passage": 1,
+   "cas": "clic-milieu",
+   "temoin": "lien",
+   "url": "/page.html?cas=clic-milieu",
+   "journal": [
+    "temoin-mousedown",
+    {
+     "type": "auxclick",
+     "cible": "lien",
+     "button": 1,
+     "trusted": true
+    }
+   ],
+   "erreurs": []
+  },
+  {
+   "moteur": "webkit",
+   "passage": 1,
+   "cas": "clic-ctrl-meta",
+   "temoin": "lien",
+   "url": "/page.html?cas=clic-ctrl-meta",
+   "journal": [
+    "temoin-keydown",
+    "temoin-mousedown",
+    {
+     "type": "click",
+     "cible": "lien",
+     "button": 0,
+     "detail": 1,
+     "ctrl": false,
+     "meta": true,
+     "shift": false,
+     "trusted": true
+    }
+   ],
+   "erreurs": []
+  },
+  {
+   "moteur": "webkit",
+   "passage": 1,
+   "cas": "clic-maj",
+   "temoin": "lien",
+   "url": "/page.html?cas=clic-maj",
+   "journal": [
+    "temoin-keydown",
+    "temoin-mousedown",
+    {
+     "type": "click",
+     "cible": "lien",
+     "button": 0,
+     "detail": 1,
+     "ctrl": false,
+     "meta": false,
+     "shift": true,
+     "trusted": true
+    }
+   ],
+   "erreurs": []
+  },
+  {
+   "moteur": "webkit",
+   "passage": 1,
+   "cas": "entree-lien",
+   "temoin": "lien",
+   "url": "/page.html?cas=entree-lien",
+   "journal": [
+    "temoin-focusin",
+    "temoin-keydown",
+    {
+     "type": "click",
+     "cible": "lien",
+     "button": 0,
+     "detail": 0,
+     "ctrl": false,
+     "meta": false,
+     "shift": false,
+     "trusted": true
+    }
+   ],
+   "erreurs": []
+  },
+  {
+   "moteur": "webkit",
+   "passage": 1,
+   "cas": "espace-lien",
+   "temoin": "lien",
+   "url": "/page.html?cas=espace-lien",
+   "journal": [
+    "temoin-focusin",
+    "temoin-keydown"
+   ],
+   "erreurs": []
+  },
+  {
+   "moteur": "webkit",
+   "passage": 1,
+   "cas": "bouton-desactive",
+   "temoin": "off",
+   "url": "/page.html?cas=bouton-desactive",
+   "journal": [],
+   "erreurs": []
+  },
+  {
+   "moteur": "webkit",
+   "passage": 1,
+   "cas": "span-bouton-desactive",
+   "temoin": "off-span",
+   "url": "/page.html?cas=span-bouton-desactive",
+   "journal": [],
+   "erreurs": []
+  },
+  {
+   "moteur": "webkit",
+   "passage": 1,
+   "cas": "focus-ne-remonte-pas",
+   "temoin": "champ",
+   "url": "/page.html?cas=focus-ne-remonte-pas",
+   "journal": [
+    "temoin-mousedown",
+    "focus-c",
+    "temoin-focusin",
+    "focusin-b"
+   ],
+   "erreurs": []
+  },
+  {
+   "moteur": "webkit",
+   "passage": 1,
+   "cas": "erreur-image",
+   "temoin": "complete=true naturalWidth=0",
+   "url": "/page.html?cas=erreur-image",
+   "journal": [
+    "error-c"
+   ],
+   "erreurs": []
+  },
+  {
+   "moteur": "webkit",
+   "passage": 1,
+   "cas": "shadow-ouvert",
+   "temoin": "hote-ouvert",
+   "url": "/page.html?cas=shadow-ouvert",
+   "journal": [
+    "temoin-mousedown",
+    {
+     "target": "hote-ouvert",
+     "chemin0": "interne"
+    }
+   ],
+   "erreurs": []
+  },
+  {
+   "moteur": "webkit",
+   "passage": 1,
+   "cas": "shadow-ferme",
+   "temoin": "hote-ferme",
+   "url": "/page.html?cas=shadow-ferme",
+   "journal": [
+    "temoin-mousedown",
+    {
+     "target": "hote-ferme",
+     "chemin0": "hote-ferme"
+    }
+   ],
+   "erreurs": []
+  },
+  {
+   "moteur": "webkit",
+   "passage": 1,
+   "cas": "lien-svg",
+   "temoin": "rect",
+   "url": "/page.html?cas=lien-svg",
+   "journal": [
+    "temoin-mousedown",
+    {
+     "cible": "rect",
+     "trouve": "lien-svg",
+     "typeHref": "object",
+     "url": "lève TypeError",
+     "attr": "/svg"
+    }
+   ],
+   "erreurs": []
+  },
+  {
+   "moteur": "webkit",
+   "passage": 1,
+   "cas": "lien-ajoute",
+   "temoin": "lien-tardif",
+   "url": "/page.html?cas=lien-ajoute",
+   "journal": [
+    "insere",
+    "temoin-mousedown",
+    "delegue-lien-tardif"
+   ],
+   "erreurs": []
+  },
+  {
+   "moteur": "webkit",
+   "passage": 1,
+   "cas": "ordre-phases",
+   "temoin": "cible",
+   "url": "/page.html?cas=ordre-phases",
+   "journal": [
+    "temoin-mousedown",
+    "window-c",
+    "document-c",
+    "html-c",
+    "body-c",
+    "parent-c",
+    "cible-c",
+    "cible-b",
+    "parent-b",
+    "body-b",
+    "html-b",
+    "document-b",
+    "window-b"
+   ],
+   "erreurs": []
+  }
+ ]
+}

@@ -1,0 +1,19 @@
+{
+  "name": "banc-delegation-evenements",
+  "version": "1.0.0",
+  "description": "Banc : délégation d'événements, ordre de propagation, annulation, entrées réelles (clic du milieu, modificateurs, Entrée), événements qui ne remontent pas, shadow DOM, lien SVG (Chrome, Firefox, WebKit)",
+  "scripts": {
+    "banc": "bash run.sh"
+  },
+  "license": "MIT",
+  "type": "module",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/Eroan/bancs-webperf.git",
+    "directory": "delegation-evenements"
+  },
+  "author": "Eroan Boyer (Agence Web Performance)",
+  "dependencies": {
+    "playwright": "1.65.0"
+  }
+}
