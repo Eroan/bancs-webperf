@@ -1,0 +1,11 @@
+{
+  "name": "banc-jquery-ready-differe",
+  "version": "1.0.0",
+  "description": "Banc : jQuery 3 chargé en defer déclenche ready avant les scripts différés qui le suivent quand l'un d'eux arrive tard ; correctif holdReady (Chrome, Firefox, WebKit)",
+  "scripts": { "banc": "bash run.sh" },
+  "license": "MIT",
+  "type": "module",
+  "repository": { "type": "git", "url": "https://github.com/Eroan/bancs-webperf.git", "directory": "jquery-ready-differe" },
+  "author": "Eroan Boyer (Agence Web Performance)",
+  "dependencies": { "playwright": "1.65.0", "jquery": "3.7.1" }
+}

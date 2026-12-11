@@ -1,0 +1,1964 @@
+{
+ "date": "2026-12-11T10:17:02.025Z",
+ "passages": 5,
+ "retard_ms": 1500,
+ "playwright": "1.65.0",
+ "jquery": "3.7.1",
+ "moteurs": {
+  "chrome": "159.0.8154.58",
+  "firefox": "159.0",
+  "webkit": "27.2"
+ },
+ "mesures": [
+  {
+   "moteur": "chrome",
+   "passage": 1,
+   "variante": "defer-lent-correctif",
+   "erreurs": [],
+   "log": [
+    [
+     "soumission",
+     30
+    ],
+    [
+     "avance",
+     1509
+    ],
+    [
+     "dcl",
+     1509
+    ],
+    [
+     "ready",
+     1509.5999999046326,
+     true
+    ]
+   ],
+   "avance_servi_ms": 1501
+  },
+  {
+   "moteur": "chrome",
+   "passage": 1,
+   "variante": "synchrone-lent",
+   "erreurs": [],
+   "log": [
+    [
+     "soumission",
+     13.5
+    ],
+    [
+     "avance",
+     1508.8000001907349
+    ],
+    [
+     "dcl",
+     1509
+    ],
+    [
+     "ready",
+     1509.7000002861023,
+     true
+    ]
+   ],
+   "avance_servi_ms": 1501
+  },
+  {
+   "moteur": "chrome",
+   "passage": 1,
+   "variante": "synchrone-lent-correctif",
+   "erreurs": [],
+   "log": [
+    [
+     "soumission",
+     10.699999809265137
+    ],
+    [
+     "avance",
+     1507.1999998092651
+    ],
+    [
+     "dcl",
+     1507.3000001907349
+    ],
+    [
+     "ready",
+     1508,
+     true
+    ]
+   ],
+   "avance_servi_ms": 1501
+  },
+  {
+   "moteur": "chrome",
+   "passage": 1,
+   "variante": "defer-rapide",
+   "erreurs": [],
+   "log": [
+    [
+     "soumission",
+     46.40000009536743
+    ],
+    [
+     "avance",
+     46.5
+    ],
+    [
+     "dcl",
+     46.5
+    ],
+    [
+     "ready",
+     46.799999713897705,
+     true
+    ]
+   ],
+   "avance_servi_ms": 0
+  },
+  {
+   "moteur": "chrome",
+   "passage": 1,
+   "variante": "defer-lent",
+   "erreurs": [],
+   "log": [
+    [
+     "soumission",
+     49.90000009536743
+    ],
+    [
+     "ready",
+     50,
+     false
+    ],
+    [
+     "avance",
+     1507.7000002861023
+    ],
+    [
+     "dcl",
+     1507.7000002861023
+    ]
+   ],
+   "avance_servi_ms": 1502
+  },
+  {
+   "moteur": "chrome",
+   "passage": 2,
+   "variante": "synchrone-lent",
+   "erreurs": [],
+   "log": [
+    [
+     "soumission",
+     13.5
+    ],
+    [
+     "avance",
+     1508.0999999046326
+    ],
+    [
+     "dcl",
+     1508.2999997138977
+    ],
+    [
+     "ready",
+     1508.7999997138977,
+     true
+    ]
+   ],
+   "avance_servi_ms": 1502
+  },
+  {
+   "moteur": "chrome",
+   "passage": 2,
+   "variante": "synchrone-lent-correctif",
+   "erreurs": [],
+   "log": [
+    [
+     "soumission",
+     11.599999904632568
+    ],
+    [
+     "avance",
+     1508
+    ],
+    [
+     "dcl",
+     1508.0999999046326
+    ],
+    [
+     "ready",
+     1509.0999999046326,
+     true
+    ]
+   ],
+   "avance_servi_ms": 1502
+  },
+  {
+   "moteur": "chrome",
+   "passage": 2,
+   "variante": "defer-rapide",
+   "erreurs": [],
+   "log": [
+    [
+     "soumission",
+     46
+    ],
+    [
+     "avance",
+     46.09999990463257
+    ],
+    [
+     "dcl",
+     46.09999990463257
+    ],
+    [
+     "ready",
+     46.299999713897705,
+     true
+    ]
+   ],
+   "avance_servi_ms": 0
+  },
+  {
+   "moteur": "chrome",
+   "passage": 2,
+   "variante": "defer-lent",
+   "erreurs": [],
+   "log": [
+    [
+     "soumission",
+     46.5
+    ],
+    [
+     "ready",
+     46.69999980926514,
+     false
+    ],
+    [
+     "avance",
+     1506.2999997138977
+    ],
+    [
+     "dcl",
+     1506.3999996185303
+    ]
+   ],
+   "avance_servi_ms": 1501
+  },
+  {
+   "moteur": "chrome",
+   "passage": 2,
+   "variante": "defer-lent-correctif",
+   "erreurs": [],
+   "log": [
+    [
+     "soumission",
+     50.60000038146973
+    ],
+    [
+     "avance",
+     1508.1000003814697
+    ],
+    [
+     "dcl",
+     1508.1000003814697
+    ],
+    [
+     "ready",
+     1509.6000003814697,
+     true
+    ]
+   ],
+   "avance_servi_ms": 1502
+  },
+  {
+   "moteur": "chrome",
+   "passage": 3,
+   "variante": "synchrone-lent-correctif",
+   "erreurs": [],
+   "log": [
+    [
+     "soumission",
+     11.099999904632568
+    ],
+    [
+     "avance",
+     1507.3000001907349
+    ],
+    [
+     "dcl",
+     1507.5
+    ],
+    [
+     "ready",
+     1508.6999998092651,
+     true
+    ]
+   ],
+   "avance_servi_ms": 1501
+  },
+  {
+   "moteur": "chrome",
+   "passage": 3,
+   "variante": "defer-rapide",
+   "erreurs": [],
+   "log": [
+    [
+     "soumission",
+     48.59999990463257
+    ],
+    [
+     "avance",
+     48.700000286102295
+    ],
+    [
+     "dcl",
+     48.80000019073486
+    ],
+    [
+     "ready",
+     49.09999990463257,
+     true
+    ]
+   ],
+   "avance_servi_ms": 0
+  },
+  {
+   "moteur": "chrome",
+   "passage": 3,
+   "variante": "defer-lent",
+   "erreurs": [],
+   "log": [
+    [
+     "soumission",
+     49.30000019073486
+    ],
+    [
+     "ready",
+     49.5,
+     false
+    ],
+    [
+     "avance",
+     1507.9000000953674
+    ],
+    [
+     "dcl",
+     1508.0999999046326
+    ]
+   ],
+   "avance_servi_ms": 1501
+  },
+  {
+   "moteur": "chrome",
+   "passage": 3,
+   "variante": "defer-lent-correctif",
+   "erreurs": [],
+   "log": [
+    [
+     "soumission",
+     52
+    ],
+    [
+     "avance",
+     1507.6000003814697
+    ],
+    [
+     "dcl",
+     1507.8000001907349
+    ],
+    [
+     "ready",
+     1508.8000001907349,
+     true
+    ]
+   ],
+   "avance_servi_ms": 1502
+  },
+  {
+   "moteur": "chrome",
+   "passage": 3,
+   "variante": "synchrone-lent",
+   "erreurs": [],
+   "log": [
+    [
+     "soumission",
+     11.5
+    ],
+    [
+     "avance",
+     1507.3000001907349
+    ],
+    [
+     "dcl",
+     1507.7000002861023
+    ],
+    [
+     "ready",
+     1508.7000002861023,
+     true
+    ]
+   ],
+   "avance_servi_ms": 1501
+  },
+  {
+   "moteur": "chrome",
+   "passage": 4,
+   "variante": "defer-rapide",
+   "erreurs": [],
+   "log": [
+    [
+     "soumission",
+     47.09999990463257
+    ],
+    [
+     "avance",
+     47.19999980926514
+    ],
+    [
+     "dcl",
+     47.19999980926514
+    ],
+    [
+     "ready",
+     47.80000019073486,
+     true
+    ]
+   ],
+   "avance_servi_ms": 0
+  },
+  {
+   "moteur": "chrome",
+   "passage": 4,
+   "variante": "defer-lent",
+   "erreurs": [],
+   "log": [
+    [
+     "soumission",
+     52.30000019073486
+    ],
+    [
+     "ready",
+     52.40000009536743,
+     false
+    ],
+    [
+     "avance",
+     1507.8000001907349
+    ],
+    [
+     "dcl",
+     1508
+    ]
+   ],
+   "avance_servi_ms": 1502
+  },
+  {
+   "moteur": "chrome",
+   "passage": 4,
+   "variante": "defer-lent-correctif",
+   "erreurs": [],
+   "log": [
+    [
+     "soumission",
+     49.5
+    ],
+    [
+     "avance",
+     1509
+    ],
+    [
+     "dcl",
+     1509.2000002861023
+    ],
+    [
+     "ready",
+     1510.7000002861023,
+     true
+    ]
+   ],
+   "avance_servi_ms": 1502
+  },
+  {
+   "moteur": "chrome",
+   "passage": 4,
+   "variante": "synchrone-lent",
+   "erreurs": [],
+   "log": [
+    [
+     "soumission",
+     11.300000190734863
+    ],
+    [
+     "avance",
+     1509
+    ],
+    [
+     "dcl",
+     1509.1999998092651
+    ],
+    [
+     "ready",
+     1510.5,
+     true
+    ]
+   ],
+   "avance_servi_ms": 1502
+  },
+  {
+   "moteur": "chrome",
+   "passage": 4,
+   "variante": "synchrone-lent-correctif",
+   "erreurs": [],
+   "log": [
+    [
+     "soumission",
+     11.199999809265137
+    ],
+    [
+     "avance",
+     1505.0999999046326
+    ],
+    [
+     "dcl",
+     1505.0999999046326
+    ],
+    [
+     "ready",
+     1507,
+     true
+    ]
+   ],
+   "avance_servi_ms": 1500
+  },
+  {
+   "moteur": "chrome",
+   "passage": 5,
+   "variante": "defer-lent",
+   "erreurs": [],
+   "log": [
+    [
+     "soumission",
+     30.90000009536743
+    ],
+    [
+     "ready",
+     31.09999990463257,
+     false
+    ],
+    [
+     "avance",
+     1507.2999997138977
+    ],
+    [
+     "dcl",
+     1507.5
+    ]
+   ],
+   "avance_servi_ms": 1501
+  },
+  {
+   "moteur": "chrome",
+   "passage": 5,
+   "variante": "defer-lent-correctif",
+   "erreurs": [],
+   "log": [
+    [
+     "soumission",
+     40.59999990463257
+    ],
+    [
+     "avance",
+     1507
+    ],
+    [
+     "dcl",
+     1507
+    ],
+    [
+     "ready",
+     1507.9000000953674,
+     true
+    ]
+   ],
+   "avance_servi_ms": 1501
+  },
+  {
+   "moteur": "chrome",
+   "passage": 5,
+   "variante": "synchrone-lent",
+   "erreurs": [],
+   "log": [
+    [
+     "soumission",
+     13.200000286102295
+    ],
+    [
+     "avance",
+     1510.0999999046326
+    ],
+    [
+     "dcl",
+     1510.4000000953674
+    ],
+    [
+     "ready",
+     1511.9000000953674,
+     true
+    ]
+   ],
+   "avance_servi_ms": 1502
+  },
+  {
+   "moteur": "chrome",
+   "passage": 5,
+   "variante": "synchrone-lent-correctif",
+   "erreurs": [],
+   "log": [
+    [
+     "soumission",
+     11.199999809265137
+    ],
+    [
+     "avance",
+     1506.8999996185303
+    ],
+    [
+     "dcl",
+     1507
+    ],
+    [
+     "ready",
+     1507.5,
+     true
+    ]
+   ],
+   "avance_servi_ms": 1501
+  },
+  {
+   "moteur": "chrome",
+   "passage": 5,
+   "variante": "defer-rapide",
+   "erreurs": [],
+   "log": [
+    [
+     "soumission",
+     48.09999990463257
+    ],
+    [
+     "avance",
+     48.19999980926514
+    ],
+    [
+     "dcl",
+     48.19999980926514
+    ],
+    [
+     "ready",
+     48.59999990463257,
+     true
+    ]
+   ],
+   "avance_servi_ms": 0
+  },
+  {
+   "moteur": "firefox",
+   "passage": 1,
+   "variante": "defer-lent-correctif",
+   "erreurs": [],
+   "log": [
+    [
+     "soumission",
+     75
+    ],
+    [
+     "avance",
+     1569
+    ],
+    [
+     "dcl",
+     1569
+    ],
+    [
+     "ready",
+     1570,
+     true
+    ]
+   ],
+   "avance_servi_ms": 1501
+  },
+  {
+   "moteur": "firefox",
+   "passage": 1,
+   "variante": "synchrone-lent",
+   "erreurs": [],
+   "log": [
+    [
+     "soumission",
+     13
+    ],
+    [
+     "avance",
+     1509
+    ],
+    [
+     "dcl",
+     1509
+    ],
+    [
+     "ready",
+     1510,
+     true
+    ]
+   ],
+   "avance_servi_ms": 1502
+  },
+  {
+   "moteur": "firefox",
+   "passage": 1,
+   "variante": "synchrone-lent-correctif",
+   "erreurs": [],
+   "log": [
+    [
+     "soumission",
+     14
+    ],
+    [
+     "avance",
+     1510
+    ],
+    [
+     "dcl",
+     1510
+    ],
+    [
+     "ready",
+     1511,
+     true
+    ]
+   ],
+   "avance_servi_ms": 1501
+  },
+  {
+   "moteur": "firefox",
+   "passage": 1,
+   "variante": "defer-rapide",
+   "erreurs": [],
+   "log": [
+    [
+     "soumission",
+     15
+    ],
+    [
+     "avance",
+     15
+    ],
+    [
+     "dcl",
+     15
+    ],
+    [
+     "ready",
+     15,
+     true
+    ]
+   ],
+   "avance_servi_ms": 0
+  },
+  {
+   "moteur": "firefox",
+   "passage": 1,
+   "variante": "defer-lent",
+   "erreurs": [],
+   "log": [
+    [
+     "soumission",
+     17
+    ],
+    [
+     "ready",
+     17,
+     false
+    ],
+    [
+     "avance",
+     1513
+    ],
+    [
+     "dcl",
+     1513
+    ]
+   ],
+   "avance_servi_ms": 1501
+  },
+  {
+   "moteur": "firefox",
+   "passage": 2,
+   "variante": "synchrone-lent",
+   "erreurs": [],
+   "log": [
+    [
+     "soumission",
+     14
+    ],
+    [
+     "avance",
+     1512
+    ],
+    [
+     "dcl",
+     1513
+    ],
+    [
+     "ready",
+     1513,
+     true
+    ]
+   ],
+   "avance_servi_ms": 1501
+  },
+  {
+   "moteur": "firefox",
+   "passage": 2,
+   "variante": "synchrone-lent-correctif",
+   "erreurs": [],
+   "log": [
+    [
+     "soumission",
+     13
+    ],
+    [
+     "avance",
+     1510
+    ],
+    [
+     "dcl",
+     1510
+    ],
+    [
+     "ready",
+     1512,
+     true
+    ]
+   ],
+   "avance_servi_ms": 1501
+  },
+  {
+   "moteur": "firefox",
+   "passage": 2,
+   "variante": "defer-rapide",
+   "erreurs": [],
+   "log": [
+    [
+     "soumission",
+     14
+    ],
+    [
+     "avance",
+     14
+    ],
+    [
+     "dcl",
+     14
+    ],
+    [
+     "ready",
+     15,
+     true
+    ]
+   ],
+   "avance_servi_ms": 0
+  },
+  {
+   "moteur": "firefox",
+   "passage": 2,
+   "variante": "defer-lent",
+   "erreurs": [],
+   "log": [
+    [
+     "soumission",
+     11
+    ],
+    [
+     "ready",
+     12,
+     false
+    ],
+    [
+     "avance",
+     1507
+    ],
+    [
+     "dcl",
+     1507
+    ]
+   ],
+   "avance_servi_ms": 1500
+  },
+  {
+   "moteur": "firefox",
+   "passage": 2,
+   "variante": "defer-lent-correctif",
+   "erreurs": [],
+   "log": [
+    [
+     "soumission",
+     15
+    ],
+    [
+     "avance",
+     1512
+    ],
+    [
+     "dcl",
+     1513
+    ],
+    [
+     "ready",
+     1514,
+     true
+    ]
+   ],
+   "avance_servi_ms": 1502
+  },
+  {
+   "moteur": "firefox",
+   "passage": 3,
+   "variante": "synchrone-lent-correctif",
+   "erreurs": [],
+   "log": [
+    [
+     "soumission",
+     15
+    ],
+    [
+     "avance",
+     1513
+    ],
+    [
+     "dcl",
+     1514
+    ],
+    [
+     "ready",
+     1515,
+     true
+    ]
+   ],
+   "avance_servi_ms": 1502
+  },
+  {
+   "moteur": "firefox",
+   "passage": 3,
+   "variante": "defer-rapide",
+   "erreurs": [],
+   "log": [
+    [
+     "soumission",
+     13
+    ],
+    [
+     "avance",
+     13
+    ],
+    [
+     "dcl",
+     13
+    ],
+    [
+     "ready",
+     13,
+     true
+    ]
+   ],
+   "avance_servi_ms": 1
+  },
+  {
+   "moteur": "firefox",
+   "passage": 3,
+   "variante": "defer-lent",
+   "erreurs": [],
+   "log": [
+    [
+     "soumission",
+     14
+    ],
+    [
+     "ready",
+     14,
+     false
+    ],
+    [
+     "avance",
+     1512
+    ],
+    [
+     "dcl",
+     1512
+    ]
+   ],
+   "avance_servi_ms": 1502
+  },
+  {
+   "moteur": "firefox",
+   "passage": 3,
+   "variante": "defer-lent-correctif",
+   "erreurs": [],
+   "log": [
+    [
+     "soumission",
+     13
+    ],
+    [
+     "avance",
+     1509
+    ],
+    [
+     "dcl",
+     1509
+    ],
+    [
+     "ready",
+     1511,
+     true
+    ]
+   ],
+   "avance_servi_ms": 1501
+  },
+  {
+   "moteur": "firefox",
+   "passage": 3,
+   "variante": "synchrone-lent",
+   "erreurs": [],
+   "log": [
+    [
+     "soumission",
+     12
+    ],
+    [
+     "avance",
+     1509
+    ],
+    [
+     "dcl",
+     1510
+    ],
+    [
+     "ready",
+     1510,
+     true
+    ]
+   ],
+   "avance_servi_ms": 1501
+  },
+  {
+   "moteur": "firefox",
+   "passage": 4,
+   "variante": "defer-rapide",
+   "erreurs": [],
+   "log": [
+    [
+     "soumission",
+     13
+    ],
+    [
+     "avance",
+     13
+    ],
+    [
+     "dcl",
+     13
+    ],
+    [
+     "ready",
+     13,
+     true
+    ]
+   ],
+   "avance_servi_ms": 0
+  },
+  {
+   "moteur": "firefox",
+   "passage": 4,
+   "variante": "defer-lent",
+   "erreurs": [],
+   "log": [
+    [
+     "soumission",
+     13
+    ],
+    [
+     "ready",
+     13,
+     false
+    ],
+    [
+     "avance",
+     1509
+    ],
+    [
+     "dcl",
+     1510
+    ]
+   ],
+   "avance_servi_ms": 1501
+  },
+  {
+   "moteur": "firefox",
+   "passage": 4,
+   "variante": "defer-lent-correctif",
+   "erreurs": [],
+   "log": [
+    [
+     "soumission",
+     16
+    ],
+    [
+     "avance",
+     1514
+    ],
+    [
+     "dcl",
+     1514
+    ],
+    [
+     "ready",
+     1515,
+     true
+    ]
+   ],
+   "avance_servi_ms": 1502
+  },
+  {
+   "moteur": "firefox",
+   "passage": 4,
+   "variante": "synchrone-lent",
+   "erreurs": [],
+   "log": [
+    [
+     "soumission",
+     13
+    ],
+    [
+     "avance",
+     1508
+    ],
+    [
+     "dcl",
+     1508
+    ],
+    [
+     "ready",
+     1509,
+     true
+    ]
+   ],
+   "avance_servi_ms": 1500
+  },
+  {
+   "moteur": "firefox",
+   "passage": 4,
+   "variante": "synchrone-lent-correctif",
+   "erreurs": [],
+   "log": [
+    [
+     "soumission",
+     16
+    ],
+    [
+     "avance",
+     1513
+    ],
+    [
+     "dcl",
+     1513
+    ],
+    [
+     "ready",
+     1514,
+     true
+    ]
+   ],
+   "avance_servi_ms": 1501
+  },
+  {
+   "moteur": "firefox",
+   "passage": 5,
+   "variante": "defer-lent",
+   "erreurs": [],
+   "log": [
+    [
+     "soumission",
+     16
+    ],
+    [
+     "ready",
+     16,
+     false
+    ],
+    [
+     "avance",
+     1513
+    ],
+    [
+     "dcl",
+     1513
+    ]
+   ],
+   "avance_servi_ms": 1501
+  },
+  {
+   "moteur": "firefox",
+   "passage": 5,
+   "variante": "defer-lent-correctif",
+   "erreurs": [],
+   "log": [
+    [
+     "soumission",
+     14
+    ],
+    [
+     "avance",
+     1512
+    ],
+    [
+     "dcl",
+     1512
+    ],
+    [
+     "ready",
+     1512,
+     true
+    ]
+   ],
+   "avance_servi_ms": 1501
+  },
+  {
+   "moteur": "firefox",
+   "passage": 5,
+   "variante": "synchrone-lent",
+   "erreurs": [],
+   "log": [
+    [
+     "soumission",
+     12
+    ],
+    [
+     "avance",
+     1509
+    ],
+    [
+     "dcl",
+     1509
+    ],
+    [
+     "ready",
+     1509,
+     true
+    ]
+   ],
+   "avance_servi_ms": 1502
+  },
+  {
+   "moteur": "firefox",
+   "passage": 5,
+   "variante": "synchrone-lent-correctif",
+   "erreurs": [],
+   "log": [
+    [
+     "soumission",
+     12
+    ],
+    [
+     "avance",
+     1509
+    ],
+    [
+     "dcl",
+     1509
+    ],
+    [
+     "ready",
+     1509,
+     true
+    ]
+   ],
+   "avance_servi_ms": 1501
+  },
+  {
+   "moteur": "firefox",
+   "passage": 5,
+   "variante": "defer-rapide",
+   "erreurs": [],
+   "log": [
+    [
+     "soumission",
+     13
+    ],
+    [
+     "avance",
+     13
+    ],
+    [
+     "dcl",
+     13
+    ],
+    [
+     "ready",
+     13,
+     true
+    ]
+   ],
+   "avance_servi_ms": 0
+  },
+  {
+   "moteur": "webkit",
+   "passage": 1,
+   "variante": "defer-lent-correctif",
+   "erreurs": [],
+   "log": [
+    [
+     "soumission",
+     36
+    ],
+    [
+     "avance",
+     1523
+    ],
+    [
+     "dcl",
+     1524
+    ],
+    [
+     "ready",
+     1525,
+     true
+    ]
+   ],
+   "avance_servi_ms": 1502
+  },
+  {
+   "moteur": "webkit",
+   "passage": 1,
+   "variante": "synchrone-lent",
+   "erreurs": [],
+   "log": [
+    [
+     "soumission",
+     8
+    ],
+    [
+     "avance",
+     1508
+    ],
+    [
+     "dcl",
+     1508
+    ],
+    [
+     "ready",
+     1510,
+     true
+    ]
+   ],
+   "avance_servi_ms": 1500
+  },
+  {
+   "moteur": "webkit",
+   "passage": 1,
+   "variante": "synchrone-lent-correctif",
+   "erreurs": [],
+   "log": [
+    [
+     "soumission",
+     8
+    ],
+    [
+     "avance",
+     1506
+    ],
+    [
+     "dcl",
+     1506
+    ],
+    [
+     "ready",
+     1507,
+     true
+    ]
+   ],
+   "avance_servi_ms": 1500
+  },
+  {
+   "moteur": "webkit",
+   "passage": 1,
+   "variante": "defer-rapide",
+   "erreurs": [],
+   "log": [
+    [
+     "soumission",
+     8
+    ],
+    [
+     "avance",
+     8
+    ],
+    [
+     "dcl",
+     8
+    ],
+    [
+     "ready",
+     9,
+     true
+    ]
+   ],
+   "avance_servi_ms": 0
+  },
+  {
+   "moteur": "webkit",
+   "passage": 1,
+   "variante": "defer-lent",
+   "erreurs": [],
+   "log": [
+    [
+     "soumission",
+     9
+    ],
+    [
+     "ready",
+     9,
+     false
+    ],
+    [
+     "avance",
+     1508
+    ],
+    [
+     "dcl",
+     1508
+    ]
+   ],
+   "avance_servi_ms": 1501
+  },
+  {
+   "moteur": "webkit",
+   "passage": 2,
+   "variante": "synchrone-lent",
+   "erreurs": [],
+   "log": [
+    [
+     "soumission",
+     10
+    ],
+    [
+     "avance",
+     1509
+    ],
+    [
+     "dcl",
+     1509
+    ],
+    [
+     "ready",
+     1515,
+     true
+    ]
+   ],
+   "avance_servi_ms": 1502
+  },
+  {
+   "moteur": "webkit",
+   "passage": 2,
+   "variante": "synchrone-lent-correctif",
+   "erreurs": [],
+   "log": [
+    [
+     "soumission",
+     7
+    ],
+    [
+     "avance",
+     1506
+    ],
+    [
+     "dcl",
+     1506
+    ],
+    [
+     "ready",
+     1508,
+     true
+    ]
+   ],
+   "avance_servi_ms": 1502
+  },
+  {
+   "moteur": "webkit",
+   "passage": 2,
+   "variante": "defer-rapide",
+   "erreurs": [],
+   "log": [
+    [
+     "soumission",
+     10
+    ],
+    [
+     "avance",
+     10
+    ],
+    [
+     "dcl",
+     10
+    ],
+    [
+     "ready",
+     11,
+     true
+    ]
+   ],
+   "avance_servi_ms": 0
+  },
+  {
+   "moteur": "webkit",
+   "passage": 2,
+   "variante": "defer-lent",
+   "erreurs": [],
+   "log": [
+    [
+     "soumission",
+     8
+    ],
+    [
+     "ready",
+     8,
+     false
+    ],
+    [
+     "avance",
+     1506
+    ],
+    [
+     "dcl",
+     1506
+    ]
+   ],
+   "avance_servi_ms": 1500
+  },
+  {
+   "moteur": "webkit",
+   "passage": 2,
+   "variante": "defer-lent-correctif",
+   "erreurs": [],
+   "log": [
+    [
+     "soumission",
+     17
+    ],
+    [
+     "avance",
+     1516
+    ],
+    [
+     "dcl",
+     1516
+    ],
+    [
+     "ready",
+     1517,
+     true
+    ]
+   ],
+   "avance_servi_ms": 1502
+  },
+  {
+   "moteur": "webkit",
+   "passage": 3,
+   "variante": "synchrone-lent-correctif",
+   "erreurs": [],
+   "log": [
+    [
+     "soumission",
+     10
+    ],
+    [
+     "avance",
+     1510
+    ],
+    [
+     "dcl",
+     1510
+    ],
+    [
+     "ready",
+     1513,
+     true
+    ]
+   ],
+   "avance_servi_ms": 1502
+  },
+  {
+   "moteur": "webkit",
+   "passage": 3,
+   "variante": "defer-rapide",
+   "erreurs": [],
+   "log": [
+    [
+     "soumission",
+     8
+    ],
+    [
+     "avance",
+     8
+    ],
+    [
+     "dcl",
+     8
+    ],
+    [
+     "ready",
+     8,
+     true
+    ]
+   ],
+   "avance_servi_ms": 0
+  },
+  {
+   "moteur": "webkit",
+   "passage": 3,
+   "variante": "defer-lent",
+   "erreurs": [],
+   "log": [
+    [
+     "soumission",
+     8
+    ],
+    [
+     "ready",
+     8,
+     false
+    ],
+    [
+     "avance",
+     1507
+    ],
+    [
+     "dcl",
+     1507
+    ]
+   ],
+   "avance_servi_ms": 1501
+  },
+  {
+   "moteur": "webkit",
+   "passage": 3,
+   "variante": "defer-lent-correctif",
+   "erreurs": [],
+   "log": [
+    [
+     "soumission",
+     8
+    ],
+    [
+     "avance",
+     1508
+    ],
+    [
+     "dcl",
+     1508
+    ],
+    [
+     "ready",
+     1509,
+     true
+    ]
+   ],
+   "avance_servi_ms": 1501
+  },
+  {
+   "moteur": "webkit",
+   "passage": 3,
+   "variante": "synchrone-lent",
+   "erreurs": [],
+   "log": [
+    [
+     "soumission",
+     8
+    ],
+    [
+     "avance",
+     1508
+    ],
+    [
+     "dcl",
+     1508
+    ],
+    [
+     "ready",
+     1510,
+     true
+    ]
+   ],
+   "avance_servi_ms": 1502
+  },
+  {
+   "moteur": "webkit",
+   "passage": 4,
+   "variante": "defer-rapide",
+   "erreurs": [],
+   "log": [
+    [
+     "soumission",
+     8
+    ],
+    [
+     "avance",
+     8
+    ],
+    [
+     "dcl",
+     8
+    ],
+    [
+     "ready",
+     8,
+     true
+    ]
+   ],
+   "avance_servi_ms": 0
+  },
+  {
+   "moteur": "webkit",
+   "passage": 4,
+   "variante": "defer-lent",
+   "erreurs": [],
+   "log": [
+    [
+     "soumission",
+     10
+    ],
+    [
+     "ready",
+     10,
+     false
+    ],
+    [
+     "avance",
+     1508
+    ],
+    [
+     "dcl",
+     1508
+    ]
+   ],
+   "avance_servi_ms": 1500
+  },
+  {
+   "moteur": "webkit",
+   "passage": 4,
+   "variante": "defer-lent-correctif",
+   "erreurs": [],
+   "log": [
+    [
+     "soumission",
+     9
+    ],
+    [
+     "avance",
+     1508
+    ],
+    [
+     "dcl",
+     1508
+    ],
+    [
+     "ready",
+     1509,
+     true
+    ]
+   ],
+   "avance_servi_ms": 1501
+  },
+  {
+   "moteur": "webkit",
+   "passage": 4,
+   "variante": "synchrone-lent",
+   "erreurs": [],
+   "log": [
+    [
+     "soumission",
+     8
+    ],
+    [
+     "avance",
+     1506
+    ],
+    [
+     "dcl",
+     1506
+    ],
+    [
+     "ready",
+     1507,
+     true
+    ]
+   ],
+   "avance_servi_ms": 1502
+  },
+  {
+   "moteur": "webkit",
+   "passage": 4,
+   "variante": "synchrone-lent-correctif",
+   "erreurs": [],
+   "log": [
+    [
+     "soumission",
+     9
+    ],
+    [
+     "avance",
+     1507
+    ],
+    [
+     "dcl",
+     1507
+    ],
+    [
+     "ready",
+     1509,
+     true
+    ]
+   ],
+   "avance_servi_ms": 1502
+  },
+  {
+   "moteur": "webkit",
+   "passage": 5,
+   "variante": "defer-lent",
+   "erreurs": [],
+   "log": [
+    [
+     "soumission",
+     8
+    ],
+    [
+     "ready",
+     9,
+     false
+    ],
+    [
+     "avance",
+     1506
+    ],
+    [
+     "dcl",
+     1506
+    ]
+   ],
+   "avance_servi_ms": 1500
+  },
+  {
+   "moteur": "webkit",
+   "passage": 5,
+   "variante": "defer-lent-correctif",
+   "erreurs": [],
+   "log": [
+    [
+     "soumission",
+     8
+    ],
+    [
+     "avance",
+     1506
+    ],
+    [
+     "dcl",
+     1506
+    ],
+    [
+     "ready",
+     1506,
+     true
+    ]
+   ],
+   "avance_servi_ms": 1501
+  },
+  {
+   "moteur": "webkit",
+   "passage": 5,
+   "variante": "synchrone-lent",
+   "erreurs": [],
+   "log": [
+    [
+     "soumission",
+     8
+    ],
+    [
+     "avance",
+     1508
+    ],
+    [
+     "dcl",
+     1508
+    ],
+    [
+     "ready",
+     1510,
+     true
+    ]
+   ],
+   "avance_servi_ms": 1501
+  },
+  {
+   "moteur": "webkit",
+   "passage": 5,
+   "variante": "synchrone-lent-correctif",
+   "erreurs": [],
+   "log": [
+    [
+     "soumission",
+     8
+    ],
+    [
+     "avance",
+     1506
+    ],
+    [
+     "dcl",
+     1507
+    ],
+    [
+     "ready",
+     1507,
+     true
+    ]
+   ],
+   "avance_servi_ms": 1501
+  },
+  {
+   "moteur": "webkit",
+   "passage": 5,
+   "variante": "defer-rapide",
+   "erreurs": [],
+   "log": [
+    [
+     "soumission",
+     8
+    ],
+    [
+     "avance",
+     8
+    ],
+    [
+     "dcl",
+     8
+    ],
+    [
+     "ready",
+     8,
+     true
+    ]
+   ],
+   "avance_servi_ms": 0
+  }
+ ]
+}
