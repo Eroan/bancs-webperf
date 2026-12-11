@@ -1,0 +1,18 @@
+# départ : 2026-12-11 09:02:51
+inactivité médiane 83.3 %
+ %CPU UCOMM
+ 24.5 Claude Helper (R
+ 21.1 fileproviderd   
+ 15.3 WindowServer    
+ 14.1 Claude Helper   
+ 12.2 Google Chrome He
+
+# série ×9 : 2026-12-11 09:04:30
+inactivité médiane 86.7 %
+ %CPU UCOMM
+ 56.6 airportd        
+ 27.9 WindowServer    
+ 21.6 Claude Helper (R
+ 21.3 dasd            
+ 18.4 cloudd          
+

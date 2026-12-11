@@ -1,0 +1,12 @@
+{
+  "name": "banc-gtm-variables-et-clics",
+  "version": "1.0.0",
+  "description": "Banc : variables JavaScript de Google Tag Manager, déclencheurs de clic et coût de démarrage",
+  "private": true,
+  "type": "module",
+  "scripts": { "banc": "bash run.sh" },
+  "license": "MIT",
+  "dependencies": { "playwright": "1.65.0" },
+  "repository": { "type": "git", "url": "https://github.com/Eroan/bancs-webperf.git", "directory": "gtm-variables-et-clics" },
+  "author": "Eroan Boyer (Agence Web Performance)"
+}

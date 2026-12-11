@@ -1,0 +1,366 @@
+{
+ "chrome": "159.0.8154.58",
+ "taux": 9,
+ "passages": 1,
+ "date": "2026-12-11T08:01:19.041Z",
+ "res": [
+  {
+   "passage": 1,
+   "variante": "sans-gtm",
+   "ScriptDuration": 7.339,
+   "TaskDuration": 301.68600000000004,
+   "loafGtm": 0,
+   "loafMaxBlocking": 133.3,
+   "evenements": [],
+   "clics": [
+    {
+     "cible": "action",
+     "duree": 176,
+     "delai": 8.699999809265137,
+     "traitement": 0.40000009536743164,
+     "presentation": 166.90000009536743,
+     "dureeMaxInteraction": 176
+    },
+    {
+     "cible": "action",
+     "duree": 48,
+     "delai": 2.200000286102295,
+     "traitement": 0,
+     "presentation": 45.799999713897705,
+     "dureeMaxInteraction": 48
+    },
+    {
+     "cible": "action",
+     "duree": 40,
+     "delai": 2.700000286102295,
+     "traitement": 0.09999990463256836,
+     "presentation": 37.19999980926514,
+     "dureeMaxInteraction": 40
+    },
+    {
+     "cible": "temoin",
+     "duree": 96,
+     "delai": 2.0999999046325684,
+     "traitement": 51,
+     "presentation": 42.90000009536743,
+     "dureeMaxInteraction": 96
+    }
+   ],
+   "executionsVariable": {},
+   "hotes_bloques": [],
+   "rejets": []
+  },
+  {
+   "passage": 1,
+   "variante": "gtm-vide",
+   "ScriptDuration": 153.203,
+   "TaskDuration": 364.80899999999997,
+   "loafGtm": 139.59999990463257,
+   "loafMaxBlocking": 89.7,
+   "evenements": [
+    "gtm.js",
+    "gtm.dom",
+    "gtm.load"
+   ],
+   "clics": [
+    {
+     "cible": "action",
+     "duree": 88,
+     "delai": 4.699999809265137,
+     "traitement": 0.10000038146972656,
+     "presentation": 83.19999980926514,
+     "dureeMaxInteraction": 88
+    },
+    {
+     "cible": "action",
+     "duree": 40,
+     "delai": 1.0999999046325684,
+     "traitement": 0.09999990463256836,
+     "presentation": 38.80000019073486,
+     "dureeMaxInteraction": 40
+    },
+    {
+     "cible": "action",
+     "duree": 48,
+     "delai": 2.1999998092651367,
+     "traitement": 1.8000001907348633,
+     "presentation": 44,
+     "dureeMaxInteraction": 48
+    },
+    {
+     "cible": "temoin",
+     "duree": 88,
+     "delai": 3.8000001907348633,
+     "traitement": 50.799999713897705,
+     "presentation": 33.40000009536743,
+     "dureeMaxInteraction": 88
+    }
+   ],
+   "executionsVariable": {},
+   "hotes_bloques": [],
+   "rejets": []
+  },
+  {
+   "passage": 1,
+   "variante": "gtm-ecouteur",
+   "ScriptDuration": 170.388,
+   "TaskDuration": 371.37199999999996,
+   "loafGtm": 144.69999980926514,
+   "loafMaxBlocking": 94.8,
+   "evenements": [
+    "gtm.js",
+    "gtm.dom",
+    "gtm.load"
+   ],
+   "clics": [
+    {
+     "cible": "action",
+     "duree": 96,
+     "delai": 5.099999904632568,
+     "traitement": 4,
+     "presentation": 86.90000009536743,
+     "dureeMaxInteraction": 96
+    },
+    {
+     "cible": "action",
+     "duree": 48,
+     "delai": 2,
+     "traitement": 2.1000003814697266,
+     "presentation": 43.89999961853027,
+     "dureeMaxInteraction": 48
+    },
+    {
+     "cible": "action",
+     "duree": 56,
+     "delai": 4.099999904632568,
+     "traitement": 3.4000000953674316,
+     "presentation": 48.5,
+     "dureeMaxInteraction": 56
+    },
+    {
+     "cible": "temoin",
+     "duree": 104,
+     "delai": 8,
+     "traitement": 56.90000009536743,
+     "presentation": 39.09999990463257,
+     "dureeMaxInteraction": 104
+    }
+   ],
+   "executionsVariable": {},
+   "hotes_bloques": [],
+   "rejets": []
+  },
+  {
+   "passage": 1,
+   "variante": "gtm-10-webview",
+   "ScriptDuration": 171.91600000000003,
+   "TaskDuration": 382.231,
+   "loafGtm": 145.5,
+   "loafMaxBlocking": 95.4,
+   "evenements": [
+    "gtm.js",
+    "gtm.dom",
+    "gtm.load"
+   ],
+   "clics": [
+    {
+     "cible": "action",
+     "duree": 96,
+     "delai": 6.200000286102295,
+     "traitement": 3.799999713897705,
+     "presentation": 86,
+     "dureeMaxInteraction": 96
+    },
+    {
+     "cible": "action",
+     "duree": 40,
+     "delai": 3.5,
+     "traitement": 5.400000095367432,
+     "presentation": 31.09999990463257,
+     "dureeMaxInteraction": 40
+    },
+    {
+     "cible": "action",
+     "duree": 48,
+     "delai": 3.0999999046325684,
+     "traitement": 3,
+     "presentation": 41.90000009536743,
+     "dureeMaxInteraction": 48
+    },
+    {
+     "cible": "temoin",
+     "duree": 104,
+     "delai": 1.4000000953674316,
+     "traitement": 54.200000286102295,
+     "presentation": 48.39999961853027,
+     "dureeMaxInteraction": 104
+    }
+   ],
+   "executionsVariable": {
+    "W": 40
+   },
+   "hotes_bloques": [],
+   "rejets": [
+    "variable W exécutée 40 fois pour 3 clics (attendu 30)"
+   ]
+  },
+  {
+   "passage": 1,
+   "variante": "gtm-10-lit-page",
+   "ScriptDuration": 164.637,
+   "TaskDuration": 362.91499999999996,
+   "loafGtm": 135.90000009536743,
+   "loafMaxBlocking": 85.9,
+   "evenements": [
+    "gtm.js",
+    "gtm.dom",
+    "gtm.load"
+   ],
+   "clics": [
+    {
+     "cible": "action",
+     "duree": 96,
+     "delai": 5.599999904632568,
+     "traitement": 11.299999713897705,
+     "presentation": 79.10000038146973,
+     "dureeMaxInteraction": 96
+    },
+    {
+     "cible": "action",
+     "duree": 56,
+     "delai": 1.6999998092651367,
+     "traitement": 8.400000095367432,
+     "presentation": 45.90000009536743,
+     "dureeMaxInteraction": 56
+    },
+    {
+     "cible": "action",
+     "duree": 40,
+     "delai": 2.5,
+     "traitement": 9.199999809265137,
+     "presentation": 28.300000190734863,
+     "dureeMaxInteraction": 40
+    },
+    {
+     "cible": "temoin",
+     "duree": 112,
+     "delai": 3.8000001907348633,
+     "traitement": 58.59999990463257,
+     "presentation": 49.59999990463257,
+     "dureeMaxInteraction": 112
+    }
+   ],
+   "executionsVariable": {
+    "P": 40
+   },
+   "hotes_bloques": [],
+   "rejets": [
+    "variable P exécutée 40 fois pour 3 clics (attendu 30)"
+   ]
+  },
+  {
+   "passage": 1,
+   "variante": "gtm-10-datalayer",
+   "ScriptDuration": 174.589,
+   "TaskDuration": 379.813,
+   "loafGtm": 143.7999997138977,
+   "loafMaxBlocking": 93.8,
+   "evenements": [
+    "gtm.js",
+    "gtm.dom",
+    "gtm.load"
+   ],
+   "clics": [
+    {
+     "cible": "action",
+     "duree": 80,
+     "delai": 5,
+     "traitement": 7.600000381469727,
+     "presentation": 67.39999961853027,
+     "dureeMaxInteraction": 80
+    },
+    {
+     "cible": "action",
+     "duree": 40,
+     "delai": 1.4000000953674316,
+     "traitement": 4,
+     "presentation": 34.59999990463257,
+     "dureeMaxInteraction": 40
+    },
+    {
+     "cible": "action",
+     "duree": 48,
+     "delai": 3,
+     "traitement": 4.299999713897705,
+     "presentation": 40.700000286102295,
+     "dureeMaxInteraction": 48
+    },
+    {
+     "cible": "temoin",
+     "duree": 104,
+     "delai": 3.5999999046325684,
+     "traitement": 55.299999713897705,
+     "presentation": 45.10000038146973,
+     "dureeMaxInteraction": 104
+    }
+   ],
+   "executionsVariable": {},
+   "hotes_bloques": [],
+   "rejets": []
+  },
+  {
+   "passage": 1,
+   "variante": "gtm-reel",
+   "ScriptDuration": 304.014,
+   "TaskDuration": 557.4599999999999,
+   "loafGtm": 250.2000002861023,
+   "loafMaxBlocking": 107.6,
+   "evenements": [
+    "gtm.js",
+    "custom.navigation",
+    "gtm.dom",
+    "gtm.load"
+   ],
+   "clics": [
+    {
+     "cible": "action",
+     "duree": 96,
+     "delai": 5.400000095367432,
+     "traitement": 5.799999713897705,
+     "presentation": 84.80000019073486,
+     "dureeMaxInteraction": 96
+    },
+    {
+     "cible": "action",
+     "duree": 48,
+     "delai": 1.6999998092651367,
+     "traitement": 5.5,
+     "presentation": 40.80000019073486,
+     "dureeMaxInteraction": 48
+    },
+    {
+     "cible": "action",
+     "duree": 48,
+     "delai": 1.4000000953674316,
+     "traitement": 4.5,
+     "presentation": 42.09999990463257,
+     "dureeMaxInteraction": 48
+    },
+    {
+     "cible": "temoin",
+     "duree": 88,
+     "delai": 3.4000000953674316,
+     "traitement": 53.19999980926514,
+     "presentation": 31.40000009536743,
+     "dureeMaxInteraction": 88
+    }
+   ],
+   "executionsVariable": {},
+   "hotes_bloques": [
+    "www.googletagmanager.com",
+    "unpkg.com"
+   ],
+   "rejets": []
+  }
+ ]
+}

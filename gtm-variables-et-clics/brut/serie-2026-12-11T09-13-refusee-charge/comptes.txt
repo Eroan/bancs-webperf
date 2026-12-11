@@ -1,0 +1,19 @@
+Chrome 159.0.8154.58
+{"cas":"A1-html-3-citations","n":1,"chargement":{"A":3},"t0":0,"lu":["ok","ok","ok"],"ev":null,"e1":{"A":3},"e2":{"A":3},"evts":"gtm.js,gtm.dom,gtm.load,e1,e2"}
+{"cas":"A2-html-1-citation","n":1,"chargement":{"A":1},"t0":0,"lu":["ok","ok","ok"],"ev":null,"e1":{"A":1},"e2":{"A":1},"evts":"gtm.js,gtm.dom,gtm.load,e1,e2"}
+{"cas":"A3-10-declencheurs","n":1,"chargement":{"B":10},"t0":10,"lu":null,"ev":null,"e1":{"B":10},"e2":{"B":10},"evts":"gtm.js,gtm.dom,gtm.load,e1,e2"}
+{"cas":"A4-non-citee","n":1,"chargement":{},"t0":1,"lu":null,"ev":null,"e1":{},"e2":{},"evts":"gtm.js,gtm.dom,gtm.load,e1,e2"}
+{"cas":"A5-declencheur-e1","n":1,"chargement":{},"t0":0,"lu":null,"ev":null,"e1":{"D":1},"e2":{"D":1},"evts":"gtm.js,gtm.dom,gtm.load,e1,e2"}
+{"cas":"A6-tous-evenements","n":1,"chargement":{"E":5},"t0":5,"lu":null,"ev":["gtm.init_consent","gtm.init","gtm.js","gtm.dom","gtm.load","e1","e2"],"e1":{"E":6},"e2":{"E":7},"evts":"gtm.js,gtm.dom,gtm.load,e1,e2"}
+{"cas":"A1-html-3-citations","n":2,"chargement":{"A":3},"t0":0,"lu":["ok","ok","ok"],"ev":null,"e1":{"A":3},"e2":{"A":3},"evts":"gtm.js,gtm.dom,gtm.load,e1,e2"}
+{"cas":"A2-html-1-citation","n":2,"chargement":{"A":1},"t0":0,"lu":["ok","ok","ok"],"ev":null,"e1":{"A":1},"e2":{"A":1},"evts":"gtm.js,gtm.dom,gtm.load,e1,e2"}
+{"cas":"A3-10-declencheurs","n":2,"chargement":{"B":10},"t0":10,"lu":null,"ev":null,"e1":{"B":10},"e2":{"B":10},"evts":"gtm.js,gtm.dom,gtm.load,e1,e2"}
+{"cas":"A4-non-citee","n":2,"chargement":{},"t0":1,"lu":null,"ev":null,"e1":{},"e2":{},"evts":"gtm.js,gtm.dom,gtm.load,e1,e2"}
+{"cas":"A5-declencheur-e1","n":2,"chargement":{},"t0":0,"lu":null,"ev":null,"e1":{"D":1},"e2":{"D":1},"evts":"gtm.js,gtm.dom,gtm.load,e1,e2"}
+{"cas":"A6-tous-evenements","n":2,"chargement":{"E":5},"t0":5,"lu":null,"ev":["gtm.init_consent","gtm.init","gtm.js","gtm.dom","gtm.load","e1","e2"],"e1":{"E":6},"e2":{"E":7},"evts":"gtm.js,gtm.dom,gtm.load,e1,e2"}
+{"cas":"A1-html-3-citations","n":3,"chargement":{"A":3},"t0":0,"lu":["ok","ok","ok"],"ev":null,"e1":{"A":3},"e2":{"A":3},"evts":"gtm.js,gtm.dom,gtm.load,e1,e2"}
+{"cas":"A2-html-1-citation","n":3,"chargement":{"A":1},"t0":0,"lu":["ok","ok","ok"],"ev":null,"e1":{"A":1},"e2":{"A":1},"evts":"gtm.js,gtm.dom,gtm.load,e1,e2"}
+{"cas":"A3-10-declencheurs","n":3,"chargement":{"B":10},"t0":10,"lu":null,"ev":null,"e1":{"B":10},"e2":{"B":10},"evts":"gtm.js,gtm.dom,gtm.load,e1,e2"}
+{"cas":"A4-non-citee","n":3,"chargement":{},"t0":1,"lu":null,"ev":null,"e1":{},"e2":{},"evts":"gtm.js,gtm.dom,gtm.load,e1,e2"}
+{"cas":"A5-declencheur-e1","n":3,"chargement":{},"t0":0,"lu":null,"ev":null,"e1":{"D":1},"e2":{"D":1},"evts":"gtm.js,gtm.dom,gtm.load,e1,e2"}
+{"cas":"A6-tous-evenements","n":3,"chargement":{"E":5},"t0":5,"lu":null,"ev":["gtm.init_consent","gtm.init","gtm.js","gtm.dom","gtm.load","e1","e2"],"e1":{"E":6},"e2":{"E":7},"evts":"gtm.js,gtm.dom,gtm.load,e1,e2"}

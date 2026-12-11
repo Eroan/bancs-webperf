@@ -37,6 +37,7 @@ qui en tire chaque chiffre.
 | [`uptime-kuma-alertes/`](uptime-kuma-alertes/) | Uptime Kuma 2.5.13 face à une page servie en 200 mais tronquée, une page en 500 et des battements de tâche arrêtés ou en échec : quelles sondes alertent (mot-clé de fin de document, code HTTP seul, mot-clé en tête, Push), après combien de temps, une notification par changement d'état |
 | [`woocommerce-mini-cart-boucle/`](woocommerce-mini-cart-boucle/) | Boucle de requêtes `…/undefinedwc/store/v1/cart` du Mini-Cart sur les pages panier et commande : WooCommerce 11.2.1 contre 11.3.1 (PR woocommerce#66951), Twenty Twenty-Five, Chrome 159 ; série aux témoins en échec gardée |
 | [`woocommerce-blocs-panier-poids/`](woocommerce-blocs-panier-poids/) | Poids JavaScript des pages panier et commande de WooCommerce 11.3.1 en blocs et en codes courts, WordPress 7.1.5 contre 7.2.0 (`wp-notices` et `wp-components`), et scripts des blocs préchargés sur les autres pages quand le panier n'est pas vide (Storefront, Twenty Twenty-Five, Chrome 159) ; série au préchargement compté deux fois gardée |
+| [`gtm-variables-et-clics/`](gtm-variables-et-clics/) | Google Tag Manager : une variable JavaScript personnalisée est-elle exécutée à chaque citation ou une fois par événement (balise HTML, déclencheurs, événements internes) ? Coût de démarrage du moteur gtm.js seul et d'un conteneur réel, coût d'un écouteur et de dix déclencheurs de clic dans le traitement du clic (Chrome 159, processeur calibré) |
 
 ## Principes communs
 

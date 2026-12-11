@@ -1,0 +1,18 @@
+# départ : 2026-12-11 09:14:17
+inactivité médiane 81.4 %
+ %CPU UCOMM
+ 93.9 airportd        
+ 41.4 Claude          
+ 17.4 com.apple.Driver
+ 16.8 locationd       
+ 16.6 Claude Helper (R
+
+# série ×9 : 2026-12-11 09:15:20
+inactivité médiane 79.2 %
+ %CPU UCOMM
+ 73.5 Google Chrome He
+ 15.1 Claude Helper (R
+ 14.7 Claude Helper   
+ 14.3 WindowServer    
+ 10.2 com.docker.sailo
+

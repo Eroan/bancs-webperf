@@ -1,0 +1,63 @@
+x1  BI 4095.5
+x4  BI 975.5
+x6  BI 668.5
+x7  BI 552.5
+x8  BI 491
+x9  BI 434.5
+x10  BI 393.5
+x12  BI 318.5
+x16  BI 228.5
+x20  BI 190
+x22  BI 167
+x24  BI 157.5
+x26  BI 137.5
+x28  BI 129.5
+x30  BI 113
+x1  BI 4109
+x4  BI 1044.5
+x6  BI 689
+x7  BI 570
+x8  BI 512
+x9  BI 438
+x10  BI 401.5
+x12  BI 328
+x16  BI 242
+x20  BI 185.5
+x22  BI 175
+x24  BI 155
+x26  BI 144.5
+x28  BI 126
+x30  BI 116.5
+x1  BI 4110.5
+x4  BI 989
+x6  BI 624
+x7  BI 560.5
+x8  BI 485
+x9  BI 438.5
+x10  BI 400
+x12  BI 332
+x16  BI 238
+x20  BI 185
+x22  BI 161.5
+x24  BI 131
+x26  BI 118
+x28  BI 117.5
+x30  BI 110
+x1   médiane 4109 [4095.5, 4110.5]
+x4   médiane 989 [975.5, 1044.5]
+x6   médiane 668.5 [624, 689]
+x7   médiane 560.5 [552.5, 570]
+x8   médiane 491 [485, 512]
+x9   médiane 438 [434.5, 438.5]
+x10  médiane 400 [393.5, 401.5]
+x12  médiane 328 [318.5, 332]
+x16  médiane 238 [228.5, 242]
+x20  médiane 185.5 [185, 190]
+x22  médiane 167 [161.5, 175]
+x24  médiane 155 [131, 157.5]
+x26  médiane 137.5 [118, 144.5]
+x28  médiane 126 [117.5, 129.5]
+x30  médiane 113 [110, 116.5]
+BI_X1 4109
+TAUX 460 9 (indice 438)
+taux retenu : ×9

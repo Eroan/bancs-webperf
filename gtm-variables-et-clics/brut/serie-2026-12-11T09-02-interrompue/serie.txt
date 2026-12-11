@@ -1,0 +1,15 @@
+Chrome 159.0.8154.58 ×9
+1 sans-gtm          script 8 ms  gtm(LoAF) 0  clics 160/0 48/0 32/0  témoin 52
+1 gtm-vide          script 160 ms  gtm(LoAF) 147  clics 88/0 48/0 40/0  témoin 51
+1 gtm-ecouteur      script 172 ms  gtm(LoAF) 144  clics 88/7 48/1 40/1  témoin 53
+1 gtm-10-webview    script 191 ms  gtm(LoAF) 155  clics 80/4 48/4 40/2  témoin 53
+1 gtm-10-lit-page   script 172 ms  gtm(LoAF) 141  clics 104/13 40/9 48/8  témoin 62
+1 gtm-10-datalayer  script 174 ms  gtm(LoAF) 144  clics 104/9 48/3 48/4  témoin 54
+1 gtm-reel          script 302 ms  gtm(LoAF) 247  clics 104/5 48/4 56/4  témoin 56
+2 gtm-vide          script 156 ms  gtm(LoAF) 139  clics 72/0 48/0 48/0  témoin 50
+2 gtm-ecouteur      script 169 ms  gtm(LoAF) 143  clics 72/2 40/2 48/3  témoin 52
+2 gtm-10-webview    script 166 ms  gtm(LoAF) 137  clics 96/5 48/4 48/4  témoin 52
+2 gtm-10-lit-page   script 187 ms  gtm(LoAF) 148  clics 88/11 48/9 48/8  témoin 57
+2 gtm-10-datalayer  script 180 ms  gtm(LoAF) 145  clics 80/6 48/5 48/3  témoin 55
+2 gtm-reel          script 268 ms  gtm(LoAF) 223  clics 88/4 40/4 40/2  témoin 55
+2 sans-gtm          script 6 ms  gtm(LoAF) 0  clics 88/0 48/0 56/0  témoin 51

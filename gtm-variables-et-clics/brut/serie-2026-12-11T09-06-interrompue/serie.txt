@@ -1,0 +1,17 @@
+Chrome 159.0.8154.58 ×9
+1 sans-gtm          script 10 ms  gtm(LoAF) 0  clics 80/1 48/0 40/0  témoin 51
+1 gtm-vide          script 166 ms  gtm(LoAF) 149  clics 80/0 48/0 40/0  témoin 51
+1 gtm-ecouteur      script 183 ms  gtm(LoAF) 144  clics 88/5 40/2 48/4  témoin 53
+1 gtm-10-webview    script 189 ms  gtm(LoAF) 148  clics 104/6 48/4 40/3  témoin 54
+1 gtm-10-lit-page   script 205 ms  gtm(LoAF) 169  clics 104/12 48/10 48/8  témoin 58  REJET : témoin hors plage (traitement 58.30000019073486, écart 47.90000009536743)
+1 gtm-10-datalayer  script 167 ms  gtm(LoAF) 141  clics 104/8 48/4 40/4  témoin 55
+1 gtm-reel          script 277 ms  gtm(LoAF) 233  clics 88/5 48/3 40/3  témoin 56
+2 gtm-vide          script 160 ms  gtm(LoAF) 144  clics 88/0 40/2 32/0  témoin 52
+2 gtm-ecouteur      script 191 ms  gtm(LoAF) 148  clics 56/2 48/2 40/3  témoin 54
+2 gtm-10-webview    script 184 ms  gtm(LoAF) 147  clics 64/7 48/4 48/3  témoin 52
+2 gtm-10-lit-page   script 182 ms  gtm(LoAF) 145  clics 104/13 48/8 48/8  témoin 57
+2 gtm-10-datalayer  script 179 ms  gtm(LoAF) 146  clics 88/8 56/5 40/4  témoin 54
+2 gtm-reel          script 272 ms  gtm(LoAF) 228  clics 128/3 48/4 48/2  témoin 54
+2 sans-gtm          script 6 ms  gtm(LoAF) 0  clics 88/2 48/0 40/0  témoin 51
+3 gtm-ecouteur      script 168 ms  gtm(LoAF) 142  clics 80/3 48/2 40/1  témoin 55
+3 gtm-10-webview    script 180 ms  gtm(LoAF) 152  clics 88/6 40/4 40/2  témoin 52  REJET : témoin hors plage (traitement 52.30000019073486, écart 47.90000009536743)

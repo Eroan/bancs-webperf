@@ -1,0 +1,114 @@
+gtm.js identique à la série de référence
+Chrome 159.0.8154.58
+{"cas":"A1-html-3-citations","n":1,"chargement":{"A":3},"t0":0,"lu":["ok","ok","ok"],"ev":null,"e1":{"A":3},"e2":{"A":3},"evts":"gtm.js,gtm.dom,gtm.load,e1,e2"}
+{"cas":"A2-html-1-citation","n":1,"chargement":{"A":1},"t0":0,"lu":["ok","ok","ok"],"ev":null,"e1":{"A":1},"e2":{"A":1},"evts":"gtm.js,gtm.dom,gtm.load,e1,e2"}
+{"cas":"A3-10-declencheurs","n":1,"chargement":{"B":10},"t0":10,"lu":null,"ev":null,"e1":{"B":10},"e2":{"B":10},"evts":"gtm.js,gtm.dom,gtm.load,e1,e2"}
+{"cas":"A4-non-citee","n":1,"chargement":{},"t0":1,"lu":null,"ev":null,"e1":{},"e2":{},"evts":"gtm.js,gtm.dom,gtm.load,e1,e2"}
+{"cas":"A5-declencheur-e1","n":1,"chargement":{},"t0":0,"lu":null,"ev":null,"e1":{"D":1},"e2":{"D":1},"evts":"gtm.js,gtm.dom,gtm.load,e1,e2"}
+{"cas":"A6-tous-evenements","n":1,"chargement":{"E":5},"t0":5,"lu":null,"ev":["gtm.init_consent","gtm.init","gtm.js","gtm.dom","gtm.load","e1","e2"],"e1":{"E":6},"e2":{"E":7},"evts":"gtm.js,gtm.dom,gtm.load,e1,e2"}
+{"cas":"A1-html-3-citations","n":2,"chargement":{"A":3},"t0":0,"lu":["ok","ok","ok"],"ev":null,"e1":{"A":3},"e2":{"A":3},"evts":"gtm.js,gtm.dom,gtm.load,e1,e2"}
+{"cas":"A2-html-1-citation","n":2,"chargement":{"A":1},"t0":0,"lu":["ok","ok","ok"],"ev":null,"e1":{"A":1},"e2":{"A":1},"evts":"gtm.js,gtm.dom,gtm.load,e1,e2"}
+{"cas":"A3-10-declencheurs","n":2,"chargement":{"B":10},"t0":10,"lu":null,"ev":null,"e1":{"B":10},"e2":{"B":10},"evts":"gtm.js,gtm.dom,gtm.load,e1,e2"}
+{"cas":"A4-non-citee","n":2,"chargement":{},"t0":1,"lu":null,"ev":null,"e1":{},"e2":{},"evts":"gtm.js,gtm.dom,gtm.load,e1,e2"}
+{"cas":"A5-declencheur-e1","n":2,"chargement":{},"t0":0,"lu":null,"ev":null,"e1":{"D":1},"e2":{"D":1},"evts":"gtm.js,gtm.dom,gtm.load,e1,e2"}
+{"cas":"A6-tous-evenements","n":2,"chargement":{"E":5},"t0":5,"lu":null,"ev":["gtm.init_consent","gtm.init","gtm.js","gtm.dom","gtm.load","e1","e2"],"e1":{"E":6},"e2":{"E":7},"evts":"gtm.js,gtm.dom,gtm.load,e1,e2"}
+{"cas":"A1-html-3-citations","n":3,"chargement":{"A":3},"t0":0,"lu":["ok","ok","ok"],"ev":null,"e1":{"A":3},"e2":{"A":3},"evts":"gtm.js,gtm.dom,gtm.load,e1,e2"}
+{"cas":"A2-html-1-citation","n":3,"chargement":{"A":1},"t0":0,"lu":["ok","ok","ok"],"ev":null,"e1":{"A":1},"e2":{"A":1},"evts":"gtm.js,gtm.dom,gtm.load,e1,e2"}
+{"cas":"A3-10-declencheurs","n":3,"chargement":{"B":10},"t0":10,"lu":null,"ev":null,"e1":{"B":10},"e2":{"B":10},"evts":"gtm.js,gtm.dom,gtm.load,e1,e2"}
+{"cas":"A4-non-citee","n":3,"chargement":{},"t0":1,"lu":null,"ev":null,"e1":{},"e2":{},"evts":"gtm.js,gtm.dom,gtm.load,e1,e2"}
+{"cas":"A5-declencheur-e1","n":3,"chargement":{},"t0":0,"lu":null,"ev":null,"e1":{"D":1},"e2":{"D":1},"evts":"gtm.js,gtm.dom,gtm.load,e1,e2"}
+{"cas":"A6-tous-evenements","n":3,"chargement":{"E":5},"t0":5,"lu":null,"ev":["gtm.init_consent","gtm.init","gtm.js","gtm.dom","gtm.load","e1","e2"],"e1":{"E":6},"e2":{"E":7},"evts":"gtm.js,gtm.dom,gtm.load,e1,e2"}
+inactivité médiane 84.9 %
+inactivité médiane 88.8 %
+x1  BI 4087.5
+x4  BI 1023.5
+x6  BI 649
+x7  BI 579
+x8  BI 501
+x9  BI 431.5
+x10  BI 399.5
+x12  BI 323
+x16  BI 235
+x20  BI 186
+x22  BI 170
+x24  BI 153.5
+x26  BI 140
+x28  BI 120
+x30  BI 119.5
+x1  BI 4190.5
+x4  BI 1026
+x6  BI 672
+x7  BI 583
+x8  BI 509.5
+x9  BI 444
+x10  BI 394
+x12  BI 329.5
+x16  BI 234.5
+x20  BI 185.5
+x22  BI 172.5
+x24  BI 151.5
+x26  BI 140
+x28  BI 127.5
+x30  BI 123.5
+x1  BI 4173
+x4  BI 1020.5
+x6  BI 666
+x7  BI 564.5
+x8  BI 509
+x9  BI 439.5
+x10  BI 399.5
+x12  BI 316
+x16  BI 238.5
+x20  BI 189
+x22  BI 172.5
+x24  BI 156
+x26  BI 146
+x28  BI 133
+x30  BI 123.5
+x1   médiane 4173 [4087.5, 4190.5]
+x4   médiane 1023.5 [1020.5, 1026]
+x6   médiane 666 [649, 672]
+x7   médiane 579 [564.5, 583]
+x8   médiane 509 [501, 509.5]
+x9   médiane 439.5 [431.5, 444]
+x10  médiane 399.5 [394, 399.5]
+x12  médiane 323 [316, 329.5]
+x16  médiane 235 [234.5, 238.5]
+x20  médiane 186 [185.5, 189]
+x22  médiane 172.5 [170, 172.5]
+x24  médiane 153.5 [151.5, 156]
+x26  médiane 140 [140, 146]
+x28  médiane 127.5 [120, 133]
+x30  médiane 123.5 [119.5, 123.5]
+BI_X1 4173
+TAUX 460 9 (indice 439.5)
+taux retenu : ×9
+inactivité médiane 88.7 %
+Chrome 159.0.8154.58 ×9
+1 sans-gtm          script 8 ms  gtm(LoAF) 0  clics 160/0 48/0 32/0  témoin 52
+1 gtm-vide          script 160 ms  gtm(LoAF) 147  clics 88/0 48/0 40/0  témoin 51
+1 gtm-ecouteur      script 172 ms  gtm(LoAF) 144  clics 88/7 48/1 40/1  témoin 53
+1 gtm-10-webview    script 191 ms  gtm(LoAF) 155  clics 80/4 48/4 40/2  témoin 53
+1 gtm-10-lit-page   script 172 ms  gtm(LoAF) 141  clics 104/13 40/9 48/8  témoin 62
+1 gtm-10-datalayer  script 174 ms  gtm(LoAF) 144  clics 104/9 48/3 48/4  témoin 54
+1 gtm-reel          script 302 ms  gtm(LoAF) 247  clics 104/5 48/4 56/4  témoin 56
+2 gtm-vide          script 156 ms  gtm(LoAF) 139  clics 72/0 48/0 48/0  témoin 50
+2 gtm-ecouteur      script 169 ms  gtm(LoAF) 143  clics 72/2 40/2 48/3  témoin 52
+2 gtm-10-webview    script 166 ms  gtm(LoAF) 137  clics 96/5 48/4 48/4  témoin 52
+2 gtm-10-lit-page   script 187 ms  gtm(LoAF) 148  clics 88/11 48/9 48/8  témoin 57
+2 gtm-10-datalayer  script 180 ms  gtm(LoAF) 145  clics 80/6 48/5 48/3  témoin 55
+2 gtm-reel          script 268 ms  gtm(LoAF) 223  clics 88/4 40/4 40/2  témoin 55
+2 sans-gtm          script 6 ms  gtm(LoAF) 0  clics 88/0 48/0 56/0  témoin 51
+node:internal/modules/run_main:111
+    triggerUncaughtException(
+    ^
+
+page.evaluate: TypeError: Cannot read properties of undefined (reading 'map')
+    at eval (eval at evaluate (:370:30), <anonymous>:2:64)
+    at UtilityScript.evaluate (<anonymous>:372:16)
+    at UtilityScript.<anonymous> (<anonymous>:1:44)
+    at /Users/eroan/Tools/bancs-webperf/gtm-variables-et-clics/serie.mjs:47:28 {
+  log: []
+}
+
+Node.js v26.13.0

@@ -1,0 +1,18 @@
+# départ : 2026-12-11 09:07:10
+inactivité médiane 81.5 %
+ %CPU UCOMM
+ 24.9 WindowServer    
+ 20.9 com.docker.sailo
+ 15.3 Claude Helper (R
+ 11.9 airportd        
+ 11.7 fileproviderd   
+
+# série ×9 : 2026-12-11 09:08:49
+inactivité médiane 87.5 %
+ %CPU UCOMM
+ 13.6 Claude Helper (R
+ 13.4 Claude Helper   
+ 10.1 WindowServer    
+  7.9 Finder          
+  5.0 com.docker.sailo
+

@@ -1,0 +1,325 @@
+{
+ "chrome": "159.0.8154.58",
+ "date": "2026-12-11T08:00:17.675Z",
+ "res": [
+  {
+   "passage": 1,
+   "cas": "A1-html-3-citations",
+   "apres_chargement": {
+    "n": {
+     "A": 3
+    },
+    "t": 0,
+    "lu": [
+     "ok",
+     "ok",
+     "ok"
+    ],
+    "ev": null,
+    "evenements": [
+     "gtm.js",
+     "gtm.dom",
+     "gtm.load"
+    ]
+   },
+   "apres_e1": {
+    "n": {
+     "A": 3
+    },
+    "t": 0,
+    "lu": [
+     "ok",
+     "ok",
+     "ok"
+    ],
+    "ev": null,
+    "evenements": [
+     "gtm.js",
+     "gtm.dom",
+     "gtm.load",
+     "e1"
+    ]
+   },
+   "apres_e2": {
+    "n": {
+     "A": 3
+    },
+    "t": 0,
+    "lu": [
+     "ok",
+     "ok",
+     "ok"
+    ],
+    "ev": null,
+    "evenements": [
+     "gtm.js",
+     "gtm.dom",
+     "gtm.load",
+     "e1",
+     "e2"
+    ]
+   },
+   "hotes_bloques": []
+  },
+  {
+   "passage": 1,
+   "cas": "A2-html-1-citation",
+   "apres_chargement": {
+    "n": {
+     "A": 1
+    },
+    "t": 0,
+    "lu": [
+     "ok",
+     "ok",
+     "ok"
+    ],
+    "ev": null,
+    "evenements": [
+     "gtm.js",
+     "gtm.dom",
+     "gtm.load"
+    ]
+   },
+   "apres_e1": {
+    "n": {
+     "A": 1
+    },
+    "t": 0,
+    "lu": [
+     "ok",
+     "ok",
+     "ok"
+    ],
+    "ev": null,
+    "evenements": [
+     "gtm.js",
+     "gtm.dom",
+     "gtm.load",
+     "e1"
+    ]
+   },
+   "apres_e2": {
+    "n": {
+     "A": 1
+    },
+    "t": 0,
+    "lu": [
+     "ok",
+     "ok",
+     "ok"
+    ],
+    "ev": null,
+    "evenements": [
+     "gtm.js",
+     "gtm.dom",
+     "gtm.load",
+     "e1",
+     "e2"
+    ]
+   },
+   "hotes_bloques": []
+  },
+  {
+   "passage": 1,
+   "cas": "A3-10-declencheurs",
+   "apres_chargement": {
+    "n": {
+     "B": 10
+    },
+    "t": 10,
+    "lu": null,
+    "ev": null,
+    "evenements": [
+     "gtm.js",
+     "gtm.dom",
+     "gtm.load"
+    ]
+   },
+   "apres_e1": {
+    "n": {
+     "B": 10
+    },
+    "t": 10,
+    "lu": null,
+    "ev": null,
+    "evenements": [
+     "gtm.js",
+     "gtm.dom",
+     "gtm.load",
+     "e1"
+    ]
+   },
+   "apres_e2": {
+    "n": {
+     "B": 10
+    },
+    "t": 10,
+    "lu": null,
+    "ev": null,
+    "evenements": [
+     "gtm.js",
+     "gtm.dom",
+     "gtm.load",
+     "e1",
+     "e2"
+    ]
+   },
+   "hotes_bloques": []
+  },
+  {
+   "passage": 1,
+   "cas": "A4-non-citee",
+   "apres_chargement": {
+    "n": {},
+    "t": 1,
+    "lu": null,
+    "ev": null,
+    "evenements": [
+     "gtm.js",
+     "gtm.dom",
+     "gtm.load"
+    ]
+   },
+   "apres_e1": {
+    "n": {},
+    "t": 1,
+    "lu": null,
+    "ev": null,
+    "evenements": [
+     "gtm.js",
+     "gtm.dom",
+     "gtm.load",
+     "e1"
+    ]
+   },
+   "apres_e2": {
+    "n": {},
+    "t": 1,
+    "lu": null,
+    "ev": null,
+    "evenements": [
+     "gtm.js",
+     "gtm.dom",
+     "gtm.load",
+     "e1",
+     "e2"
+    ]
+   },
+   "hotes_bloques": []
+  },
+  {
+   "passage": 1,
+   "cas": "A5-declencheur-e1",
+   "apres_chargement": {
+    "n": {},
+    "t": 0,
+    "lu": null,
+    "ev": null,
+    "evenements": [
+     "gtm.js",
+     "gtm.dom",
+     "gtm.load"
+    ]
+   },
+   "apres_e1": {
+    "n": {
+     "D": 1
+    },
+    "t": 1,
+    "lu": null,
+    "ev": null,
+    "evenements": [
+     "gtm.js",
+     "gtm.dom",
+     "gtm.load",
+     "e1"
+    ]
+   },
+   "apres_e2": {
+    "n": {
+     "D": 1
+    },
+    "t": 1,
+    "lu": null,
+    "ev": null,
+    "evenements": [
+     "gtm.js",
+     "gtm.dom",
+     "gtm.load",
+     "e1",
+     "e2"
+    ]
+   },
+   "hotes_bloques": []
+  },
+  {
+   "passage": 1,
+   "cas": "A6-tous-evenements",
+   "apres_chargement": {
+    "n": {
+     "E": 5
+    },
+    "t": 5,
+    "lu": null,
+    "ev": [
+     "gtm.init_consent",
+     "gtm.init",
+     "gtm.js",
+     "gtm.dom",
+     "gtm.load"
+    ],
+    "evenements": [
+     "gtm.js",
+     "gtm.dom",
+     "gtm.load"
+    ]
+   },
+   "apres_e1": {
+    "n": {
+     "E": 6
+    },
+    "t": 6,
+    "lu": null,
+    "ev": [
+     "gtm.init_consent",
+     "gtm.init",
+     "gtm.js",
+     "gtm.dom",
+     "gtm.load",
+     "e1"
+    ],
+    "evenements": [
+     "gtm.js",
+     "gtm.dom",
+     "gtm.load",
+     "e1"
+    ]
+   },
+   "apres_e2": {
+    "n": {
+     "E": 7
+    },
+    "t": 7,
+    "lu": null,
+    "ev": [
+     "gtm.init_consent",
+     "gtm.init",
+     "gtm.js",
+     "gtm.dom",
+     "gtm.load",
+     "e1",
+     "e2"
+    ],
+    "evenements": [
+     "gtm.js",
+     "gtm.dom",
+     "gtm.load",
+     "e1",
+     "e2"
+    ]
+   },
+   "hotes_bloques": []
+  }
+ ]
+}

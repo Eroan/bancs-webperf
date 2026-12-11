@@ -1,0 +1,114 @@
+gtm.js identique à la série de référence
+Chrome 159.0.8154.58
+{"cas":"A1-html-3-citations","n":1,"chargement":{"A":3},"t0":0,"lu":["ok","ok","ok"],"ev":null,"e1":{"A":3},"e2":{"A":3},"evts":"gtm.js,gtm.dom,gtm.load,e1,e2"}
+{"cas":"A2-html-1-citation","n":1,"chargement":{"A":1},"t0":0,"lu":["ok","ok","ok"],"ev":null,"e1":{"A":1},"e2":{"A":1},"evts":"gtm.js,gtm.dom,gtm.load,e1,e2"}
+{"cas":"A3-10-declencheurs","n":1,"chargement":{"B":10},"t0":10,"lu":null,"ev":null,"e1":{"B":10},"e2":{"B":10},"evts":"gtm.js,gtm.dom,gtm.load,e1,e2"}
+{"cas":"A4-non-citee","n":1,"chargement":{},"t0":1,"lu":null,"ev":null,"e1":{},"e2":{},"evts":"gtm.js,gtm.dom,gtm.load,e1,e2"}
+{"cas":"A5-declencheur-e1","n":1,"chargement":{},"t0":0,"lu":null,"ev":null,"e1":{"D":1},"e2":{"D":1},"evts":"gtm.js,gtm.dom,gtm.load,e1,e2"}
+{"cas":"A6-tous-evenements","n":1,"chargement":{"E":5},"t0":5,"lu":null,"ev":["gtm.init_consent","gtm.init","gtm.js","gtm.dom","gtm.load","e1","e2"],"e1":{"E":6},"e2":{"E":7},"evts":"gtm.js,gtm.dom,gtm.load,e1,e2"}
+{"cas":"A1-html-3-citations","n":2,"chargement":{"A":3},"t0":0,"lu":["ok","ok","ok"],"ev":null,"e1":{"A":3},"e2":{"A":3},"evts":"gtm.js,gtm.dom,gtm.load,e1,e2"}
+{"cas":"A2-html-1-citation","n":2,"chargement":{"A":1},"t0":0,"lu":["ok","ok","ok"],"ev":null,"e1":{"A":1},"e2":{"A":1},"evts":"gtm.js,gtm.dom,gtm.load,e1,e2"}
+{"cas":"A3-10-declencheurs","n":2,"chargement":{"B":10},"t0":10,"lu":null,"ev":null,"e1":{"B":10},"e2":{"B":10},"evts":"gtm.js,gtm.dom,gtm.load,e1,e2"}
+{"cas":"A4-non-citee","n":2,"chargement":{},"t0":1,"lu":null,"ev":null,"e1":{},"e2":{},"evts":"gtm.js,gtm.dom,gtm.load,e1,e2"}
+{"cas":"A5-declencheur-e1","n":2,"chargement":{},"t0":0,"lu":null,"ev":null,"e1":{"D":1},"e2":{"D":1},"evts":"gtm.js,gtm.dom,gtm.load,e1,e2"}
+{"cas":"A6-tous-evenements","n":2,"chargement":{"E":5},"t0":5,"lu":null,"ev":["gtm.init_consent","gtm.init","gtm.js","gtm.dom","gtm.load","e1","e2"],"e1":{"E":6},"e2":{"E":7},"evts":"gtm.js,gtm.dom,gtm.load,e1,e2"}
+{"cas":"A1-html-3-citations","n":3,"chargement":{"A":3},"t0":0,"lu":["ok","ok","ok"],"ev":null,"e1":{"A":3},"e2":{"A":3},"evts":"gtm.js,gtm.dom,gtm.load,e1,e2"}
+{"cas":"A2-html-1-citation","n":3,"chargement":{"A":1},"t0":0,"lu":["ok","ok","ok"],"ev":null,"e1":{"A":1},"e2":{"A":1},"evts":"gtm.js,gtm.dom,gtm.load,e1,e2"}
+{"cas":"A3-10-declencheurs","n":3,"chargement":{"B":10},"t0":10,"lu":null,"ev":null,"e1":{"B":10},"e2":{"B":10},"evts":"gtm.js,gtm.dom,gtm.load,e1,e2"}
+{"cas":"A4-non-citee","n":3,"chargement":{},"t0":1,"lu":null,"ev":null,"e1":{},"e2":{},"evts":"gtm.js,gtm.dom,gtm.load,e1,e2"}
+{"cas":"A5-declencheur-e1","n":3,"chargement":{},"t0":0,"lu":null,"ev":null,"e1":{"D":1},"e2":{"D":1},"evts":"gtm.js,gtm.dom,gtm.load,e1,e2"}
+{"cas":"A6-tous-evenements","n":3,"chargement":{"E":5},"t0":5,"lu":null,"ev":["gtm.init_consent","gtm.init","gtm.js","gtm.dom","gtm.load","e1","e2"],"e1":{"E":6},"e2":{"E":7},"evts":"gtm.js,gtm.dom,gtm.load,e1,e2"}
+inactivité médiane 82.8 %
+inactivité médiane 86.8 %
+x1  BI 4034.5
+x4  BI 1009
+x6  BI 664.5
+x7  BI 570
+x8  BI 505
+x9  BI 448
+x10  BI 403.5
+x12  BI 333
+x16  BI 240.5
+x20  BI 190
+x22  BI 174
+x24  BI 154.5
+x26  BI 142.5
+x28  BI 129.5
+x30  BI 117
+x1  BI 4134
+x4  BI 994.5
+x6  BI 674.5
+x7  BI 576
+x8  BI 504.5
+x9  BI 444.5
+x10  BI 402
+x12  BI 330.5
+x16  BI 236.5
+x20  BI 185.5
+x22  BI 161
+x24  BI 153
+x26  BI 140.5
+x28  BI 126
+x30  BI 116.5
+x1  BI 4085.5
+x4  BI 1017
+x6  BI 678.5
+x7  BI 578
+x8  BI 498.5
+x9  BI 445
+x10  BI 399
+x12  BI 327
+x16  BI 239
+x20  BI 192.5
+x22  BI 165.5
+x24  BI 155.5
+x26  BI 136.5
+x28  BI 128
+x30  BI 122.5
+x1   médiane 4085.5 [4034.5, 4134]
+x4   médiane 1009 [994.5, 1017]
+x6   médiane 674.5 [664.5, 678.5]
+x7   médiane 576 [570, 578]
+x8   médiane 504.5 [498.5, 505]
+x9   médiane 445 [444.5, 448]
+x10  médiane 402 [399, 403.5]
+x12  médiane 330.5 [327, 333]
+x16  médiane 239 [236.5, 240.5]
+x20  médiane 190 [185.5, 192.5]
+x22  médiane 165.5 [161, 174]
+x24  médiane 154.5 [153, 155.5]
+x26  médiane 140.5 [136.5, 142.5]
+x28  médiane 128 [126, 129.5]
+x30  médiane 117 [116.5, 122.5]
+BI_X1 4085.5
+TAUX 460 9 (indice 445)
+taux retenu : ×9
+inactivité médiane 81.2 %
+inactivité médiane 87.8 %
+Chrome 159.0.8154.58 ×9
+1 sans-gtm          script 10 ms  gtm(LoAF) 0  clics 80/1 48/0 40/0  témoin 51
+1 gtm-vide          script 166 ms  gtm(LoAF) 149  clics 80/0 48/0 40/0  témoin 51
+1 gtm-ecouteur      script 183 ms  gtm(LoAF) 144  clics 88/5 40/2 48/4  témoin 53
+1 gtm-10-webview    script 189 ms  gtm(LoAF) 148  clics 104/6 48/4 40/3  témoin 54
+1 gtm-10-lit-page   script 205 ms  gtm(LoAF) 169  clics 104/12 48/10 48/8  témoin 58  REJET : témoin hors plage (traitement 58.30000019073486, écart 47.90000009536743)
+1 gtm-10-datalayer  script 167 ms  gtm(LoAF) 141  clics 104/8 48/4 40/4  témoin 55
+1 gtm-reel          script 277 ms  gtm(LoAF) 233  clics 88/5 48/3 40/3  témoin 56
+2 gtm-vide          script 160 ms  gtm(LoAF) 144  clics 88/0 40/2 32/0  témoin 52
+2 gtm-ecouteur      script 191 ms  gtm(LoAF) 148  clics 56/2 48/2 40/3  témoin 54
+2 gtm-10-webview    script 184 ms  gtm(LoAF) 147  clics 64/7 48/4 48/3  témoin 52
+2 gtm-10-lit-page   script 182 ms  gtm(LoAF) 145  clics 104/13 48/8 48/8  témoin 57
+2 gtm-10-datalayer  script 179 ms  gtm(LoAF) 146  clics 88/8 56/5 40/4  témoin 54
+2 gtm-reel          script 272 ms  gtm(LoAF) 228  clics 128/3 48/4 48/2  témoin 54
+2 sans-gtm          script 6 ms  gtm(LoAF) 0  clics 88/2 48/0 40/0  témoin 51
+3 gtm-ecouteur      script 168 ms  gtm(LoAF) 142  clics 80/3 48/2 40/1  témoin 55
+3 gtm-10-webview    script 180 ms  gtm(LoAF) 152  clics 88/6 40/4 40/2  témoin 52  REJET : témoin hors plage (traitement 52.30000019073486, écart 47.90000009536743)
+node:internal/modules/run_main:111
+    triggerUncaughtException(
+    ^
+
+browser.newContext: Target page, context or browser has been closed
+    at async file:///Users/eroan/Tools/bancs-webperf/gtm-variables-et-clics/serie.mjs:31:17 {
+  log: []
+}
+
+Node.js v26.13.0
