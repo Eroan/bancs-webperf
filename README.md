@@ -49,6 +49,7 @@ qui en tire chaque chiffre.
 | [`popover-ancrage-natifs/`](popover-ancrage-natifs/) | Popover API (couche supérieure, fermeture douce, focus, arbre d'accessibilité, `hint`, `interestfor`, `<dialog closedby>`), popovers imbriqués, ancrage CSS (`anchor()`, `position-area`, `flip-block`) et repli sans ancrage (Chrome 159, Firefox 159, WebKit 27.2) |
 | [`xhr-synchrone-signalement/`](xhr-synchrone-signalement/) | XHR synchrone : signalé par Chrome dans le panneau Problèmes et non en console ; ce que Resource Timing rapporte d'un 404, d'un appel annulé, d'une erreur réseau, d'un GET répété et d'un `fetch` dont le corps n'est jamais lu ; `pauseDuration` des Long Animation Frames (Chrome 159) |
 | [`axe-meta-viewport-verdicts/`](axe-meta-viewport-verdicts/) | Règle axe « meta-viewport » (zoom non bloqué) exécutée sur vingt-trois contenus de balise viewport : verdicts d'axe-core 4.13.0 et 4.14.1 comparés (trois verdicts changés) |
+| [`injection-mondes-cdp/`](injection-mondes-cdp/) | Script d'initialisation posé par le protocole DevTools : monde principal ou isolé selon `worldName`, rien sans `Page.enable`, balise `<script>` injectée avant le premier script de la page (attente par `MutationObserver`), prototype redéfini, page à CSP stricte et `Page.setBypassCSP` (Chrome 159) |
 
 ## Principes communs
 

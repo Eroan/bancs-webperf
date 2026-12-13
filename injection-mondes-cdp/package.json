@@ -1,0 +1,11 @@
+{
+  "name": "banc-injection-mondes-cdp",
+  "version": "1.0.0",
+  "description": "Banc : script d'initialisation posé par le protocole DevTools (monde principal ou isolé selon worldName, effet de Page.enable), balise script injectée depuis le monde isolé, redéfinition d'un prototype, page à CSP stricte (refus, Page.setBypassCSP, feuille construite), Chrome",
+  "scripts": { "banc": "bash run.sh" },
+  "license": "MIT",
+  "type": "module",
+  "repository": { "type": "git", "url": "https://github.com/Eroan/bancs-webperf.git", "directory": "injection-mondes-cdp" },
+  "author": "Eroan Boyer (Agence Web Performance)",
+  "dependencies": { "playwright": "1.65.0" }
+}

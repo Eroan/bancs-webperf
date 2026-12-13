@@ -1,0 +1,368 @@
+{
+ "date": "2026-12-13T19:57:47.783Z",
+ "passages": 3,
+ "playwright": "1.65.0",
+ "chrome": "159.0.8154.58",
+ "mesures": [
+  {
+   "passage": 1,
+   "cas": "temoin sans script",
+   "variableVueParLaPage": "undefined",
+   "compteurLuParLePremierScript": null,
+   "compteurFinal": null,
+   "paddingCalcule": "50px",
+   "couleurDuStyleInjecte": "rgb(0, 0, 0)",
+   "contourDeLaFeuilleConstruite": "rgb(0, 0, 0)"
+  },
+  {
+   "passage": 1,
+   "cas": "variable posée, sans worldName",
+   "variableVueParLaPage": "number",
+   "compteurLuParLePremierScript": null,
+   "compteurFinal": null,
+   "paddingCalcule": "50px",
+   "couleurDuStyleInjecte": "rgb(0, 0, 0)",
+   "contourDeLaFeuilleConstruite": "rgb(0, 0, 0)"
+  },
+  {
+   "passage": 1,
+   "cas": "variable posée, worldName",
+   "variableVueParLaPage": "undefined",
+   "compteurLuParLePremierScript": null,
+   "compteurFinal": null,
+   "paddingCalcule": "50px",
+   "couleurDuStyleInjecte": "rgb(0, 0, 0)",
+   "contourDeLaFeuilleConstruite": "rgb(0, 0, 0)"
+  },
+  {
+   "passage": 1,
+   "cas": "variable posée, sans worldName, sans Page.enable",
+   "variableVueParLaPage": "undefined",
+   "compteurLuParLePremierScript": null,
+   "compteurFinal": null,
+   "paddingCalcule": "50px",
+   "couleurDuStyleInjecte": "rgb(0, 0, 0)",
+   "contourDeLaFeuilleConstruite": "rgb(0, 0, 0)"
+  },
+  {
+   "passage": 1,
+   "cas": "variable posée, worldName, sans Page.enable",
+   "variableVueParLaPage": "undefined",
+   "compteurLuParLePremierScript": null,
+   "compteurFinal": null,
+   "paddingCalcule": "50px",
+   "couleurDuStyleInjecte": "rgb(0, 0, 0)",
+   "contourDeLaFeuilleConstruite": "rgb(0, 0, 0)"
+  },
+  {
+   "passage": 1,
+   "cas": "script injecté depuis le monde isolé, attente par MutationObserver",
+   "variableVueParLaPage": "undefined",
+   "compteurLuParLePremierScript": 1,
+   "compteurFinal": 1,
+   "paddingCalcule": "50px",
+   "couleurDuStyleInjecte": "rgb(0, 0, 0)",
+   "contourDeLaFeuilleConstruite": "rgb(0, 0, 0)"
+  },
+  {
+   "passage": 1,
+   "cas": "script injecté depuis le monde isolé, attente par setTimeout",
+   "variableVueParLaPage": "undefined",
+   "compteurLuParLePremierScript": null,
+   "compteurFinal": 1,
+   "paddingCalcule": "50px",
+   "couleurDuStyleInjecte": "rgb(0, 0, 0)",
+   "contourDeLaFeuilleConstruite": "rgb(0, 0, 0)"
+  },
+  {
+   "passage": 1,
+   "cas": "prototype redéfini dans le monde isolé",
+   "variableVueParLaPage": "undefined",
+   "compteurLuParLePremierScript": null,
+   "compteurFinal": null,
+   "paddingCalcule": "50px",
+   "couleurDuStyleInjecte": "rgb(0, 0, 0)",
+   "contourDeLaFeuilleConstruite": "rgb(0, 0, 0)"
+  },
+  {
+   "passage": 1,
+   "cas": "prototype redéfini dans le monde principal",
+   "variableVueParLaPage": "undefined",
+   "compteurLuParLePremierScript": null,
+   "compteurFinal": null,
+   "paddingCalcule": "0px",
+   "couleurDuStyleInjecte": "rgb(0, 0, 0)",
+   "contourDeLaFeuilleConstruite": "rgb(0, 0, 0)"
+  },
+  {
+   "passage": 1,
+   "cas": "CSP stricte, script injecté",
+   "variableVueParLaPage": "undefined",
+   "compteurLuParLePremierScript": null,
+   "compteurFinal": null,
+   "paddingCalcule": "50px",
+   "couleurDuStyleInjecte": "rgb(0, 0, 0)",
+   "contourDeLaFeuilleConstruite": "rgb(0, 0, 0)"
+  },
+  {
+   "passage": 1,
+   "cas": "CSP stricte, script injecté, Page.setBypassCSP",
+   "variableVueParLaPage": "undefined",
+   "compteurLuParLePremierScript": 1,
+   "compteurFinal": 1,
+   "paddingCalcule": "50px",
+   "couleurDuStyleInjecte": "rgb(0, 0, 0)",
+   "contourDeLaFeuilleConstruite": "rgb(0, 0, 0)"
+  },
+  {
+   "passage": 1,
+   "cas": "CSP stricte, style injecté et feuille construite",
+   "variableVueParLaPage": "undefined",
+   "compteurLuParLePremierScript": null,
+   "compteurFinal": null,
+   "paddingCalcule": "50px",
+   "couleurDuStyleInjecte": "rgb(0, 0, 0)",
+   "contourDeLaFeuilleConstruite": "rgb(4, 5, 6)"
+  },
+  {
+   "passage": 2,
+   "cas": "temoin sans script",
+   "variableVueParLaPage": "undefined",
+   "compteurLuParLePremierScript": null,
+   "compteurFinal": null,
+   "paddingCalcule": "50px",
+   "couleurDuStyleInjecte": "rgb(0, 0, 0)",
+   "contourDeLaFeuilleConstruite": "rgb(0, 0, 0)"
+  },
+  {
+   "passage": 2,
+   "cas": "variable posée, sans worldName",
+   "variableVueParLaPage": "number",
+   "compteurLuParLePremierScript": null,
+   "compteurFinal": null,
+   "paddingCalcule": "50px",
+   "couleurDuStyleInjecte": "rgb(0, 0, 0)",
+   "contourDeLaFeuilleConstruite": "rgb(0, 0, 0)"
+  },
+  {
+   "passage": 2,
+   "cas": "variable posée, worldName",
+   "variableVueParLaPage": "undefined",
+   "compteurLuParLePremierScript": null,
+   "compteurFinal": null,
+   "paddingCalcule": "50px",
+   "couleurDuStyleInjecte": "rgb(0, 0, 0)",
+   "contourDeLaFeuilleConstruite": "rgb(0, 0, 0)"
+  },
+  {
+   "passage": 2,
+   "cas": "variable posée, sans worldName, sans Page.enable",
+   "variableVueParLaPage": "undefined",
+   "compteurLuParLePremierScript": null,
+   "compteurFinal": null,
+   "paddingCalcule": "50px",
+   "couleurDuStyleInjecte": "rgb(0, 0, 0)",
+   "contourDeLaFeuilleConstruite": "rgb(0, 0, 0)"
+  },
+  {
+   "passage": 2,
+   "cas": "variable posée, worldName, sans Page.enable",
+   "variableVueParLaPage": "undefined",
+   "compteurLuParLePremierScript": null,
+   "compteurFinal": null,
+   "paddingCalcule": "50px",
+   "couleurDuStyleInjecte": "rgb(0, 0, 0)",
+   "contourDeLaFeuilleConstruite": "rgb(0, 0, 0)"
+  },
+  {
+   "passage": 2,
+   "cas": "script injecté depuis le monde isolé, attente par MutationObserver",
+   "variableVueParLaPage": "undefined",
+   "compteurLuParLePremierScript": 1,
+   "compteurFinal": 1,
+   "paddingCalcule": "50px",
+   "couleurDuStyleInjecte": "rgb(0, 0, 0)",
+   "contourDeLaFeuilleConstruite": "rgb(0, 0, 0)"
+  },
+  {
+   "passage": 2,
+   "cas": "script injecté depuis le monde isolé, attente par setTimeout",
+   "variableVueParLaPage": "undefined",
+   "compteurLuParLePremierScript": null,
+   "compteurFinal": 1,
+   "paddingCalcule": "50px",
+   "couleurDuStyleInjecte": "rgb(0, 0, 0)",
+   "contourDeLaFeuilleConstruite": "rgb(0, 0, 0)"
+  },
+  {
+   "passage": 2,
+   "cas": "prototype redéfini dans le monde isolé",
+   "variableVueParLaPage": "undefined",
+   "compteurLuParLePremierScript": null,
+   "compteurFinal": null,
+   "paddingCalcule": "50px",
+   "couleurDuStyleInjecte": "rgb(0, 0, 0)",
+   "contourDeLaFeuilleConstruite": "rgb(0, 0, 0)"
+  },
+  {
+   "passage": 2,
+   "cas": "prototype redéfini dans le monde principal",
+   "variableVueParLaPage": "undefined",
+   "compteurLuParLePremierScript": null,
+   "compteurFinal": null,
+   "paddingCalcule": "0px",
+   "couleurDuStyleInjecte": "rgb(0, 0, 0)",
+   "contourDeLaFeuilleConstruite": "rgb(0, 0, 0)"
+  },
+  {
+   "passage": 2,
+   "cas": "CSP stricte, script injecté",
+   "variableVueParLaPage": "undefined",
+   "compteurLuParLePremierScript": null,
+   "compteurFinal": null,
+   "paddingCalcule": "50px",
+   "couleurDuStyleInjecte": "rgb(0, 0, 0)",
+   "contourDeLaFeuilleConstruite": "rgb(0, 0, 0)"
+  },
+  {
+   "passage": 2,
+   "cas": "CSP stricte, script injecté, Page.setBypassCSP",
+   "variableVueParLaPage": "undefined",
+   "compteurLuParLePremierScript": 1,
+   "compteurFinal": 1,
+   "paddingCalcule": "50px",
+   "couleurDuStyleInjecte": "rgb(0, 0, 0)",
+   "contourDeLaFeuilleConstruite": "rgb(0, 0, 0)"
+  },
+  {
+   "passage": 2,
+   "cas": "CSP stricte, style injecté et feuille construite",
+   "variableVueParLaPage": "undefined",
+   "compteurLuParLePremierScript": null,
+   "compteurFinal": null,
+   "paddingCalcule": "50px",
+   "couleurDuStyleInjecte": "rgb(0, 0, 0)",
+   "contourDeLaFeuilleConstruite": "rgb(4, 5, 6)"
+  },
+  {
+   "passage": 3,
+   "cas": "temoin sans script",
+   "variableVueParLaPage": "undefined",
+   "compteurLuParLePremierScript": null,
+   "compteurFinal": null,
+   "paddingCalcule": "50px",
+   "couleurDuStyleInjecte": "rgb(0, 0, 0)",
+   "contourDeLaFeuilleConstruite": "rgb(0, 0, 0)"
+  },
+  {
+   "passage": 3,
+   "cas": "variable posée, sans worldName",
+   "variableVueParLaPage": "number",
+   "compteurLuParLePremierScript": null,
+   "compteurFinal": null,
+   "paddingCalcule": "50px",
+   "couleurDuStyleInjecte": "rgb(0, 0, 0)",
+   "contourDeLaFeuilleConstruite": "rgb(0, 0, 0)"
+  },
+  {
+   "passage": 3,
+   "cas": "variable posée, worldName",
+   "variableVueParLaPage": "undefined",
+   "compteurLuParLePremierScript": null,
+   "compteurFinal": null,
+   "paddingCalcule": "50px",
+   "couleurDuStyleInjecte": "rgb(0, 0, 0)",
+   "contourDeLaFeuilleConstruite": "rgb(0, 0, 0)"
+  },
+  {
+   "passage": 3,
+   "cas": "variable posée, sans worldName, sans Page.enable",
+   "variableVueParLaPage": "undefined",
+   "compteurLuParLePremierScript": null,
+   "compteurFinal": null,
+   "paddingCalcule": "50px",
+   "couleurDuStyleInjecte": "rgb(0, 0, 0)",
+   "contourDeLaFeuilleConstruite": "rgb(0, 0, 0)"
+  },
+  {
+   "passage": 3,
+   "cas": "variable posée, worldName, sans Page.enable",
+   "variableVueParLaPage": "undefined",
+   "compteurLuParLePremierScript": null,
+   "compteurFinal": null,
+   "paddingCalcule": "50px",
+   "couleurDuStyleInjecte": "rgb(0, 0, 0)",
+   "contourDeLaFeuilleConstruite": "rgb(0, 0, 0)"
+  },
+  {
+   "passage": 3,
+   "cas": "script injecté depuis le monde isolé, attente par MutationObserver",
+   "variableVueParLaPage": "undefined",
+   "compteurLuParLePremierScript": 1,
+   "compteurFinal": 1,
+   "paddingCalcule": "50px",
+   "couleurDuStyleInjecte": "rgb(0, 0, 0)",
+   "contourDeLaFeuilleConstruite": "rgb(0, 0, 0)"
+  },
+  {
+   "passage": 3,
+   "cas": "script injecté depuis le monde isolé, attente par setTimeout",
+   "variableVueParLaPage": "undefined",
+   "compteurLuParLePremierScript": null,
+   "compteurFinal": 1,
+   "paddingCalcule": "50px",
+   "couleurDuStyleInjecte": "rgb(0, 0, 0)",
+   "contourDeLaFeuilleConstruite": "rgb(0, 0, 0)"
+  },
+  {
+   "passage": 3,
+   "cas": "prototype redéfini dans le monde isolé",
+   "variableVueParLaPage": "undefined",
+   "compteurLuParLePremierScript": null,
+   "compteurFinal": null,
+   "paddingCalcule": "50px",
+   "couleurDuStyleInjecte": "rgb(0, 0, 0)",
+   "contourDeLaFeuilleConstruite": "rgb(0, 0, 0)"
+  },
+  {
+   "passage": 3,
+   "cas": "prototype redéfini dans le monde principal",
+   "variableVueParLaPage": "undefined",
+   "compteurLuParLePremierScript": null,
+   "compteurFinal": null,
+   "paddingCalcule": "0px",
+   "couleurDuStyleInjecte": "rgb(0, 0, 0)",
+   "contourDeLaFeuilleConstruite": "rgb(0, 0, 0)"
+  },
+  {
+   "passage": 3,
+   "cas": "CSP stricte, script injecté",
+   "variableVueParLaPage": "undefined",
+   "compteurLuParLePremierScript": null,
+   "compteurFinal": null,
+   "paddingCalcule": "50px",
+   "couleurDuStyleInjecte": "rgb(0, 0, 0)",
+   "contourDeLaFeuilleConstruite": "rgb(0, 0, 0)"
+  },
+  {
+   "passage": 3,
+   "cas": "CSP stricte, script injecté, Page.setBypassCSP",
+   "variableVueParLaPage": "undefined",
+   "compteurLuParLePremierScript": 1,
+   "compteurFinal": 1,
+   "paddingCalcule": "50px",
+   "couleurDuStyleInjecte": "rgb(0, 0, 0)",
+   "contourDeLaFeuilleConstruite": "rgb(0, 0, 0)"
+  },
+  {
+   "passage": 3,
+   "cas": "CSP stricte, style injecté et feuille construite",
+   "variableVueParLaPage": "undefined",
+   "compteurLuParLePremierScript": null,
+   "compteurFinal": null,
+   "paddingCalcule": "50px",
+   "couleurDuStyleInjecte": "rgb(0, 0, 0)",
+   "contourDeLaFeuilleConstruite": "rgb(4, 5, 6)"
+  }
+ ]
+}
