@@ -22,7 +22,8 @@ def constant(f):
 
 problemes, c1 = constant(lambda m: m["problemes"])
 console, c2 = constant(lambda m: sorted(x["texte"] for x in m["console"]))
-ressources, c3 = constant(lambda m: m["ressources"])
+# L'ordre des entrées dépend de l'instant où chaque appel se termine : comparaison et tableau triés par URL.
+ressources, c3 = constant(lambda m: sorted(m["ressources"], key=lambda r: (r["url"], r["statut"])))
 repetes, c4 = constant(lambda m: m["repetes"])
 pause, c5 = constant(lambda m: m["pauseDuration"])
 stable = all((c1, c2, c3, c4, c5))
