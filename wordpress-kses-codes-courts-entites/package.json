@@ -1,0 +1,9 @@
+{
+  "name": "banc-wordpress-kses-codes-courts-entites",
+  "version": "1.0.0",
+  "description": "Banc : ce que wp_kses_post() puis do_shortcode() font d'un code court cité par des entités, des crochets doublés ou une balise, sous WordPress 7.2, avec l'analyseur par défaut et l'ancien",
+  "scripts": { "banc": "bash run.sh" },
+  "license": "MIT",
+  "repository": { "type": "git", "url": "https://github.com/Eroan/bancs-webperf.git", "directory": "wordpress-kses-codes-courts-entites" },
+  "author": "Eroan Boyer (Agence Web Performance)"
+}
