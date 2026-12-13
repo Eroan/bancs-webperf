@@ -44,6 +44,7 @@ qui en tire chaque chiffre.
 | [`icone-masque-pseudo-element/`](icone-masque-pseudo-element/) | Icône CSS posée sur `::before` par un carré `currentColor` masqué : taille dans un bouton flex, repli du masque, data-URL, fichier en 404 ou d'une autre origine sans CORS, `summary::marker`, URL relative dans une variable enregistrée ou non par `@property`, couleurs forcées (Chrome 159, Firefox 159, WebKit 27.2) |
 | [`layout-force-synchrone-compteur/`](layout-force-synchrone-compteur/) | Mises en page d'une boucle qui mêle écritures et lectures géométriques et de ses deux corrections (compteur `LayoutCount`), attribution par l'API Long Animation Frames (`forcedStyleAndLayoutDuration`, champs exposés), prise en charge hors Chromium (Chrome 159, Firefox 159, WebKit 27.2) |
 | [`splash-lcp-contenu-masque/`](splash-lcp-contenu-masque/) | Préchargeur plein écran retiré après `load` : LCP selon que le contenu est recouvert ou masqué (`opacity`, `visibility`, `display`), voile jamais retiré quand le script échoue, relevé des indicateurs de chargement par profondeur (Chrome 159, Firefox 159, WebKit 27.2) |
+| [`nextjs-app-router-socle/`](nextjs-app-router-socle/) | Next.js App Router : JavaScript, HTML et charge RSC selon la place de la frontière client (texte seul, bouton, bibliothèque côté serveur ou client, 500 articles en props), en-têtes d'une page prérendue, `next/image` et `next/font` (Next.js 16.5.1, React 19.3.0, Chrome 159) |
 
 ## Principes communs
 

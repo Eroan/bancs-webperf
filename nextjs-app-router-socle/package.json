@@ -1,0 +1,11 @@
+{
+  "name": "banc-nextjs-app-router-socle",
+  "version": "1.0.0",
+  "description": "Banc : poids du JavaScript, du HTML et de la charge RSC d'une application Next.js App Router selon la place de la frontière client (texte seul, bouton client, Markdown côté serveur ou client, 500 articles en props), en-têtes de cache d'une page prérendue, next/image et next/font",
+  "scripts": { "banc": "bash run.sh" },
+  "license": "MIT",
+  "type": "module",
+  "repository": { "type": "git", "url": "https://github.com/Eroan/bancs-webperf.git", "directory": "nextjs-app-router-socle" },
+  "author": "Eroan Boyer (Agence Web Performance)",
+  "dependencies": { "playwright": "1.65.0" }
+}
