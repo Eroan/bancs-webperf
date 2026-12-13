@@ -1,0 +1,11 @@
+{
+  "name": "banc-layout-force-synchrone-compteur",
+  "version": "1.0.0",
+  "description": "Banc : nombre de mises en page d'une boucle qui mêle écritures et lectures géométriques, de ses deux corrections, et attribution par l'API Long Animation Frames (champs exposés, mise en page forcée par script), Chrome ; prise en charge de l'API dans Firefox et WebKit",
+  "scripts": { "banc": "bash run.sh" },
+  "license": "MIT",
+  "type": "module",
+  "repository": { "type": "git", "url": "https://github.com/Eroan/bancs-webperf.git", "directory": "layout-force-synchrone-compteur" },
+  "author": "Eroan Boyer (Agence Web Performance)",
+  "dependencies": { "playwright": "1.65.0" }
+}

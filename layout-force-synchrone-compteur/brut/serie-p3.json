@@ -1,0 +1,391 @@
+{
+ "date": "2026-12-13T16:56:20.590Z",
+ "passages": 3,
+ "playwright": "1.65.0",
+ "elements": 500,
+ "moteurs": {
+  "chrome": "159.0.8154.58",
+  "firefox": "159.0",
+  "webkit": "27.2"
+ },
+ "mesures": [
+  {
+   "moteur": "chrome",
+   "passage": 1,
+   "famille": "compteur",
+   "cas": "aucune",
+   "valeur": "0 mise(s) en page après l'image suivante, somme des hauteurs lues 0"
+  },
+  {
+   "moteur": "chrome",
+   "passage": 1,
+   "famille": "compteur",
+   "cas": "melee",
+   "valeur": "500 mise(s) en page après l'image suivante, somme des hauteurs lues 10000"
+  },
+  {
+   "moteur": "chrome",
+   "passage": 1,
+   "famille": "compteur",
+   "cas": "lecturesAvant",
+   "valeur": "1 mise(s) en page après l'image suivante, somme des hauteurs lues 5000"
+  },
+  {
+   "moteur": "chrome",
+   "passage": 1,
+   "famille": "compteur",
+   "cas": "ecrituresAvant",
+   "valeur": "1 mise(s) en page après l'image suivante, somme des hauteurs lues 10000"
+  },
+  {
+   "moteur": "chrome",
+   "passage": 1,
+   "famille": "loaf",
+   "cas": "melee : entrée",
+   "valeur": "trame de plus de 50 ms rapportée (true), script tacheDuBanc"
+  },
+  {
+   "moteur": "chrome",
+   "passage": 1,
+   "famille": "loaf",
+   "cas": "melee : forcedStyleAndLayoutDuration du script",
+   "valeur": "non nul"
+  },
+  {
+   "moteur": "chrome",
+   "passage": 1,
+   "famille": "loaf",
+   "cas": "champs de la trame",
+   "valeur": "styleDuration, layoutDuration, styleAndLayoutStart, blockingDuration"
+  },
+  {
+   "moteur": "chrome",
+   "passage": 1,
+   "famille": "loaf",
+   "cas": "champs du script",
+   "valeur": "forcedStyleAndLayoutDuration, forcedStyleDuration, forcedLayoutDuration"
+  },
+  {
+   "moteur": "chrome",
+   "passage": 1,
+   "famille": "loaf",
+   "cas": "lecturesAvant : entrée",
+   "valeur": "trame de plus de 50 ms rapportée (true), script tacheDuBanc"
+  },
+  {
+   "moteur": "chrome",
+   "passage": 1,
+   "famille": "loaf",
+   "cas": "lecturesAvant : forcedStyleAndLayoutDuration du script",
+   "valeur": "nul"
+  },
+  {
+   "moteur": "chrome",
+   "passage": 1,
+   "famille": "loaf",
+   "cas": "champs de la trame",
+   "valeur": "styleDuration, layoutDuration, styleAndLayoutStart, blockingDuration"
+  },
+  {
+   "moteur": "chrome",
+   "passage": 1,
+   "famille": "loaf",
+   "cas": "champs du script",
+   "valeur": "forcedStyleAndLayoutDuration, forcedStyleDuration, forcedLayoutDuration"
+  },
+  {
+   "moteur": "chrome",
+   "passage": 1,
+   "famille": "loaf",
+   "cas": "ecrituresAvant : entrée",
+   "valeur": "trame de plus de 50 ms rapportée (true), script tacheDuBanc"
+  },
+  {
+   "moteur": "chrome",
+   "passage": 1,
+   "famille": "loaf",
+   "cas": "ecrituresAvant : forcedStyleAndLayoutDuration du script",
+   "valeur": "non nul"
+  },
+  {
+   "moteur": "chrome",
+   "passage": 1,
+   "famille": "loaf",
+   "cas": "champs de la trame",
+   "valeur": "styleDuration, layoutDuration, styleAndLayoutStart, blockingDuration"
+  },
+  {
+   "moteur": "chrome",
+   "passage": 1,
+   "famille": "loaf",
+   "cas": "champs du script",
+   "valeur": "forcedStyleAndLayoutDuration, forcedStyleDuration, forcedLayoutDuration"
+  },
+  {
+   "moteur": "chrome",
+   "passage": 2,
+   "famille": "compteur",
+   "cas": "aucune",
+   "valeur": "0 mise(s) en page après l'image suivante, somme des hauteurs lues 0"
+  },
+  {
+   "moteur": "chrome",
+   "passage": 2,
+   "famille": "compteur",
+   "cas": "melee",
+   "valeur": "500 mise(s) en page après l'image suivante, somme des hauteurs lues 10000"
+  },
+  {
+   "moteur": "chrome",
+   "passage": 2,
+   "famille": "compteur",
+   "cas": "lecturesAvant",
+   "valeur": "1 mise(s) en page après l'image suivante, somme des hauteurs lues 5000"
+  },
+  {
+   "moteur": "chrome",
+   "passage": 2,
+   "famille": "compteur",
+   "cas": "ecrituresAvant",
+   "valeur": "1 mise(s) en page après l'image suivante, somme des hauteurs lues 10000"
+  },
+  {
+   "moteur": "chrome",
+   "passage": 2,
+   "famille": "loaf",
+   "cas": "melee : entrée",
+   "valeur": "trame de plus de 50 ms rapportée (true), script tacheDuBanc"
+  },
+  {
+   "moteur": "chrome",
+   "passage": 2,
+   "famille": "loaf",
+   "cas": "melee : forcedStyleAndLayoutDuration du script",
+   "valeur": "non nul"
+  },
+  {
+   "moteur": "chrome",
+   "passage": 2,
+   "famille": "loaf",
+   "cas": "champs de la trame",
+   "valeur": "styleDuration, layoutDuration, styleAndLayoutStart, blockingDuration"
+  },
+  {
+   "moteur": "chrome",
+   "passage": 2,
+   "famille": "loaf",
+   "cas": "champs du script",
+   "valeur": "forcedStyleAndLayoutDuration, forcedStyleDuration, forcedLayoutDuration"
+  },
+  {
+   "moteur": "chrome",
+   "passage": 2,
+   "famille": "loaf",
+   "cas": "lecturesAvant : entrée",
+   "valeur": "trame de plus de 50 ms rapportée (true), script tacheDuBanc"
+  },
+  {
+   "moteur": "chrome",
+   "passage": 2,
+   "famille": "loaf",
+   "cas": "lecturesAvant : forcedStyleAndLayoutDuration du script",
+   "valeur": "nul"
+  },
+  {
+   "moteur": "chrome",
+   "passage": 2,
+   "famille": "loaf",
+   "cas": "champs de la trame",
+   "valeur": "styleDuration, layoutDuration, styleAndLayoutStart, blockingDuration"
+  },
+  {
+   "moteur": "chrome",
+   "passage": 2,
+   "famille": "loaf",
+   "cas": "champs du script",
+   "valeur": "forcedStyleAndLayoutDuration, forcedStyleDuration, forcedLayoutDuration"
+  },
+  {
+   "moteur": "chrome",
+   "passage": 2,
+   "famille": "loaf",
+   "cas": "ecrituresAvant : entrée",
+   "valeur": "trame de plus de 50 ms rapportée (true), script tacheDuBanc"
+  },
+  {
+   "moteur": "chrome",
+   "passage": 2,
+   "famille": "loaf",
+   "cas": "ecrituresAvant : forcedStyleAndLayoutDuration du script",
+   "valeur": "non nul"
+  },
+  {
+   "moteur": "chrome",
+   "passage": 2,
+   "famille": "loaf",
+   "cas": "champs de la trame",
+   "valeur": "styleDuration, layoutDuration, styleAndLayoutStart, blockingDuration"
+  },
+  {
+   "moteur": "chrome",
+   "passage": 2,
+   "famille": "loaf",
+   "cas": "champs du script",
+   "valeur": "forcedStyleAndLayoutDuration, forcedStyleDuration, forcedLayoutDuration"
+  },
+  {
+   "moteur": "chrome",
+   "passage": 3,
+   "famille": "compteur",
+   "cas": "aucune",
+   "valeur": "0 mise(s) en page après l'image suivante, somme des hauteurs lues 0"
+  },
+  {
+   "moteur": "chrome",
+   "passage": 3,
+   "famille": "compteur",
+   "cas": "melee",
+   "valeur": "500 mise(s) en page après l'image suivante, somme des hauteurs lues 10000"
+  },
+  {
+   "moteur": "chrome",
+   "passage": 3,
+   "famille": "compteur",
+   "cas": "lecturesAvant",
+   "valeur": "1 mise(s) en page après l'image suivante, somme des hauteurs lues 5000"
+  },
+  {
+   "moteur": "chrome",
+   "passage": 3,
+   "famille": "compteur",
+   "cas": "ecrituresAvant",
+   "valeur": "1 mise(s) en page après l'image suivante, somme des hauteurs lues 10000"
+  },
+  {
+   "moteur": "chrome",
+   "passage": 3,
+   "famille": "loaf",
+   "cas": "melee : entrée",
+   "valeur": "trame de plus de 50 ms rapportée (true), script tacheDuBanc"
+  },
+  {
+   "moteur": "chrome",
+   "passage": 3,
+   "famille": "loaf",
+   "cas": "melee : forcedStyleAndLayoutDuration du script",
+   "valeur": "non nul"
+  },
+  {
+   "moteur": "chrome",
+   "passage": 3,
+   "famille": "loaf",
+   "cas": "champs de la trame",
+   "valeur": "styleDuration, layoutDuration, styleAndLayoutStart, blockingDuration"
+  },
+  {
+   "moteur": "chrome",
+   "passage": 3,
+   "famille": "loaf",
+   "cas": "champs du script",
+   "valeur": "forcedStyleAndLayoutDuration, forcedStyleDuration, forcedLayoutDuration"
+  },
+  {
+   "moteur": "chrome",
+   "passage": 3,
+   "famille": "loaf",
+   "cas": "lecturesAvant : entrée",
+   "valeur": "trame de plus de 50 ms rapportée (true), script tacheDuBanc"
+  },
+  {
+   "moteur": "chrome",
+   "passage": 3,
+   "famille": "loaf",
+   "cas": "lecturesAvant : forcedStyleAndLayoutDuration du script",
+   "valeur": "nul"
+  },
+  {
+   "moteur": "chrome",
+   "passage": 3,
+   "famille": "loaf",
+   "cas": "champs de la trame",
+   "valeur": "styleDuration, layoutDuration, styleAndLayoutStart, blockingDuration"
+  },
+  {
+   "moteur": "chrome",
+   "passage": 3,
+   "famille": "loaf",
+   "cas": "champs du script",
+   "valeur": "forcedStyleAndLayoutDuration, forcedStyleDuration, forcedLayoutDuration"
+  },
+  {
+   "moteur": "chrome",
+   "passage": 3,
+   "famille": "loaf",
+   "cas": "ecrituresAvant : entrée",
+   "valeur": "trame de plus de 50 ms rapportée (true), script tacheDuBanc"
+  },
+  {
+   "moteur": "chrome",
+   "passage": 3,
+   "famille": "loaf",
+   "cas": "ecrituresAvant : forcedStyleAndLayoutDuration du script",
+   "valeur": "non nul"
+  },
+  {
+   "moteur": "chrome",
+   "passage": 3,
+   "famille": "loaf",
+   "cas": "champs de la trame",
+   "valeur": "styleDuration, layoutDuration, styleAndLayoutStart, blockingDuration"
+  },
+  {
+   "moteur": "chrome",
+   "passage": 3,
+   "famille": "loaf",
+   "cas": "champs du script",
+   "valeur": "forcedStyleAndLayoutDuration, forcedStyleDuration, forcedLayoutDuration"
+  },
+  {
+   "moteur": "firefox",
+   "passage": 1,
+   "famille": "prise-en-charge",
+   "cas": "API Long Animation Frames",
+   "valeur": "long-animation-frame dans supportedEntryTypes : false"
+  },
+  {
+   "moteur": "firefox",
+   "passage": 2,
+   "famille": "prise-en-charge",
+   "cas": "API Long Animation Frames",
+   "valeur": "long-animation-frame dans supportedEntryTypes : false"
+  },
+  {
+   "moteur": "firefox",
+   "passage": 3,
+   "famille": "prise-en-charge",
+   "cas": "API Long Animation Frames",
+   "valeur": "long-animation-frame dans supportedEntryTypes : false"
+  },
+  {
+   "moteur": "webkit",
+   "passage": 1,
+   "famille": "prise-en-charge",
+   "cas": "API Long Animation Frames",
+   "valeur": "long-animation-frame dans supportedEntryTypes : false"
+  },
+  {
+   "moteur": "webkit",
+   "passage": 2,
+   "famille": "prise-en-charge",
+   "cas": "API Long Animation Frames",
+   "valeur": "long-animation-frame dans supportedEntryTypes : false"
+  },
+  {
+   "moteur": "webkit",
+   "passage": 3,
+   "famille": "prise-en-charge",
+   "cas": "API Long Animation Frames",
+   "valeur": "long-animation-frame dans supportedEntryTypes : false"
+  }
+ ]
+}

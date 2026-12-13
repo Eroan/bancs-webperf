@@ -1,0 +1,25 @@
+<!doctype html><meta charset="utf-8"><title>banc layout forcé</title>
+<style>.item{height:10px}.item.open{height:20px}</style>
+<div id="liste"></div>
+<script>
+  const liste = document.getElementById('liste');
+  for (let i = 0; i < 500; i++) liste.appendChild(Object.assign(document.createElement('div'), { className: 'item' }));
+  const items = [...document.querySelectorAll('.item')];
+  window.__loaf = [];
+  if (PerformanceObserver.supportedEntryTypes.includes('long-animation-frame')) {
+    new PerformanceObserver((l) => window.__loaf.push(...l.getEntries())).observe({ type: 'long-animation-frame', buffered: true });
+  }
+  const occuper = (ms) => { const fin = performance.now() + ms; while (performance.now() < fin); };
+  window.variantes = {
+    // Témoin : ni écriture ni lecture.
+    aucune() { return 0; },
+    // Boucle mêlée : écriture puis lecture, pour chaque élément.
+    melee() { let total = 0; items.forEach((el) => { el.classList.add('open'); total += el.offsetHeight; }); return total; },
+    // Lectures groupées, puis écritures : la valeur lue est celle d'avant l'écriture.
+    lecturesAvant() { const avant = items.map((el) => el.offsetHeight); items.forEach((el) => el.classList.add('open')); return avant.reduce((a, b) => a + b, 0); },
+    // Écritures groupées, puis lectures : la valeur lue est celle d'après l'écriture.
+    ecrituresAvant() { items.forEach((el) => el.classList.add('open')); return items.map((el) => el.offsetHeight).reduce((a, b) => a + b, 0); },
+  };
+  // Même travail dans une tâche de plus de 50 ms, pour qu'une Long Animation Frame soit rapportée.
+  window.dansUneTrameLongue = (nom) => new Promise((ok) => setTimeout(function tacheDuBanc() { const total = window.variantes[nom](); occuper(80); ok(total); }, 0));
+</script>
