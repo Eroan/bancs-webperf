@@ -58,6 +58,8 @@ qui en tire chaque chiffre.
 | [`web-worker-calcul-au-clic/`](web-worker-calcul-au-clic/) | Filtrer et trier 200 000 objets au clic : thread principal, worker à données résidentes, tableau cloné, Comlink ; INP du clic et d'un second clic, coût du `postMessage`, objets globaux d'un worker (Chrome 159) |
 | [`navigator-webdriver-selon-lancement/`](navigator-webdriver-selon-lancement/) | `navigator.webdriver` et taille de fenêtre dans un Chrome sans fenêtre lancé par chrome-launcher (lanceur de Lighthouse) ou par Playwright : ce que voit un script tiers qui s'arrête devant un navigateur piloté |
 | [`wordpress-kses-codes-courts-entites/`](wordpress-kses-codes-courts-entites/) | WordPress 7.2 : ce que `wp_kses_post()` puis `do_shortcode()` font d'un code court cité par des entités, des crochets doublés ou une balise, avec l'analyseur par défaut et l'ancien (`wp_kses_force_legacy_parser`) |
+| [`wordpress-kses-deux-analyseurs/`](wordpress-kses-deux-analyseurs/) | WordPress 7.2 : ce que `wp_kses()` rend avec la liste `$allowedposttags` sous l'analyseur par défaut et sous l'ancien (`wp_kses_force_legacy_parser`) : entités, esperluette nue, `script`, `style`, `noscript`, chevrons, SVG, commentaires de blocs, entrée tronquée |
+| [`wordpress-revisions-prune-et-sql/`](wordpress-revisions-prune-et-sql/) | WordPress 7.2 et WP-CLI 3 : garder cinq révisions par contenu par `wp post revision prune` ou par une suppression SQL à `ROW_NUMBER()`, crochets déclenchés, métas laissées, confirmation demandée sans `--yes` |
 
 ## Principes communs
 

@@ -1,0 +1,9 @@
+{
+  "name": "banc-wordpress-kses-deux-analyseurs",
+  "version": "1.0.0",
+  "description": "Banc : ce que wp_kses() rend avec la liste $allowedposttags sous WordPress 7.2, avec l'analyseur par défaut et l'ancien (filtre wp_kses_force_legacy_parser)",
+  "scripts": { "banc": "bash run.sh" },
+  "license": "MIT",
+  "repository": { "type": "git", "url": "https://github.com/Eroan/bancs-webperf.git", "directory": "wordpress-kses-deux-analyseurs" },
+  "author": "Eroan Boyer (Agence Web Performance)"
+}
