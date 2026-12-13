@@ -1,0 +1,1722 @@
+{
+ "date": "2026-12-13T20:03:00.518Z",
+ "passages": 3,
+ "playwright": "1.65.0",
+ "versions": {
+  "chrome": "159.0.8154.58",
+  "firefox": "159.0",
+  "webkit": "27.2"
+ },
+ "mesures": [
+  {
+   "moteur": "chrome",
+   "passage": 1,
+   "largeur": 375,
+   "cas": "images",
+   "demandees": [
+    "img-inseree-par-script-parent-masque.png",
+    "img-masquee.png",
+    "img-parent-masque.png",
+    "img-temoin-visible.png"
+   ]
+  },
+  {
+   "moteur": "chrome",
+   "passage": 1,
+   "largeur": 375,
+   "cas": "fonds",
+   "demandees": [
+    "fond-temoin-visible.png",
+    "fonds.css"
+   ]
+  },
+  {
+   "moteur": "chrome",
+   "passage": 1,
+   "largeur": 375,
+   "cas": "police",
+   "demandees": [
+    "police-temoin-texte-visible.woff2"
+   ]
+  },
+  {
+   "moteur": "chrome",
+   "passage": 1,
+   "largeur": 375,
+   "cas": "video",
+   "demandees": [
+    "poster-masquee-preload-auto.png",
+    "poster-masquee-preload-metadata.png",
+    "poster-masquee-preload-none.png",
+    "poster-temoin-visible.png",
+    "video-masquee-preload-auto.mp4",
+    "video-masquee-preload-metadata.mp4",
+    "video-temoin-visible.mp4"
+   ]
+  },
+  {
+   "moteur": "chrome",
+   "passage": 1,
+   "largeur": 375,
+   "cas": "iframe",
+   "demandees": [
+    "iframe-masquee",
+    "iframe-masquee-script-execute.txt",
+    "iframe-parent-masque",
+    "iframe-parent-masque-script-execute.txt",
+    "iframe-temoin-visible",
+    "iframe-temoin-visible-script-execute.txt"
+   ]
+  },
+  {
+   "moteur": "chrome",
+   "passage": 1,
+   "largeur": 375,
+   "cas": "feuille-media",
+   "demandees": [
+    "lente.css"
+   ],
+   "premierRenduMs": 44,
+   "loadMs": 3011,
+   "couleur": "rgb(0, 0, 0)",
+   "prioriteChrome": "VeryLow"
+  },
+  {
+   "moteur": "chrome",
+   "passage": 1,
+   "largeur": 375,
+   "cas": "console",
+   "demandees": [
+    "console-iframe-masquee",
+    "console-iframe-masquee-script-execute.txt",
+    "console-img-masquee.png",
+    "console-img-parent-masque.png"
+   ],
+   "sorties": [
+    "\"32 / 55 éléments masqués (58 %) à 375 px\"",
+    "[\"/r/console-img-masquee.png\",\"/r/console-img-parent-masque.png\"]",
+    "[\"/f/console-iframe-masquee\"]"
+   ]
+  },
+  {
+   "moteur": "chrome",
+   "passage": 1,
+   "largeur": 1280,
+   "cas": "images",
+   "demandees": [
+    "img-inseree-par-script-parent-masque.png",
+    "img-masquee.png",
+    "img-parent-masque.png",
+    "img-temoin-visible.png"
+   ]
+  },
+  {
+   "moteur": "chrome",
+   "passage": 1,
+   "largeur": 1280,
+   "cas": "fonds",
+   "demandees": [
+    "fond-temoin-visible.png",
+    "fonds.css"
+   ]
+  },
+  {
+   "moteur": "chrome",
+   "passage": 1,
+   "largeur": 1280,
+   "cas": "police",
+   "demandees": [
+    "police-temoin-texte-visible.woff2"
+   ]
+  },
+  {
+   "moteur": "chrome",
+   "passage": 1,
+   "largeur": 1280,
+   "cas": "video",
+   "demandees": [
+    "poster-masquee-preload-auto.png",
+    "poster-masquee-preload-metadata.png",
+    "poster-masquee-preload-none.png",
+    "poster-temoin-visible.png",
+    "video-masquee-preload-auto.mp4",
+    "video-masquee-preload-metadata.mp4",
+    "video-temoin-visible.mp4"
+   ]
+  },
+  {
+   "moteur": "chrome",
+   "passage": 1,
+   "largeur": 1280,
+   "cas": "iframe",
+   "demandees": [
+    "iframe-masquee",
+    "iframe-masquee-script-execute.txt",
+    "iframe-parent-masque",
+    "iframe-parent-masque-script-execute.txt",
+    "iframe-temoin-visible",
+    "iframe-temoin-visible-script-execute.txt"
+   ]
+  },
+  {
+   "moteur": "chrome",
+   "passage": 1,
+   "largeur": 1280,
+   "cas": "feuille-media",
+   "demandees": [
+    "lente.css"
+   ],
+   "premierRenduMs": 56,
+   "loadMs": 3007,
+   "couleur": "rgb(0, 0, 0)",
+   "prioriteChrome": "VeryLow"
+  },
+  {
+   "moteur": "chrome",
+   "passage": 1,
+   "largeur": 1280,
+   "cas": "recalcul-masque",
+   "demandees": [],
+   "elementsRecalcules": 0,
+   "evenementsDeRecalcul": 4
+  },
+  {
+   "moteur": "chrome",
+   "passage": 1,
+   "largeur": 1280,
+   "cas": "recalcul-visible",
+   "demandees": [],
+   "elementsRecalcules": 20000,
+   "evenementsDeRecalcul": 5
+  },
+  {
+   "moteur": "chrome",
+   "passage": 1,
+   "largeur": 1280,
+   "cas": "console",
+   "demandees": [
+    "console-iframe-masquee",
+    "console-iframe-masquee-script-execute.txt",
+    "console-img-masquee.png",
+    "console-img-parent-masque.png"
+   ],
+   "sorties": [
+    "\"29 / 55 éléments masqués (53 %) à 1280 px\"",
+    "[\"/r/console-img-masquee.png\",\"/r/console-img-parent-masque.png\"]",
+    "[\"/f/console-iframe-masquee\"]"
+   ]
+  },
+  {
+   "moteur": "chrome",
+   "passage": 2,
+   "largeur": 375,
+   "cas": "images",
+   "demandees": [
+    "img-inseree-par-script-parent-masque.png",
+    "img-masquee.png",
+    "img-parent-masque.png",
+    "img-temoin-visible.png"
+   ]
+  },
+  {
+   "moteur": "chrome",
+   "passage": 2,
+   "largeur": 375,
+   "cas": "fonds",
+   "demandees": [
+    "fond-temoin-visible.png",
+    "fonds.css"
+   ]
+  },
+  {
+   "moteur": "chrome",
+   "passage": 2,
+   "largeur": 375,
+   "cas": "police",
+   "demandees": [
+    "police-temoin-texte-visible.woff2"
+   ]
+  },
+  {
+   "moteur": "chrome",
+   "passage": 2,
+   "largeur": 375,
+   "cas": "video",
+   "demandees": [
+    "poster-masquee-preload-auto.png",
+    "poster-masquee-preload-metadata.png",
+    "poster-masquee-preload-none.png",
+    "poster-temoin-visible.png",
+    "video-masquee-preload-auto.mp4",
+    "video-masquee-preload-metadata.mp4",
+    "video-temoin-visible.mp4"
+   ]
+  },
+  {
+   "moteur": "chrome",
+   "passage": 2,
+   "largeur": 375,
+   "cas": "iframe",
+   "demandees": [
+    "iframe-masquee",
+    "iframe-masquee-script-execute.txt",
+    "iframe-parent-masque",
+    "iframe-parent-masque-script-execute.txt",
+    "iframe-temoin-visible",
+    "iframe-temoin-visible-script-execute.txt"
+   ]
+  },
+  {
+   "moteur": "chrome",
+   "passage": 2,
+   "largeur": 375,
+   "cas": "feuille-media",
+   "demandees": [
+    "lente.css"
+   ],
+   "premierRenduMs": 52,
+   "loadMs": 3008,
+   "couleur": "rgb(0, 0, 0)",
+   "prioriteChrome": "VeryLow"
+  },
+  {
+   "moteur": "chrome",
+   "passage": 2,
+   "largeur": 375,
+   "cas": "console",
+   "demandees": [
+    "console-iframe-masquee",
+    "console-iframe-masquee-script-execute.txt",
+    "console-img-masquee.png",
+    "console-img-parent-masque.png"
+   ],
+   "sorties": [
+    "\"32 / 55 éléments masqués (58 %) à 375 px\"",
+    "[\"/r/console-img-masquee.png\",\"/r/console-img-parent-masque.png\"]",
+    "[\"/f/console-iframe-masquee\"]"
+   ]
+  },
+  {
+   "moteur": "chrome",
+   "passage": 2,
+   "largeur": 1280,
+   "cas": "images",
+   "demandees": [
+    "img-inseree-par-script-parent-masque.png",
+    "img-masquee.png",
+    "img-parent-masque.png",
+    "img-temoin-visible.png"
+   ]
+  },
+  {
+   "moteur": "chrome",
+   "passage": 2,
+   "largeur": 1280,
+   "cas": "fonds",
+   "demandees": [
+    "fond-temoin-visible.png",
+    "fonds.css"
+   ]
+  },
+  {
+   "moteur": "chrome",
+   "passage": 2,
+   "largeur": 1280,
+   "cas": "police",
+   "demandees": [
+    "police-temoin-texte-visible.woff2"
+   ]
+  },
+  {
+   "moteur": "chrome",
+   "passage": 2,
+   "largeur": 1280,
+   "cas": "video",
+   "demandees": [
+    "poster-masquee-preload-auto.png",
+    "poster-masquee-preload-metadata.png",
+    "poster-masquee-preload-none.png",
+    "poster-temoin-visible.png",
+    "video-masquee-preload-auto.mp4",
+    "video-masquee-preload-metadata.mp4",
+    "video-temoin-visible.mp4"
+   ]
+  },
+  {
+   "moteur": "chrome",
+   "passage": 2,
+   "largeur": 1280,
+   "cas": "iframe",
+   "demandees": [
+    "iframe-masquee",
+    "iframe-masquee-script-execute.txt",
+    "iframe-parent-masque",
+    "iframe-parent-masque-script-execute.txt",
+    "iframe-temoin-visible",
+    "iframe-temoin-visible-script-execute.txt"
+   ]
+  },
+  {
+   "moteur": "chrome",
+   "passage": 2,
+   "largeur": 1280,
+   "cas": "feuille-media",
+   "demandees": [
+    "lente.css"
+   ],
+   "premierRenduMs": 48,
+   "loadMs": 3009,
+   "couleur": "rgb(0, 0, 0)",
+   "prioriteChrome": "VeryLow"
+  },
+  {
+   "moteur": "chrome",
+   "passage": 2,
+   "largeur": 1280,
+   "cas": "recalcul-masque",
+   "demandees": [],
+   "elementsRecalcules": 0,
+   "evenementsDeRecalcul": 4
+  },
+  {
+   "moteur": "chrome",
+   "passage": 2,
+   "largeur": 1280,
+   "cas": "recalcul-visible",
+   "demandees": [],
+   "elementsRecalcules": 20000,
+   "evenementsDeRecalcul": 5
+  },
+  {
+   "moteur": "chrome",
+   "passage": 2,
+   "largeur": 1280,
+   "cas": "console",
+   "demandees": [
+    "console-iframe-masquee",
+    "console-iframe-masquee-script-execute.txt",
+    "console-img-masquee.png",
+    "console-img-parent-masque.png"
+   ],
+   "sorties": [
+    "\"29 / 55 éléments masqués (53 %) à 1280 px\"",
+    "[\"/r/console-img-masquee.png\",\"/r/console-img-parent-masque.png\"]",
+    "[\"/f/console-iframe-masquee\"]"
+   ]
+  },
+  {
+   "moteur": "chrome",
+   "passage": 3,
+   "largeur": 375,
+   "cas": "images",
+   "demandees": [
+    "img-inseree-par-script-parent-masque.png",
+    "img-masquee.png",
+    "img-parent-masque.png",
+    "img-temoin-visible.png"
+   ]
+  },
+  {
+   "moteur": "chrome",
+   "passage": 3,
+   "largeur": 375,
+   "cas": "fonds",
+   "demandees": [
+    "fond-temoin-visible.png",
+    "fonds.css"
+   ]
+  },
+  {
+   "moteur": "chrome",
+   "passage": 3,
+   "largeur": 375,
+   "cas": "police",
+   "demandees": [
+    "police-temoin-texte-visible.woff2"
+   ]
+  },
+  {
+   "moteur": "chrome",
+   "passage": 3,
+   "largeur": 375,
+   "cas": "video",
+   "demandees": [
+    "poster-masquee-preload-auto.png",
+    "poster-masquee-preload-metadata.png",
+    "poster-masquee-preload-none.png",
+    "poster-temoin-visible.png",
+    "video-masquee-preload-auto.mp4",
+    "video-masquee-preload-metadata.mp4",
+    "video-temoin-visible.mp4"
+   ]
+  },
+  {
+   "moteur": "chrome",
+   "passage": 3,
+   "largeur": 375,
+   "cas": "iframe",
+   "demandees": [
+    "iframe-masquee",
+    "iframe-masquee-script-execute.txt",
+    "iframe-parent-masque",
+    "iframe-parent-masque-script-execute.txt",
+    "iframe-temoin-visible",
+    "iframe-temoin-visible-script-execute.txt"
+   ]
+  },
+  {
+   "moteur": "chrome",
+   "passage": 3,
+   "largeur": 375,
+   "cas": "feuille-media",
+   "demandees": [
+    "lente.css"
+   ],
+   "premierRenduMs": 44,
+   "loadMs": 3010,
+   "couleur": "rgb(0, 0, 0)",
+   "prioriteChrome": "VeryLow"
+  },
+  {
+   "moteur": "chrome",
+   "passage": 3,
+   "largeur": 375,
+   "cas": "console",
+   "demandees": [
+    "console-iframe-masquee",
+    "console-iframe-masquee-script-execute.txt",
+    "console-img-masquee.png",
+    "console-img-parent-masque.png"
+   ],
+   "sorties": [
+    "\"32 / 55 éléments masqués (58 %) à 375 px\"",
+    "[\"/r/console-img-masquee.png\",\"/r/console-img-parent-masque.png\"]",
+    "[\"/f/console-iframe-masquee\"]"
+   ]
+  },
+  {
+   "moteur": "chrome",
+   "passage": 3,
+   "largeur": 1280,
+   "cas": "images",
+   "demandees": [
+    "img-inseree-par-script-parent-masque.png",
+    "img-masquee.png",
+    "img-parent-masque.png",
+    "img-temoin-visible.png"
+   ]
+  },
+  {
+   "moteur": "chrome",
+   "passage": 3,
+   "largeur": 1280,
+   "cas": "fonds",
+   "demandees": [
+    "fond-temoin-visible.png",
+    "fonds.css"
+   ]
+  },
+  {
+   "moteur": "chrome",
+   "passage": 3,
+   "largeur": 1280,
+   "cas": "police",
+   "demandees": [
+    "police-temoin-texte-visible.woff2"
+   ]
+  },
+  {
+   "moteur": "chrome",
+   "passage": 3,
+   "largeur": 1280,
+   "cas": "video",
+   "demandees": [
+    "poster-masquee-preload-auto.png",
+    "poster-masquee-preload-metadata.png",
+    "poster-masquee-preload-none.png",
+    "poster-temoin-visible.png",
+    "video-masquee-preload-auto.mp4",
+    "video-masquee-preload-metadata.mp4",
+    "video-temoin-visible.mp4"
+   ]
+  },
+  {
+   "moteur": "chrome",
+   "passage": 3,
+   "largeur": 1280,
+   "cas": "iframe",
+   "demandees": [
+    "iframe-masquee",
+    "iframe-masquee-script-execute.txt",
+    "iframe-parent-masque",
+    "iframe-parent-masque-script-execute.txt",
+    "iframe-temoin-visible",
+    "iframe-temoin-visible-script-execute.txt"
+   ]
+  },
+  {
+   "moteur": "chrome",
+   "passage": 3,
+   "largeur": 1280,
+   "cas": "feuille-media",
+   "demandees": [
+    "lente.css"
+   ],
+   "premierRenduMs": 44,
+   "loadMs": 3008,
+   "couleur": "rgb(0, 0, 0)",
+   "prioriteChrome": "VeryLow"
+  },
+  {
+   "moteur": "chrome",
+   "passage": 3,
+   "largeur": 1280,
+   "cas": "recalcul-masque",
+   "demandees": [],
+   "elementsRecalcules": 0,
+   "evenementsDeRecalcul": 4
+  },
+  {
+   "moteur": "chrome",
+   "passage": 3,
+   "largeur": 1280,
+   "cas": "recalcul-visible",
+   "demandees": [],
+   "elementsRecalcules": 20000,
+   "evenementsDeRecalcul": 5
+  },
+  {
+   "moteur": "chrome",
+   "passage": 3,
+   "largeur": 1280,
+   "cas": "console",
+   "demandees": [
+    "console-iframe-masquee",
+    "console-iframe-masquee-script-execute.txt",
+    "console-img-masquee.png",
+    "console-img-parent-masque.png"
+   ],
+   "sorties": [
+    "\"29 / 55 éléments masqués (53 %) à 1280 px\"",
+    "[\"/r/console-img-masquee.png\",\"/r/console-img-parent-masque.png\"]",
+    "[\"/f/console-iframe-masquee\"]"
+   ]
+  },
+  {
+   "moteur": "firefox",
+   "passage": 1,
+   "largeur": 375,
+   "cas": "images",
+   "demandees": [
+    "img-inseree-par-script-parent-masque.png",
+    "img-masquee.png",
+    "img-parent-masque.png",
+    "img-temoin-visible.png"
+   ]
+  },
+  {
+   "moteur": "firefox",
+   "passage": 1,
+   "largeur": 375,
+   "cas": "fonds",
+   "demandees": [
+    "fond-temoin-visible.png",
+    "fonds.css"
+   ]
+  },
+  {
+   "moteur": "firefox",
+   "passage": 1,
+   "largeur": 375,
+   "cas": "police",
+   "demandees": [
+    "police-temoin-texte-visible.woff2"
+   ]
+  },
+  {
+   "moteur": "firefox",
+   "passage": 1,
+   "largeur": 375,
+   "cas": "video",
+   "demandees": [
+    "poster-hors-ecran-loading-lazy.png",
+    "poster-masquee-loading-lazy.png",
+    "poster-masquee-preload-auto.png",
+    "poster-masquee-preload-metadata.png",
+    "poster-masquee-preload-none.png",
+    "poster-temoin-visible.png",
+    "video-hors-ecran-loading-lazy.mp4",
+    "video-masquee-loading-lazy.mp4",
+    "video-masquee-preload-auto.mp4",
+    "video-masquee-preload-metadata.mp4",
+    "video-temoin-visible.mp4"
+   ]
+  },
+  {
+   "moteur": "firefox",
+   "passage": 1,
+   "largeur": 375,
+   "cas": "iframe",
+   "demandees": [
+    "iframe-masquee",
+    "iframe-masquee-script-execute.txt",
+    "iframe-parent-masque",
+    "iframe-parent-masque-script-execute.txt",
+    "iframe-temoin-visible",
+    "iframe-temoin-visible-script-execute.txt"
+   ]
+  },
+  {
+   "moteur": "firefox",
+   "passage": 1,
+   "largeur": 375,
+   "cas": "feuille-media",
+   "demandees": [
+    "lente.css"
+   ],
+   "premierRenduMs": 12,
+   "loadMs": 3008,
+   "couleur": "rgb(0, 0, 0)"
+  },
+  {
+   "moteur": "firefox",
+   "passage": 1,
+   "largeur": 375,
+   "cas": "console",
+   "demandees": [
+    "console-iframe-masquee",
+    "console-iframe-masquee-script-execute.txt",
+    "console-img-masquee.png",
+    "console-img-parent-masque.png"
+   ],
+   "sorties": [
+    "\"32 / 55 éléments masqués (58 %) à 375 px\"",
+    "[\"/r/console-img-masquee.png\",\"/r/console-img-parent-masque.png\"]",
+    "[\"/f/console-iframe-masquee\"]"
+   ]
+  },
+  {
+   "moteur": "firefox",
+   "passage": 1,
+   "largeur": 1280,
+   "cas": "images",
+   "demandees": [
+    "img-inseree-par-script-parent-masque.png",
+    "img-masquee.png",
+    "img-parent-masque.png",
+    "img-temoin-visible.png"
+   ]
+  },
+  {
+   "moteur": "firefox",
+   "passage": 1,
+   "largeur": 1280,
+   "cas": "fonds",
+   "demandees": [
+    "fond-temoin-visible.png",
+    "fonds.css"
+   ]
+  },
+  {
+   "moteur": "firefox",
+   "passage": 1,
+   "largeur": 1280,
+   "cas": "police",
+   "demandees": [
+    "police-temoin-texte-visible.woff2"
+   ]
+  },
+  {
+   "moteur": "firefox",
+   "passage": 1,
+   "largeur": 1280,
+   "cas": "video",
+   "demandees": [
+    "poster-hors-ecran-loading-lazy.png",
+    "poster-masquee-loading-lazy.png",
+    "poster-masquee-preload-auto.png",
+    "poster-masquee-preload-metadata.png",
+    "poster-masquee-preload-none.png",
+    "poster-temoin-visible.png",
+    "video-hors-ecran-loading-lazy.mp4",
+    "video-masquee-loading-lazy.mp4",
+    "video-masquee-preload-auto.mp4",
+    "video-masquee-preload-metadata.mp4",
+    "video-temoin-visible.mp4"
+   ]
+  },
+  {
+   "moteur": "firefox",
+   "passage": 1,
+   "largeur": 1280,
+   "cas": "iframe",
+   "demandees": [
+    "iframe-masquee",
+    "iframe-masquee-script-execute.txt",
+    "iframe-parent-masque",
+    "iframe-parent-masque-script-execute.txt",
+    "iframe-temoin-visible",
+    "iframe-temoin-visible-script-execute.txt"
+   ]
+  },
+  {
+   "moteur": "firefox",
+   "passage": 1,
+   "largeur": 1280,
+   "cas": "feuille-media",
+   "demandees": [
+    "lente.css"
+   ],
+   "premierRenduMs": 12,
+   "loadMs": 3012,
+   "couleur": "rgb(0, 0, 0)"
+  },
+  {
+   "moteur": "firefox",
+   "passage": 1,
+   "largeur": 1280,
+   "cas": "console",
+   "demandees": [
+    "console-iframe-masquee",
+    "console-iframe-masquee-script-execute.txt",
+    "console-img-masquee.png",
+    "console-img-parent-masque.png"
+   ],
+   "sorties": [
+    "\"29 / 55 éléments masqués (53 %) à 1280 px\"",
+    "[\"/r/console-img-masquee.png\",\"/r/console-img-parent-masque.png\"]",
+    "[\"/f/console-iframe-masquee\"]"
+   ]
+  },
+  {
+   "moteur": "firefox",
+   "passage": 2,
+   "largeur": 375,
+   "cas": "images",
+   "demandees": [
+    "img-inseree-par-script-parent-masque.png",
+    "img-masquee.png",
+    "img-parent-masque.png",
+    "img-temoin-visible.png"
+   ]
+  },
+  {
+   "moteur": "firefox",
+   "passage": 2,
+   "largeur": 375,
+   "cas": "fonds",
+   "demandees": [
+    "fond-temoin-visible.png",
+    "fonds.css"
+   ]
+  },
+  {
+   "moteur": "firefox",
+   "passage": 2,
+   "largeur": 375,
+   "cas": "police",
+   "demandees": [
+    "police-temoin-texte-visible.woff2"
+   ]
+  },
+  {
+   "moteur": "firefox",
+   "passage": 2,
+   "largeur": 375,
+   "cas": "video",
+   "demandees": [
+    "poster-hors-ecran-loading-lazy.png",
+    "poster-masquee-loading-lazy.png",
+    "poster-masquee-preload-auto.png",
+    "poster-masquee-preload-metadata.png",
+    "poster-masquee-preload-none.png",
+    "poster-temoin-visible.png",
+    "video-hors-ecran-loading-lazy.mp4",
+    "video-masquee-loading-lazy.mp4",
+    "video-masquee-preload-auto.mp4",
+    "video-masquee-preload-metadata.mp4",
+    "video-temoin-visible.mp4"
+   ]
+  },
+  {
+   "moteur": "firefox",
+   "passage": 2,
+   "largeur": 375,
+   "cas": "iframe",
+   "demandees": [
+    "iframe-masquee",
+    "iframe-masquee-script-execute.txt",
+    "iframe-parent-masque",
+    "iframe-parent-masque-script-execute.txt",
+    "iframe-temoin-visible",
+    "iframe-temoin-visible-script-execute.txt"
+   ]
+  },
+  {
+   "moteur": "firefox",
+   "passage": 2,
+   "largeur": 375,
+   "cas": "feuille-media",
+   "demandees": [
+    "lente.css"
+   ],
+   "premierRenduMs": 23,
+   "loadMs": 3016,
+   "couleur": "rgb(0, 0, 0)"
+  },
+  {
+   "moteur": "firefox",
+   "passage": 2,
+   "largeur": 375,
+   "cas": "console",
+   "demandees": [
+    "console-iframe-masquee",
+    "console-iframe-masquee-script-execute.txt",
+    "console-img-masquee.png",
+    "console-img-parent-masque.png"
+   ],
+   "sorties": [
+    "\"32 / 55 éléments masqués (58 %) à 375 px\"",
+    "[\"/r/console-img-masquee.png\",\"/r/console-img-parent-masque.png\"]",
+    "[\"/f/console-iframe-masquee\"]"
+   ]
+  },
+  {
+   "moteur": "firefox",
+   "passage": 2,
+   "largeur": 1280,
+   "cas": "images",
+   "demandees": [
+    "img-inseree-par-script-parent-masque.png",
+    "img-masquee.png",
+    "img-parent-masque.png",
+    "img-temoin-visible.png"
+   ]
+  },
+  {
+   "moteur": "firefox",
+   "passage": 2,
+   "largeur": 1280,
+   "cas": "fonds",
+   "demandees": [
+    "fond-temoin-visible.png",
+    "fonds.css"
+   ]
+  },
+  {
+   "moteur": "firefox",
+   "passage": 2,
+   "largeur": 1280,
+   "cas": "police",
+   "demandees": [
+    "police-temoin-texte-visible.woff2"
+   ]
+  },
+  {
+   "moteur": "firefox",
+   "passage": 2,
+   "largeur": 1280,
+   "cas": "video",
+   "demandees": [
+    "poster-hors-ecran-loading-lazy.png",
+    "poster-masquee-loading-lazy.png",
+    "poster-masquee-preload-auto.png",
+    "poster-masquee-preload-metadata.png",
+    "poster-masquee-preload-none.png",
+    "poster-temoin-visible.png",
+    "video-hors-ecran-loading-lazy.mp4",
+    "video-masquee-loading-lazy.mp4",
+    "video-masquee-preload-auto.mp4",
+    "video-masquee-preload-metadata.mp4",
+    "video-temoin-visible.mp4"
+   ]
+  },
+  {
+   "moteur": "firefox",
+   "passage": 2,
+   "largeur": 1280,
+   "cas": "iframe",
+   "demandees": [
+    "iframe-masquee",
+    "iframe-masquee-script-execute.txt",
+    "iframe-parent-masque",
+    "iframe-parent-masque-script-execute.txt",
+    "iframe-temoin-visible",
+    "iframe-temoin-visible-script-execute.txt"
+   ]
+  },
+  {
+   "moteur": "firefox",
+   "passage": 2,
+   "largeur": 1280,
+   "cas": "feuille-media",
+   "demandees": [
+    "lente.css"
+   ],
+   "premierRenduMs": 25,
+   "loadMs": 3011,
+   "couleur": "rgb(0, 0, 0)"
+  },
+  {
+   "moteur": "firefox",
+   "passage": 2,
+   "largeur": 1280,
+   "cas": "console",
+   "demandees": [
+    "console-iframe-masquee",
+    "console-iframe-masquee-script-execute.txt",
+    "console-img-masquee.png",
+    "console-img-parent-masque.png"
+   ],
+   "sorties": [
+    "\"29 / 55 éléments masqués (53 %) à 1280 px\"",
+    "[\"/r/console-img-masquee.png\",\"/r/console-img-parent-masque.png\"]",
+    "[\"/f/console-iframe-masquee\"]"
+   ]
+  },
+  {
+   "moteur": "firefox",
+   "passage": 3,
+   "largeur": 375,
+   "cas": "images",
+   "demandees": [
+    "img-inseree-par-script-parent-masque.png",
+    "img-masquee.png",
+    "img-parent-masque.png",
+    "img-temoin-visible.png"
+   ]
+  },
+  {
+   "moteur": "firefox",
+   "passage": 3,
+   "largeur": 375,
+   "cas": "fonds",
+   "demandees": [
+    "fond-temoin-visible.png",
+    "fonds.css"
+   ]
+  },
+  {
+   "moteur": "firefox",
+   "passage": 3,
+   "largeur": 375,
+   "cas": "police",
+   "demandees": [
+    "police-temoin-texte-visible.woff2"
+   ]
+  },
+  {
+   "moteur": "firefox",
+   "passage": 3,
+   "largeur": 375,
+   "cas": "video",
+   "demandees": [
+    "poster-hors-ecran-loading-lazy.png",
+    "poster-masquee-loading-lazy.png",
+    "poster-masquee-preload-auto.png",
+    "poster-masquee-preload-metadata.png",
+    "poster-masquee-preload-none.png",
+    "poster-temoin-visible.png",
+    "video-hors-ecran-loading-lazy.mp4",
+    "video-masquee-loading-lazy.mp4",
+    "video-masquee-preload-auto.mp4",
+    "video-masquee-preload-metadata.mp4",
+    "video-temoin-visible.mp4"
+   ]
+  },
+  {
+   "moteur": "firefox",
+   "passage": 3,
+   "largeur": 375,
+   "cas": "iframe",
+   "demandees": [
+    "iframe-masquee",
+    "iframe-masquee-script-execute.txt",
+    "iframe-parent-masque",
+    "iframe-parent-masque-script-execute.txt",
+    "iframe-temoin-visible",
+    "iframe-temoin-visible-script-execute.txt"
+   ]
+  },
+  {
+   "moteur": "firefox",
+   "passage": 3,
+   "largeur": 375,
+   "cas": "feuille-media",
+   "demandees": [
+    "lente.css"
+   ],
+   "premierRenduMs": 15,
+   "loadMs": 3014,
+   "couleur": "rgb(0, 0, 0)"
+  },
+  {
+   "moteur": "firefox",
+   "passage": 3,
+   "largeur": 375,
+   "cas": "console",
+   "demandees": [
+    "console-iframe-masquee",
+    "console-iframe-masquee-script-execute.txt",
+    "console-img-masquee.png",
+    "console-img-parent-masque.png"
+   ],
+   "sorties": [
+    "\"32 / 55 éléments masqués (58 %) à 375 px\"",
+    "[\"/r/console-img-masquee.png\",\"/r/console-img-parent-masque.png\"]",
+    "[\"/f/console-iframe-masquee\"]"
+   ]
+  },
+  {
+   "moteur": "firefox",
+   "passage": 3,
+   "largeur": 1280,
+   "cas": "images",
+   "demandees": [
+    "img-inseree-par-script-parent-masque.png",
+    "img-masquee.png",
+    "img-parent-masque.png",
+    "img-temoin-visible.png"
+   ]
+  },
+  {
+   "moteur": "firefox",
+   "passage": 3,
+   "largeur": 1280,
+   "cas": "fonds",
+   "demandees": [
+    "fond-temoin-visible.png",
+    "fonds.css"
+   ]
+  },
+  {
+   "moteur": "firefox",
+   "passage": 3,
+   "largeur": 1280,
+   "cas": "police",
+   "demandees": [
+    "police-temoin-texte-visible.woff2"
+   ]
+  },
+  {
+   "moteur": "firefox",
+   "passage": 3,
+   "largeur": 1280,
+   "cas": "video",
+   "demandees": [
+    "poster-hors-ecran-loading-lazy.png",
+    "poster-masquee-loading-lazy.png",
+    "poster-masquee-preload-auto.png",
+    "poster-masquee-preload-metadata.png",
+    "poster-masquee-preload-none.png",
+    "poster-temoin-visible.png",
+    "video-hors-ecran-loading-lazy.mp4",
+    "video-masquee-loading-lazy.mp4",
+    "video-masquee-preload-auto.mp4",
+    "video-masquee-preload-metadata.mp4",
+    "video-temoin-visible.mp4"
+   ]
+  },
+  {
+   "moteur": "firefox",
+   "passage": 3,
+   "largeur": 1280,
+   "cas": "iframe",
+   "demandees": [
+    "iframe-masquee",
+    "iframe-masquee-script-execute.txt",
+    "iframe-parent-masque",
+    "iframe-parent-masque-script-execute.txt",
+    "iframe-temoin-visible",
+    "iframe-temoin-visible-script-execute.txt"
+   ]
+  },
+  {
+   "moteur": "firefox",
+   "passage": 3,
+   "largeur": 1280,
+   "cas": "feuille-media",
+   "demandees": [
+    "lente.css"
+   ],
+   "premierRenduMs": 23,
+   "loadMs": 3014,
+   "couleur": "rgb(0, 0, 0)"
+  },
+  {
+   "moteur": "firefox",
+   "passage": 3,
+   "largeur": 1280,
+   "cas": "console",
+   "demandees": [
+    "console-iframe-masquee",
+    "console-iframe-masquee-script-execute.txt",
+    "console-img-masquee.png",
+    "console-img-parent-masque.png"
+   ],
+   "sorties": [
+    "\"29 / 55 éléments masqués (53 %) à 1280 px\"",
+    "[\"/r/console-img-masquee.png\",\"/r/console-img-parent-masque.png\"]",
+    "[\"/f/console-iframe-masquee\"]"
+   ]
+  },
+  {
+   "moteur": "webkit",
+   "passage": 1,
+   "largeur": 375,
+   "cas": "images",
+   "demandees": [
+    "img-inseree-par-script-parent-masque.png",
+    "img-masquee.png",
+    "img-parent-masque.png",
+    "img-temoin-visible.png"
+   ]
+  },
+  {
+   "moteur": "webkit",
+   "passage": 1,
+   "largeur": 375,
+   "cas": "fonds",
+   "demandees": [
+    "fond-temoin-visible.png",
+    "fonds.css"
+   ]
+  },
+  {
+   "moteur": "webkit",
+   "passage": 1,
+   "largeur": 375,
+   "cas": "police",
+   "demandees": [
+    "police-temoin-texte-visible.woff2"
+   ]
+  },
+  {
+   "moteur": "webkit",
+   "passage": 1,
+   "largeur": 375,
+   "cas": "video",
+   "demandees": [
+    "poster-hors-ecran-loading-lazy.png",
+    "poster-masquee-loading-lazy.png",
+    "poster-masquee-preload-auto.png",
+    "poster-masquee-preload-metadata.png",
+    "poster-masquee-preload-none.png",
+    "poster-temoin-visible.png",
+    "video-hors-ecran-loading-lazy.mp4",
+    "video-masquee-loading-lazy.mp4",
+    "video-masquee-preload-auto.mp4",
+    "video-masquee-preload-metadata.mp4",
+    "video-temoin-visible.mp4"
+   ]
+  },
+  {
+   "moteur": "webkit",
+   "passage": 1,
+   "largeur": 375,
+   "cas": "iframe",
+   "demandees": [
+    "iframe-masquee",
+    "iframe-masquee-script-execute.txt",
+    "iframe-parent-masque",
+    "iframe-parent-masque-script-execute.txt",
+    "iframe-temoin-visible",
+    "iframe-temoin-visible-script-execute.txt"
+   ]
+  },
+  {
+   "moteur": "webkit",
+   "passage": 1,
+   "largeur": 375,
+   "cas": "feuille-media",
+   "demandees": [
+    "lente.css"
+   ],
+   "premierRenduMs": 25,
+   "loadMs": 3009,
+   "couleur": "rgb(0, 0, 0)"
+  },
+  {
+   "moteur": "webkit",
+   "passage": 1,
+   "largeur": 375,
+   "cas": "console",
+   "demandees": [
+    "console-iframe-masquee",
+    "console-iframe-masquee-script-execute.txt",
+    "console-img-masquee.png",
+    "console-img-parent-masque.png"
+   ],
+   "sorties": [
+    "\"32 / 55 éléments masqués (58 %) à 375 px\"",
+    "[\"/r/console-img-masquee.png\",\"/r/console-img-parent-masque.png\"]",
+    "[\"/f/console-iframe-masquee\"]"
+   ]
+  },
+  {
+   "moteur": "webkit",
+   "passage": 1,
+   "largeur": 1280,
+   "cas": "images",
+   "demandees": [
+    "img-inseree-par-script-parent-masque.png",
+    "img-masquee.png",
+    "img-parent-masque.png",
+    "img-temoin-visible.png"
+   ]
+  },
+  {
+   "moteur": "webkit",
+   "passage": 1,
+   "largeur": 1280,
+   "cas": "fonds",
+   "demandees": [
+    "fond-temoin-visible.png",
+    "fonds.css"
+   ]
+  },
+  {
+   "moteur": "webkit",
+   "passage": 1,
+   "largeur": 1280,
+   "cas": "police",
+   "demandees": [
+    "police-temoin-texte-visible.woff2"
+   ]
+  },
+  {
+   "moteur": "webkit",
+   "passage": 1,
+   "largeur": 1280,
+   "cas": "video",
+   "demandees": [
+    "poster-hors-ecran-loading-lazy.png",
+    "poster-masquee-loading-lazy.png",
+    "poster-masquee-preload-auto.png",
+    "poster-masquee-preload-metadata.png",
+    "poster-masquee-preload-none.png",
+    "poster-temoin-visible.png",
+    "video-hors-ecran-loading-lazy.mp4",
+    "video-masquee-loading-lazy.mp4",
+    "video-masquee-preload-auto.mp4",
+    "video-masquee-preload-metadata.mp4",
+    "video-temoin-visible.mp4"
+   ]
+  },
+  {
+   "moteur": "webkit",
+   "passage": 1,
+   "largeur": 1280,
+   "cas": "iframe",
+   "demandees": [
+    "iframe-masquee",
+    "iframe-masquee-script-execute.txt",
+    "iframe-parent-masque",
+    "iframe-parent-masque-script-execute.txt",
+    "iframe-temoin-visible",
+    "iframe-temoin-visible-script-execute.txt"
+   ]
+  },
+  {
+   "moteur": "webkit",
+   "passage": 1,
+   "largeur": 1280,
+   "cas": "feuille-media",
+   "demandees": [
+    "lente.css"
+   ],
+   "premierRenduMs": 26,
+   "loadMs": 3008,
+   "couleur": "rgb(0, 0, 0)"
+  },
+  {
+   "moteur": "webkit",
+   "passage": 1,
+   "largeur": 1280,
+   "cas": "console",
+   "demandees": [
+    "console-iframe-masquee",
+    "console-iframe-masquee-script-execute.txt",
+    "console-img-masquee.png",
+    "console-img-parent-masque.png"
+   ],
+   "sorties": [
+    "\"29 / 55 éléments masqués (53 %) à 1280 px\"",
+    "[\"/r/console-img-masquee.png\",\"/r/console-img-parent-masque.png\"]",
+    "[\"/f/console-iframe-masquee\"]"
+   ]
+  },
+  {
+   "moteur": "webkit",
+   "passage": 2,
+   "largeur": 375,
+   "cas": "images",
+   "demandees": [
+    "img-inseree-par-script-parent-masque.png",
+    "img-masquee.png",
+    "img-parent-masque.png",
+    "img-temoin-visible.png"
+   ]
+  },
+  {
+   "moteur": "webkit",
+   "passage": 2,
+   "largeur": 375,
+   "cas": "fonds",
+   "demandees": [
+    "fond-temoin-visible.png",
+    "fonds.css"
+   ]
+  },
+  {
+   "moteur": "webkit",
+   "passage": 2,
+   "largeur": 375,
+   "cas": "police",
+   "demandees": [
+    "police-temoin-texte-visible.woff2"
+   ]
+  },
+  {
+   "moteur": "webkit",
+   "passage": 2,
+   "largeur": 375,
+   "cas": "video",
+   "demandees": [
+    "poster-hors-ecran-loading-lazy.png",
+    "poster-masquee-loading-lazy.png",
+    "poster-masquee-preload-auto.png",
+    "poster-masquee-preload-metadata.png",
+    "poster-masquee-preload-none.png",
+    "poster-temoin-visible.png",
+    "video-hors-ecran-loading-lazy.mp4",
+    "video-masquee-loading-lazy.mp4",
+    "video-masquee-preload-auto.mp4",
+    "video-masquee-preload-metadata.mp4",
+    "video-temoin-visible.mp4"
+   ]
+  },
+  {
+   "moteur": "webkit",
+   "passage": 2,
+   "largeur": 375,
+   "cas": "iframe",
+   "demandees": [
+    "iframe-masquee",
+    "iframe-masquee-script-execute.txt",
+    "iframe-parent-masque",
+    "iframe-parent-masque-script-execute.txt",
+    "iframe-temoin-visible",
+    "iframe-temoin-visible-script-execute.txt"
+   ]
+  },
+  {
+   "moteur": "webkit",
+   "passage": 2,
+   "largeur": 375,
+   "cas": "feuille-media",
+   "demandees": [
+    "lente.css"
+   ],
+   "premierRenduMs": 27,
+   "loadMs": 3007,
+   "couleur": "rgb(0, 0, 0)"
+  },
+  {
+   "moteur": "webkit",
+   "passage": 2,
+   "largeur": 375,
+   "cas": "console",
+   "demandees": [
+    "console-iframe-masquee",
+    "console-iframe-masquee-script-execute.txt",
+    "console-img-masquee.png",
+    "console-img-parent-masque.png"
+   ],
+   "sorties": [
+    "\"32 / 55 éléments masqués (58 %) à 375 px\"",
+    "[\"/r/console-img-masquee.png\",\"/r/console-img-parent-masque.png\"]",
+    "[\"/f/console-iframe-masquee\"]"
+   ]
+  },
+  {
+   "moteur": "webkit",
+   "passage": 2,
+   "largeur": 1280,
+   "cas": "images",
+   "demandees": [
+    "img-inseree-par-script-parent-masque.png",
+    "img-masquee.png",
+    "img-parent-masque.png",
+    "img-temoin-visible.png"
+   ]
+  },
+  {
+   "moteur": "webkit",
+   "passage": 2,
+   "largeur": 1280,
+   "cas": "fonds",
+   "demandees": [
+    "fond-temoin-visible.png",
+    "fonds.css"
+   ]
+  },
+  {
+   "moteur": "webkit",
+   "passage": 2,
+   "largeur": 1280,
+   "cas": "police",
+   "demandees": [
+    "police-temoin-texte-visible.woff2"
+   ]
+  },
+  {
+   "moteur": "webkit",
+   "passage": 2,
+   "largeur": 1280,
+   "cas": "video",
+   "demandees": [
+    "poster-hors-ecran-loading-lazy.png",
+    "poster-masquee-loading-lazy.png",
+    "poster-masquee-preload-auto.png",
+    "poster-masquee-preload-metadata.png",
+    "poster-masquee-preload-none.png",
+    "poster-temoin-visible.png",
+    "video-hors-ecran-loading-lazy.mp4",
+    "video-masquee-loading-lazy.mp4",
+    "video-masquee-preload-auto.mp4",
+    "video-masquee-preload-metadata.mp4",
+    "video-temoin-visible.mp4"
+   ]
+  },
+  {
+   "moteur": "webkit",
+   "passage": 2,
+   "largeur": 1280,
+   "cas": "iframe",
+   "demandees": [
+    "iframe-masquee",
+    "iframe-masquee-script-execute.txt",
+    "iframe-parent-masque",
+    "iframe-parent-masque-script-execute.txt",
+    "iframe-temoin-visible",
+    "iframe-temoin-visible-script-execute.txt"
+   ]
+  },
+  {
+   "moteur": "webkit",
+   "passage": 2,
+   "largeur": 1280,
+   "cas": "feuille-media",
+   "demandees": [
+    "lente.css"
+   ],
+   "premierRenduMs": 20,
+   "loadMs": 3006,
+   "couleur": "rgb(0, 0, 0)"
+  },
+  {
+   "moteur": "webkit",
+   "passage": 2,
+   "largeur": 1280,
+   "cas": "console",
+   "demandees": [
+    "console-iframe-masquee",
+    "console-iframe-masquee-script-execute.txt",
+    "console-img-masquee.png",
+    "console-img-parent-masque.png"
+   ],
+   "sorties": [
+    "\"29 / 55 éléments masqués (53 %) à 1280 px\"",
+    "[\"/r/console-img-masquee.png\",\"/r/console-img-parent-masque.png\"]",
+    "[\"/f/console-iframe-masquee\"]"
+   ]
+  },
+  {
+   "moteur": "webkit",
+   "passage": 3,
+   "largeur": 375,
+   "cas": "images",
+   "demandees": [
+    "img-inseree-par-script-parent-masque.png",
+    "img-masquee.png",
+    "img-parent-masque.png",
+    "img-temoin-visible.png"
+   ]
+  },
+  {
+   "moteur": "webkit",
+   "passage": 3,
+   "largeur": 375,
+   "cas": "fonds",
+   "demandees": [
+    "fond-temoin-visible.png",
+    "fonds.css"
+   ]
+  },
+  {
+   "moteur": "webkit",
+   "passage": 3,
+   "largeur": 375,
+   "cas": "police",
+   "demandees": [
+    "police-temoin-texte-visible.woff2"
+   ]
+  },
+  {
+   "moteur": "webkit",
+   "passage": 3,
+   "largeur": 375,
+   "cas": "video",
+   "demandees": [
+    "poster-hors-ecran-loading-lazy.png",
+    "poster-masquee-loading-lazy.png",
+    "poster-masquee-preload-auto.png",
+    "poster-masquee-preload-metadata.png",
+    "poster-masquee-preload-none.png",
+    "poster-temoin-visible.png",
+    "video-hors-ecran-loading-lazy.mp4",
+    "video-masquee-loading-lazy.mp4",
+    "video-masquee-preload-auto.mp4",
+    "video-masquee-preload-metadata.mp4",
+    "video-temoin-visible.mp4"
+   ]
+  },
+  {
+   "moteur": "webkit",
+   "passage": 3,
+   "largeur": 375,
+   "cas": "iframe",
+   "demandees": [
+    "iframe-masquee",
+    "iframe-masquee-script-execute.txt",
+    "iframe-parent-masque",
+    "iframe-parent-masque-script-execute.txt",
+    "iframe-temoin-visible",
+    "iframe-temoin-visible-script-execute.txt"
+   ]
+  },
+  {
+   "moteur": "webkit",
+   "passage": 3,
+   "largeur": 375,
+   "cas": "feuille-media",
+   "demandees": [
+    "lente.css"
+   ],
+   "premierRenduMs": 12,
+   "loadMs": 3008,
+   "couleur": "rgb(0, 0, 0)"
+  },
+  {
+   "moteur": "webkit",
+   "passage": 3,
+   "largeur": 375,
+   "cas": "console",
+   "demandees": [
+    "console-iframe-masquee",
+    "console-iframe-masquee-script-execute.txt",
+    "console-img-masquee.png",
+    "console-img-parent-masque.png"
+   ],
+   "sorties": [
+    "\"32 / 55 éléments masqués (58 %) à 375 px\"",
+    "[\"/r/console-img-masquee.png\",\"/r/console-img-parent-masque.png\"]",
+    "[\"/f/console-iframe-masquee\"]"
+   ]
+  },
+  {
+   "moteur": "webkit",
+   "passage": 3,
+   "largeur": 1280,
+   "cas": "images",
+   "demandees": [
+    "img-inseree-par-script-parent-masque.png",
+    "img-masquee.png",
+    "img-parent-masque.png",
+    "img-temoin-visible.png"
+   ]
+  },
+  {
+   "moteur": "webkit",
+   "passage": 3,
+   "largeur": 1280,
+   "cas": "fonds",
+   "demandees": [
+    "fond-temoin-visible.png",
+    "fonds.css"
+   ]
+  },
+  {
+   "moteur": "webkit",
+   "passage": 3,
+   "largeur": 1280,
+   "cas": "police",
+   "demandees": [
+    "police-temoin-texte-visible.woff2"
+   ]
+  },
+  {
+   "moteur": "webkit",
+   "passage": 3,
+   "largeur": 1280,
+   "cas": "video",
+   "demandees": [
+    "poster-hors-ecran-loading-lazy.png",
+    "poster-masquee-loading-lazy.png",
+    "poster-masquee-preload-auto.png",
+    "poster-masquee-preload-metadata.png",
+    "poster-masquee-preload-none.png",
+    "poster-temoin-visible.png",
+    "video-hors-ecran-loading-lazy.mp4",
+    "video-masquee-loading-lazy.mp4",
+    "video-masquee-preload-auto.mp4",
+    "video-masquee-preload-metadata.mp4",
+    "video-temoin-visible.mp4"
+   ]
+  },
+  {
+   "moteur": "webkit",
+   "passage": 3,
+   "largeur": 1280,
+   "cas": "iframe",
+   "demandees": [
+    "iframe-masquee",
+    "iframe-masquee-script-execute.txt",
+    "iframe-parent-masque",
+    "iframe-parent-masque-script-execute.txt",
+    "iframe-temoin-visible",
+    "iframe-temoin-visible-script-execute.txt"
+   ]
+  },
+  {
+   "moteur": "webkit",
+   "passage": 3,
+   "largeur": 1280,
+   "cas": "feuille-media",
+   "demandees": [
+    "lente.css"
+   ],
+   "premierRenduMs": 19,
+   "loadMs": 3006,
+   "couleur": "rgb(0, 0, 0)"
+  },
+  {
+   "moteur": "webkit",
+   "passage": 3,
+   "largeur": 1280,
+   "cas": "console",
+   "demandees": [
+    "console-iframe-masquee",
+    "console-iframe-masquee-script-execute.txt",
+    "console-img-masquee.png",
+    "console-img-parent-masque.png"
+   ],
+   "sorties": [
+    "\"29 / 55 éléments masqués (53 %) à 1280 px\"",
+    "[\"/r/console-img-masquee.png\",\"/r/console-img-parent-masque.png\"]",
+    "[\"/f/console-iframe-masquee\"]"
+   ]
+  }
+ ]
+}

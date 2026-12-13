@@ -1,0 +1,41 @@
+{
+ "date": "2026-12-13",
+ "tailwindcss": "4.3.5",
+ "mesures": [
+  {
+   "entree": "defaut, sans la bibliotheque",
+   "css": "@import \"tailwindcss\";\n",
+   "utilitaire_du_site": true,
+   "utilitaires_de_la_bibliotheque": false,
+   "octets": 4674
+  },
+  {
+   "entree": "defaut, feuille de la bibliotheque importee",
+   "css": "@import \"tailwindcss\";\n@import \"bibliotheque-banc/index.css\";\n",
+   "utilitaire_du_site": true,
+   "utilitaires_de_la_bibliotheque": true,
+   "octets": 4843
+  },
+  {
+   "entree": "source(none) et @source du site, feuille de la bibliotheque importee",
+   "css": "@import \"tailwindcss\" source(none);\n@source \"./page.html\";\n@import \"bibliotheque-banc/index.css\";\n",
+   "utilitaire_du_site": true,
+   "utilitaires_de_la_bibliotheque": true,
+   "octets": 4843
+  },
+  {
+   "entree": "source(none), @source du site et @source not du dossier de la bibliotheque",
+   "css": "@import \"tailwindcss\" source(none);\n@source \"./page.html\";\n@import \"bibliotheque-banc/index.css\";\n@source not \"../node_modules/bibliotheque-banc/components\";\n",
+   "utilitaire_du_site": true,
+   "utilitaires_de_la_bibliotheque": false,
+   "octets": 4674
+  },
+  {
+   "entree": "source(none) et @source du site, sans la bibliotheque",
+   "css": "@import \"tailwindcss\" source(none);\n@source \"./page.html\";\n",
+   "utilitaire_du_site": true,
+   "utilitaires_de_la_bibliotheque": false,
+   "octets": 4674
+  }
+ ]
+}

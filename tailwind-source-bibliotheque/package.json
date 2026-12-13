@@ -1,0 +1,10 @@
+{
+  "name": "banc-tailwind-source-bibliotheque",
+  "version": "1.0.0",
+  "description": "Banc : utilitaires générés par Tailwind CSS 4 quand une bibliothèque installée sous node_modules déclare ses propres @source, effet de source(none) et de @source not",
+  "scripts": { "banc": "bash run.sh" },
+  "license": "MIT",
+  "repository": { "type": "git", "url": "https://github.com/Eroan/bancs-webperf.git", "directory": "tailwind-source-bibliotheque" },
+  "author": "Eroan Boyer (Agence Web Performance)",
+  "dependencies": { "@tailwindcss/cli": "4.3.5", "tailwindcss": "4.3.5" }
+}

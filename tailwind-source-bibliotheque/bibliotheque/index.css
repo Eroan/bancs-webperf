@@ -1,0 +1,2 @@
+/* Feuille d'une bibliothèque de composants : elle déclare elle-même le dossier que Tailwind doit analyser. */
+@source './components';

@@ -50,6 +50,8 @@ qui en tire chaque chiffre.
 | [`xhr-synchrone-signalement/`](xhr-synchrone-signalement/) | XHR synchrone : signalé par Chrome dans le panneau Problèmes et non en console ; ce que Resource Timing rapporte d'un 404, d'un appel annulé, d'une erreur réseau, d'un GET répété et d'un `fetch` dont le corps n'est jamais lu ; `pauseDuration` des Long Animation Frames (Chrome 159) |
 | [`axe-meta-viewport-verdicts/`](axe-meta-viewport-verdicts/) | Règle axe « meta-viewport » (zoom non bloqué) exécutée sur vingt-trois contenus de balise viewport : verdicts d'axe-core 4.13.0 et 4.14.1 comparés (trois verdicts changés) |
 | [`injection-mondes-cdp/`](injection-mondes-cdp/) | Script d'initialisation posé par le protocole DevTools : monde principal ou isolé selon `worldName`, rien sans `Page.enable`, balise `<script>` injectée avant le premier script de la page (attente par `MutationObserver`), prototype redéfini, page à CSP stricte et `Page.setBypassCSP` (Chrome 159) |
+| [`ressources-masquees-telechargement/`](ressources-masquees-telechargement/) | Ce qu'un navigateur télécharge pour un élément en `display: none` ou dans un parent masqué : image, fond CSS, police, vidéo et poster selon `preload` et `loading`, iframe ; feuille à `media` non correspondant (demandée, non bloquante, `load` retardé) ; recalcul de style sous un parent masqué (Chrome 159, Firefox 159, WebKit 27.2) |
+| [`tailwind-source-bibliotheque/`](tailwind-source-bibliotheque/) | Tailwind CSS 4.3.5 : une bibliothèque sous `node_modules` qui déclare ses propres `@source` fait générer ses utilitaires, `source(none)` ne les retire pas, `@source not` oui |
 
 ## Principes communs
 
