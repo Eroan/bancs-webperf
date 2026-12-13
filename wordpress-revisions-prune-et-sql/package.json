@@ -1,0 +1,15 @@
+{
+  "name": "banc-wordpress-revisions-prune-et-sql",
+  "version": "1.0.0",
+  "description": "Banc : garder cinq révisions par contenu sous WordPress 7.2, par wp post revision prune (WP-CLI 3) ou par une suppression SQL à ROW_NUMBER(), crochets et métas comparés",
+  "scripts": {
+    "banc": "bash run.sh"
+  },
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/Eroan/bancs-webperf.git",
+    "directory": "wordpress-revisions-prune-et-sql"
+  },
+  "author": "Eroan Boyer (Agence Web Performance)"
+}
