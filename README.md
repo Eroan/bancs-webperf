@@ -48,6 +48,7 @@ qui en tire chaque chiffre.
 | [`nginx-limit-req-robots/`](nginx-limit-req-robots/) | nginx : limitation de débit des robots nommés sur les chemins d'action (`map`, `limit_req` à 10 r/m et `burst=5 nodelay`, 429), requêtes passées et instants, navigateurs et autres chemins intacts (nginx 1.30.9 en conteneur) |
 | [`popover-ancrage-natifs/`](popover-ancrage-natifs/) | Popover API (couche supérieure, fermeture douce, focus, arbre d'accessibilité, `hint`, `interestfor`, `<dialog closedby>`), popovers imbriqués, ancrage CSS (`anchor()`, `position-area`, `flip-block`) et repli sans ancrage (Chrome 159, Firefox 159, WebKit 27.2) |
 | [`xhr-synchrone-signalement/`](xhr-synchrone-signalement/) | XHR synchrone : signalé par Chrome dans le panneau Problèmes et non en console ; ce que Resource Timing rapporte d'un 404, d'un appel annulé, d'une erreur réseau, d'un GET répété et d'un `fetch` dont le corps n'est jamais lu ; `pauseDuration` des Long Animation Frames (Chrome 159) |
+| [`axe-meta-viewport-verdicts/`](axe-meta-viewport-verdicts/) | Règle axe « meta-viewport » (zoom non bloqué) exécutée sur vingt-trois contenus de balise viewport : verdicts d'axe-core 4.13.0 et 4.14.1 comparés (trois verdicts changés) |
 
 ## Principes communs
 

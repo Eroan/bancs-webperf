@@ -1,0 +1,171 @@
+{
+ "date": "2026-12-13T19:19:56.447Z",
+ "node": "v26.13.0",
+ "versions": [
+  "v4.13.0",
+  "v4.14.1"
+ ],
+ "lignes": [
+  {
+   "contenu": "width=device-width, initial-scale=1",
+   "verdicts": {
+    "v4.13.0": "passe",
+    "v4.14.1": "passe"
+   }
+  },
+  {
+   "contenu": "initial-scale=1",
+   "verdicts": {
+    "v4.13.0": "passe",
+    "v4.14.1": "passe"
+   }
+  },
+  {
+   "contenu": "user-scalable=no",
+   "verdicts": {
+    "v4.13.0": "échoue (user-scalable=no)",
+    "v4.14.1": "échoue (user-scalable=no)"
+   }
+  },
+  {
+   "contenu": "user-scalable=0",
+   "verdicts": {
+    "v4.13.0": "échoue (user-scalable)",
+    "v4.14.1": "échoue (user-scalable=0)"
+   }
+  },
+  {
+   "contenu": "user-scalable=false",
+   "verdicts": {
+    "v4.13.0": "passe",
+    "v4.14.1": "échoue (user-scalable=false)"
+   }
+  },
+  {
+   "contenu": "user-scalable=yes",
+   "verdicts": {
+    "v4.13.0": "passe",
+    "v4.14.1": "passe"
+   }
+  },
+  {
+   "contenu": "user-scalable=1",
+   "verdicts": {
+    "v4.13.0": "passe",
+    "v4.14.1": "passe"
+   }
+  },
+  {
+   "contenu": "user-scalable=0.5",
+   "verdicts": {
+    "v4.13.0": "échoue (user-scalable)",
+    "v4.14.1": "échoue (user-scalable=0.5)"
+   }
+  },
+  {
+   "contenu": "maximum-scale=1",
+   "verdicts": {
+    "v4.13.0": "échoue (maximum-scale)",
+    "v4.14.1": "échoue (maximum-scale=1)"
+   }
+  },
+  {
+   "contenu": "maximum-scale = 1",
+   "verdicts": {
+    "v4.13.0": "échoue (maximum-scale)",
+    "v4.14.1": "échoue (maximum-scale=1)"
+   }
+  },
+  {
+   "contenu": "maximum-scale=0.5",
+   "verdicts": {
+    "v4.13.0": "échoue (maximum-scale)",
+    "v4.14.1": "échoue (maximum-scale=0.5)"
+   }
+  },
+  {
+   "contenu": "maximum-scale=1.9",
+   "verdicts": {
+    "v4.13.0": "échoue (maximum-scale)",
+    "v4.14.1": "échoue (maximum-scale=1.9)"
+   }
+  },
+  {
+   "contenu": "maximum-scale=2",
+   "verdicts": {
+    "v4.13.0": "passe",
+    "v4.14.1": "passe"
+   }
+  },
+  {
+   "contenu": "maximum-scale=3",
+   "verdicts": {
+    "v4.13.0": "passe",
+    "v4.14.1": "passe"
+   }
+  },
+  {
+   "contenu": "maximum-scale=10",
+   "verdicts": {
+    "v4.13.0": "passe",
+    "v4.14.1": "passe"
+   }
+  },
+  {
+   "contenu": "maximum-scale=yes",
+   "verdicts": {
+    "v4.13.0": "échoue (maximum-scale)",
+    "v4.14.1": "échoue (maximum-scale=yes)"
+   }
+  },
+  {
+   "contenu": "maximum-scale=no",
+   "verdicts": {
+    "v4.13.0": "passe",
+    "v4.14.1": "échoue (maximum-scale=no)"
+   }
+  },
+  {
+   "contenu": "maximum-scale=device-width",
+   "verdicts": {
+    "v4.13.0": "passe",
+    "v4.14.1": "passe"
+   }
+  },
+  {
+   "contenu": "maximum-scale=-1",
+   "verdicts": {
+    "v4.13.0": "passe",
+    "v4.14.1": "passe"
+   }
+  },
+  {
+   "contenu": "MAXIMUM-SCALE=1",
+   "verdicts": {
+    "v4.13.0": "échoue (maximum-scale)",
+    "v4.14.1": "échoue (maximum-scale=1)"
+   }
+  },
+  {
+   "contenu": "maximum-scale=1, maximum-scale=5",
+   "verdicts": {
+    "v4.13.0": "passe",
+    "v4.14.1": "échoue (maximum-scale=1)"
+   }
+  },
+  {
+   "contenu": "maximum-scale=5, maximum-scale=1",
+   "verdicts": {
+    "v4.13.0": "échoue (maximum-scale)",
+    "v4.14.1": "échoue (maximum-scale=1)"
+   }
+  },
+  {
+   "contenu": "",
+   "verdicts": {
+    "v4.13.0": "passe",
+    "v4.14.1": "passe"
+   }
+  }
+ ]
+}
