@@ -1,0 +1,406 @@
+{
+ "chrome": "159.0.8154.58",
+ "playwright": "1.65.0",
+ "comlink": "4.4.2",
+ "passages": 5,
+ "cpu": 1,
+ "chargeDuPoste": {
+  "coeurs": 14,
+  "moyenne1min": 6.80126953125,
+  "moyenne1minApres": 4.6630859375
+ },
+ "n": 200000,
+ "date": "2026-12-13T21:01:24.782Z",
+ "brut": [
+  {
+   "variante": "principal",
+   "cpu": 1,
+   "etat": "31164 résultats",
+   "compteur": "1",
+   "premier": "kakanèti 994.84",
+   "inpCalc": {
+    "duree": 200,
+    "delai": 13
+   },
+   "inpCompteur": {
+    "duree": 152,
+    "delai": 128
+   },
+   "calculMs": 152,
+   "clicAffiche": 152,
+   "postMessageMs": null,
+   "lectureRetourMs": null,
+   "longtasks": [
+    168
+   ]
+  },
+  {
+   "variante": "resident",
+   "cpu": 1,
+   "etat": "31164 résultats",
+   "compteur": "1",
+   "premier": "kakanèti 994.84",
+   "inpCalc": {
+    "duree": 40,
+    "delai": 2
+   },
+   "inpCompteur": null,
+   "calculMs": 160,
+   "clicAffiche": 161,
+   "postMessageMs": null,
+   "lectureRetourMs": null,
+   "longtasks": []
+  },
+  {
+   "variante": "clone",
+   "cpu": 1,
+   "etat": "31164 résultats",
+   "compteur": "1",
+   "premier": "kakanèti 994.84",
+   "inpCalc": {
+    "duree": 80,
+    "delai": 1
+   },
+   "inpCompteur": {
+    "duree": 24,
+    "delai": 4
+   },
+   "calculMs": 132,
+   "clicAffiche": 237,
+   "postMessageMs": 54,
+   "lectureRetourMs": 5,
+   "longtasks": [
+    55
+   ]
+  },
+  {
+   "variante": "comlink",
+   "cpu": 1,
+   "etat": "31164 résultats",
+   "compteur": "1",
+   "premier": "kakanèti 994.84",
+   "inpCalc": {
+    "duree": 40,
+    "delai": 2
+   },
+   "inpCompteur": null,
+   "calculMs": 159,
+   "clicAffiche": 160,
+   "postMessageMs": null,
+   "lectureRetourMs": null,
+   "longtasks": []
+  },
+  {
+   "variante": "principal",
+   "cpu": 1,
+   "etat": "31164 résultats",
+   "compteur": "1",
+   "premier": "kakanèti 994.84",
+   "inpCalc": {
+    "duree": 184,
+    "delai": 1
+   },
+   "inpCompteur": {
+    "duree": 136,
+    "delai": 113
+   },
+   "calculMs": 163,
+   "clicAffiche": 163,
+   "postMessageMs": null,
+   "lectureRetourMs": null,
+   "longtasks": [
+    164
+   ]
+  },
+  {
+   "variante": "resident",
+   "cpu": 1,
+   "etat": "31164 résultats",
+   "compteur": "1",
+   "premier": "kakanèti 994.84",
+   "inpCalc": {
+    "duree": 40,
+    "delai": 2
+   },
+   "inpCompteur": null,
+   "calculMs": 164,
+   "clicAffiche": 165,
+   "postMessageMs": null,
+   "lectureRetourMs": null,
+   "longtasks": []
+  },
+  {
+   "variante": "clone",
+   "cpu": 1,
+   "etat": "31164 résultats",
+   "compteur": "1",
+   "premier": "kakanèti 994.84",
+   "inpCalc": {
+    "duree": 80,
+    "delai": 1
+   },
+   "inpCompteur": {
+    "duree": 32,
+    "delai": 6
+   },
+   "calculMs": 131,
+   "clicAffiche": 235,
+   "postMessageMs": 56,
+   "lectureRetourMs": 4,
+   "longtasks": [
+    56
+   ]
+  },
+  {
+   "variante": "comlink",
+   "cpu": 1,
+   "etat": "31164 résultats",
+   "compteur": "1",
+   "premier": "kakanèti 994.84",
+   "inpCalc": {
+    "duree": 32,
+    "delai": 1
+   },
+   "inpCompteur": null,
+   "calculMs": 152,
+   "clicAffiche": 152,
+   "postMessageMs": null,
+   "lectureRetourMs": null,
+   "longtasks": []
+  },
+  {
+   "variante": "principal",
+   "cpu": 1,
+   "etat": "31164 résultats",
+   "compteur": "1",
+   "premier": "kakanèti 994.84",
+   "inpCalc": {
+    "duree": 168,
+    "delai": 1
+   },
+   "inpCompteur": {
+    "duree": 120,
+    "delai": 97
+   },
+   "calculMs": 148,
+   "clicAffiche": 148,
+   "postMessageMs": null,
+   "lectureRetourMs": null,
+   "longtasks": [
+    148
+   ]
+  },
+  {
+   "variante": "resident",
+   "cpu": 1,
+   "etat": "31164 résultats",
+   "compteur": "1",
+   "premier": "kakanèti 994.84",
+   "inpCalc": {
+    "duree": 32,
+    "delai": 1
+   },
+   "inpCompteur": null,
+   "calculMs": 158,
+   "clicAffiche": 158,
+   "postMessageMs": null,
+   "lectureRetourMs": null,
+   "longtasks": []
+  },
+  {
+   "variante": "clone",
+   "cpu": 1,
+   "etat": "31164 résultats",
+   "compteur": "1",
+   "premier": "kakanèti 994.84",
+   "inpCalc": {
+    "duree": 80,
+    "delai": 1
+   },
+   "inpCompteur": {
+    "duree": 24,
+    "delai": 4
+   },
+   "calculMs": 132,
+   "clicAffiche": 238,
+   "postMessageMs": 55,
+   "lectureRetourMs": 5,
+   "longtasks": [
+    55
+   ]
+  },
+  {
+   "variante": "comlink",
+   "cpu": 1,
+   "etat": "31164 résultats",
+   "compteur": "1",
+   "premier": "kakanèti 994.84",
+   "inpCalc": {
+    "duree": 32,
+    "delai": 1
+   },
+   "inpCompteur": null,
+   "calculMs": 153,
+   "clicAffiche": 153,
+   "postMessageMs": null,
+   "lectureRetourMs": null,
+   "longtasks": []
+  },
+  {
+   "variante": "principal",
+   "cpu": 1,
+   "etat": "31164 résultats",
+   "compteur": "1",
+   "premier": "kakanèti 994.84",
+   "inpCalc": {
+    "duree": 184,
+    "delai": 1
+   },
+   "inpCompteur": {
+    "duree": 128,
+    "delai": 106
+   },
+   "calculMs": 157,
+   "clicAffiche": 157,
+   "postMessageMs": null,
+   "lectureRetourMs": null,
+   "longtasks": [
+    158
+   ]
+  },
+  {
+   "variante": "resident",
+   "cpu": 1,
+   "etat": "31164 résultats",
+   "compteur": "1",
+   "premier": "kakanèti 994.84",
+   "inpCalc": {
+    "duree": 40,
+    "delai": 3
+   },
+   "inpCompteur": null,
+   "calculMs": 162,
+   "clicAffiche": 162,
+   "postMessageMs": null,
+   "lectureRetourMs": null,
+   "longtasks": []
+  },
+  {
+   "variante": "clone",
+   "cpu": 1,
+   "etat": "31164 résultats",
+   "compteur": "1",
+   "premier": "kakanèti 994.84",
+   "inpCalc": {
+    "duree": 88,
+    "delai": 1
+   },
+   "inpCompteur": {
+    "duree": 32,
+    "delai": 3
+   },
+   "calculMs": 130,
+   "clicAffiche": 235,
+   "postMessageMs": 54,
+   "lectureRetourMs": 5,
+   "longtasks": [
+    54
+   ]
+  },
+  {
+   "variante": "comlink",
+   "cpu": 1,
+   "etat": "31164 résultats",
+   "compteur": "1",
+   "premier": "kakanèti 994.84",
+   "inpCalc": {
+    "duree": 40,
+    "delai": 2
+   },
+   "inpCompteur": null,
+   "calculMs": 157,
+   "clicAffiche": 157,
+   "postMessageMs": null,
+   "lectureRetourMs": null,
+   "longtasks": []
+  },
+  {
+   "variante": "principal",
+   "cpu": 1,
+   "etat": "31164 résultats",
+   "compteur": "1",
+   "premier": "kakanèti 994.84",
+   "inpCalc": {
+    "duree": 184,
+    "delai": 1
+   },
+   "inpCompteur": {
+    "duree": 136,
+    "delai": 114
+   },
+   "calculMs": 163,
+   "clicAffiche": 164,
+   "postMessageMs": null,
+   "lectureRetourMs": null,
+   "longtasks": [
+    164
+   ]
+  },
+  {
+   "variante": "resident",
+   "cpu": 1,
+   "etat": "31164 résultats",
+   "compteur": "1",
+   "premier": "kakanèti 994.84",
+   "inpCalc": {
+    "duree": 40,
+    "delai": 35
+   },
+   "inpCompteur": null,
+   "calculMs": 145,
+   "clicAffiche": 146,
+   "postMessageMs": null,
+   "lectureRetourMs": null,
+   "longtasks": []
+  },
+  {
+   "variante": "clone",
+   "cpu": 1,
+   "etat": "31164 résultats",
+   "compteur": "1",
+   "premier": "kakanèti 994.84",
+   "inpCalc": {
+    "duree": 88,
+    "delai": 1
+   },
+   "inpCompteur": {
+    "duree": 32,
+    "delai": 7
+   },
+   "calculMs": 130,
+   "clicAffiche": 237,
+   "postMessageMs": 58,
+   "lectureRetourMs": 5,
+   "longtasks": [
+    58
+   ]
+  },
+  {
+   "variante": "comlink",
+   "cpu": 1,
+   "etat": "31164 résultats",
+   "compteur": "1",
+   "premier": "kakanèti 994.84",
+   "inpCalc": {
+    "duree": 40,
+    "delai": 2
+   },
+   "inpCompteur": null,
+   "calculMs": 158,
+   "clicAffiche": 159,
+   "postMessageMs": null,
+   "lectureRetourMs": null,
+   "longtasks": []
+  }
+ ]
+}

@@ -1,0 +1,20 @@
+{
+ "chrome": "159.0.8154.58",
+ "date": "2026-12-13T21:03:02.681Z",
+ "globaux": {
+  "document": false,
+  "window": false,
+  "localStorage": false,
+  "sessionStorage": false,
+  "DOMParser": false,
+  "alert": false,
+  "fetch": true,
+  "XMLHttpRequest": true,
+  "WebSocket": true,
+  "indexedDB": true,
+  "OffscreenCanvas": true,
+  "requestAnimationFrame": true,
+  "structuredClone": true,
+  "self": true
+ }
+}

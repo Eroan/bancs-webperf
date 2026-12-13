@@ -1,0 +1,11 @@
+{
+  "name": "banc-web-worker-calcul-au-clic",
+  "version": "1.0.0",
+  "description": "Banc : filtrer et trier 200 000 objets au clic sur le thread principal, dans un worker à données résidentes, dans un worker qui reçoit le tableau cloné, ou par Comlink ; INP du clic et d'un second clic 50 ms après, coût du postMessage, Chrome",
+  "scripts": { "banc": "bash run.sh" },
+  "license": "MIT",
+  "type": "module",
+  "repository": { "type": "git", "url": "https://github.com/Eroan/bancs-webperf.git", "directory": "web-worker-calcul-au-clic" },
+  "author": "Eroan Boyer (Agence Web Performance)",
+  "dependencies": { "playwright": "1.65.0", "comlink": "4.4.2" }
+}
