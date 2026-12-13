@@ -1,0 +1,8 @@
+inactivité médiane 93.7 %
+témoins : marqueur relu sur http://127.0.0.1:51456 et http://localhost:51457 ; image unie 95 o, bruit 400x300 120403 o, vecteur 4366 o
+chrome 159.0.8154.58 : 220 chargements ; iframe-temoin → IMG#grande 175000 ; presque-plein → IMG#presque 472000
+firefox 159.0 : 220 chargements ; iframe-temoin → IMG#grande 175000 ; presque-plein → IMG#presque 472000
+webkit 27.2 : 220 chargements ; iframe-temoin → IMG#grande 175000 ; presque-plein → IMG#presque 472000
+écrit brut/serie-p10.json (660 chargements)
+RESULTATS.md écrit depuis serie-p10.json : 660 chargements, 0 échec(s)
+code 0

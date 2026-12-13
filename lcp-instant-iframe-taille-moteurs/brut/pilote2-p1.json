@@ -1,0 +1,3358 @@
+{
+ "date": "2026-12-13T08:31:43.840Z",
+ "passages": 1,
+ "playwright": "1.65.0",
+ "webVitals": "6.2.3",
+ "poids": {
+  "uni": 95,
+  "bruit": 120403,
+  "vecteur": 4366
+ },
+ "moteurs": {
+  "chrome": "159.0.8154.58",
+  "firefox": "159.0",
+  "webkit": "27.2"
+ },
+ "mesures": [
+  {
+   "moteur": "chrome",
+   "passage": 1,
+   "cas": "instant-image",
+   "erreursPage": [],
+   "lcp": [
+    {
+     "startTime": 52,
+     "renderTime": 52,
+     "loadTime": 13.5,
+     "paintTime": 32.5,
+     "presentationTime": 52,
+     "size": 120000,
+     "el": "IMG#hero",
+     "url": "http://127.0.0.1:51194/img/bruit-400x300.png"
+    }
+   ],
+   "paint": [
+    {
+     "name": "first-paint",
+     "startTime": 52,
+     "paintTime": 32.5,
+     "presentationTime": 52
+    },
+    {
+     "name": "first-contentful-paint",
+     "startTime": 52,
+     "paintTime": 32.5,
+     "presentationTime": 52
+    }
+   ],
+   "erreurs": [],
+   "wv": null,
+   "iw": 800,
+   "ih": 600,
+   "cw": 800,
+   "dpr": 1,
+   "boites": [],
+   "images": [
+    {
+     "id": "hero",
+     "nw": 400,
+     "nh": 300
+    }
+   ]
+  },
+  {
+   "moteur": "chrome",
+   "passage": 1,
+   "cas": "instant-texte",
+   "erreursPage": [],
+   "lcp": [
+    {
+     "startTime": 60,
+     "renderTime": 60,
+     "loadTime": 0,
+     "paintTime": 42.40000009536743,
+     "presentationTime": 60,
+     "size": 210496,
+     "el": "P#grand",
+     "url": ""
+    }
+   ],
+   "paint": [
+    {
+     "name": "first-paint",
+     "startTime": 60,
+     "paintTime": 42.40000009536743,
+     "presentationTime": 60
+    },
+    {
+     "name": "first-contentful-paint",
+     "startTime": 60,
+     "paintTime": 42.40000009536743,
+     "presentationTime": 60
+    }
+   ],
+   "erreurs": [],
+   "wv": null,
+   "iw": 800,
+   "ih": 600,
+   "cw": 800,
+   "dpr": 1,
+   "boites": [
+    {
+     "id": "grand",
+     "haut": 0,
+     "bas": 288,
+     "largeur": 780
+    }
+   ],
+   "images": []
+  },
+  {
+   "moteur": "chrome",
+   "passage": 1,
+   "cas": "texte-contre-image",
+   "erreursPage": [],
+   "lcp": [
+    {
+     "startTime": 64,
+     "renderTime": 64,
+     "loadTime": 0,
+     "paintTime": 42.89999961853027,
+     "presentationTime": 64,
+     "size": 210496,
+     "el": "P#grand",
+     "url": ""
+    }
+   ],
+   "paint": [
+    {
+     "name": "first-paint",
+     "startTime": 64,
+     "paintTime": 42.89999961853027,
+     "presentationTime": 64
+    },
+    {
+     "name": "first-contentful-paint",
+     "startTime": 64,
+     "paintTime": 42.89999961853027,
+     "presentationTime": 64
+    }
+   ],
+   "erreurs": [],
+   "wv": null,
+   "iw": 800,
+   "ih": 600,
+   "cw": 800,
+   "dpr": 1,
+   "boites": [
+    {
+     "id": "grand",
+     "haut": 0,
+     "bas": 288,
+     "largeur": 780
+    },
+    {
+     "id": "image",
+     "haut": 288,
+     "bas": 588,
+     "largeur": 400
+    }
+   ],
+   "images": [
+    {
+     "id": "image",
+     "nw": 400,
+     "nh": 300
+    }
+   ]
+  },
+  {
+   "moteur": "chrome",
+   "passage": 1,
+   "cas": "iframe-temoin",
+   "erreursPage": [],
+   "lcp": [
+    {
+     "startTime": 60,
+     "renderTime": 60,
+     "loadTime": 0,
+     "paintTime": 43.40000009536743,
+     "presentationTime": 60,
+     "size": 273,
+     "el": "P#petit",
+     "url": ""
+    },
+    {
+     "startTime": 76,
+     "renderTime": 76,
+     "loadTime": 43.90000009536743,
+     "paintTime": 44,
+     "presentationTime": 76,
+     "size": 175000,
+     "el": "IMG#grande",
+     "url": "http://127.0.0.1:51194/img/bruit-500x350.png"
+    }
+   ],
+   "paint": [
+    {
+     "name": "first-paint",
+     "startTime": 60,
+     "paintTime": 43.40000009536743,
+     "presentationTime": 60
+    },
+    {
+     "name": "first-contentful-paint",
+     "startTime": 60,
+     "paintTime": 43.40000009536743,
+     "presentationTime": 60
+    }
+   ],
+   "erreurs": [],
+   "wv": [
+    {
+     "value": 60,
+     "el": "P#petit"
+    },
+    {
+     "value": 76,
+     "el": "IMG#grande"
+    }
+   ],
+   "iw": 800,
+   "ih": 600,
+   "cw": 800,
+   "dpr": 1,
+   "boites": [],
+   "images": [
+    {
+     "id": "grande",
+     "nw": 500,
+     "nh": 350
+    }
+   ]
+  },
+  {
+   "moteur": "chrome",
+   "passage": 1,
+   "cas": "iframe-meme-site",
+   "erreursPage": [],
+   "lcp": [
+    {
+     "startTime": 56,
+     "renderTime": 56,
+     "loadTime": 0,
+     "paintTime": 40.200000286102295,
+     "presentationTime": 56,
+     "size": 273,
+     "el": "P#petit",
+     "url": ""
+    }
+   ],
+   "paint": [
+    {
+     "name": "first-paint",
+     "startTime": 56,
+     "paintTime": 40.200000286102295,
+     "presentationTime": 56
+    },
+    {
+     "name": "first-contentful-paint",
+     "startTime": 56,
+     "paintTime": 40.200000286102295,
+     "presentationTime": 56
+    }
+   ],
+   "erreurs": [],
+   "wv": [
+    {
+     "value": 56,
+     "el": "P#petit"
+    }
+   ],
+   "iw": 800,
+   "ih": 600,
+   "cw": 800,
+   "dpr": 1,
+   "boites": [],
+   "images": [],
+   "cadre": {
+    "url": "http://127.0.0.1:51194/p/cadre.html",
+    "lcp": [
+     {
+      "startTime": 68,
+      "renderTime": 68,
+      "loadTime": 38,
+      "paintTime": 49.40000009536743,
+      "presentationTime": 68,
+      "size": 175000,
+      "el": "IMG#grande",
+      "url": "http://127.0.0.1:51194/img/bruit-500x350.png"
+     }
+    ],
+    "paint": [
+     {
+      "name": "first-paint",
+      "startTime": 68,
+      "paintTime": 49.40000009536743,
+      "presentationTime": 68
+     },
+     {
+      "name": "first-contentful-paint",
+      "startTime": 68,
+      "paintTime": 49.40000009536743,
+      "presentationTime": 68
+     }
+    ],
+    "erreurs": [],
+    "wv": null,
+    "iw": 600,
+    "ih": 400,
+    "cw": 600,
+    "dpr": 1,
+    "boites": [],
+    "images": [
+     {
+      "id": "grande",
+      "nw": 500,
+      "nh": 350
+     }
+    ]
+   }
+  },
+  {
+   "moteur": "chrome",
+   "passage": 1,
+   "cas": "iframe-autre-site",
+   "erreursPage": [],
+   "lcp": [
+    {
+     "startTime": 72,
+     "renderTime": 72,
+     "loadTime": 0,
+     "paintTime": 58.80000019073486,
+     "presentationTime": 72,
+     "size": 273,
+     "el": "P#petit",
+     "url": ""
+    }
+   ],
+   "paint": [
+    {
+     "name": "first-paint",
+     "startTime": 72,
+     "paintTime": 58.80000019073486,
+     "presentationTime": 72
+    },
+    {
+     "name": "first-contentful-paint",
+     "startTime": 72,
+     "paintTime": 58.80000019073486,
+     "presentationTime": 72
+    }
+   ],
+   "erreurs": [],
+   "wv": [
+    {
+     "value": 72,
+     "el": "P#petit"
+    }
+   ],
+   "iw": 800,
+   "ih": 600,
+   "cw": 800,
+   "dpr": 1,
+   "boites": [],
+   "images": [],
+   "cadre": {
+    "url": "http://localhost:51195/p/cadre.html",
+    "lcp": [],
+    "paint": [
+     {
+      "name": "first-paint",
+      "startTime": 68,
+      "paintTime": 56.19999980926514,
+      "presentationTime": 68
+     },
+     {
+      "name": "first-contentful-paint",
+      "startTime": 68,
+      "paintTime": 56.19999980926514,
+      "presentationTime": 68
+     }
+    ],
+    "erreurs": [],
+    "wv": null,
+    "iw": 600,
+    "ih": 400,
+    "cw": 600,
+    "dpr": 1,
+    "boites": [],
+    "images": [
+     {
+      "id": "grande",
+      "nw": 500,
+      "nh": 350
+     }
+    ]
+   }
+  },
+  {
+   "moteur": "chrome",
+   "passage": 1,
+   "cas": "iframe-autre-site-retard",
+   "erreursPage": [],
+   "lcp": [
+    {
+     "startTime": 80,
+     "renderTime": 80,
+     "loadTime": 0,
+     "paintTime": 58.40000009536743,
+     "presentationTime": 80,
+     "size": 273,
+     "el": "P#petit",
+     "url": ""
+    }
+   ],
+   "paint": [
+    {
+     "name": "first-paint",
+     "startTime": 80,
+     "paintTime": 58.40000009536743,
+     "presentationTime": 80
+    },
+    {
+     "name": "first-contentful-paint",
+     "startTime": 80,
+     "paintTime": 58.40000009536743,
+     "presentationTime": 80
+    }
+   ],
+   "erreurs": [],
+   "wv": [
+    {
+     "value": 80,
+     "el": "P#petit"
+    }
+   ],
+   "iw": 800,
+   "ih": 600,
+   "cw": 800,
+   "dpr": 1,
+   "boites": [],
+   "images": [],
+   "cadre": {
+    "url": "http://localhost:51195/p/cadre-retard.html",
+    "lcp": [
+     {
+      "startTime": 324,
+      "renderTime": 324,
+      "loadTime": 315.6000003814697,
+      "paintTime": 315.7000002861023,
+      "presentationTime": 324,
+      "size": 175000,
+      "el": "IMG#grande",
+      "url": "http://localhost:51195/img/bruit-500x350.png?retard=300"
+     }
+    ],
+    "paint": [
+     {
+      "name": "first-paint",
+      "startTime": 324,
+      "paintTime": 315.7000002861023,
+      "presentationTime": 324
+     },
+     {
+      "name": "first-contentful-paint",
+      "startTime": 324,
+      "paintTime": 315.7000002861023,
+      "presentationTime": 324
+     }
+    ],
+    "erreurs": [],
+    "wv": null,
+    "iw": 600,
+    "ih": 400,
+    "cw": 600,
+    "dpr": 1,
+    "boites": [],
+    "images": [
+     {
+      "id": "grande",
+      "nw": 500,
+      "nh": 350
+     }
+    ]
+   }
+  },
+  {
+   "moteur": "chrome",
+   "passage": 1,
+   "cas": "plein-viewport",
+   "erreursPage": [],
+   "lcp": [
+    {
+     "startTime": 48,
+     "renderTime": 48,
+     "loadTime": 0,
+     "paintTime": 41.90000009536743,
+     "presentationTime": 48,
+     "size": 4577,
+     "el": "P#texte",
+     "url": ""
+    }
+   ],
+   "paint": [
+    {
+     "name": "first-paint",
+     "startTime": 48,
+     "paintTime": 41.90000009536743,
+     "presentationTime": 48
+    },
+    {
+     "name": "first-contentful-paint",
+     "startTime": 48,
+     "paintTime": 41.90000009536743,
+     "presentationTime": 48
+    }
+   ],
+   "erreurs": [],
+   "wv": null,
+   "iw": 800,
+   "ih": 600,
+   "cw": 800,
+   "dpr": 1,
+   "boites": [],
+   "images": [
+    {
+     "id": "plein",
+     "nw": 800,
+     "nh": 600
+    }
+   ]
+  },
+  {
+   "moteur": "chrome",
+   "passage": 1,
+   "cas": "presque-plein",
+   "erreursPage": [],
+   "lcp": [
+    {
+     "startTime": 60,
+     "renderTime": 60,
+     "loadTime": 0,
+     "paintTime": 42.30000019073486,
+     "presentationTime": 60,
+     "size": 4577,
+     "el": "P#texte",
+     "url": ""
+    },
+    {
+     "startTime": 76,
+     "renderTime": 76,
+     "loadTime": 42.90000009536743,
+     "paintTime": 43,
+     "presentationTime": 76,
+     "size": 472000,
+     "el": "IMG#presque",
+     "url": "http://127.0.0.1:51194/img/bruit-800x590.png"
+    }
+   ],
+   "paint": [
+    {
+     "name": "first-paint",
+     "startTime": 60,
+     "paintTime": 42.30000019073486,
+     "presentationTime": 60
+    },
+    {
+     "name": "first-contentful-paint",
+     "startTime": 60,
+     "paintTime": 42.30000019073486,
+     "presentationTime": 60
+    }
+   ],
+   "erreurs": [],
+   "wv": null,
+   "iw": 800,
+   "ih": 600,
+   "cw": 800,
+   "dpr": 1,
+   "boites": [],
+   "images": [
+    {
+     "id": "presque",
+     "nw": 800,
+     "nh": 590
+    }
+   ]
+  },
+  {
+   "moteur": "chrome",
+   "passage": 1,
+   "cas": "fond-body",
+   "erreursPage": [],
+   "lcp": [
+    {
+     "startTime": 64,
+     "renderTime": 64,
+     "loadTime": 0,
+     "paintTime": 45,
+     "presentationTime": 64,
+     "size": 273,
+     "el": "P#texte",
+     "url": ""
+    }
+   ],
+   "paint": [
+    {
+     "name": "first-paint",
+     "startTime": 64,
+     "paintTime": 45,
+     "presentationTime": 64
+    },
+    {
+     "name": "first-contentful-paint",
+     "startTime": 64,
+     "paintTime": 45,
+     "presentationTime": 64
+    }
+   ],
+   "erreurs": [],
+   "wv": null,
+   "iw": 800,
+   "ih": 600,
+   "cw": 800,
+   "dpr": 1,
+   "boites": [],
+   "images": []
+  },
+  {
+   "moteur": "chrome",
+   "passage": 1,
+   "cas": "fond-div",
+   "erreursPage": [],
+   "lcp": [
+    {
+     "startTime": 60,
+     "renderTime": 60,
+     "loadTime": 0,
+     "paintTime": 43.10000038146973,
+     "presentationTime": 60,
+     "size": 294,
+     "el": "P#texte",
+     "url": ""
+    },
+    {
+     "startTime": 76,
+     "renderTime": 76,
+     "loadTime": 43.60000038146973,
+     "paintTime": 43.700000286102295,
+     "presentationTime": 76,
+     "size": 120000,
+     "el": "DIV#fond",
+     "url": "http://127.0.0.1:51194/img/bruit-400x300.png"
+    }
+   ],
+   "paint": [
+    {
+     "name": "first-paint",
+     "startTime": 60,
+     "paintTime": 43.10000038146973,
+     "presentationTime": 60
+    },
+    {
+     "name": "first-contentful-paint",
+     "startTime": 60,
+     "paintTime": 43.10000038146973,
+     "presentationTime": 60
+    }
+   ],
+   "erreurs": [],
+   "wv": null,
+   "iw": 800,
+   "ih": 600,
+   "cw": 800,
+   "dpr": 1,
+   "boites": [],
+   "images": []
+  },
+  {
+   "moteur": "chrome",
+   "passage": 1,
+   "cas": "svg-en-ligne",
+   "erreursPage": [],
+   "lcp": [
+    {
+     "startTime": 60,
+     "renderTime": 60,
+     "loadTime": 0,
+     "paintTime": 44.40000009536743,
+     "presentationTime": 60,
+     "size": 294,
+     "el": "P#texte",
+     "url": ""
+    }
+   ],
+   "paint": [
+    {
+     "name": "first-paint",
+     "startTime": 60,
+     "paintTime": 44.40000009536743,
+     "presentationTime": 60
+    },
+    {
+     "name": "first-contentful-paint",
+     "startTime": 60,
+     "paintTime": 44.40000009536743,
+     "presentationTime": 60
+    }
+   ],
+   "erreurs": [],
+   "wv": null,
+   "iw": 800,
+   "ih": 600,
+   "cw": 800,
+   "dpr": 1,
+   "boites": [],
+   "images": []
+  },
+  {
+   "moteur": "chrome",
+   "passage": 1,
+   "cas": "svg-img",
+   "erreursPage": [],
+   "lcp": [
+    {
+     "startTime": 60,
+     "renderTime": 60,
+     "loadTime": 8,
+     "paintTime": 44.799999713897705,
+     "presentationTime": 60,
+     "size": 200000,
+     "el": "IMG#vec",
+     "url": "http://127.0.0.1:51194/img/vecteur.svg"
+    }
+   ],
+   "paint": [
+    {
+     "name": "first-paint",
+     "startTime": 60,
+     "paintTime": 44.799999713897705,
+     "presentationTime": 60
+    },
+    {
+     "name": "first-contentful-paint",
+     "startTime": 60,
+     "paintTime": 44.799999713897705,
+     "presentationTime": 60
+    }
+   ],
+   "erreurs": [],
+   "wv": null,
+   "iw": 800,
+   "ih": 600,
+   "cw": 800,
+   "dpr": 1,
+   "boites": [],
+   "images": [
+    {
+     "id": "vec",
+     "nw": 500,
+     "nh": 400
+    }
+   ]
+  },
+  {
+   "moteur": "chrome",
+   "passage": 1,
+   "cas": "svg-image",
+   "erreursPage": [],
+   "lcp": [
+    {
+     "startTime": 60,
+     "renderTime": 60,
+     "loadTime": 0,
+     "paintTime": 44,
+     "presentationTime": 60,
+     "size": 294,
+     "el": "P#texte",
+     "url": ""
+    },
+    {
+     "startTime": 76,
+     "renderTime": 76,
+     "loadTime": 45.09999990463257,
+     "paintTime": 45.19999980926514,
+     "presentationTime": 76,
+     "size": 120000,
+     "el": "image#im",
+     "url": "http://127.0.0.1:51194/img/bruit-400x300.png"
+    }
+   ],
+   "paint": [
+    {
+     "name": "first-paint",
+     "startTime": 60,
+     "paintTime": 44,
+     "presentationTime": 60
+    },
+    {
+     "name": "first-contentful-paint",
+     "startTime": 60,
+     "paintTime": 44,
+     "presentationTime": 60
+    }
+   ],
+   "erreurs": [],
+   "wv": null,
+   "iw": 800,
+   "ih": 600,
+   "cw": 800,
+   "dpr": 1,
+   "boites": [],
+   "images": []
+  },
+  {
+   "moteur": "chrome",
+   "passage": 1,
+   "cas": "partiel-seule",
+   "erreursPage": [],
+   "lcp": [
+    {
+     "startTime": 60,
+     "renderTime": 60,
+     "loadTime": 0,
+     "paintTime": 44.69999980926514,
+     "presentationTime": 60,
+     "size": 273,
+     "el": "P#texte",
+     "url": ""
+    },
+    {
+     "startTime": 76,
+     "renderTime": 76,
+     "loadTime": 45.299999713897705,
+     "paintTime": 45.5,
+     "presentationTime": 76,
+     "size": 70000,
+     "el": "IMG#coupee",
+     "url": "http://127.0.0.1:51194/img/bruit-700x500.png"
+    }
+   ],
+   "paint": [
+    {
+     "name": "first-paint",
+     "startTime": 60,
+     "paintTime": 44.69999980926514,
+     "presentationTime": 60
+    },
+    {
+     "name": "first-contentful-paint",
+     "startTime": 60,
+     "paintTime": 44.69999980926514,
+     "presentationTime": 60
+    }
+   ],
+   "erreurs": [],
+   "wv": null,
+   "iw": 800,
+   "ih": 600,
+   "cw": 800,
+   "dpr": 1,
+   "boites": [],
+   "images": [
+    {
+     "id": "coupee",
+     "nw": 700,
+     "nh": 500
+    }
+   ]
+  },
+  {
+   "moteur": "chrome",
+   "passage": 1,
+   "cas": "partiel",
+   "erreursPage": [],
+   "lcp": [
+    {
+     "startTime": 60,
+     "renderTime": 60,
+     "loadTime": 0,
+     "paintTime": 42.80000019073486,
+     "presentationTime": 60,
+     "size": 273,
+     "el": "P#texte",
+     "url": ""
+    },
+    {
+     "startTime": 76,
+     "renderTime": 76,
+     "loadTime": 43.40000009536743,
+     "paintTime": 43.5,
+     "presentationTime": 76,
+     "size": 120000,
+     "el": "IMG#entiere",
+     "url": "http://127.0.0.1:51194/img/bruit-400x300.png"
+    }
+   ],
+   "paint": [
+    {
+     "name": "first-paint",
+     "startTime": 60,
+     "paintTime": 42.80000019073486,
+     "presentationTime": 60
+    },
+    {
+     "name": "first-contentful-paint",
+     "startTime": 60,
+     "paintTime": 42.80000019073486,
+     "presentationTime": 60
+    }
+   ],
+   "erreurs": [],
+   "wv": null,
+   "iw": 800,
+   "ih": 600,
+   "cw": 800,
+   "dpr": 1,
+   "boites": [],
+   "images": [
+    {
+     "id": "coupee",
+     "nw": 700,
+     "nh": 500
+    },
+    {
+     "id": "entiere",
+     "nw": 400,
+     "nh": 300
+    }
+   ]
+  },
+  {
+   "moteur": "chrome",
+   "passage": 1,
+   "cas": "agrandie-seule",
+   "erreursPage": [],
+   "lcp": [
+    {
+     "startTime": 60,
+     "renderTime": 60,
+     "loadTime": 4.799999713897705,
+     "paintTime": 44.09999990463257,
+     "presentationTime": 60,
+     "size": 10000,
+     "el": "IMG#agrandie",
+     "url": "http://127.0.0.1:51194/img/bruit-100x100.png"
+    }
+   ],
+   "paint": [
+    {
+     "name": "first-paint",
+     "startTime": 60,
+     "paintTime": 44.09999990463257,
+     "presentationTime": 60
+    },
+    {
+     "name": "first-contentful-paint",
+     "startTime": 60,
+     "paintTime": 44.09999990463257,
+     "presentationTime": 60
+    }
+   ],
+   "erreurs": [],
+   "wv": null,
+   "iw": 800,
+   "ih": 600,
+   "cw": 800,
+   "dpr": 1,
+   "boites": [],
+   "images": [
+    {
+     "id": "agrandie",
+     "nw": 100,
+     "nh": 100
+    }
+   ]
+  },
+  {
+   "moteur": "chrome",
+   "passage": 1,
+   "cas": "agrandie",
+   "erreursPage": [],
+   "lcp": [
+    {
+     "startTime": 60,
+     "renderTime": 60,
+     "loadTime": 4.199999809265137,
+     "paintTime": 42,
+     "presentationTime": 60,
+     "size": 10000,
+     "el": "IMG#agrandie",
+     "url": "http://127.0.0.1:51194/img/bruit-100x100.png"
+    },
+    {
+     "startTime": 76,
+     "renderTime": 76,
+     "loadTime": 42.5,
+     "paintTime": 42.59999990463257,
+     "presentationTime": 76,
+     "size": 60000,
+     "el": "IMG#native",
+     "url": "http://127.0.0.1:51194/img/bruit-300x200.png"
+    }
+   ],
+   "paint": [
+    {
+     "name": "first-paint",
+     "startTime": 60,
+     "paintTime": 42,
+     "presentationTime": 60
+    },
+    {
+     "name": "first-contentful-paint",
+     "startTime": 60,
+     "paintTime": 42,
+     "presentationTime": 60
+    }
+   ],
+   "erreurs": [],
+   "wv": null,
+   "iw": 800,
+   "ih": 600,
+   "cw": 800,
+   "dpr": 1,
+   "boites": [],
+   "images": [
+    {
+     "id": "agrandie",
+     "nw": 100,
+     "nh": 100
+    },
+    {
+     "id": "native",
+     "nw": 300,
+     "nh": 200
+    }
+   ]
+  },
+  {
+   "moteur": "chrome",
+   "passage": 1,
+   "cas": "agrandie-coupee",
+   "erreursPage": [],
+   "lcp": [
+    {
+     "startTime": 44,
+     "renderTime": 44,
+     "loadTime": 4,
+     "paintTime": 39.09999990463257,
+     "presentationTime": 44,
+     "size": 5000,
+     "el": "IMG#agrandie",
+     "url": "http://127.0.0.1:51194/img/bruit-100x100.png"
+    }
+   ],
+   "paint": [
+    {
+     "name": "first-paint",
+     "startTime": 44,
+     "paintTime": 39.09999990463257,
+     "presentationTime": 44
+    },
+    {
+     "name": "first-contentful-paint",
+     "startTime": 44,
+     "paintTime": 39.09999990463257,
+     "presentationTime": 44
+    }
+   ],
+   "erreurs": [],
+   "wv": null,
+   "iw": 800,
+   "ih": 600,
+   "cw": 800,
+   "dpr": 1,
+   "boites": [],
+   "images": [
+    {
+     "id": "agrandie",
+     "nw": 100,
+     "nh": 100
+    }
+   ]
+  },
+  {
+   "moteur": "chrome",
+   "passage": 1,
+   "cas": "uni-meme-origine",
+   "erreursPage": [],
+   "lcp": [
+    {
+     "startTime": 60,
+     "renderTime": 60,
+     "loadTime": 0,
+     "paintTime": 44.5,
+     "presentationTime": 60,
+     "size": 294,
+     "el": "P#texte",
+     "url": ""
+    }
+   ],
+   "paint": [
+    {
+     "name": "first-paint",
+     "startTime": 60,
+     "paintTime": 44.5,
+     "presentationTime": 60
+    },
+    {
+     "name": "first-contentful-paint",
+     "startTime": 60,
+     "paintTime": 44.5,
+     "presentationTime": 60
+    }
+   ],
+   "erreurs": [],
+   "wv": null,
+   "iw": 800,
+   "ih": 600,
+   "cw": 800,
+   "dpr": 1,
+   "boites": [],
+   "images": [
+    {
+     "id": "uni",
+     "nw": 400,
+     "nh": 300
+    }
+   ]
+  },
+  {
+   "moteur": "chrome",
+   "passage": 1,
+   "cas": "uni-autre-origine",
+   "erreursPage": [],
+   "lcp": [
+    {
+     "startTime": 60,
+     "renderTime": 60,
+     "loadTime": 3.799999713897705,
+     "paintTime": 45,
+     "presentationTime": 60,
+     "size": 120000,
+     "el": "IMG#uni",
+     "url": "http://localhost:51195/img/uni-400x300.png"
+    }
+   ],
+   "paint": [
+    {
+     "name": "first-paint",
+     "startTime": 60,
+     "paintTime": 45,
+     "presentationTime": 60
+    },
+    {
+     "name": "first-contentful-paint",
+     "startTime": 60,
+     "paintTime": 45,
+     "presentationTime": 60
+    }
+   ],
+   "erreurs": [],
+   "wv": null,
+   "iw": 800,
+   "ih": 600,
+   "cw": 800,
+   "dpr": 1,
+   "boites": [],
+   "images": [
+    {
+     "id": "uni",
+     "nw": 400,
+     "nh": 300
+    }
+   ]
+  },
+  {
+   "moteur": "chrome",
+   "passage": 1,
+   "cas": "uni-autre-origine-cors",
+   "erreursPage": [],
+   "lcp": [
+    {
+     "startTime": 48,
+     "renderTime": 48,
+     "loadTime": 0,
+     "paintTime": 34.90000009536743,
+     "presentationTime": 48,
+     "size": 294,
+     "el": "P#texte",
+     "url": ""
+    }
+   ],
+   "paint": [
+    {
+     "name": "first-paint",
+     "startTime": 48,
+     "paintTime": 34.90000009536743,
+     "presentationTime": 48
+    },
+    {
+     "name": "first-contentful-paint",
+     "startTime": 48,
+     "paintTime": 34.90000009536743,
+     "presentationTime": 48
+    }
+   ],
+   "erreurs": [],
+   "wv": null,
+   "iw": 800,
+   "ih": 600,
+   "cw": 800,
+   "dpr": 1,
+   "boites": [],
+   "images": [
+    {
+     "id": "uni",
+     "nw": 400,
+     "nh": 300
+    }
+   ]
+  },
+  {
+   "moteur": "firefox",
+   "passage": 1,
+   "cas": "instant-image",
+   "erreursPage": [],
+   "lcp": [
+    {
+     "startTime": 57,
+     "renderTime": 57,
+     "loadTime": 0,
+     "paintTime": 57,
+     "presentationTime": null,
+     "size": 264,
+     "el": "P#texte",
+     "url": ""
+    },
+    {
+     "startTime": 80,
+     "renderTime": 80,
+     "loadTime": 69,
+     "paintTime": 80,
+     "presentationTime": null,
+     "size": 120000,
+     "el": "IMG#hero",
+     "url": "http://127.0.0.1:51194/img/bruit-400x300.png"
+    }
+   ],
+   "paint": [
+    {
+     "name": "first-contentful-paint",
+     "startTime": 57,
+     "paintTime": 57,
+     "presentationTime": null
+    }
+   ],
+   "erreurs": [],
+   "wv": null,
+   "iw": 800,
+   "ih": 600,
+   "cw": 800,
+   "dpr": 1,
+   "boites": [],
+   "images": [
+    {
+     "id": "hero",
+     "nw": 400,
+     "nh": 300
+    }
+   ]
+  },
+  {
+   "moteur": "firefox",
+   "passage": 1,
+   "cas": "instant-texte",
+   "erreursPage": [],
+   "lcp": [
+    {
+     "startTime": 8,
+     "renderTime": 8,
+     "loadTime": 0,
+     "paintTime": 8,
+     "presentationTime": null,
+     "size": 31465,
+     "el": "P#grand",
+     "url": ""
+    }
+   ],
+   "paint": [
+    {
+     "name": "first-contentful-paint",
+     "startTime": 8,
+     "paintTime": 8,
+     "presentationTime": null
+    }
+   ],
+   "erreurs": [],
+   "wv": null,
+   "iw": 800,
+   "ih": 600,
+   "cw": 800,
+   "dpr": 1,
+   "boites": [
+    {
+     "id": "grand",
+     "haut": 0,
+     "bas": 288,
+     "largeur": 780
+    }
+   ],
+   "images": []
+  },
+  {
+   "moteur": "firefox",
+   "passage": 1,
+   "cas": "texte-contre-image",
+   "erreursPage": [],
+   "lcp": [
+    {
+     "startTime": 21,
+     "renderTime": 21,
+     "loadTime": 9,
+     "paintTime": 21,
+     "presentationTime": null,
+     "size": 120000,
+     "el": "IMG#image",
+     "url": "http://127.0.0.1:51194/img/bruit-400x300.png"
+    }
+   ],
+   "paint": [
+    {
+     "name": "first-contentful-paint",
+     "startTime": 21,
+     "paintTime": 21,
+     "presentationTime": null
+    }
+   ],
+   "erreurs": [],
+   "wv": null,
+   "iw": 800,
+   "ih": 600,
+   "cw": 800,
+   "dpr": 1,
+   "boites": [
+    {
+     "id": "grand",
+     "haut": 0,
+     "bas": 288,
+     "largeur": 780
+    },
+    {
+     "id": "image",
+     "haut": 288,
+     "bas": 588,
+     "largeur": 400
+    }
+   ],
+   "images": [
+    {
+     "id": "image",
+     "nw": 400,
+     "nh": 300
+    }
+   ]
+  },
+  {
+   "moteur": "firefox",
+   "passage": 1,
+   "cas": "iframe-temoin",
+   "erreursPage": [],
+   "lcp": [
+    {
+     "startTime": 24,
+     "renderTime": 24,
+     "loadTime": 11,
+     "paintTime": 24,
+     "presentationTime": null,
+     "size": 175000,
+     "el": "IMG#grande",
+     "url": "http://127.0.0.1:51194/img/bruit-500x350.png"
+    }
+   ],
+   "paint": [
+    {
+     "name": "first-contentful-paint",
+     "startTime": 24,
+     "paintTime": 24,
+     "presentationTime": null
+    }
+   ],
+   "erreurs": [],
+   "wv": [
+    {
+     "value": 24,
+     "el": "IMG#grande"
+    }
+   ],
+   "iw": 800,
+   "ih": 600,
+   "cw": 800,
+   "dpr": 1,
+   "boites": [],
+   "images": [
+    {
+     "id": "grande",
+     "nw": 500,
+     "nh": 350
+    }
+   ]
+  },
+  {
+   "moteur": "firefox",
+   "passage": 1,
+   "cas": "iframe-meme-site",
+   "erreursPage": [],
+   "lcp": [
+    {
+     "startTime": 19,
+     "renderTime": 19,
+     "loadTime": 0,
+     "paintTime": 19,
+     "presentationTime": null,
+     "size": 264,
+     "el": "P#petit",
+     "url": ""
+    }
+   ],
+   "paint": [
+    {
+     "name": "first-contentful-paint",
+     "startTime": 19,
+     "paintTime": 19,
+     "presentationTime": null
+    }
+   ],
+   "erreurs": [],
+   "wv": [
+    {
+     "value": 19,
+     "el": "P#petit"
+    }
+   ],
+   "iw": 800,
+   "ih": 600,
+   "cw": 800,
+   "dpr": 1,
+   "boites": [],
+   "images": [],
+   "cadre": {
+    "url": "http://127.0.0.1:51194/p/cadre.html",
+    "lcp": [
+     {
+      "startTime": 14,
+      "renderTime": 14,
+      "loadTime": 8,
+      "paintTime": 14,
+      "presentationTime": null,
+      "size": 175000,
+      "el": "IMG#grande",
+      "url": "http://127.0.0.1:51194/img/bruit-500x350.png"
+     }
+    ],
+    "paint": [
+     {
+      "name": "first-contentful-paint",
+      "startTime": 14,
+      "paintTime": 14,
+      "presentationTime": null
+     }
+    ],
+    "erreurs": [],
+    "wv": null,
+    "iw": 600,
+    "ih": 400,
+    "cw": 600,
+    "dpr": 1,
+    "boites": [],
+    "images": [
+     {
+      "id": "grande",
+      "nw": 500,
+      "nh": 350
+     }
+    ]
+   }
+  },
+  {
+   "moteur": "firefox",
+   "passage": 1,
+   "cas": "iframe-autre-site",
+   "erreursPage": [],
+   "lcp": [
+    {
+     "startTime": 35,
+     "renderTime": 35,
+     "loadTime": 0,
+     "paintTime": 35,
+     "presentationTime": null,
+     "size": 264,
+     "el": "P#petit",
+     "url": ""
+    }
+   ],
+   "paint": [
+    {
+     "name": "first-contentful-paint",
+     "startTime": 35,
+     "paintTime": 35,
+     "presentationTime": null
+    }
+   ],
+   "erreurs": [],
+   "wv": [
+    {
+     "value": 35,
+     "el": "P#petit"
+    }
+   ],
+   "iw": 800,
+   "ih": 600,
+   "cw": 800,
+   "dpr": 1,
+   "boites": [],
+   "images": [],
+   "cadre": {
+    "url": "http://localhost:51195/p/cadre.html",
+    "lcp": [
+     {
+      "startTime": 30,
+      "renderTime": 30,
+      "loadTime": 11,
+      "paintTime": 30,
+      "presentationTime": null,
+      "size": 175000,
+      "el": "IMG#grande",
+      "url": "http://localhost:51195/img/bruit-500x350.png"
+     }
+    ],
+    "paint": [
+     {
+      "name": "first-contentful-paint",
+      "startTime": 30,
+      "paintTime": 30,
+      "presentationTime": null
+     }
+    ],
+    "erreurs": [],
+    "wv": null,
+    "iw": 600,
+    "ih": 400,
+    "cw": 600,
+    "dpr": 1,
+    "boites": [],
+    "images": [
+     {
+      "id": "grande",
+      "nw": 500,
+      "nh": 350
+     }
+    ]
+   }
+  },
+  {
+   "moteur": "firefox",
+   "passage": 1,
+   "cas": "iframe-autre-site-retard",
+   "erreursPage": [],
+   "lcp": [
+    {
+     "startTime": 22,
+     "renderTime": 22,
+     "loadTime": 0,
+     "paintTime": 22,
+     "presentationTime": null,
+     "size": 264,
+     "el": "P#petit",
+     "url": ""
+    }
+   ],
+   "paint": [
+    {
+     "name": "first-contentful-paint",
+     "startTime": 22,
+     "paintTime": 22,
+     "presentationTime": null
+    }
+   ],
+   "erreurs": [],
+   "wv": [
+    {
+     "value": 22,
+     "el": "P#petit"
+    }
+   ],
+   "iw": 800,
+   "ih": 600,
+   "cw": 800,
+   "dpr": 1,
+   "boites": [],
+   "images": [],
+   "cadre": {
+    "url": "http://localhost:51195/p/cadre-retard.html",
+    "lcp": [
+     {
+      "startTime": 332,
+      "renderTime": 332,
+      "loadTime": 329,
+      "paintTime": 332,
+      "presentationTime": null,
+      "size": 175000,
+      "el": "IMG#grande",
+      "url": "http://localhost:51195/img/bruit-500x350.png?retard=300"
+     }
+    ],
+    "paint": [
+     {
+      "name": "first-contentful-paint",
+      "startTime": 332,
+      "paintTime": 332,
+      "presentationTime": null
+     }
+    ],
+    "erreurs": [],
+    "wv": null,
+    "iw": 600,
+    "ih": 400,
+    "cw": 600,
+    "dpr": 1,
+    "boites": [],
+    "images": [
+     {
+      "id": "grande",
+      "nw": 500,
+      "nh": 350
+     }
+    ]
+   }
+  },
+  {
+   "moteur": "firefox",
+   "passage": 1,
+   "cas": "plein-viewport",
+   "erreursPage": [],
+   "lcp": [
+    {
+     "startTime": 15,
+     "renderTime": 15,
+     "loadTime": 0,
+     "paintTime": 15,
+     "presentationTime": null,
+     "size": 4420,
+     "el": "P#texte",
+     "url": ""
+    }
+   ],
+   "paint": [
+    {
+     "name": "first-contentful-paint",
+     "startTime": 15,
+     "paintTime": 15,
+     "presentationTime": null
+    }
+   ],
+   "erreurs": [],
+   "wv": null,
+   "iw": 800,
+   "ih": 600,
+   "cw": 800,
+   "dpr": 1,
+   "boites": [],
+   "images": [
+    {
+     "id": "plein",
+     "nw": 800,
+     "nh": 600
+    }
+   ]
+  },
+  {
+   "moteur": "firefox",
+   "passage": 1,
+   "cas": "presque-plein",
+   "erreursPage": [],
+   "lcp": [
+    {
+     "startTime": 27,
+     "renderTime": 27,
+     "loadTime": 26,
+     "paintTime": 27,
+     "presentationTime": null,
+     "size": 472000,
+     "el": "IMG#presque",
+     "url": "http://127.0.0.1:51194/img/bruit-800x590.png"
+    }
+   ],
+   "paint": [
+    {
+     "name": "first-contentful-paint",
+     "startTime": 27,
+     "paintTime": 27,
+     "presentationTime": null
+    }
+   ],
+   "erreurs": [],
+   "wv": null,
+   "iw": 800,
+   "ih": 600,
+   "cw": 800,
+   "dpr": 1,
+   "boites": [],
+   "images": [
+    {
+     "id": "presque",
+     "nw": 800,
+     "nh": 590
+    }
+   ]
+  },
+  {
+   "moteur": "firefox",
+   "passage": 1,
+   "cas": "fond-body",
+   "erreursPage": [],
+   "lcp": [
+    {
+     "startTime": 24,
+     "renderTime": 24,
+     "loadTime": 0,
+     "paintTime": 24,
+     "presentationTime": null,
+     "size": 264,
+     "el": "P#texte",
+     "url": ""
+    }
+   ],
+   "paint": [
+    {
+     "name": "first-contentful-paint",
+     "startTime": 24,
+     "paintTime": 24,
+     "presentationTime": null
+    }
+   ],
+   "erreurs": [],
+   "wv": null,
+   "iw": 800,
+   "ih": 600,
+   "cw": 800,
+   "dpr": 1,
+   "boites": [],
+   "images": []
+  },
+  {
+   "moteur": "firefox",
+   "passage": 1,
+   "cas": "fond-div",
+   "erreursPage": [],
+   "lcp": [
+    {
+     "startTime": 12,
+     "renderTime": 12,
+     "loadTime": 0,
+     "paintTime": 12,
+     "presentationTime": null,
+     "size": 264,
+     "el": "P#texte",
+     "url": ""
+    }
+   ],
+   "paint": [
+    {
+     "name": "first-contentful-paint",
+     "startTime": 12,
+     "paintTime": 12,
+     "presentationTime": null
+    }
+   ],
+   "erreurs": [],
+   "wv": null,
+   "iw": 800,
+   "ih": 600,
+   "cw": 800,
+   "dpr": 1,
+   "boites": [],
+   "images": []
+  },
+  {
+   "moteur": "firefox",
+   "passage": 1,
+   "cas": "svg-en-ligne",
+   "erreursPage": [],
+   "lcp": [
+    {
+     "startTime": 20,
+     "renderTime": 20,
+     "loadTime": 0,
+     "paintTime": 20,
+     "presentationTime": null,
+     "size": 264,
+     "el": "P#texte",
+     "url": ""
+    }
+   ],
+   "paint": [
+    {
+     "name": "first-contentful-paint",
+     "startTime": 20,
+     "paintTime": 20,
+     "presentationTime": null
+    }
+   ],
+   "erreurs": [],
+   "wv": null,
+   "iw": 800,
+   "ih": 600,
+   "cw": 800,
+   "dpr": 1,
+   "boites": [],
+   "images": []
+  },
+  {
+   "moteur": "firefox",
+   "passage": 1,
+   "cas": "svg-img",
+   "erreursPage": [],
+   "lcp": [
+    {
+     "startTime": 19,
+     "renderTime": 19,
+     "loadTime": 9,
+     "paintTime": 19,
+     "presentationTime": null,
+     "size": 200000,
+     "el": "IMG#vec",
+     "url": "http://127.0.0.1:51194/img/vecteur.svg"
+    }
+   ],
+   "paint": [
+    {
+     "name": "first-contentful-paint",
+     "startTime": 19,
+     "paintTime": 19,
+     "presentationTime": null
+    }
+   ],
+   "erreurs": [],
+   "wv": null,
+   "iw": 800,
+   "ih": 600,
+   "cw": 800,
+   "dpr": 1,
+   "boites": [],
+   "images": [
+    {
+     "id": "vec",
+     "nw": 500,
+     "nh": 400
+    }
+   ]
+  },
+  {
+   "moteur": "firefox",
+   "passage": 1,
+   "cas": "svg-image",
+   "erreursPage": [],
+   "lcp": [
+    {
+     "startTime": 23,
+     "renderTime": 23,
+     "loadTime": 10,
+     "paintTime": 23,
+     "presentationTime": null,
+     "size": 120000,
+     "el": "image#im",
+     "url": "http://127.0.0.1:51194/img/bruit-400x300.png"
+    }
+   ],
+   "paint": [
+    {
+     "name": "first-contentful-paint",
+     "startTime": 23,
+     "paintTime": 23,
+     "presentationTime": null
+    }
+   ],
+   "erreurs": [],
+   "wv": null,
+   "iw": 800,
+   "ih": 600,
+   "cw": 800,
+   "dpr": 1,
+   "boites": [],
+   "images": []
+  },
+  {
+   "moteur": "firefox",
+   "passage": 1,
+   "cas": "partiel-seule",
+   "erreursPage": [],
+   "lcp": [
+    {
+     "startTime": 22,
+     "renderTime": 22,
+     "loadTime": 12,
+     "paintTime": 22,
+     "presentationTime": null,
+     "size": 70000,
+     "el": "IMG#coupee",
+     "url": "http://127.0.0.1:51194/img/bruit-700x500.png"
+    }
+   ],
+   "paint": [
+    {
+     "name": "first-contentful-paint",
+     "startTime": 22,
+     "paintTime": 22,
+     "presentationTime": null
+    }
+   ],
+   "erreurs": [],
+   "wv": null,
+   "iw": 800,
+   "ih": 600,
+   "cw": 800,
+   "dpr": 1,
+   "boites": [],
+   "images": [
+    {
+     "id": "coupee",
+     "nw": 700,
+     "nh": 500
+    }
+   ]
+  },
+  {
+   "moteur": "firefox",
+   "passage": 1,
+   "cas": "partiel",
+   "erreursPage": [],
+   "lcp": [
+    {
+     "startTime": 12,
+     "renderTime": 12,
+     "loadTime": 0,
+     "paintTime": 12,
+     "presentationTime": null,
+     "size": 264,
+     "el": "P#texte",
+     "url": ""
+    },
+    {
+     "startTime": 29,
+     "renderTime": 29,
+     "loadTime": 18,
+     "paintTime": 29,
+     "presentationTime": null,
+     "size": 70000,
+     "el": "IMG#coupee",
+     "url": "http://127.0.0.1:51194/img/bruit-700x500.png"
+    },
+    {
+     "startTime": 29,
+     "renderTime": 29,
+     "loadTime": 18,
+     "paintTime": 29,
+     "presentationTime": null,
+     "size": 120000,
+     "el": "IMG#entiere",
+     "url": "http://127.0.0.1:51194/img/bruit-400x300.png"
+    }
+   ],
+   "paint": [
+    {
+     "name": "first-contentful-paint",
+     "startTime": 12,
+     "paintTime": 12,
+     "presentationTime": null
+    }
+   ],
+   "erreurs": [],
+   "wv": null,
+   "iw": 800,
+   "ih": 600,
+   "cw": 800,
+   "dpr": 1,
+   "boites": [],
+   "images": [
+    {
+     "id": "coupee",
+     "nw": 700,
+     "nh": 500
+    },
+    {
+     "id": "entiere",
+     "nw": 400,
+     "nh": 300
+    }
+   ]
+  },
+  {
+   "moteur": "firefox",
+   "passage": 1,
+   "cas": "agrandie-seule",
+   "erreursPage": [],
+   "lcp": [
+    {
+     "startTime": 22,
+     "renderTime": 22,
+     "loadTime": 7,
+     "paintTime": 22,
+     "presentationTime": null,
+     "size": 10000,
+     "el": "IMG#agrandie",
+     "url": "http://127.0.0.1:51194/img/bruit-100x100.png"
+    }
+   ],
+   "paint": [
+    {
+     "name": "first-contentful-paint",
+     "startTime": 22,
+     "paintTime": 22,
+     "presentationTime": null
+    }
+   ],
+   "erreurs": [],
+   "wv": null,
+   "iw": 800,
+   "ih": 600,
+   "cw": 800,
+   "dpr": 1,
+   "boites": [],
+   "images": [
+    {
+     "id": "agrandie",
+     "nw": 100,
+     "nh": 100
+    }
+   ]
+  },
+  {
+   "moteur": "firefox",
+   "passage": 1,
+   "cas": "agrandie",
+   "erreursPage": [],
+   "lcp": [
+    {
+     "startTime": 21,
+     "renderTime": 21,
+     "loadTime": 7,
+     "paintTime": 21,
+     "presentationTime": null,
+     "size": 10000,
+     "el": "IMG#agrandie",
+     "url": "http://127.0.0.1:51194/img/bruit-100x100.png"
+    },
+    {
+     "startTime": 21,
+     "renderTime": 21,
+     "loadTime": 9,
+     "paintTime": 21,
+     "presentationTime": null,
+     "size": 60000,
+     "el": "IMG#native",
+     "url": "http://127.0.0.1:51194/img/bruit-300x200.png"
+    }
+   ],
+   "paint": [
+    {
+     "name": "first-contentful-paint",
+     "startTime": 21,
+     "paintTime": 21,
+     "presentationTime": null
+    }
+   ],
+   "erreurs": [],
+   "wv": null,
+   "iw": 800,
+   "ih": 600,
+   "cw": 800,
+   "dpr": 1,
+   "boites": [],
+   "images": [
+    {
+     "id": "agrandie",
+     "nw": 100,
+     "nh": 100
+    },
+    {
+     "id": "native",
+     "nw": 300,
+     "nh": 200
+    }
+   ]
+  },
+  {
+   "moteur": "firefox",
+   "passage": 1,
+   "cas": "agrandie-coupee",
+   "erreursPage": [],
+   "lcp": [
+    {
+     "startTime": 23,
+     "renderTime": 23,
+     "loadTime": 7,
+     "paintTime": 23,
+     "presentationTime": null,
+     "size": 5000,
+     "el": "IMG#agrandie",
+     "url": "http://127.0.0.1:51194/img/bruit-100x100.png"
+    }
+   ],
+   "paint": [
+    {
+     "name": "first-contentful-paint",
+     "startTime": 23,
+     "paintTime": 23,
+     "presentationTime": null
+    }
+   ],
+   "erreurs": [],
+   "wv": null,
+   "iw": 800,
+   "ih": 600,
+   "cw": 800,
+   "dpr": 1,
+   "boites": [],
+   "images": [
+    {
+     "id": "agrandie",
+     "nw": 100,
+     "nh": 100
+    }
+   ]
+  },
+  {
+   "moteur": "firefox",
+   "passage": 1,
+   "cas": "uni-meme-origine",
+   "erreursPage": [],
+   "lcp": [
+    {
+     "startTime": 18,
+     "renderTime": 18,
+     "loadTime": 8,
+     "paintTime": 18,
+     "presentationTime": null,
+     "size": 120000,
+     "el": "IMG#uni",
+     "url": "http://127.0.0.1:51194/img/uni-400x300.png"
+    }
+   ],
+   "paint": [
+    {
+     "name": "first-contentful-paint",
+     "startTime": 18,
+     "paintTime": 18,
+     "presentationTime": null
+    }
+   ],
+   "erreurs": [],
+   "wv": null,
+   "iw": 800,
+   "ih": 600,
+   "cw": 800,
+   "dpr": 1,
+   "boites": [],
+   "images": [
+    {
+     "id": "uni",
+     "nw": 400,
+     "nh": 300
+    }
+   ]
+  },
+  {
+   "moteur": "firefox",
+   "passage": 1,
+   "cas": "uni-autre-origine",
+   "erreursPage": [],
+   "lcp": [
+    {
+     "startTime": 8,
+     "renderTime": 8,
+     "loadTime": 7,
+     "paintTime": 8,
+     "presentationTime": null,
+     "size": 120000,
+     "el": "IMG#uni",
+     "url": "http://localhost:51195/img/uni-400x300.png"
+    }
+   ],
+   "paint": [
+    {
+     "name": "first-contentful-paint",
+     "startTime": 8,
+     "paintTime": 8,
+     "presentationTime": null
+    }
+   ],
+   "erreurs": [],
+   "wv": null,
+   "iw": 800,
+   "ih": 600,
+   "cw": 800,
+   "dpr": 1,
+   "boites": [],
+   "images": [
+    {
+     "id": "uni",
+     "nw": 400,
+     "nh": 300
+    }
+   ]
+  },
+  {
+   "moteur": "firefox",
+   "passage": 1,
+   "cas": "uni-autre-origine-cors",
+   "erreursPage": [],
+   "lcp": [
+    {
+     "startTime": 20,
+     "renderTime": 20,
+     "loadTime": 8,
+     "paintTime": 20,
+     "presentationTime": null,
+     "size": 120000,
+     "el": "IMG#uni",
+     "url": "http://localhost:51195/img/uni-400x300.png?cors=1"
+    }
+   ],
+   "paint": [
+    {
+     "name": "first-contentful-paint",
+     "startTime": 20,
+     "paintTime": 20,
+     "presentationTime": null
+    }
+   ],
+   "erreurs": [],
+   "wv": null,
+   "iw": 800,
+   "ih": 600,
+   "cw": 800,
+   "dpr": 1,
+   "boites": [],
+   "images": [
+    {
+     "id": "uni",
+     "nw": 400,
+     "nh": 300
+    }
+   ]
+  },
+  {
+   "moteur": "webkit",
+   "passage": 1,
+   "cas": "instant-image",
+   "erreursPage": [],
+   "lcp": [
+    {
+     "startTime": 139,
+     "renderTime": 139,
+     "loadTime": 0,
+     "paintTime": 139,
+     "presentationTime": null,
+     "size": 280,
+     "el": "P#texte",
+     "url": ""
+    },
+    {
+     "startTime": 152,
+     "renderTime": 152,
+     "loadTime": 24,
+     "paintTime": 152,
+     "presentationTime": null,
+     "size": 120000,
+     "el": "IMG#hero",
+     "url": "http://127.0.0.1:51194/img/bruit-400x300.png"
+    }
+   ],
+   "paint": [
+    {
+     "name": "first-contentful-paint",
+     "startTime": 139,
+     "paintTime": "absent",
+     "presentationTime": "absent"
+    }
+   ],
+   "erreurs": [],
+   "wv": null,
+   "iw": 800,
+   "ih": 600,
+   "cw": 800,
+   "dpr": 1,
+   "boites": [],
+   "images": [
+    {
+     "id": "hero",
+     "nw": 400,
+     "nh": 300
+    }
+   ]
+  },
+  {
+   "moteur": "webkit",
+   "passage": 1,
+   "cas": "instant-texte",
+   "erreursPage": [],
+   "lcp": [
+    {
+     "startTime": 13,
+     "renderTime": 13,
+     "loadTime": 0,
+     "paintTime": 13,
+     "presentationTime": null,
+     "size": 210492,
+     "el": "P#grand",
+     "url": ""
+    }
+   ],
+   "paint": [
+    {
+     "name": "first-contentful-paint",
+     "startTime": 13,
+     "paintTime": "absent",
+     "presentationTime": "absent"
+    }
+   ],
+   "erreurs": [],
+   "wv": null,
+   "iw": 800,
+   "ih": 600,
+   "cw": 800,
+   "dpr": 1,
+   "boites": [
+    {
+     "id": "grand",
+     "haut": 0,
+     "bas": 288,
+     "largeur": 780
+    }
+   ],
+   "images": []
+  },
+  {
+   "moteur": "webkit",
+   "passage": 1,
+   "cas": "texte-contre-image",
+   "erreursPage": [],
+   "lcp": [
+    {
+     "startTime": 19,
+     "renderTime": 19,
+     "loadTime": 0,
+     "paintTime": 19,
+     "presentationTime": null,
+     "size": 210492,
+     "el": "P#grand",
+     "url": ""
+    }
+   ],
+   "paint": [
+    {
+     "name": "first-contentful-paint",
+     "startTime": 19,
+     "paintTime": "absent",
+     "presentationTime": "absent"
+    }
+   ],
+   "erreurs": [],
+   "wv": null,
+   "iw": 800,
+   "ih": 600,
+   "cw": 800,
+   "dpr": 1,
+   "boites": [
+    {
+     "id": "grand",
+     "haut": 0,
+     "bas": 288,
+     "largeur": 780
+    },
+    {
+     "id": "image",
+     "haut": 288,
+     "bas": 588,
+     "largeur": 400
+    }
+   ],
+   "images": [
+    {
+     "id": "image",
+     "nw": 400,
+     "nh": 300
+    }
+   ]
+  },
+  {
+   "moteur": "webkit",
+   "passage": 1,
+   "cas": "iframe-temoin",
+   "erreursPage": [],
+   "lcp": [
+    {
+     "startTime": 27,
+     "renderTime": 27,
+     "loadTime": 0,
+     "paintTime": 27,
+     "presentationTime": null,
+     "size": 260,
+     "el": "P#petit",
+     "url": ""
+    },
+    {
+     "startTime": 44,
+     "renderTime": 44,
+     "loadTime": 10,
+     "paintTime": 44,
+     "presentationTime": null,
+     "size": 175000,
+     "el": "IMG#grande",
+     "url": "http://127.0.0.1:51194/img/bruit-500x350.png"
+    }
+   ],
+   "paint": [
+    {
+     "name": "first-contentful-paint",
+     "startTime": 27,
+     "paintTime": "absent",
+     "presentationTime": "absent"
+    }
+   ],
+   "erreurs": [],
+   "wv": [
+    {
+     "value": 27,
+     "el": "P#petit"
+    },
+    {
+     "value": 44,
+     "el": "IMG#grande"
+    }
+   ],
+   "iw": 800,
+   "ih": 600,
+   "cw": 800,
+   "dpr": 1,
+   "boites": [],
+   "images": [
+    {
+     "id": "grande",
+     "nw": 500,
+     "nh": 350
+    }
+   ]
+  },
+  {
+   "moteur": "webkit",
+   "passage": 1,
+   "cas": "iframe-meme-site",
+   "erreursPage": [],
+   "lcp": [
+    {
+     "startTime": 13,
+     "renderTime": 13,
+     "loadTime": 0,
+     "paintTime": 13,
+     "presentationTime": null,
+     "size": 260,
+     "el": "P#petit",
+     "url": ""
+    }
+   ],
+   "paint": [
+    {
+     "name": "first-contentful-paint",
+     "startTime": 13,
+     "paintTime": "absent",
+     "presentationTime": "absent"
+    }
+   ],
+   "erreurs": [],
+   "wv": [
+    {
+     "value": 13,
+     "el": "P#petit"
+    }
+   ],
+   "iw": 800,
+   "ih": 600,
+   "cw": 800,
+   "dpr": 1,
+   "boites": [],
+   "images": [],
+   "cadre": {
+    "url": "http://127.0.0.1:51194/p/cadre.html",
+    "lcp": [
+     {
+      "startTime": 24,
+      "renderTime": 24,
+      "loadTime": 7,
+      "paintTime": 24,
+      "presentationTime": null,
+      "size": 175000,
+      "el": "IMG#grande",
+      "url": "http://127.0.0.1:51194/img/bruit-500x350.png"
+     }
+    ],
+    "paint": [
+     {
+      "name": "first-contentful-paint",
+      "startTime": 8,
+      "paintTime": "absent",
+      "presentationTime": "absent"
+     }
+    ],
+    "erreurs": [],
+    "wv": null,
+    "iw": 600,
+    "ih": 400,
+    "cw": 600,
+    "dpr": 1,
+    "boites": [],
+    "images": [
+     {
+      "id": "grande",
+      "nw": 500,
+      "nh": 350
+     }
+    ]
+   }
+  },
+  {
+   "moteur": "webkit",
+   "passage": 1,
+   "cas": "iframe-autre-site",
+   "erreursPage": [],
+   "lcp": [
+    {
+     "startTime": 26,
+     "renderTime": 26,
+     "loadTime": 0,
+     "paintTime": 26,
+     "presentationTime": null,
+     "size": 260,
+     "el": "P#petit",
+     "url": ""
+    }
+   ],
+   "paint": [
+    {
+     "name": "first-contentful-paint",
+     "startTime": 26,
+     "paintTime": "absent",
+     "presentationTime": "absent"
+    }
+   ],
+   "erreurs": [],
+   "wv": [
+    {
+     "value": 26,
+     "el": "P#petit"
+    }
+   ],
+   "iw": 800,
+   "ih": 600,
+   "cw": 800,
+   "dpr": 1,
+   "boites": [],
+   "images": [],
+   "cadre": {
+    "url": "http://localhost:51195/p/cadre.html",
+    "lcp": [],
+    "paint": [],
+    "erreurs": [],
+    "wv": null,
+    "iw": 600,
+    "ih": 400,
+    "cw": 600,
+    "dpr": 1,
+    "boites": [],
+    "images": [
+     {
+      "id": "grande",
+      "nw": 500,
+      "nh": 350
+     }
+    ]
+   }
+  },
+  {
+   "moteur": "webkit",
+   "passage": 1,
+   "cas": "iframe-autre-site-retard",
+   "erreursPage": [],
+   "lcp": [
+    {
+     "startTime": 16,
+     "renderTime": 16,
+     "loadTime": 0,
+     "paintTime": 16,
+     "presentationTime": null,
+     "size": 260,
+     "el": "P#petit",
+     "url": ""
+    }
+   ],
+   "paint": [
+    {
+     "name": "first-contentful-paint",
+     "startTime": 16,
+     "paintTime": "absent",
+     "presentationTime": "absent"
+    }
+   ],
+   "erreurs": [],
+   "wv": [
+    {
+     "value": 16,
+     "el": "P#petit"
+    }
+   ],
+   "iw": 800,
+   "ih": 600,
+   "cw": 800,
+   "dpr": 1,
+   "boites": [],
+   "images": [],
+   "cadre": {
+    "url": "http://localhost:51195/p/cadre-retard.html",
+    "lcp": [],
+    "paint": [],
+    "erreurs": [],
+    "wv": null,
+    "iw": 600,
+    "ih": 400,
+    "cw": 600,
+    "dpr": 1,
+    "boites": [],
+    "images": [
+     {
+      "id": "grande",
+      "nw": 500,
+      "nh": 350
+     }
+    ]
+   }
+  },
+  {
+   "moteur": "webkit",
+   "passage": 1,
+   "cas": "plein-viewport",
+   "erreursPage": [],
+   "lcp": [
+    {
+     "startTime": 10,
+     "renderTime": 10,
+     "loadTime": 0,
+     "paintTime": 10,
+     "presentationTime": null,
+     "size": 4577,
+     "el": "P#texte",
+     "url": ""
+    }
+   ],
+   "paint": [
+    {
+     "name": "first-contentful-paint",
+     "startTime": 10,
+     "paintTime": "absent",
+     "presentationTime": "absent"
+    }
+   ],
+   "erreurs": [],
+   "wv": null,
+   "iw": 800,
+   "ih": 600,
+   "cw": 800,
+   "dpr": 1,
+   "boites": [],
+   "images": [
+    {
+     "id": "plein",
+     "nw": 800,
+     "nh": 600
+    }
+   ]
+  },
+  {
+   "moteur": "webkit",
+   "passage": 1,
+   "cas": "presque-plein",
+   "erreursPage": [],
+   "lcp": [
+    {
+     "startTime": 40,
+     "renderTime": 40,
+     "loadTime": 12,
+     "paintTime": 40,
+     "presentationTime": null,
+     "size": 472000,
+     "el": "IMG#presque",
+     "url": "http://127.0.0.1:51194/img/bruit-800x590.png"
+    }
+   ],
+   "paint": [
+    {
+     "name": "first-contentful-paint",
+     "startTime": 26,
+     "paintTime": "absent",
+     "presentationTime": "absent"
+    }
+   ],
+   "erreurs": [],
+   "wv": null,
+   "iw": 800,
+   "ih": 600,
+   "cw": 800,
+   "dpr": 1,
+   "boites": [],
+   "images": [
+    {
+     "id": "presque",
+     "nw": 800,
+     "nh": 590
+    }
+   ]
+  },
+  {
+   "moteur": "webkit",
+   "passage": 1,
+   "cas": "fond-body",
+   "erreursPage": [],
+   "lcp": [
+    {
+     "startTime": 25,
+     "renderTime": 25,
+     "loadTime": 0,
+     "paintTime": 25,
+     "presentationTime": null,
+     "size": 260,
+     "el": "P#texte",
+     "url": ""
+    },
+    {
+     "startTime": 40,
+     "renderTime": 40,
+     "loadTime": 26,
+     "paintTime": 40,
+     "presentationTime": null,
+     "size": 120000,
+     "el": "HTML#",
+     "url": "http://127.0.0.1:51194/img/bruit-400x300.png"
+    }
+   ],
+   "paint": [
+    {
+     "name": "first-contentful-paint",
+     "startTime": 25,
+     "paintTime": "absent",
+     "presentationTime": "absent"
+    }
+   ],
+   "erreurs": [],
+   "wv": null,
+   "iw": 800,
+   "ih": 600,
+   "cw": 800,
+   "dpr": 1,
+   "boites": [],
+   "images": []
+  },
+  {
+   "moteur": "webkit",
+   "passage": 1,
+   "cas": "fond-div",
+   "erreursPage": [],
+   "lcp": [
+    {
+     "startTime": 20,
+     "renderTime": 20,
+     "loadTime": 0,
+     "paintTime": 20,
+     "presentationTime": null,
+     "size": 280,
+     "el": "P#texte",
+     "url": ""
+    },
+    {
+     "startTime": 36.00000000000001,
+     "renderTime": 36.00000000000001,
+     "loadTime": 7,
+     "paintTime": 36.00000000000001,
+     "presentationTime": null,
+     "size": 120000,
+     "el": "DIV#fond",
+     "url": "http://127.0.0.1:51194/img/bruit-400x300.png"
+    }
+   ],
+   "paint": [
+    {
+     "name": "first-contentful-paint",
+     "startTime": 20,
+     "paintTime": "absent",
+     "presentationTime": "absent"
+    }
+   ],
+   "erreurs": [],
+   "wv": null,
+   "iw": 800,
+   "ih": 600,
+   "cw": 800,
+   "dpr": 1,
+   "boites": [],
+   "images": []
+  },
+  {
+   "moteur": "webkit",
+   "passage": 1,
+   "cas": "svg-en-ligne",
+   "erreursPage": [],
+   "lcp": [
+    {
+     "startTime": 23,
+     "renderTime": 23,
+     "loadTime": 0,
+     "paintTime": 23,
+     "presentationTime": null,
+     "size": 280,
+     "el": "P#texte",
+     "url": ""
+    }
+   ],
+   "paint": [
+    {
+     "name": "first-contentful-paint",
+     "startTime": 23,
+     "paintTime": "absent",
+     "presentationTime": "absent"
+    }
+   ],
+   "erreurs": [],
+   "wv": null,
+   "iw": 800,
+   "ih": 600,
+   "cw": 800,
+   "dpr": 1,
+   "boites": [],
+   "images": []
+  },
+  {
+   "moteur": "webkit",
+   "passage": 1,
+   "cas": "svg-img",
+   "erreursPage": [],
+   "lcp": [
+    {
+     "startTime": 26,
+     "renderTime": 26,
+     "loadTime": 0,
+     "paintTime": 26,
+     "presentationTime": null,
+     "size": 280,
+     "el": "P#texte",
+     "url": ""
+    },
+    {
+     "startTime": 40,
+     "renderTime": 40,
+     "loadTime": 9,
+     "paintTime": 40,
+     "presentationTime": null,
+     "size": 200000,
+     "el": "IMG#vec",
+     "url": "http://127.0.0.1:51194/img/vecteur.svg"
+    }
+   ],
+   "paint": [
+    {
+     "name": "first-contentful-paint",
+     "startTime": 26,
+     "paintTime": "absent",
+     "presentationTime": "absent"
+    }
+   ],
+   "erreurs": [],
+   "wv": null,
+   "iw": 800,
+   "ih": 600,
+   "cw": 800,
+   "dpr": 1,
+   "boites": [],
+   "images": [
+    {
+     "id": "vec",
+     "nw": 500,
+     "nh": 400
+    }
+   ]
+  },
+  {
+   "moteur": "webkit",
+   "passage": 1,
+   "cas": "svg-image",
+   "erreursPage": [],
+   "lcp": [
+    {
+     "startTime": 26,
+     "renderTime": 26,
+     "loadTime": 0,
+     "paintTime": 26,
+     "presentationTime": null,
+     "size": 280,
+     "el": "P#texte",
+     "url": ""
+    },
+    {
+     "startTime": 40,
+     "renderTime": 40,
+     "loadTime": 7,
+     "paintTime": 40,
+     "presentationTime": null,
+     "size": 120000,
+     "el": "image#im",
+     "url": "http://127.0.0.1:51194/img/bruit-400x300.png"
+    }
+   ],
+   "paint": [
+    {
+     "name": "first-contentful-paint",
+     "startTime": 26,
+     "paintTime": "absent",
+     "presentationTime": "absent"
+    }
+   ],
+   "erreurs": [],
+   "wv": null,
+   "iw": 800,
+   "ih": 600,
+   "cw": 800,
+   "dpr": 1,
+   "boites": [],
+   "images": []
+  },
+  {
+   "moteur": "webkit",
+   "passage": 1,
+   "cas": "partiel-seule",
+   "erreursPage": [],
+   "lcp": [
+    {
+     "startTime": 25,
+     "renderTime": 25,
+     "loadTime": 0,
+     "paintTime": 25,
+     "presentationTime": null,
+     "size": 260,
+     "el": "P#texte",
+     "url": ""
+    },
+    {
+     "startTime": 40,
+     "renderTime": 40,
+     "loadTime": 11,
+     "paintTime": 40,
+     "presentationTime": null,
+     "size": 70000,
+     "el": "IMG#coupee",
+     "url": "http://127.0.0.1:51194/img/bruit-700x500.png"
+    }
+   ],
+   "paint": [
+    {
+     "name": "first-contentful-paint",
+     "startTime": 25,
+     "paintTime": "absent",
+     "presentationTime": "absent"
+    }
+   ],
+   "erreurs": [],
+   "wv": null,
+   "iw": 800,
+   "ih": 600,
+   "cw": 800,
+   "dpr": 1,
+   "boites": [],
+   "images": [
+    {
+     "id": "coupee",
+     "nw": 700,
+     "nh": 500
+    }
+   ]
+  },
+  {
+   "moteur": "webkit",
+   "passage": 1,
+   "cas": "partiel",
+   "erreursPage": [],
+   "lcp": [
+    {
+     "startTime": 25,
+     "renderTime": 25,
+     "loadTime": 0,
+     "paintTime": 25,
+     "presentationTime": null,
+     "size": 260,
+     "el": "P#texte",
+     "url": ""
+    },
+    {
+     "startTime": 40,
+     "renderTime": 40,
+     "loadTime": 12,
+     "paintTime": 40,
+     "presentationTime": null,
+     "size": 120000,
+     "el": "IMG#entiere",
+     "url": "http://127.0.0.1:51194/img/bruit-400x300.png"
+    }
+   ],
+   "paint": [
+    {
+     "name": "first-contentful-paint",
+     "startTime": 25,
+     "paintTime": "absent",
+     "presentationTime": "absent"
+    }
+   ],
+   "erreurs": [],
+   "wv": null,
+   "iw": 800,
+   "ih": 600,
+   "cw": 800,
+   "dpr": 1,
+   "boites": [],
+   "images": [
+    {
+     "id": "coupee",
+     "nw": 700,
+     "nh": 500
+    },
+    {
+     "id": "entiere",
+     "nw": 400,
+     "nh": 300
+    }
+   ]
+  },
+  {
+   "moteur": "webkit",
+   "passage": 1,
+   "cas": "agrandie-seule",
+   "erreursPage": [],
+   "lcp": [
+    {
+     "startTime": 12,
+     "renderTime": 12,
+     "loadTime": 0,
+     "paintTime": 12,
+     "presentationTime": null,
+     "size": 260,
+     "el": "P#texte",
+     "url": ""
+    },
+    {
+     "startTime": 28,
+     "renderTime": 28,
+     "loadTime": 5,
+     "paintTime": 28,
+     "presentationTime": null,
+     "size": 10000,
+     "el": "IMG#agrandie",
+     "url": "http://127.0.0.1:51194/img/bruit-100x100.png"
+    }
+   ],
+   "paint": [
+    {
+     "name": "first-contentful-paint",
+     "startTime": 12,
+     "paintTime": "absent",
+     "presentationTime": "absent"
+    }
+   ],
+   "erreurs": [],
+   "wv": null,
+   "iw": 800,
+   "ih": 600,
+   "cw": 800,
+   "dpr": 1,
+   "boites": [],
+   "images": [
+    {
+     "id": "agrandie",
+     "nw": 100,
+     "nh": 100
+    }
+   ]
+  },
+  {
+   "moteur": "webkit",
+   "passage": 1,
+   "cas": "agrandie",
+   "erreursPage": [],
+   "lcp": [
+    {
+     "startTime": 18,
+     "renderTime": 18,
+     "loadTime": 0,
+     "paintTime": 18,
+     "presentationTime": null,
+     "size": 260,
+     "el": "P#texte",
+     "url": ""
+    },
+    {
+     "startTime": 32,
+     "renderTime": 32,
+     "loadTime": 6,
+     "paintTime": 32,
+     "presentationTime": null,
+     "size": 60000,
+     "el": "IMG#native",
+     "url": "http://127.0.0.1:51194/img/bruit-300x200.png"
+    }
+   ],
+   "paint": [
+    {
+     "name": "first-contentful-paint",
+     "startTime": 18,
+     "paintTime": "absent",
+     "presentationTime": "absent"
+    }
+   ],
+   "erreurs": [],
+   "wv": null,
+   "iw": 800,
+   "ih": 600,
+   "cw": 800,
+   "dpr": 1,
+   "boites": [],
+   "images": [
+    {
+     "id": "agrandie",
+     "nw": 100,
+     "nh": 100
+    },
+    {
+     "id": "native",
+     "nw": 300,
+     "nh": 200
+    }
+   ]
+  },
+  {
+   "moteur": "webkit",
+   "passage": 1,
+   "cas": "agrandie-coupee",
+   "erreursPage": [],
+   "lcp": [
+    {
+     "startTime": 14,
+     "renderTime": 14,
+     "loadTime": 0,
+     "paintTime": 14,
+     "presentationTime": null,
+     "size": 260,
+     "el": "P#texte",
+     "url": ""
+    },
+    {
+     "startTime": 28,
+     "renderTime": 28,
+     "loadTime": 5,
+     "paintTime": 28,
+     "presentationTime": null,
+     "size": 5000,
+     "el": "IMG#agrandie",
+     "url": "http://127.0.0.1:51194/img/bruit-100x100.png"
+    }
+   ],
+   "paint": [
+    {
+     "name": "first-contentful-paint",
+     "startTime": 14,
+     "paintTime": "absent",
+     "presentationTime": "absent"
+    }
+   ],
+   "erreurs": [],
+   "wv": null,
+   "iw": 800,
+   "ih": 600,
+   "cw": 800,
+   "dpr": 1,
+   "boites": [],
+   "images": [
+    {
+     "id": "agrandie",
+     "nw": 100,
+     "nh": 100
+    }
+   ]
+  },
+  {
+   "moteur": "webkit",
+   "passage": 1,
+   "cas": "uni-meme-origine",
+   "erreursPage": [],
+   "lcp": [
+    {
+     "startTime": 12,
+     "renderTime": 12,
+     "loadTime": 0,
+     "paintTime": 12,
+     "presentationTime": null,
+     "size": 280,
+     "el": "P#texte",
+     "url": ""
+    },
+    {
+     "startTime": 28,
+     "renderTime": 28,
+     "loadTime": 5,
+     "paintTime": 28,
+     "presentationTime": null,
+     "size": 120000,
+     "el": "IMG#uni",
+     "url": "http://127.0.0.1:51194/img/uni-400x300.png"
+    }
+   ],
+   "paint": [
+    {
+     "name": "first-contentful-paint",
+     "startTime": 12,
+     "paintTime": "absent",
+     "presentationTime": "absent"
+    }
+   ],
+   "erreurs": [],
+   "wv": null,
+   "iw": 800,
+   "ih": 600,
+   "cw": 800,
+   "dpr": 1,
+   "boites": [],
+   "images": [
+    {
+     "id": "uni",
+     "nw": 400,
+     "nh": 300
+    }
+   ]
+  },
+  {
+   "moteur": "webkit",
+   "passage": 1,
+   "cas": "uni-autre-origine",
+   "erreursPage": [],
+   "lcp": [
+    {
+     "startTime": 12,
+     "renderTime": 12,
+     "loadTime": 0,
+     "paintTime": 12,
+     "presentationTime": null,
+     "size": 280,
+     "el": "P#texte",
+     "url": ""
+    },
+    {
+     "startTime": 28,
+     "renderTime": 28,
+     "loadTime": 6,
+     "paintTime": 28,
+     "presentationTime": null,
+     "size": 120000,
+     "el": "IMG#uni",
+     "url": "http://localhost:51195/img/uni-400x300.png"
+    }
+   ],
+   "paint": [
+    {
+     "name": "first-contentful-paint",
+     "startTime": 12,
+     "paintTime": "absent",
+     "presentationTime": "absent"
+    }
+   ],
+   "erreurs": [],
+   "wv": null,
+   "iw": 800,
+   "ih": 600,
+   "cw": 800,
+   "dpr": 1,
+   "boites": [],
+   "images": [
+    {
+     "id": "uni",
+     "nw": 400,
+     "nh": 300
+    }
+   ]
+  },
+  {
+   "moteur": "webkit",
+   "passage": 1,
+   "cas": "uni-autre-origine-cors",
+   "erreursPage": [],
+   "lcp": [
+    {
+     "startTime": 16,
+     "renderTime": 16,
+     "loadTime": 0,
+     "paintTime": 16,
+     "presentationTime": null,
+     "size": 280,
+     "el": "P#texte",
+     "url": ""
+    },
+    {
+     "startTime": 32,
+     "renderTime": 32,
+     "loadTime": 6,
+     "paintTime": 32,
+     "presentationTime": null,
+     "size": 120000,
+     "el": "IMG#uni",
+     "url": "http://localhost:51195/img/uni-400x300.png?cors=1"
+    }
+   ],
+   "paint": [
+    {
+     "name": "first-contentful-paint",
+     "startTime": 16,
+     "paintTime": "absent",
+     "presentationTime": "absent"
+    }
+   ],
+   "erreurs": [],
+   "wv": null,
+   "iw": 800,
+   "ih": 600,
+   "cw": 800,
+   "dpr": 1,
+   "boites": [],
+   "images": [
+    {
+     "id": "uni",
+     "nw": 400,
+     "nh": 300
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,20 @@
+{
+  "name": "banc-lcp-instant-iframe-taille-moteurs",
+  "version": "1.0.0",
+  "description": "Banc : instant rapporté par le LCP (presentationTime ou paintTime), LCP dans une iframe, taille comptée et exclusions (plein viewport, SVG, image coupée ou agrandie, entropie et CORS), Chrome, Firefox, WebKit",
+  "scripts": {
+    "banc": "bash run.sh"
+  },
+  "license": "MIT",
+  "type": "module",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/Eroan/bancs-webperf.git",
+    "directory": "lcp-instant-iframe-taille-moteurs"
+  },
+  "author": "Eroan Boyer (Agence Web Performance)",
+  "dependencies": {
+    "playwright": "1.65.0",
+    "web-vitals": "6.2.3"
+  }
+}
