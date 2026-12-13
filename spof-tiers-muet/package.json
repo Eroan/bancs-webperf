@@ -1,0 +1,11 @@
+{
+  "name": "banc-spof-tiers-muet",
+  "version": "1.0.0",
+  "description": "Banc : point de défaillance unique côté front. Une ressource tierce dont le serveur accepte la connexion sans jamais répondre (script synchrone, async blocking=render, feuille de style, async, defer, module), premier rendu, DOMContentLoaded et load dans Chrome, Firefox et WebKit",
+  "scripts": { "banc": "bash run.sh" },
+  "license": "MIT",
+  "type": "module",
+  "repository": { "type": "git", "url": "https://github.com/Eroan/bancs-webperf.git", "directory": "spof-tiers-muet" },
+  "author": "Eroan Boyer (Agence Web Performance)",
+  "dependencies": { "playwright": "1.65.0" }
+}

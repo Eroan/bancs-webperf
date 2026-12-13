@@ -53,6 +53,7 @@ qui en tire chaque chiffre.
 | [`ressources-masquees-telechargement/`](ressources-masquees-telechargement/) | Ce qu'un navigateur télécharge pour un élément en `display: none` ou dans un parent masqué : image, fond CSS, police, vidéo et poster selon `preload` et `loading`, iframe ; feuille à `media` non correspondant (demandée, non bloquante, `load` retardé) ; recalcul de style sous un parent masqué (Chrome 159, Firefox 159, WebKit 27.2) |
 | [`tailwind-source-bibliotheque/`](tailwind-source-bibliotheque/) | Tailwind CSS 4.3.5 : une bibliothèque sous `node_modules` qui déclare ses propres `@source` fait générer ses utilitaires, `source(none)` ne les retire pas, `@source not` oui |
 | [`sri-integrity-policy/`](sri-integrity-policy/) | Subresource Integrity (empreinte fausse, `crossorigin` absent, CORS absent, gzip, contenu modifié, algorithmes mêlés) et en-tête `Integrity-Policy` (blocage, report-only, rapports) : verdicts et messages de console (Chrome 159, Firefox 159, WebKit 27.2) |
+| [`spof-tiers-muet/`](spof-tiers-muet/) | Ressource tierce dont le serveur accepte la connexion sans jamais répondre : script synchrone, `async blocking="render"`, feuille de style, `async`, `defer`, module ; premier rendu, `DOMContentLoaded` et `load` sur 100 s ; requête mise en échec, adresse non routable (Chrome 159, Firefox 159, WebKit 27.2) |
 
 ## Principes communs
 
