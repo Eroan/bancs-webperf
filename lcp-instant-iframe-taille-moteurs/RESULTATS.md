@@ -12,6 +12,35 @@ Total : 660 chargements, 0 échec. Machine au départ : inactivité médiane 93.
 
 Poids des images produites par le serveur : image unie 400 × 300, 95 octets ; image de bruit 400 × 300, 120403 octets ; `vecteur.svg`, 4366 octets.
 
+## Cas
+
+Viewport 800 × 600, densité 1. Le « petit paragraphe » est un mot en 12 px.
+
+| Cas | Page |
+|---|---|
+| `instant-image` | image 400 × 300 et un mot |
+| `instant-texte` | paragraphe de 780 px de large, police de 40 px, plusieurs lignes, sans image |
+| `texte-contre-image` | le même paragraphe, suivi d'une image 400 × 300 entière dans le viewport |
+| `iframe-temoin` | grande image 500 × 350 dans la page, petit paragraphe |
+| `iframe-meme-site` | petit paragraphe ; iframe 600 × 400 de la même origine qui contient la grande image 500 × 350 |
+| `iframe-autre-site` | idem, iframe servie par un autre site |
+| `iframe-autre-site-retard` | idem, image du cadre servie après 300 ms |
+| `plein-viewport` | `<img>` 800 × 600 fixe sur tout le viewport, paragraphe par-dessus |
+| `presque-plein` | témoin : même image en 800 × 590 |
+| `fond-body` | fond 400 × 300 non répété sur `body`, petit paragraphe |
+| `fond-div` | même fond sur un `div` 400 × 300, petit paragraphe |
+| `svg-en-ligne` | `<svg>` en ligne de 500 × 400 fait de formes, petit paragraphe |
+| `svg-img` | fichier SVG chargé par `<img>` en 500 × 400, petit paragraphe |
+| `svg-image` | `<svg>` contenant un `<image>` 400 × 300, petit paragraphe |
+| `partiel-seule` | image 700 × 500 dont 700 × 100 dans le viewport, petit paragraphe |
+| `partiel` | la même, plus une image 400 × 300 entière |
+| `agrandie-seule` | image de 100 × 100 affichée en 400 × 400, petit paragraphe |
+| `agrandie` | la même, plus une image 300 × 200 à sa taille |
+| `agrandie-coupee` | image de 100 × 100 affichée en 400 × 400, dont 400 × 200 dans le viewport |
+| `uni-meme-origine` | image unie 400 × 300 de la même origine, petit paragraphe |
+| `uni-autre-origine` | même image servie par une autre origine, sans CORS |
+| `uni-autre-origine-cors` | même image d'une autre origine, avec `crossorigin` et `Access-Control-Allow-Origin` |
+
 ## 1. Instant rapporté
 
 Dernière entrée LCP de la page. Égalités à 0,05 ms près. Durées en ms, médiane [min, max].
