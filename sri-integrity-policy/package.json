@@ -1,0 +1,11 @@
+{
+  "name": "banc-sri-integrity-policy",
+  "version": "1.0.0",
+  "description": "Banc : Subresource Integrity (empreinte fausse, crossorigin absent, CORS absent, gzip, contenu modifié, algorithmes mêlés) et en-tête Integrity-Policy (blocage, report-only, rapports), verdicts et messages de console dans Chrome, Firefox et WebKit",
+  "scripts": { "banc": "bash run.sh" },
+  "license": "MIT",
+  "type": "module",
+  "repository": { "type": "git", "url": "https://github.com/Eroan/bancs-webperf.git", "directory": "sri-integrity-policy" },
+  "author": "Eroan Boyer (Agence Web Performance)",
+  "dependencies": { "playwright": "1.65.0" }
+}

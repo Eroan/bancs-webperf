@@ -1,0 +1,1755 @@
+{
+ "date": "2026-12-13T20:23:11.104Z",
+ "passages": 3,
+ "playwright": "1.65.0",
+ "versions": {
+  "chrome": "159.0.8154.58",
+  "firefox": "159.0",
+  "webkit": "27.2"
+ },
+ "mesures": [
+  {
+   "moteur": "chrome",
+   "passage": 1,
+   "cas": "empreinte juste, autre origine, crossorigin (témoin)",
+   "executes": [
+    "x"
+   ],
+   "rapports": [],
+   "reportingObserver": null,
+   "styleApplique": false,
+   "messages": []
+  },
+  {
+   "moteur": "chrome",
+   "passage": 1,
+   "cas": "empreinte fausse, même origine",
+   "executes": [],
+   "rapports": [],
+   "reportingObserver": null,
+   "styleApplique": false,
+   "messages": [
+    "error : Failed to find a valid digest in the 'integrity' attribute for resource '<site>/lib.js?c=x' with computed SHA-384 integrity '<empreinte>'. The resource has been blocked."
+   ]
+  },
+  {
+   "moteur": "chrome",
+   "passage": 1,
+   "cas": "empreinte fausse, autre origine, crossorigin",
+   "executes": [],
+   "rapports": [],
+   "reportingObserver": null,
+   "styleApplique": false,
+   "messages": [
+    "error : Failed to find a valid digest in the 'integrity' attribute for resource '<cdn>/lib.js?c=x' with computed SHA-384 integrity '<empreinte>'. The resource has been blocked."
+   ]
+  },
+  {
+   "moteur": "chrome",
+   "passage": 1,
+   "cas": "autre origine, empreinte juste, sans crossorigin",
+   "executes": [],
+   "rapports": [],
+   "reportingObserver": null,
+   "styleApplique": false,
+   "messages": [
+    "error : Subresource Integrity: The resource '<cdn>/lib.js?c=x' has an integrity attribute, but the resource requires the request to be CORS enabled to check the integrity, and it is not. The resource has been blocked because the integrity cannot be enforced."
+   ]
+  },
+  {
+   "moteur": "chrome",
+   "passage": 1,
+   "cas": "crossorigin, réponse sans Access-Control-Allow-Origin",
+   "executes": [],
+   "rapports": [],
+   "reportingObserver": null,
+   "styleApplique": false,
+   "messages": [
+    "error : Access to script at '<cdn>/lib.js?c=x&cors=0' from origin '<site>' has been blocked by CORS policy: No 'Access-Control-Allow-Origin' header is present on the requested resource.",
+    "error : Failed to load resource: net::ERR_FAILED"
+   ]
+  },
+  {
+   "moteur": "chrome",
+   "passage": 1,
+   "cas": "feuille de style à empreinte fausse",
+   "executes": [],
+   "rapports": [],
+   "reportingObserver": null,
+   "styleApplique": false,
+   "messages": [
+    "error : Failed to find a valid digest in the 'integrity' attribute for resource '<cdn>/style.css' with computed SHA-384 integrity '<empreinte>'. The resource has been blocked."
+   ]
+  },
+  {
+   "moteur": "chrome",
+   "passage": 1,
+   "cas": "feuille de style à empreinte juste (témoin)",
+   "executes": [],
+   "rapports": [],
+   "reportingObserver": null,
+   "styleApplique": true,
+   "messages": []
+  },
+  {
+   "moteur": "chrome",
+   "passage": 1,
+   "cas": "réponse gzip, empreinte du fichier non compressé",
+   "executes": [
+    "x"
+   ],
+   "rapports": [],
+   "reportingObserver": null,
+   "styleApplique": false,
+   "messages": []
+  },
+  {
+   "moteur": "chrome",
+   "passage": 1,
+   "cas": "commentaire ajouté en fin de fichier",
+   "executes": [],
+   "rapports": [],
+   "reportingObserver": null,
+   "styleApplique": false,
+   "messages": [
+    "error : Failed to find a valid digest in the 'integrity' attribute for resource '<cdn>/lib.js?c=x&ajout=1' with computed SHA-384 integrity '<empreinte>'. The resource has been blocked."
+   ]
+  },
+  {
+   "moteur": "chrome",
+   "passage": 1,
+   "cas": "SHA-256 juste et SHA-384 fausse",
+   "executes": [],
+   "rapports": [],
+   "reportingObserver": null,
+   "styleApplique": false,
+   "messages": [
+    "error : Failed to find a valid digest in the 'integrity' attribute for resource '<cdn>/lib.js?c=x' with computed SHA-384 integrity '<empreinte>'. The resource has been blocked."
+   ]
+  },
+  {
+   "moteur": "chrome",
+   "passage": 1,
+   "cas": "deux SHA-384, dont une juste",
+   "executes": [
+    "x"
+   ],
+   "rapports": [],
+   "reportingObserver": null,
+   "styleApplique": false,
+   "messages": []
+  },
+  {
+   "moteur": "chrome",
+   "passage": 1,
+   "cas": "Integrity-Policy",
+   "executes": [
+    "integrity-crossorigin-meme-origine",
+    "integrity-crossorigin-autre-origine",
+    "script-en-ligne"
+   ],
+   "rapports": [
+    {
+     "type": "integrity-violation",
+     "reportOnly": false,
+     "destination": "script"
+    },
+    {
+     "type": "integrity-violation",
+     "reportOnly": false,
+     "destination": "script"
+    },
+    {
+     "type": "integrity-violation",
+     "reportOnly": false,
+     "destination": "script"
+    },
+    {
+     "type": "integrity-violation",
+     "reportOnly": false,
+     "destination": "script"
+    }
+   ],
+   "reportingObserver": null,
+   "styleApplique": false,
+   "messages": []
+  },
+  {
+   "moteur": "chrome",
+   "passage": 1,
+   "cas": "Integrity-Policy-Report-Only",
+   "executes": [
+    "sans-integrity",
+    "integrity-sans-crossorigin",
+    "integrity-crossorigin-meme-origine",
+    "integrity-crossorigin-autre-origine",
+    "script-en-ligne"
+   ],
+   "rapports": [
+    {
+     "type": "integrity-violation",
+     "reportOnly": true,
+     "destination": "script"
+    },
+    {
+     "type": "integrity-violation",
+     "reportOnly": true,
+     "destination": "script"
+    },
+    {
+     "type": "integrity-violation",
+     "reportOnly": true,
+     "destination": "script"
+    },
+    {
+     "type": "integrity-violation",
+     "reportOnly": true,
+     "destination": "script"
+    }
+   ],
+   "reportingObserver": null,
+   "styleApplique": false,
+   "messages": []
+  },
+  {
+   "moteur": "chrome",
+   "passage": 1,
+   "cas": "sans politique (témoin des cinq scripts)",
+   "executes": [
+    "sans-integrity",
+    "integrity-sans-crossorigin",
+    "integrity-crossorigin-meme-origine",
+    "integrity-crossorigin-autre-origine",
+    "script-en-ligne"
+   ],
+   "rapports": [],
+   "reportingObserver": null,
+   "styleApplique": false,
+   "messages": []
+  },
+  {
+   "moteur": "chrome",
+   "passage": 2,
+   "cas": "empreinte juste, autre origine, crossorigin (témoin)",
+   "executes": [
+    "x"
+   ],
+   "rapports": [],
+   "reportingObserver": null,
+   "styleApplique": false,
+   "messages": []
+  },
+  {
+   "moteur": "chrome",
+   "passage": 2,
+   "cas": "empreinte fausse, même origine",
+   "executes": [],
+   "rapports": [],
+   "reportingObserver": null,
+   "styleApplique": false,
+   "messages": [
+    "error : Failed to find a valid digest in the 'integrity' attribute for resource '<site>/lib.js?c=x' with computed SHA-384 integrity '<empreinte>'. The resource has been blocked."
+   ]
+  },
+  {
+   "moteur": "chrome",
+   "passage": 2,
+   "cas": "empreinte fausse, autre origine, crossorigin",
+   "executes": [],
+   "rapports": [],
+   "reportingObserver": null,
+   "styleApplique": false,
+   "messages": [
+    "error : Failed to find a valid digest in the 'integrity' attribute for resource '<cdn>/lib.js?c=x' with computed SHA-384 integrity '<empreinte>'. The resource has been blocked."
+   ]
+  },
+  {
+   "moteur": "chrome",
+   "passage": 2,
+   "cas": "autre origine, empreinte juste, sans crossorigin",
+   "executes": [],
+   "rapports": [],
+   "reportingObserver": null,
+   "styleApplique": false,
+   "messages": [
+    "error : Subresource Integrity: The resource '<cdn>/lib.js?c=x' has an integrity attribute, but the resource requires the request to be CORS enabled to check the integrity, and it is not. The resource has been blocked because the integrity cannot be enforced."
+   ]
+  },
+  {
+   "moteur": "chrome",
+   "passage": 2,
+   "cas": "crossorigin, réponse sans Access-Control-Allow-Origin",
+   "executes": [],
+   "rapports": [],
+   "reportingObserver": null,
+   "styleApplique": false,
+   "messages": [
+    "error : Access to script at '<cdn>/lib.js?c=x&cors=0' from origin '<site>' has been blocked by CORS policy: No 'Access-Control-Allow-Origin' header is present on the requested resource.",
+    "error : Failed to load resource: net::ERR_FAILED"
+   ]
+  },
+  {
+   "moteur": "chrome",
+   "passage": 2,
+   "cas": "feuille de style à empreinte fausse",
+   "executes": [],
+   "rapports": [],
+   "reportingObserver": null,
+   "styleApplique": false,
+   "messages": [
+    "error : Failed to find a valid digest in the 'integrity' attribute for resource '<cdn>/style.css' with computed SHA-384 integrity '<empreinte>'. The resource has been blocked."
+   ]
+  },
+  {
+   "moteur": "chrome",
+   "passage": 2,
+   "cas": "feuille de style à empreinte juste (témoin)",
+   "executes": [],
+   "rapports": [],
+   "reportingObserver": null,
+   "styleApplique": true,
+   "messages": []
+  },
+  {
+   "moteur": "chrome",
+   "passage": 2,
+   "cas": "réponse gzip, empreinte du fichier non compressé",
+   "executes": [
+    "x"
+   ],
+   "rapports": [],
+   "reportingObserver": null,
+   "styleApplique": false,
+   "messages": []
+  },
+  {
+   "moteur": "chrome",
+   "passage": 2,
+   "cas": "commentaire ajouté en fin de fichier",
+   "executes": [],
+   "rapports": [],
+   "reportingObserver": null,
+   "styleApplique": false,
+   "messages": [
+    "error : Failed to find a valid digest in the 'integrity' attribute for resource '<cdn>/lib.js?c=x&ajout=1' with computed SHA-384 integrity '<empreinte>'. The resource has been blocked."
+   ]
+  },
+  {
+   "moteur": "chrome",
+   "passage": 2,
+   "cas": "SHA-256 juste et SHA-384 fausse",
+   "executes": [],
+   "rapports": [],
+   "reportingObserver": null,
+   "styleApplique": false,
+   "messages": [
+    "error : Failed to find a valid digest in the 'integrity' attribute for resource '<cdn>/lib.js?c=x' with computed SHA-384 integrity '<empreinte>'. The resource has been blocked."
+   ]
+  },
+  {
+   "moteur": "chrome",
+   "passage": 2,
+   "cas": "deux SHA-384, dont une juste",
+   "executes": [
+    "x"
+   ],
+   "rapports": [],
+   "reportingObserver": null,
+   "styleApplique": false,
+   "messages": []
+  },
+  {
+   "moteur": "chrome",
+   "passage": 2,
+   "cas": "Integrity-Policy",
+   "executes": [
+    "integrity-crossorigin-meme-origine",
+    "integrity-crossorigin-autre-origine",
+    "script-en-ligne"
+   ],
+   "rapports": [
+    {
+     "type": "integrity-violation",
+     "reportOnly": false,
+     "destination": "script"
+    },
+    {
+     "type": "integrity-violation",
+     "reportOnly": false,
+     "destination": "script"
+    },
+    {
+     "type": "integrity-violation",
+     "reportOnly": false,
+     "destination": "script"
+    },
+    {
+     "type": "integrity-violation",
+     "reportOnly": false,
+     "destination": "script"
+    }
+   ],
+   "reportingObserver": null,
+   "styleApplique": false,
+   "messages": []
+  },
+  {
+   "moteur": "chrome",
+   "passage": 2,
+   "cas": "Integrity-Policy-Report-Only",
+   "executes": [
+    "sans-integrity",
+    "integrity-sans-crossorigin",
+    "integrity-crossorigin-meme-origine",
+    "integrity-crossorigin-autre-origine",
+    "script-en-ligne"
+   ],
+   "rapports": [
+    {
+     "type": "integrity-violation",
+     "reportOnly": true,
+     "destination": "script"
+    },
+    {
+     "type": "integrity-violation",
+     "reportOnly": true,
+     "destination": "script"
+    },
+    {
+     "type": "integrity-violation",
+     "reportOnly": true,
+     "destination": "script"
+    },
+    {
+     "type": "integrity-violation",
+     "reportOnly": true,
+     "destination": "script"
+    }
+   ],
+   "reportingObserver": null,
+   "styleApplique": false,
+   "messages": []
+  },
+  {
+   "moteur": "chrome",
+   "passage": 2,
+   "cas": "sans politique (témoin des cinq scripts)",
+   "executes": [
+    "sans-integrity",
+    "integrity-sans-crossorigin",
+    "integrity-crossorigin-meme-origine",
+    "integrity-crossorigin-autre-origine",
+    "script-en-ligne"
+   ],
+   "rapports": [],
+   "reportingObserver": null,
+   "styleApplique": false,
+   "messages": []
+  },
+  {
+   "moteur": "chrome",
+   "passage": 3,
+   "cas": "empreinte juste, autre origine, crossorigin (témoin)",
+   "executes": [
+    "x"
+   ],
+   "rapports": [],
+   "reportingObserver": null,
+   "styleApplique": false,
+   "messages": []
+  },
+  {
+   "moteur": "chrome",
+   "passage": 3,
+   "cas": "empreinte fausse, même origine",
+   "executes": [],
+   "rapports": [],
+   "reportingObserver": null,
+   "styleApplique": false,
+   "messages": [
+    "error : Failed to find a valid digest in the 'integrity' attribute for resource '<site>/lib.js?c=x' with computed SHA-384 integrity '<empreinte>'. The resource has been blocked."
+   ]
+  },
+  {
+   "moteur": "chrome",
+   "passage": 3,
+   "cas": "empreinte fausse, autre origine, crossorigin",
+   "executes": [],
+   "rapports": [],
+   "reportingObserver": null,
+   "styleApplique": false,
+   "messages": [
+    "error : Failed to find a valid digest in the 'integrity' attribute for resource '<cdn>/lib.js?c=x' with computed SHA-384 integrity '<empreinte>'. The resource has been blocked."
+   ]
+  },
+  {
+   "moteur": "chrome",
+   "passage": 3,
+   "cas": "autre origine, empreinte juste, sans crossorigin",
+   "executes": [],
+   "rapports": [],
+   "reportingObserver": null,
+   "styleApplique": false,
+   "messages": [
+    "error : Subresource Integrity: The resource '<cdn>/lib.js?c=x' has an integrity attribute, but the resource requires the request to be CORS enabled to check the integrity, and it is not. The resource has been blocked because the integrity cannot be enforced."
+   ]
+  },
+  {
+   "moteur": "chrome",
+   "passage": 3,
+   "cas": "crossorigin, réponse sans Access-Control-Allow-Origin",
+   "executes": [],
+   "rapports": [],
+   "reportingObserver": null,
+   "styleApplique": false,
+   "messages": [
+    "error : Access to script at '<cdn>/lib.js?c=x&cors=0' from origin '<site>' has been blocked by CORS policy: No 'Access-Control-Allow-Origin' header is present on the requested resource.",
+    "error : Failed to load resource: net::ERR_FAILED"
+   ]
+  },
+  {
+   "moteur": "chrome",
+   "passage": 3,
+   "cas": "feuille de style à empreinte fausse",
+   "executes": [],
+   "rapports": [],
+   "reportingObserver": null,
+   "styleApplique": false,
+   "messages": [
+    "error : Failed to find a valid digest in the 'integrity' attribute for resource '<cdn>/style.css' with computed SHA-384 integrity '<empreinte>'. The resource has been blocked."
+   ]
+  },
+  {
+   "moteur": "chrome",
+   "passage": 3,
+   "cas": "feuille de style à empreinte juste (témoin)",
+   "executes": [],
+   "rapports": [],
+   "reportingObserver": null,
+   "styleApplique": true,
+   "messages": []
+  },
+  {
+   "moteur": "chrome",
+   "passage": 3,
+   "cas": "réponse gzip, empreinte du fichier non compressé",
+   "executes": [
+    "x"
+   ],
+   "rapports": [],
+   "reportingObserver": null,
+   "styleApplique": false,
+   "messages": []
+  },
+  {
+   "moteur": "chrome",
+   "passage": 3,
+   "cas": "commentaire ajouté en fin de fichier",
+   "executes": [],
+   "rapports": [],
+   "reportingObserver": null,
+   "styleApplique": false,
+   "messages": [
+    "error : Failed to find a valid digest in the 'integrity' attribute for resource '<cdn>/lib.js?c=x&ajout=1' with computed SHA-384 integrity '<empreinte>'. The resource has been blocked."
+   ]
+  },
+  {
+   "moteur": "chrome",
+   "passage": 3,
+   "cas": "SHA-256 juste et SHA-384 fausse",
+   "executes": [],
+   "rapports": [],
+   "reportingObserver": null,
+   "styleApplique": false,
+   "messages": [
+    "error : Failed to find a valid digest in the 'integrity' attribute for resource '<cdn>/lib.js?c=x' with computed SHA-384 integrity '<empreinte>'. The resource has been blocked."
+   ]
+  },
+  {
+   "moteur": "chrome",
+   "passage": 3,
+   "cas": "deux SHA-384, dont une juste",
+   "executes": [
+    "x"
+   ],
+   "rapports": [],
+   "reportingObserver": null,
+   "styleApplique": false,
+   "messages": []
+  },
+  {
+   "moteur": "chrome",
+   "passage": 3,
+   "cas": "Integrity-Policy",
+   "executes": [
+    "integrity-crossorigin-meme-origine",
+    "integrity-crossorigin-autre-origine",
+    "script-en-ligne"
+   ],
+   "rapports": [
+    {
+     "type": "integrity-violation",
+     "reportOnly": false,
+     "destination": "script"
+    },
+    {
+     "type": "integrity-violation",
+     "reportOnly": false,
+     "destination": "script"
+    },
+    {
+     "type": "integrity-violation",
+     "reportOnly": false,
+     "destination": "script"
+    },
+    {
+     "type": "integrity-violation",
+     "reportOnly": false,
+     "destination": "script"
+    }
+   ],
+   "reportingObserver": null,
+   "styleApplique": false,
+   "messages": []
+  },
+  {
+   "moteur": "chrome",
+   "passage": 3,
+   "cas": "Integrity-Policy-Report-Only",
+   "executes": [
+    "sans-integrity",
+    "integrity-sans-crossorigin",
+    "integrity-crossorigin-meme-origine",
+    "integrity-crossorigin-autre-origine",
+    "script-en-ligne"
+   ],
+   "rapports": [
+    {
+     "type": "integrity-violation",
+     "reportOnly": true,
+     "destination": "script"
+    },
+    {
+     "type": "integrity-violation",
+     "reportOnly": true,
+     "destination": "script"
+    },
+    {
+     "type": "integrity-violation",
+     "reportOnly": true,
+     "destination": "script"
+    },
+    {
+     "type": "integrity-violation",
+     "reportOnly": true,
+     "destination": "script"
+    }
+   ],
+   "reportingObserver": null,
+   "styleApplique": false,
+   "messages": []
+  },
+  {
+   "moteur": "chrome",
+   "passage": 3,
+   "cas": "sans politique (témoin des cinq scripts)",
+   "executes": [
+    "sans-integrity",
+    "integrity-sans-crossorigin",
+    "integrity-crossorigin-meme-origine",
+    "integrity-crossorigin-autre-origine",
+    "script-en-ligne"
+   ],
+   "rapports": [],
+   "reportingObserver": null,
+   "styleApplique": false,
+   "messages": []
+  },
+  {
+   "moteur": "firefox",
+   "passage": 1,
+   "cas": "empreinte juste, autre origine, crossorigin (témoin)",
+   "executes": [
+    "x"
+   ],
+   "rapports": [],
+   "reportingObserver": null,
+   "styleApplique": false,
+   "messages": []
+  },
+  {
+   "moteur": "firefox",
+   "passage": 1,
+   "cas": "empreinte fausse, même origine",
+   "executes": [],
+   "rapports": [],
+   "reportingObserver": null,
+   "styleApplique": false,
+   "messages": [
+    "error : [JavaScript Error: \"None of the “sha384” hashes in the integrity attribute match the content of the subresource at “<site>/lib.js?c=x”. The computed hash is “<empreinte>”.\" ]"
+   ]
+  },
+  {
+   "moteur": "firefox",
+   "passage": 1,
+   "cas": "empreinte fausse, autre origine, crossorigin",
+   "executes": [],
+   "rapports": [],
+   "reportingObserver": null,
+   "styleApplique": false,
+   "messages": [
+    "error : [JavaScript Error: \"None of the “sha384” hashes in the integrity attribute match the content of the subresource at “<cdn>/lib.js?c=x”. The computed hash is “<empreinte>”.\" ]"
+   ]
+  },
+  {
+   "moteur": "firefox",
+   "passage": 1,
+   "cas": "autre origine, empreinte juste, sans crossorigin",
+   "executes": [],
+   "rapports": [],
+   "reportingObserver": null,
+   "styleApplique": false,
+   "messages": [
+    "error : [JavaScript Error: \"“<cdn>/lib.js?c=x” is not eligible for integrity checks since it’s neither CORS-enabled nor same-origin.\" ]"
+   ]
+  },
+  {
+   "moteur": "firefox",
+   "passage": 1,
+   "cas": "crossorigin, réponse sans Access-Control-Allow-Origin",
+   "executes": [],
+   "rapports": [],
+   "reportingObserver": null,
+   "styleApplique": false,
+   "messages": [
+    "error : [JavaScript Error: \"Cross-Origin Request Blocked: The Same Origin Policy disallows reading the remote resource at <cdn>/lib.js?c=x&cors=0. (Reason: CORS header ‘Access-Control-Allow-Origin’ missing). Status code: 200.\"]",
+    "error : [JavaScript Error: \"None of the “sha384” hashes in the integrity attribute match the content of the subresource at “<cdn>/lib.js?c=x&cors=0”. The computed hash is “<empreinte>”.\" ]"
+   ]
+  },
+  {
+   "moteur": "firefox",
+   "passage": 1,
+   "cas": "feuille de style à empreinte fausse",
+   "executes": [],
+   "rapports": [],
+   "reportingObserver": null,
+   "styleApplique": false,
+   "messages": [
+    "error : [JavaScript Error: \"None of the “sha384” hashes in the integrity attribute match the content of the subresource at “<cdn>/style.css”. The computed hash is “<empreinte>”.\" ]"
+   ]
+  },
+  {
+   "moteur": "firefox",
+   "passage": 1,
+   "cas": "feuille de style à empreinte juste (témoin)",
+   "executes": [],
+   "rapports": [],
+   "reportingObserver": null,
+   "styleApplique": true,
+   "messages": []
+  },
+  {
+   "moteur": "firefox",
+   "passage": 1,
+   "cas": "réponse gzip, empreinte du fichier non compressé",
+   "executes": [
+    "x"
+   ],
+   "rapports": [],
+   "reportingObserver": null,
+   "styleApplique": false,
+   "messages": []
+  },
+  {
+   "moteur": "firefox",
+   "passage": 1,
+   "cas": "commentaire ajouté en fin de fichier",
+   "executes": [],
+   "rapports": [],
+   "reportingObserver": null,
+   "styleApplique": false,
+   "messages": [
+    "error : [JavaScript Error: \"None of the “sha384” hashes in the integrity attribute match the content of the subresource at “<cdn>/lib.js?c=x&ajout=1”. The computed hash is “<empreinte>”.\" ]"
+   ]
+  },
+  {
+   "moteur": "firefox",
+   "passage": 1,
+   "cas": "SHA-256 juste et SHA-384 fausse",
+   "executes": [],
+   "rapports": [],
+   "reportingObserver": null,
+   "styleApplique": false,
+   "messages": [
+    "error : [JavaScript Error: \"None of the “sha384” hashes in the integrity attribute match the content of the subresource at “<cdn>/lib.js?c=x”. The computed hash is “<empreinte>”.\" ]"
+   ]
+  },
+  {
+   "moteur": "firefox",
+   "passage": 1,
+   "cas": "deux SHA-384, dont une juste",
+   "executes": [
+    "x"
+   ],
+   "rapports": [],
+   "reportingObserver": null,
+   "styleApplique": false,
+   "messages": []
+  },
+  {
+   "moteur": "firefox",
+   "passage": 1,
+   "cas": "Integrity-Policy",
+   "executes": [
+    "integrity-crossorigin-meme-origine",
+    "integrity-crossorigin-autre-origine",
+    "script-en-ligne"
+   ],
+   "rapports": [],
+   "reportingObserver": null,
+   "styleApplique": false,
+   "messages": [
+    "error : [JavaScript Error: \"The page’s settings blocked a script at <site>/lib.js?c=integrity-sans-crossorigin from being loaded because it is missing integrity metadata.\"]",
+    "error : [JavaScript Error: \"The page’s settings blocked a script at <site>/lib.js?c=sans-integrity from being loaded because it is missing integrity metadata.\"]",
+    "warning : [JavaScript Warning: \"Loading failed for the <script> with source “<site>/lib.js?c=integrity-sans-crossorigin”.\" ]",
+    "warning : [JavaScript Warning: \"Loading failed for the <script> with source “<site>/lib.js?c=sans-integrity”.\" ]"
+   ]
+  },
+  {
+   "moteur": "firefox",
+   "passage": 1,
+   "cas": "Integrity-Policy-Report-Only",
+   "executes": [
+    "sans-integrity",
+    "integrity-sans-crossorigin",
+    "integrity-crossorigin-meme-origine",
+    "integrity-crossorigin-autre-origine",
+    "script-en-ligne"
+   ],
+   "rapports": [],
+   "reportingObserver": null,
+   "styleApplique": false,
+   "messages": [
+    "warning : [JavaScript Warning: \"(Report-Only policy) The page’s settings would block a script at <site>/lib.js?c=integrity-sans-crossorigin from being loaded because it is missing integrity metadata.\"]",
+    "warning : [JavaScript Warning: \"(Report-Only policy) The page’s settings would block a script at <site>/lib.js?c=sans-integrity from being loaded because it is missing integrity metadata.\"]"
+   ]
+  },
+  {
+   "moteur": "firefox",
+   "passage": 1,
+   "cas": "sans politique (témoin des cinq scripts)",
+   "executes": [
+    "sans-integrity",
+    "integrity-sans-crossorigin",
+    "integrity-crossorigin-meme-origine",
+    "integrity-crossorigin-autre-origine",
+    "script-en-ligne"
+   ],
+   "rapports": [],
+   "reportingObserver": null,
+   "styleApplique": false,
+   "messages": []
+  },
+  {
+   "moteur": "firefox",
+   "passage": 2,
+   "cas": "empreinte juste, autre origine, crossorigin (témoin)",
+   "executes": [
+    "x"
+   ],
+   "rapports": [],
+   "reportingObserver": null,
+   "styleApplique": false,
+   "messages": []
+  },
+  {
+   "moteur": "firefox",
+   "passage": 2,
+   "cas": "empreinte fausse, même origine",
+   "executes": [],
+   "rapports": [],
+   "reportingObserver": null,
+   "styleApplique": false,
+   "messages": [
+    "error : [JavaScript Error: \"None of the “sha384” hashes in the integrity attribute match the content of the subresource at “<site>/lib.js?c=x”. The computed hash is “<empreinte>”.\" ]"
+   ]
+  },
+  {
+   "moteur": "firefox",
+   "passage": 2,
+   "cas": "empreinte fausse, autre origine, crossorigin",
+   "executes": [],
+   "rapports": [],
+   "reportingObserver": null,
+   "styleApplique": false,
+   "messages": [
+    "error : [JavaScript Error: \"None of the “sha384” hashes in the integrity attribute match the content of the subresource at “<cdn>/lib.js?c=x”. The computed hash is “<empreinte>”.\" ]"
+   ]
+  },
+  {
+   "moteur": "firefox",
+   "passage": 2,
+   "cas": "autre origine, empreinte juste, sans crossorigin",
+   "executes": [],
+   "rapports": [],
+   "reportingObserver": null,
+   "styleApplique": false,
+   "messages": [
+    "error : [JavaScript Error: \"“<cdn>/lib.js?c=x” is not eligible for integrity checks since it’s neither CORS-enabled nor same-origin.\" ]"
+   ]
+  },
+  {
+   "moteur": "firefox",
+   "passage": 2,
+   "cas": "crossorigin, réponse sans Access-Control-Allow-Origin",
+   "executes": [],
+   "rapports": [],
+   "reportingObserver": null,
+   "styleApplique": false,
+   "messages": [
+    "error : [JavaScript Error: \"Cross-Origin Request Blocked: The Same Origin Policy disallows reading the remote resource at <cdn>/lib.js?c=x&cors=0. (Reason: CORS header ‘Access-Control-Allow-Origin’ missing). Status code: 200.\"]",
+    "error : [JavaScript Error: \"None of the “sha384” hashes in the integrity attribute match the content of the subresource at “<cdn>/lib.js?c=x&cors=0”. The computed hash is “<empreinte>”.\" ]"
+   ]
+  },
+  {
+   "moteur": "firefox",
+   "passage": 2,
+   "cas": "feuille de style à empreinte fausse",
+   "executes": [],
+   "rapports": [],
+   "reportingObserver": null,
+   "styleApplique": false,
+   "messages": [
+    "error : [JavaScript Error: \"None of the “sha384” hashes in the integrity attribute match the content of the subresource at “<cdn>/style.css”. The computed hash is “<empreinte>”.\" ]"
+   ]
+  },
+  {
+   "moteur": "firefox",
+   "passage": 2,
+   "cas": "feuille de style à empreinte juste (témoin)",
+   "executes": [],
+   "rapports": [],
+   "reportingObserver": null,
+   "styleApplique": true,
+   "messages": []
+  },
+  {
+   "moteur": "firefox",
+   "passage": 2,
+   "cas": "réponse gzip, empreinte du fichier non compressé",
+   "executes": [
+    "x"
+   ],
+   "rapports": [],
+   "reportingObserver": null,
+   "styleApplique": false,
+   "messages": []
+  },
+  {
+   "moteur": "firefox",
+   "passage": 2,
+   "cas": "commentaire ajouté en fin de fichier",
+   "executes": [],
+   "rapports": [],
+   "reportingObserver": null,
+   "styleApplique": false,
+   "messages": [
+    "error : [JavaScript Error: \"None of the “sha384” hashes in the integrity attribute match the content of the subresource at “<cdn>/lib.js?c=x&ajout=1”. The computed hash is “<empreinte>”.\" ]"
+   ]
+  },
+  {
+   "moteur": "firefox",
+   "passage": 2,
+   "cas": "SHA-256 juste et SHA-384 fausse",
+   "executes": [],
+   "rapports": [],
+   "reportingObserver": null,
+   "styleApplique": false,
+   "messages": [
+    "error : [JavaScript Error: \"None of the “sha384” hashes in the integrity attribute match the content of the subresource at “<cdn>/lib.js?c=x”. The computed hash is “<empreinte>”.\" ]"
+   ]
+  },
+  {
+   "moteur": "firefox",
+   "passage": 2,
+   "cas": "deux SHA-384, dont une juste",
+   "executes": [
+    "x"
+   ],
+   "rapports": [],
+   "reportingObserver": null,
+   "styleApplique": false,
+   "messages": []
+  },
+  {
+   "moteur": "firefox",
+   "passage": 2,
+   "cas": "Integrity-Policy",
+   "executes": [
+    "integrity-crossorigin-meme-origine",
+    "integrity-crossorigin-autre-origine",
+    "script-en-ligne"
+   ],
+   "rapports": [],
+   "reportingObserver": null,
+   "styleApplique": false,
+   "messages": [
+    "error : [JavaScript Error: \"The page’s settings blocked a script at <site>/lib.js?c=integrity-sans-crossorigin from being loaded because it is missing integrity metadata.\"]",
+    "error : [JavaScript Error: \"The page’s settings blocked a script at <site>/lib.js?c=sans-integrity from being loaded because it is missing integrity metadata.\"]",
+    "warning : [JavaScript Warning: \"Loading failed for the <script> with source “<site>/lib.js?c=integrity-sans-crossorigin”.\" ]",
+    "warning : [JavaScript Warning: \"Loading failed for the <script> with source “<site>/lib.js?c=sans-integrity”.\" ]"
+   ]
+  },
+  {
+   "moteur": "firefox",
+   "passage": 2,
+   "cas": "Integrity-Policy-Report-Only",
+   "executes": [
+    "sans-integrity",
+    "integrity-sans-crossorigin",
+    "integrity-crossorigin-meme-origine",
+    "integrity-crossorigin-autre-origine",
+    "script-en-ligne"
+   ],
+   "rapports": [],
+   "reportingObserver": null,
+   "styleApplique": false,
+   "messages": [
+    "warning : [JavaScript Warning: \"(Report-Only policy) The page’s settings would block a script at <site>/lib.js?c=integrity-sans-crossorigin from being loaded because it is missing integrity metadata.\"]",
+    "warning : [JavaScript Warning: \"(Report-Only policy) The page’s settings would block a script at <site>/lib.js?c=sans-integrity from being loaded because it is missing integrity metadata.\"]"
+   ]
+  },
+  {
+   "moteur": "firefox",
+   "passage": 2,
+   "cas": "sans politique (témoin des cinq scripts)",
+   "executes": [
+    "sans-integrity",
+    "integrity-sans-crossorigin",
+    "integrity-crossorigin-meme-origine",
+    "integrity-crossorigin-autre-origine",
+    "script-en-ligne"
+   ],
+   "rapports": [],
+   "reportingObserver": null,
+   "styleApplique": false,
+   "messages": []
+  },
+  {
+   "moteur": "firefox",
+   "passage": 3,
+   "cas": "empreinte juste, autre origine, crossorigin (témoin)",
+   "executes": [
+    "x"
+   ],
+   "rapports": [],
+   "reportingObserver": null,
+   "styleApplique": false,
+   "messages": []
+  },
+  {
+   "moteur": "firefox",
+   "passage": 3,
+   "cas": "empreinte fausse, même origine",
+   "executes": [],
+   "rapports": [],
+   "reportingObserver": null,
+   "styleApplique": false,
+   "messages": [
+    "error : [JavaScript Error: \"None of the “sha384” hashes in the integrity attribute match the content of the subresource at “<site>/lib.js?c=x”. The computed hash is “<empreinte>”.\" ]"
+   ]
+  },
+  {
+   "moteur": "firefox",
+   "passage": 3,
+   "cas": "empreinte fausse, autre origine, crossorigin",
+   "executes": [],
+   "rapports": [],
+   "reportingObserver": null,
+   "styleApplique": false,
+   "messages": [
+    "error : [JavaScript Error: \"None of the “sha384” hashes in the integrity attribute match the content of the subresource at “<cdn>/lib.js?c=x”. The computed hash is “<empreinte>”.\" ]"
+   ]
+  },
+  {
+   "moteur": "firefox",
+   "passage": 3,
+   "cas": "autre origine, empreinte juste, sans crossorigin",
+   "executes": [],
+   "rapports": [],
+   "reportingObserver": null,
+   "styleApplique": false,
+   "messages": [
+    "error : [JavaScript Error: \"“<cdn>/lib.js?c=x” is not eligible for integrity checks since it’s neither CORS-enabled nor same-origin.\" ]"
+   ]
+  },
+  {
+   "moteur": "firefox",
+   "passage": 3,
+   "cas": "crossorigin, réponse sans Access-Control-Allow-Origin",
+   "executes": [],
+   "rapports": [],
+   "reportingObserver": null,
+   "styleApplique": false,
+   "messages": [
+    "error : [JavaScript Error: \"Cross-Origin Request Blocked: The Same Origin Policy disallows reading the remote resource at <cdn>/lib.js?c=x&cors=0. (Reason: CORS header ‘Access-Control-Allow-Origin’ missing). Status code: 200.\"]",
+    "error : [JavaScript Error: \"None of the “sha384” hashes in the integrity attribute match the content of the subresource at “<cdn>/lib.js?c=x&cors=0”. The computed hash is “<empreinte>”.\" ]"
+   ]
+  },
+  {
+   "moteur": "firefox",
+   "passage": 3,
+   "cas": "feuille de style à empreinte fausse",
+   "executes": [],
+   "rapports": [],
+   "reportingObserver": null,
+   "styleApplique": false,
+   "messages": [
+    "error : [JavaScript Error: \"None of the “sha384” hashes in the integrity attribute match the content of the subresource at “<cdn>/style.css”. The computed hash is “<empreinte>”.\" ]"
+   ]
+  },
+  {
+   "moteur": "firefox",
+   "passage": 3,
+   "cas": "feuille de style à empreinte juste (témoin)",
+   "executes": [],
+   "rapports": [],
+   "reportingObserver": null,
+   "styleApplique": true,
+   "messages": []
+  },
+  {
+   "moteur": "firefox",
+   "passage": 3,
+   "cas": "réponse gzip, empreinte du fichier non compressé",
+   "executes": [
+    "x"
+   ],
+   "rapports": [],
+   "reportingObserver": null,
+   "styleApplique": false,
+   "messages": []
+  },
+  {
+   "moteur": "firefox",
+   "passage": 3,
+   "cas": "commentaire ajouté en fin de fichier",
+   "executes": [],
+   "rapports": [],
+   "reportingObserver": null,
+   "styleApplique": false,
+   "messages": [
+    "error : [JavaScript Error: \"None of the “sha384” hashes in the integrity attribute match the content of the subresource at “<cdn>/lib.js?c=x&ajout=1”. The computed hash is “<empreinte>”.\" ]"
+   ]
+  },
+  {
+   "moteur": "firefox",
+   "passage": 3,
+   "cas": "SHA-256 juste et SHA-384 fausse",
+   "executes": [],
+   "rapports": [],
+   "reportingObserver": null,
+   "styleApplique": false,
+   "messages": [
+    "error : [JavaScript Error: \"None of the “sha384” hashes in the integrity attribute match the content of the subresource at “<cdn>/lib.js?c=x”. The computed hash is “<empreinte>”.\" ]"
+   ]
+  },
+  {
+   "moteur": "firefox",
+   "passage": 3,
+   "cas": "deux SHA-384, dont une juste",
+   "executes": [
+    "x"
+   ],
+   "rapports": [],
+   "reportingObserver": null,
+   "styleApplique": false,
+   "messages": []
+  },
+  {
+   "moteur": "firefox",
+   "passage": 3,
+   "cas": "Integrity-Policy",
+   "executes": [
+    "integrity-crossorigin-meme-origine",
+    "integrity-crossorigin-autre-origine",
+    "script-en-ligne"
+   ],
+   "rapports": [],
+   "reportingObserver": null,
+   "styleApplique": false,
+   "messages": [
+    "error : [JavaScript Error: \"The page’s settings blocked a script at <site>/lib.js?c=integrity-sans-crossorigin from being loaded because it is missing integrity metadata.\"]",
+    "error : [JavaScript Error: \"The page’s settings blocked a script at <site>/lib.js?c=sans-integrity from being loaded because it is missing integrity metadata.\"]",
+    "warning : [JavaScript Warning: \"Loading failed for the <script> with source “<site>/lib.js?c=integrity-sans-crossorigin”.\" ]",
+    "warning : [JavaScript Warning: \"Loading failed for the <script> with source “<site>/lib.js?c=sans-integrity”.\" ]"
+   ]
+  },
+  {
+   "moteur": "firefox",
+   "passage": 3,
+   "cas": "Integrity-Policy-Report-Only",
+   "executes": [
+    "sans-integrity",
+    "integrity-sans-crossorigin",
+    "integrity-crossorigin-meme-origine",
+    "integrity-crossorigin-autre-origine",
+    "script-en-ligne"
+   ],
+   "rapports": [],
+   "reportingObserver": null,
+   "styleApplique": false,
+   "messages": [
+    "warning : [JavaScript Warning: \"(Report-Only policy) The page’s settings would block a script at <site>/lib.js?c=integrity-sans-crossorigin from being loaded because it is missing integrity metadata.\"]",
+    "warning : [JavaScript Warning: \"(Report-Only policy) The page’s settings would block a script at <site>/lib.js?c=sans-integrity from being loaded because it is missing integrity metadata.\"]"
+   ]
+  },
+  {
+   "moteur": "firefox",
+   "passage": 3,
+   "cas": "sans politique (témoin des cinq scripts)",
+   "executes": [
+    "sans-integrity",
+    "integrity-sans-crossorigin",
+    "integrity-crossorigin-meme-origine",
+    "integrity-crossorigin-autre-origine",
+    "script-en-ligne"
+   ],
+   "rapports": [],
+   "reportingObserver": null,
+   "styleApplique": false,
+   "messages": []
+  },
+  {
+   "moteur": "webkit",
+   "passage": 1,
+   "cas": "empreinte juste, autre origine, crossorigin (témoin)",
+   "executes": [
+    "x"
+   ],
+   "rapports": [],
+   "reportingObserver": null,
+   "styleApplique": false,
+   "messages": []
+  },
+  {
+   "moteur": "webkit",
+   "passage": 1,
+   "cas": "empreinte fausse, même origine",
+   "executes": [],
+   "rapports": [],
+   "reportingObserver": null,
+   "styleApplique": false,
+   "messages": [
+    "error : Cannot load script <site>/lib.js?c=x. Failed integrity metadata check. Content length: <n>, Expected content length: -1, Expected metadata: sha384-<empreinte>"
+   ]
+  },
+  {
+   "moteur": "webkit",
+   "passage": 1,
+   "cas": "empreinte fausse, autre origine, crossorigin",
+   "executes": [],
+   "rapports": [],
+   "reportingObserver": null,
+   "styleApplique": false,
+   "messages": [
+    "error : Cannot load script <cdn>/lib.js?c=x. Failed integrity metadata check. Content length: <n>, Expected content length: -1, Expected metadata: sha384-<empreinte>"
+   ]
+  },
+  {
+   "moteur": "webkit",
+   "passage": 1,
+   "cas": "autre origine, empreinte juste, sans crossorigin",
+   "executes": [],
+   "rapports": [],
+   "reportingObserver": null,
+   "styleApplique": false,
+   "messages": [
+    "error : Cannot load script <cdn>/lib.js?c=x. Failed integrity metadata check. Content length: <n>, Expected content length: -1, Expected metadata: sha384-<empreinte>"
+   ]
+  },
+  {
+   "moteur": "webkit",
+   "passage": 1,
+   "cas": "crossorigin, réponse sans Access-Control-Allow-Origin",
+   "executes": [],
+   "rapports": [],
+   "reportingObserver": null,
+   "styleApplique": false,
+   "messages": [
+    "error : Failed to load resource: Origin <site> is not allowed by Access-Control-Allow-Origin. Status code: 200",
+    "error : Origin <site> is not allowed by Access-Control-Allow-Origin. Status code: 200"
+   ]
+  },
+  {
+   "moteur": "webkit",
+   "passage": 1,
+   "cas": "feuille de style à empreinte fausse",
+   "executes": [],
+   "rapports": [],
+   "reportingObserver": null,
+   "styleApplique": false,
+   "messages": [
+    "error : Cannot load stylesheet <cdn>/style.css. Failed integrity metadata check. Content length: <n>, Expected content length: -1, Expected metadata: sha384-<empreinte>"
+   ]
+  },
+  {
+   "moteur": "webkit",
+   "passage": 1,
+   "cas": "feuille de style à empreinte juste (témoin)",
+   "executes": [],
+   "rapports": [],
+   "reportingObserver": null,
+   "styleApplique": true,
+   "messages": []
+  },
+  {
+   "moteur": "webkit",
+   "passage": 1,
+   "cas": "réponse gzip, empreinte du fichier non compressé",
+   "executes": [
+    "x"
+   ],
+   "rapports": [],
+   "reportingObserver": null,
+   "styleApplique": false,
+   "messages": []
+  },
+  {
+   "moteur": "webkit",
+   "passage": 1,
+   "cas": "commentaire ajouté en fin de fichier",
+   "executes": [],
+   "rapports": [],
+   "reportingObserver": null,
+   "styleApplique": false,
+   "messages": [
+    "error : Cannot load script <cdn>/lib.js?c=x&ajout=1. Failed integrity metadata check. Content length: <n>, Expected content length: -1, Expected metadata: sha384-<empreinte>"
+   ]
+  },
+  {
+   "moteur": "webkit",
+   "passage": 1,
+   "cas": "SHA-256 juste et SHA-384 fausse",
+   "executes": [],
+   "rapports": [],
+   "reportingObserver": null,
+   "styleApplique": false,
+   "messages": [
+    "error : Cannot load script <cdn>/lib.js?c=x. Failed integrity metadata check. Content length: <n>, Expected content length: -1, Expected metadata: sha256-<empreinte> sha384-<empreinte>"
+   ]
+  },
+  {
+   "moteur": "webkit",
+   "passage": 1,
+   "cas": "deux SHA-384, dont une juste",
+   "executes": [
+    "x"
+   ],
+   "rapports": [],
+   "reportingObserver": null,
+   "styleApplique": false,
+   "messages": []
+  },
+  {
+   "moteur": "webkit",
+   "passage": 1,
+   "cas": "Integrity-Policy",
+   "executes": [
+    "integrity-crossorigin-meme-origine",
+    "integrity-crossorigin-autre-origine",
+    "script-en-ligne"
+   ],
+   "rapports": [],
+   "reportingObserver": null,
+   "styleApplique": false,
+   "messages": []
+  },
+  {
+   "moteur": "webkit",
+   "passage": 1,
+   "cas": "Integrity-Policy-Report-Only",
+   "executes": [
+    "sans-integrity",
+    "integrity-sans-crossorigin",
+    "integrity-crossorigin-meme-origine",
+    "integrity-crossorigin-autre-origine",
+    "script-en-ligne"
+   ],
+   "rapports": [],
+   "reportingObserver": null,
+   "styleApplique": false,
+   "messages": []
+  },
+  {
+   "moteur": "webkit",
+   "passage": 1,
+   "cas": "sans politique (témoin des cinq scripts)",
+   "executes": [
+    "sans-integrity",
+    "integrity-sans-crossorigin",
+    "integrity-crossorigin-meme-origine",
+    "integrity-crossorigin-autre-origine",
+    "script-en-ligne"
+   ],
+   "rapports": [],
+   "reportingObserver": null,
+   "styleApplique": false,
+   "messages": []
+  },
+  {
+   "moteur": "webkit",
+   "passage": 2,
+   "cas": "empreinte juste, autre origine, crossorigin (témoin)",
+   "executes": [
+    "x"
+   ],
+   "rapports": [],
+   "reportingObserver": null,
+   "styleApplique": false,
+   "messages": []
+  },
+  {
+   "moteur": "webkit",
+   "passage": 2,
+   "cas": "empreinte fausse, même origine",
+   "executes": [],
+   "rapports": [],
+   "reportingObserver": null,
+   "styleApplique": false,
+   "messages": [
+    "error : Cannot load script <site>/lib.js?c=x. Failed integrity metadata check. Content length: <n>, Expected content length: -1, Expected metadata: sha384-<empreinte>"
+   ]
+  },
+  {
+   "moteur": "webkit",
+   "passage": 2,
+   "cas": "empreinte fausse, autre origine, crossorigin",
+   "executes": [],
+   "rapports": [],
+   "reportingObserver": null,
+   "styleApplique": false,
+   "messages": [
+    "error : Cannot load script <cdn>/lib.js?c=x. Failed integrity metadata check. Content length: <n>, Expected content length: -1, Expected metadata: sha384-<empreinte>"
+   ]
+  },
+  {
+   "moteur": "webkit",
+   "passage": 2,
+   "cas": "autre origine, empreinte juste, sans crossorigin",
+   "executes": [],
+   "rapports": [],
+   "reportingObserver": null,
+   "styleApplique": false,
+   "messages": [
+    "error : Cannot load script <cdn>/lib.js?c=x. Failed integrity metadata check. Content length: <n>, Expected content length: -1, Expected metadata: sha384-<empreinte>"
+   ]
+  },
+  {
+   "moteur": "webkit",
+   "passage": 2,
+   "cas": "crossorigin, réponse sans Access-Control-Allow-Origin",
+   "executes": [],
+   "rapports": [],
+   "reportingObserver": null,
+   "styleApplique": false,
+   "messages": [
+    "error : Failed to load resource: Origin <site> is not allowed by Access-Control-Allow-Origin. Status code: 200",
+    "error : Origin <site> is not allowed by Access-Control-Allow-Origin. Status code: 200"
+   ]
+  },
+  {
+   "moteur": "webkit",
+   "passage": 2,
+   "cas": "feuille de style à empreinte fausse",
+   "executes": [],
+   "rapports": [],
+   "reportingObserver": null,
+   "styleApplique": false,
+   "messages": [
+    "error : Cannot load stylesheet <cdn>/style.css. Failed integrity metadata check. Content length: <n>, Expected content length: -1, Expected metadata: sha384-<empreinte>"
+   ]
+  },
+  {
+   "moteur": "webkit",
+   "passage": 2,
+   "cas": "feuille de style à empreinte juste (témoin)",
+   "executes": [],
+   "rapports": [],
+   "reportingObserver": null,
+   "styleApplique": true,
+   "messages": []
+  },
+  {
+   "moteur": "webkit",
+   "passage": 2,
+   "cas": "réponse gzip, empreinte du fichier non compressé",
+   "executes": [
+    "x"
+   ],
+   "rapports": [],
+   "reportingObserver": null,
+   "styleApplique": false,
+   "messages": []
+  },
+  {
+   "moteur": "webkit",
+   "passage": 2,
+   "cas": "commentaire ajouté en fin de fichier",
+   "executes": [],
+   "rapports": [],
+   "reportingObserver": null,
+   "styleApplique": false,
+   "messages": [
+    "error : Cannot load script <cdn>/lib.js?c=x&ajout=1. Failed integrity metadata check. Content length: <n>, Expected content length: -1, Expected metadata: sha384-<empreinte>"
+   ]
+  },
+  {
+   "moteur": "webkit",
+   "passage": 2,
+   "cas": "SHA-256 juste et SHA-384 fausse",
+   "executes": [],
+   "rapports": [],
+   "reportingObserver": null,
+   "styleApplique": false,
+   "messages": [
+    "error : Cannot load script <cdn>/lib.js?c=x. Failed integrity metadata check. Content length: <n>, Expected content length: -1, Expected metadata: sha256-<empreinte> sha384-<empreinte>"
+   ]
+  },
+  {
+   "moteur": "webkit",
+   "passage": 2,
+   "cas": "deux SHA-384, dont une juste",
+   "executes": [
+    "x"
+   ],
+   "rapports": [],
+   "reportingObserver": null,
+   "styleApplique": false,
+   "messages": []
+  },
+  {
+   "moteur": "webkit",
+   "passage": 2,
+   "cas": "Integrity-Policy",
+   "executes": [
+    "integrity-crossorigin-meme-origine",
+    "integrity-crossorigin-autre-origine",
+    "script-en-ligne"
+   ],
+   "rapports": [],
+   "reportingObserver": null,
+   "styleApplique": false,
+   "messages": []
+  },
+  {
+   "moteur": "webkit",
+   "passage": 2,
+   "cas": "Integrity-Policy-Report-Only",
+   "executes": [
+    "sans-integrity",
+    "integrity-sans-crossorigin",
+    "integrity-crossorigin-meme-origine",
+    "integrity-crossorigin-autre-origine",
+    "script-en-ligne"
+   ],
+   "rapports": [],
+   "reportingObserver": null,
+   "styleApplique": false,
+   "messages": []
+  },
+  {
+   "moteur": "webkit",
+   "passage": 2,
+   "cas": "sans politique (témoin des cinq scripts)",
+   "executes": [
+    "sans-integrity",
+    "integrity-sans-crossorigin",
+    "integrity-crossorigin-meme-origine",
+    "integrity-crossorigin-autre-origine",
+    "script-en-ligne"
+   ],
+   "rapports": [],
+   "reportingObserver": null,
+   "styleApplique": false,
+   "messages": []
+  },
+  {
+   "moteur": "webkit",
+   "passage": 3,
+   "cas": "empreinte juste, autre origine, crossorigin (témoin)",
+   "executes": [
+    "x"
+   ],
+   "rapports": [],
+   "reportingObserver": null,
+   "styleApplique": false,
+   "messages": []
+  },
+  {
+   "moteur": "webkit",
+   "passage": 3,
+   "cas": "empreinte fausse, même origine",
+   "executes": [],
+   "rapports": [],
+   "reportingObserver": null,
+   "styleApplique": false,
+   "messages": [
+    "error : Cannot load script <site>/lib.js?c=x. Failed integrity metadata check. Content length: <n>, Expected content length: -1, Expected metadata: sha384-<empreinte>"
+   ]
+  },
+  {
+   "moteur": "webkit",
+   "passage": 3,
+   "cas": "empreinte fausse, autre origine, crossorigin",
+   "executes": [],
+   "rapports": [],
+   "reportingObserver": null,
+   "styleApplique": false,
+   "messages": [
+    "error : Cannot load script <cdn>/lib.js?c=x. Failed integrity metadata check. Content length: <n>, Expected content length: -1, Expected metadata: sha384-<empreinte>"
+   ]
+  },
+  {
+   "moteur": "webkit",
+   "passage": 3,
+   "cas": "autre origine, empreinte juste, sans crossorigin",
+   "executes": [],
+   "rapports": [],
+   "reportingObserver": null,
+   "styleApplique": false,
+   "messages": [
+    "error : Cannot load script <cdn>/lib.js?c=x. Failed integrity metadata check. Content length: <n>, Expected content length: -1, Expected metadata: sha384-<empreinte>"
+   ]
+  },
+  {
+   "moteur": "webkit",
+   "passage": 3,
+   "cas": "crossorigin, réponse sans Access-Control-Allow-Origin",
+   "executes": [],
+   "rapports": [],
+   "reportingObserver": null,
+   "styleApplique": false,
+   "messages": [
+    "error : Failed to load resource: Origin <site> is not allowed by Access-Control-Allow-Origin. Status code: 200",
+    "error : Origin <site> is not allowed by Access-Control-Allow-Origin. Status code: 200"
+   ]
+  },
+  {
+   "moteur": "webkit",
+   "passage": 3,
+   "cas": "feuille de style à empreinte fausse",
+   "executes": [],
+   "rapports": [],
+   "reportingObserver": null,
+   "styleApplique": false,
+   "messages": [
+    "error : Cannot load stylesheet <cdn>/style.css. Failed integrity metadata check. Content length: <n>, Expected content length: -1, Expected metadata: sha384-<empreinte>"
+   ]
+  },
+  {
+   "moteur": "webkit",
+   "passage": 3,
+   "cas": "feuille de style à empreinte juste (témoin)",
+   "executes": [],
+   "rapports": [],
+   "reportingObserver": null,
+   "styleApplique": true,
+   "messages": []
+  },
+  {
+   "moteur": "webkit",
+   "passage": 3,
+   "cas": "réponse gzip, empreinte du fichier non compressé",
+   "executes": [
+    "x"
+   ],
+   "rapports": [],
+   "reportingObserver": null,
+   "styleApplique": false,
+   "messages": []
+  },
+  {
+   "moteur": "webkit",
+   "passage": 3,
+   "cas": "commentaire ajouté en fin de fichier",
+   "executes": [],
+   "rapports": [],
+   "reportingObserver": null,
+   "styleApplique": false,
+   "messages": [
+    "error : Cannot load script <cdn>/lib.js?c=x&ajout=1. Failed integrity metadata check. Content length: <n>, Expected content length: -1, Expected metadata: sha384-<empreinte>"
+   ]
+  },
+  {
+   "moteur": "webkit",
+   "passage": 3,
+   "cas": "SHA-256 juste et SHA-384 fausse",
+   "executes": [],
+   "rapports": [],
+   "reportingObserver": null,
+   "styleApplique": false,
+   "messages": [
+    "error : Cannot load script <cdn>/lib.js?c=x. Failed integrity metadata check. Content length: <n>, Expected content length: -1, Expected metadata: sha256-<empreinte> sha384-<empreinte>"
+   ]
+  },
+  {
+   "moteur": "webkit",
+   "passage": 3,
+   "cas": "deux SHA-384, dont une juste",
+   "executes": [
+    "x"
+   ],
+   "rapports": [],
+   "reportingObserver": null,
+   "styleApplique": false,
+   "messages": []
+  },
+  {
+   "moteur": "webkit",
+   "passage": 3,
+   "cas": "Integrity-Policy",
+   "executes": [
+    "integrity-crossorigin-meme-origine",
+    "integrity-crossorigin-autre-origine",
+    "script-en-ligne"
+   ],
+   "rapports": [],
+   "reportingObserver": null,
+   "styleApplique": false,
+   "messages": []
+  },
+  {
+   "moteur": "webkit",
+   "passage": 3,
+   "cas": "Integrity-Policy-Report-Only",
+   "executes": [
+    "sans-integrity",
+    "integrity-sans-crossorigin",
+    "integrity-crossorigin-meme-origine",
+    "integrity-crossorigin-autre-origine",
+    "script-en-ligne"
+   ],
+   "rapports": [],
+   "reportingObserver": null,
+   "styleApplique": false,
+   "messages": []
+  },
+  {
+   "moteur": "webkit",
+   "passage": 3,
+   "cas": "sans politique (témoin des cinq scripts)",
+   "executes": [
+    "sans-integrity",
+    "integrity-sans-crossorigin",
+    "integrity-crossorigin-meme-origine",
+    "integrity-crossorigin-autre-origine",
+    "script-en-ligne"
+   ],
+   "rapports": [],
+   "reportingObserver": null,
+   "styleApplique": false,
+   "messages": []
+  }
+ ]
+}
