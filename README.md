@@ -43,6 +43,7 @@ qui en tire chaque chiffre.
 | [`lcp-instant-iframe-taille-moteurs/`](lcp-instant-iframe-taille-moteurs/) | LCP selon le moteur : instant rapporté (`presentationTime` ou `paintTime`), image située dans une iframe (page parente, `web-vitals`, cadre lui-même), taille comptée et exclusions (plein viewport, fond de `body`, fond CSS, SVG, image coupée ou agrandie, entropie et CORS, paragraphe de plusieurs lignes) (Chrome 159, Firefox 159, WebKit 27.2) |
 | [`icone-masque-pseudo-element/`](icone-masque-pseudo-element/) | Icône CSS posée sur `::before` par un carré `currentColor` masqué : taille dans un bouton flex, repli du masque, data-URL, fichier en 404 ou d'une autre origine sans CORS, `summary::marker`, URL relative dans une variable enregistrée ou non par `@property`, couleurs forcées (Chrome 159, Firefox 159, WebKit 27.2) |
 | [`layout-force-synchrone-compteur/`](layout-force-synchrone-compteur/) | Mises en page d'une boucle qui mêle écritures et lectures géométriques et de ses deux corrections (compteur `LayoutCount`), attribution par l'API Long Animation Frames (`forcedStyleAndLayoutDuration`, champs exposés), prise en charge hors Chromium (Chrome 159, Firefox 159, WebKit 27.2) |
+| [`splash-lcp-contenu-masque/`](splash-lcp-contenu-masque/) | Préchargeur plein écran retiré après `load` : LCP selon que le contenu est recouvert ou masqué (`opacity`, `visibility`, `display`), voile jamais retiré quand le script échoue, relevé des indicateurs de chargement par profondeur (Chrome 159, Firefox 159, WebKit 27.2) |
 
 ## Principes communs
 

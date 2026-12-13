@@ -1,0 +1,391 @@
+{
+ "date": "2026-12-13T17:04:00.085Z",
+ "passages": 3,
+ "playwright": "1.65.0",
+ "sortieMs": 1500,
+ "moteurs": {
+  "chrome": "159.0.8154.58",
+  "firefox": "159.0",
+  "webkit": "27.2"
+ },
+ "mesures": [
+  {
+   "moteur": "chrome",
+   "passage": 1,
+   "famille": "releve",
+   "cas": "indicateurs et profondeur pendant le splash",
+   "valeur": "div#splash.preloader : 0 ; div.spinner : 1 ; span.spinner-bouton : 8 ; svg.icone-loading : 1"
+  },
+  {
+   "moteur": "chrome",
+   "passage": 1,
+   "famille": "lcp",
+   "cas": "recouvert",
+   "valeur": "H1#titre, avant la sortie du splash"
+  },
+  {
+   "moteur": "chrome",
+   "passage": 1,
+   "famille": "lcp",
+   "cas": "opacity",
+   "valeur": "H1#titre, après la sortie du splash"
+  },
+  {
+   "moteur": "chrome",
+   "passage": 1,
+   "famille": "lcp",
+   "cas": "visibility",
+   "valeur": "H1#titre, après la sortie du splash"
+  },
+  {
+   "moteur": "chrome",
+   "passage": 1,
+   "famille": "lcp",
+   "cas": "display",
+   "valeur": "H1#titre, après la sortie du splash"
+  },
+  {
+   "moteur": "chrome",
+   "passage": 1,
+   "famille": "echec",
+   "cas": "splash encore présent 1,5 s après l'instant prévu de sa sortie",
+   "valeur": "true (erreur de page : oui)"
+  },
+  {
+   "moteur": "chrome",
+   "passage": 2,
+   "famille": "releve",
+   "cas": "indicateurs et profondeur pendant le splash",
+   "valeur": "div#splash.preloader : 0 ; div.spinner : 1 ; span.spinner-bouton : 8 ; svg.icone-loading : 1"
+  },
+  {
+   "moteur": "chrome",
+   "passage": 2,
+   "famille": "lcp",
+   "cas": "recouvert",
+   "valeur": "H1#titre, avant la sortie du splash"
+  },
+  {
+   "moteur": "chrome",
+   "passage": 2,
+   "famille": "lcp",
+   "cas": "opacity",
+   "valeur": "H1#titre, après la sortie du splash"
+  },
+  {
+   "moteur": "chrome",
+   "passage": 2,
+   "famille": "lcp",
+   "cas": "visibility",
+   "valeur": "H1#titre, après la sortie du splash"
+  },
+  {
+   "moteur": "chrome",
+   "passage": 2,
+   "famille": "lcp",
+   "cas": "display",
+   "valeur": "H1#titre, après la sortie du splash"
+  },
+  {
+   "moteur": "chrome",
+   "passage": 2,
+   "famille": "echec",
+   "cas": "splash encore présent 1,5 s après l'instant prévu de sa sortie",
+   "valeur": "true (erreur de page : oui)"
+  },
+  {
+   "moteur": "chrome",
+   "passage": 3,
+   "famille": "releve",
+   "cas": "indicateurs et profondeur pendant le splash",
+   "valeur": "div#splash.preloader : 0 ; div.spinner : 1 ; span.spinner-bouton : 8 ; svg.icone-loading : 1"
+  },
+  {
+   "moteur": "chrome",
+   "passage": 3,
+   "famille": "lcp",
+   "cas": "recouvert",
+   "valeur": "H1#titre, avant la sortie du splash"
+  },
+  {
+   "moteur": "chrome",
+   "passage": 3,
+   "famille": "lcp",
+   "cas": "opacity",
+   "valeur": "H1#titre, après la sortie du splash"
+  },
+  {
+   "moteur": "chrome",
+   "passage": 3,
+   "famille": "lcp",
+   "cas": "visibility",
+   "valeur": "H1#titre, après la sortie du splash"
+  },
+  {
+   "moteur": "chrome",
+   "passage": 3,
+   "famille": "lcp",
+   "cas": "display",
+   "valeur": "H1#titre, après la sortie du splash"
+  },
+  {
+   "moteur": "chrome",
+   "passage": 3,
+   "famille": "echec",
+   "cas": "splash encore présent 1,5 s après l'instant prévu de sa sortie",
+   "valeur": "true (erreur de page : oui)"
+  },
+  {
+   "moteur": "firefox",
+   "passage": 1,
+   "famille": "releve",
+   "cas": "indicateurs et profondeur pendant le splash",
+   "valeur": "div#splash.preloader : 0 ; div.spinner : 1 ; span.spinner-bouton : 8 ; svg.icone-loading : 1"
+  },
+  {
+   "moteur": "firefox",
+   "passage": 1,
+   "famille": "lcp",
+   "cas": "recouvert",
+   "valeur": "H1#titre, avant la sortie du splash"
+  },
+  {
+   "moteur": "firefox",
+   "passage": 1,
+   "famille": "lcp",
+   "cas": "opacity",
+   "valeur": "H1#titre, après la sortie du splash"
+  },
+  {
+   "moteur": "firefox",
+   "passage": 1,
+   "famille": "lcp",
+   "cas": "visibility",
+   "valeur": "H1#titre, après la sortie du splash"
+  },
+  {
+   "moteur": "firefox",
+   "passage": 1,
+   "famille": "lcp",
+   "cas": "display",
+   "valeur": "H1#titre, après la sortie du splash"
+  },
+  {
+   "moteur": "firefox",
+   "passage": 1,
+   "famille": "echec",
+   "cas": "splash encore présent 1,5 s après l'instant prévu de sa sortie",
+   "valeur": "true (erreur de page : oui)"
+  },
+  {
+   "moteur": "firefox",
+   "passage": 2,
+   "famille": "releve",
+   "cas": "indicateurs et profondeur pendant le splash",
+   "valeur": "div#splash.preloader : 0 ; div.spinner : 1 ; span.spinner-bouton : 8 ; svg.icone-loading : 1"
+  },
+  {
+   "moteur": "firefox",
+   "passage": 2,
+   "famille": "lcp",
+   "cas": "recouvert",
+   "valeur": "H1#titre, avant la sortie du splash"
+  },
+  {
+   "moteur": "firefox",
+   "passage": 2,
+   "famille": "lcp",
+   "cas": "opacity",
+   "valeur": "H1#titre, après la sortie du splash"
+  },
+  {
+   "moteur": "firefox",
+   "passage": 2,
+   "famille": "lcp",
+   "cas": "visibility",
+   "valeur": "H1#titre, après la sortie du splash"
+  },
+  {
+   "moteur": "firefox",
+   "passage": 2,
+   "famille": "lcp",
+   "cas": "display",
+   "valeur": "H1#titre, après la sortie du splash"
+  },
+  {
+   "moteur": "firefox",
+   "passage": 2,
+   "famille": "echec",
+   "cas": "splash encore présent 1,5 s après l'instant prévu de sa sortie",
+   "valeur": "true (erreur de page : oui)"
+  },
+  {
+   "moteur": "firefox",
+   "passage": 3,
+   "famille": "releve",
+   "cas": "indicateurs et profondeur pendant le splash",
+   "valeur": "div#splash.preloader : 0 ; div.spinner : 1 ; span.spinner-bouton : 8 ; svg.icone-loading : 1"
+  },
+  {
+   "moteur": "firefox",
+   "passage": 3,
+   "famille": "lcp",
+   "cas": "recouvert",
+   "valeur": "H1#titre, avant la sortie du splash"
+  },
+  {
+   "moteur": "firefox",
+   "passage": 3,
+   "famille": "lcp",
+   "cas": "opacity",
+   "valeur": "H1#titre, après la sortie du splash"
+  },
+  {
+   "moteur": "firefox",
+   "passage": 3,
+   "famille": "lcp",
+   "cas": "visibility",
+   "valeur": "H1#titre, après la sortie du splash"
+  },
+  {
+   "moteur": "firefox",
+   "passage": 3,
+   "famille": "lcp",
+   "cas": "display",
+   "valeur": "H1#titre, après la sortie du splash"
+  },
+  {
+   "moteur": "firefox",
+   "passage": 3,
+   "famille": "echec",
+   "cas": "splash encore présent 1,5 s après l'instant prévu de sa sortie",
+   "valeur": "true (erreur de page : oui)"
+  },
+  {
+   "moteur": "webkit",
+   "passage": 1,
+   "famille": "releve",
+   "cas": "indicateurs et profondeur pendant le splash",
+   "valeur": "div#splash.preloader : 0 ; div.spinner : 1 ; span.spinner-bouton : 8 ; svg.icone-loading : 1"
+  },
+  {
+   "moteur": "webkit",
+   "passage": 1,
+   "famille": "lcp",
+   "cas": "recouvert",
+   "valeur": "H1#titre, avant la sortie du splash"
+  },
+  {
+   "moteur": "webkit",
+   "passage": 1,
+   "famille": "lcp",
+   "cas": "opacity",
+   "valeur": "H1#titre, après la sortie du splash"
+  },
+  {
+   "moteur": "webkit",
+   "passage": 1,
+   "famille": "lcp",
+   "cas": "visibility",
+   "valeur": "H1#titre, après la sortie du splash"
+  },
+  {
+   "moteur": "webkit",
+   "passage": 1,
+   "famille": "lcp",
+   "cas": "display",
+   "valeur": "H1#titre, après la sortie du splash"
+  },
+  {
+   "moteur": "webkit",
+   "passage": 1,
+   "famille": "echec",
+   "cas": "splash encore présent 1,5 s après l'instant prévu de sa sortie",
+   "valeur": "true (erreur de page : oui)"
+  },
+  {
+   "moteur": "webkit",
+   "passage": 2,
+   "famille": "releve",
+   "cas": "indicateurs et profondeur pendant le splash",
+   "valeur": "div#splash.preloader : 0 ; div.spinner : 1 ; span.spinner-bouton : 8 ; svg.icone-loading : 1"
+  },
+  {
+   "moteur": "webkit",
+   "passage": 2,
+   "famille": "lcp",
+   "cas": "recouvert",
+   "valeur": "H1#titre, avant la sortie du splash"
+  },
+  {
+   "moteur": "webkit",
+   "passage": 2,
+   "famille": "lcp",
+   "cas": "opacity",
+   "valeur": "H1#titre, après la sortie du splash"
+  },
+  {
+   "moteur": "webkit",
+   "passage": 2,
+   "famille": "lcp",
+   "cas": "visibility",
+   "valeur": "H1#titre, après la sortie du splash"
+  },
+  {
+   "moteur": "webkit",
+   "passage": 2,
+   "famille": "lcp",
+   "cas": "display",
+   "valeur": "H1#titre, après la sortie du splash"
+  },
+  {
+   "moteur": "webkit",
+   "passage": 2,
+   "famille": "echec",
+   "cas": "splash encore présent 1,5 s après l'instant prévu de sa sortie",
+   "valeur": "true (erreur de page : oui)"
+  },
+  {
+   "moteur": "webkit",
+   "passage": 3,
+   "famille": "releve",
+   "cas": "indicateurs et profondeur pendant le splash",
+   "valeur": "div#splash.preloader : 0 ; div.spinner : 1 ; span.spinner-bouton : 8 ; svg.icone-loading : 1"
+  },
+  {
+   "moteur": "webkit",
+   "passage": 3,
+   "famille": "lcp",
+   "cas": "recouvert",
+   "valeur": "H1#titre, avant la sortie du splash"
+  },
+  {
+   "moteur": "webkit",
+   "passage": 3,
+   "famille": "lcp",
+   "cas": "opacity",
+   "valeur": "H1#titre, après la sortie du splash"
+  },
+  {
+   "moteur": "webkit",
+   "passage": 3,
+   "famille": "lcp",
+   "cas": "visibility",
+   "valeur": "H1#titre, après la sortie du splash"
+  },
+  {
+   "moteur": "webkit",
+   "passage": 3,
+   "famille": "lcp",
+   "cas": "display",
+   "valeur": "H1#titre, après la sortie du splash"
+  },
+  {
+   "moteur": "webkit",
+   "passage": 3,
+   "famille": "echec",
+   "cas": "splash encore présent 1,5 s après l'instant prévu de sa sortie",
+   "valeur": "true (erreur de page : oui)"
+  }
+ ]
+}

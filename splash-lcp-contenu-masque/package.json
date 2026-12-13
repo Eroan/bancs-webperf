@@ -1,0 +1,11 @@
+{
+  "name": "banc-splash-lcp-contenu-masque",
+  "version": "1.0.0",
+  "description": "Banc : préchargeur plein écran retiré après load, LCP selon que le contenu est recouvert ou masqué (opacity, visibility, display), splash jamais retiré quand le script échoue, relevé des indicateurs de chargement par profondeur dans le DOM (Chrome, Firefox, WebKit)",
+  "scripts": { "banc": "bash run.sh" },
+  "license": "MIT",
+  "type": "module",
+  "repository": { "type": "git", "url": "https://github.com/Eroan/bancs-webperf.git", "directory": "splash-lcp-contenu-masque" },
+  "author": "Eroan Boyer (Agence Web Performance)",
+  "dependencies": { "playwright": "1.65.0" }
+}
