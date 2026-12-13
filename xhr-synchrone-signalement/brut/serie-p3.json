@@ -1,0 +1,263 @@
+{
+ "date": "2026-12-13T19:17:27.215Z",
+ "passages": 3,
+ "playwright": "1.65.0",
+ "chrome": "159.0.8154.58",
+ "mesures": [
+  {
+   "passage": 1,
+   "problemes": [
+    {
+     "code": "DeprecationIssue",
+     "type": "XMLHttpRequestSynchronousInNonWorkerOutsideBeforeUnload"
+    }
+   ],
+   "console": [
+    {
+     "type": "error",
+     "texte": "Failed to load resource: net::ERR_UNSAFE_PORT"
+    },
+    {
+     "type": "error",
+     "texte": "Failed to load resource: the server responded with a status of 404 (Not Found)"
+    }
+   ],
+   "journal": [
+    {
+     "source": "network",
+     "niveau": "error",
+     "texte": "Failed to load resource: net::ERR_UNSAFE_PORT"
+    },
+    {
+     "source": "network",
+     "niveau": "error",
+     "texte": "Failed to load resource: the server responded with a status of 404 (Not Found)"
+    }
+   ],
+   "ressources": [
+    {
+     "url": "/api/lente?ms=300",
+     "type": "xmlhttprequest",
+     "statut": 200,
+     "plusDUneSeconde": false
+    },
+    {
+     "url": "/api/lente?ms=1200",
+     "type": "fetch",
+     "statut": 200,
+     "plusDUneSeconde": true
+    },
+    {
+     "url": "/api/absente",
+     "type": "fetch",
+     "statut": 404,
+     "plusDUneSeconde": false
+    },
+    {
+     "url": "http://127.0.0.1:9/ferme",
+     "type": "fetch",
+     "statut": 0,
+     "plusDUneSeconde": false
+    },
+    {
+     "url": "/api/lente?ms=2000",
+     "type": "fetch",
+     "statut": 0,
+     "plusDUneSeconde": false
+    },
+    {
+     "url": "/api/repetee",
+     "type": "fetch",
+     "statut": 200,
+     "plusDUneSeconde": false
+    },
+    {
+     "url": "/api/repetee",
+     "type": "fetch",
+     "statut": 200,
+     "plusDUneSeconde": false
+    },
+    {
+     "url": "/api/repetee",
+     "type": "fetch",
+     "statut": 200,
+     "plusDUneSeconde": false
+    }
+   ],
+   "repetes": [
+    "/api/repetee × 3"
+   ],
+   "pauseDuration": "non nul dans un script de la trame"
+  },
+  {
+   "passage": 2,
+   "problemes": [
+    {
+     "code": "DeprecationIssue",
+     "type": "XMLHttpRequestSynchronousInNonWorkerOutsideBeforeUnload"
+    }
+   ],
+   "console": [
+    {
+     "type": "error",
+     "texte": "Failed to load resource: the server responded with a status of 404 (Not Found)"
+    },
+    {
+     "type": "error",
+     "texte": "Failed to load resource: net::ERR_UNSAFE_PORT"
+    }
+   ],
+   "journal": [
+    {
+     "source": "network",
+     "niveau": "error",
+     "texte": "Failed to load resource: the server responded with a status of 404 (Not Found)"
+    },
+    {
+     "source": "network",
+     "niveau": "error",
+     "texte": "Failed to load resource: net::ERR_UNSAFE_PORT"
+    }
+   ],
+   "ressources": [
+    {
+     "url": "/api/lente?ms=300",
+     "type": "xmlhttprequest",
+     "statut": 200,
+     "plusDUneSeconde": false
+    },
+    {
+     "url": "/api/lente?ms=1200",
+     "type": "fetch",
+     "statut": 200,
+     "plusDUneSeconde": true
+    },
+    {
+     "url": "/api/absente",
+     "type": "fetch",
+     "statut": 404,
+     "plusDUneSeconde": false
+    },
+    {
+     "url": "/api/lente?ms=2000",
+     "type": "fetch",
+     "statut": 0,
+     "plusDUneSeconde": false
+    },
+    {
+     "url": "http://127.0.0.1:9/ferme",
+     "type": "fetch",
+     "statut": 0,
+     "plusDUneSeconde": false
+    },
+    {
+     "url": "/api/repetee",
+     "type": "fetch",
+     "statut": 200,
+     "plusDUneSeconde": false
+    },
+    {
+     "url": "/api/repetee",
+     "type": "fetch",
+     "statut": 200,
+     "plusDUneSeconde": false
+    },
+    {
+     "url": "/api/repetee",
+     "type": "fetch",
+     "statut": 200,
+     "plusDUneSeconde": false
+    }
+   ],
+   "repetes": [
+    "/api/repetee × 3"
+   ],
+   "pauseDuration": "non nul dans un script de la trame"
+  },
+  {
+   "passage": 3,
+   "problemes": [
+    {
+     "code": "DeprecationIssue",
+     "type": "XMLHttpRequestSynchronousInNonWorkerOutsideBeforeUnload"
+    }
+   ],
+   "console": [
+    {
+     "type": "error",
+     "texte": "Failed to load resource: net::ERR_UNSAFE_PORT"
+    },
+    {
+     "type": "error",
+     "texte": "Failed to load resource: the server responded with a status of 404 (Not Found)"
+    }
+   ],
+   "journal": [
+    {
+     "source": "network",
+     "niveau": "error",
+     "texte": "Failed to load resource: net::ERR_UNSAFE_PORT"
+    },
+    {
+     "source": "network",
+     "niveau": "error",
+     "texte": "Failed to load resource: the server responded with a status of 404 (Not Found)"
+    }
+   ],
+   "ressources": [
+    {
+     "url": "/api/lente?ms=300",
+     "type": "xmlhttprequest",
+     "statut": 200,
+     "plusDUneSeconde": false
+    },
+    {
+     "url": "/api/lente?ms=1200",
+     "type": "fetch",
+     "statut": 200,
+     "plusDUneSeconde": true
+    },
+    {
+     "url": "/api/absente",
+     "type": "fetch",
+     "statut": 404,
+     "plusDUneSeconde": false
+    },
+    {
+     "url": "/api/lente?ms=2000",
+     "type": "fetch",
+     "statut": 0,
+     "plusDUneSeconde": false
+    },
+    {
+     "url": "http://127.0.0.1:9/ferme",
+     "type": "fetch",
+     "statut": 0,
+     "plusDUneSeconde": false
+    },
+    {
+     "url": "/api/repetee",
+     "type": "fetch",
+     "statut": 200,
+     "plusDUneSeconde": false
+    },
+    {
+     "url": "/api/repetee",
+     "type": "fetch",
+     "statut": 200,
+     "plusDUneSeconde": false
+    },
+    {
+     "url": "/api/repetee",
+     "type": "fetch",
+     "statut": 200,
+     "plusDUneSeconde": false
+    }
+   ],
+   "repetes": [
+    "/api/repetee × 3"
+   ],
+   "pauseDuration": "non nul dans un script de la trame"
+  }
+ ]
+}

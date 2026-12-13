@@ -47,6 +47,7 @@ qui en tire chaque chiffre.
 | [`nextjs-app-router-socle/`](nextjs-app-router-socle/) | Next.js App Router : JavaScript, HTML et charge RSC selon la place de la frontière client (texte seul, bouton, bibliothèque côté serveur ou client, 500 articles en props), en-têtes d'une page prérendue, `next/image` et `next/font` (Next.js 16.5.1, React 19.3.0, Chrome 159) |
 | [`nginx-limit-req-robots/`](nginx-limit-req-robots/) | nginx : limitation de débit des robots nommés sur les chemins d'action (`map`, `limit_req` à 10 r/m et `burst=5 nodelay`, 429), requêtes passées et instants, navigateurs et autres chemins intacts (nginx 1.30.9 en conteneur) |
 | [`popover-ancrage-natifs/`](popover-ancrage-natifs/) | Popover API (couche supérieure, fermeture douce, focus, arbre d'accessibilité, `hint`, `interestfor`, `<dialog closedby>`), popovers imbriqués, ancrage CSS (`anchor()`, `position-area`, `flip-block`) et repli sans ancrage (Chrome 159, Firefox 159, WebKit 27.2) |
+| [`xhr-synchrone-signalement/`](xhr-synchrone-signalement/) | XHR synchrone : signalé par Chrome dans le panneau Problèmes et non en console ; ce que Resource Timing rapporte d'un 404, d'un appel annulé, d'une erreur réseau, d'un GET répété et d'un `fetch` dont le corps n'est jamais lu ; `pauseDuration` des Long Animation Frames (Chrome 159) |
 
 ## Principes communs
 

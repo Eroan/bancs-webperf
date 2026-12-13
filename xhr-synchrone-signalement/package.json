@@ -1,0 +1,11 @@
+{
+  "name": "banc-xhr-synchrone-signalement",
+  "version": "1.0.0",
+  "description": "Banc : où Chrome signale un XMLHttpRequest synchrone (panneau Problèmes ou console), ce que Resource Timing rapporte d'un appel en 404, annulé, en erreur réseau ou répété, et le champ pauseDuration des Long Animation Frames",
+  "scripts": { "banc": "bash run.sh" },
+  "license": "MIT",
+  "type": "module",
+  "repository": { "type": "git", "url": "https://github.com/Eroan/bancs-webperf.git", "directory": "xhr-synchrone-signalement" },
+  "author": "Eroan Boyer (Agence Web Performance)",
+  "dependencies": { "playwright": "1.65.0" }
+}
