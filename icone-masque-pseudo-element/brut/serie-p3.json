@@ -1,0 +1,3540 @@
+{
+ "date": "2026-12-13T16:49:40.420Z",
+ "passages": 3,
+ "playwright": "1.65.0",
+ "moteurs": {
+  "chrome": "159.0.8154.58",
+  "firefox": "159.0",
+  "webkit": "27.2"
+ },
+ "mesures": [
+  {
+   "moteur": "chrome",
+   "passage": 1,
+   "famille": "flex",
+   "cas": "ar-court",
+   "valeur": "13.3 × 15.0"
+  },
+  {
+   "moteur": "chrome",
+   "passage": 1,
+   "famille": "flex",
+   "cas": "ar-long",
+   "valeur": "6.6 × 45.0"
+  },
+  {
+   "moteur": "chrome",
+   "passage": 1,
+   "famille": "flex",
+   "cas": "wh-long",
+   "valeur": "6.6 × 13.3"
+  },
+  {
+   "moteur": "chrome",
+   "passage": 1,
+   "famille": "flex",
+   "cas": "fn-long",
+   "valeur": "13.3 × 13.3"
+  },
+  {
+   "moteur": "chrome",
+   "passage": 1,
+   "famille": "flex",
+   "cas": "grille",
+   "valeur": "13.3 × 13.3"
+  },
+  {
+   "moteur": "chrome",
+   "passage": 1,
+   "famille": "flex",
+   "cas": "bloc",
+   "valeur": "13.3 × 13.3"
+  },
+  {
+   "moteur": "chrome",
+   "passage": 1,
+   "famille": "peinture",
+   "cas": "temoin-carre",
+   "valeur": 1
+  },
+  {
+   "moteur": "chrome",
+   "passage": 1,
+   "famille": "peinture",
+   "cas": "temoin-vide",
+   "valeur": 0
+  },
+  {
+   "moteur": "chrome",
+   "passage": 1,
+   "famille": "peinture",
+   "cas": "icone",
+   "valeur": 0.513
+  },
+  {
+   "moteur": "chrome",
+   "passage": 1,
+   "famille": "peinture",
+   "cas": "sans-repli",
+   "valeur": 1
+  },
+  {
+   "moteur": "chrome",
+   "passage": 1,
+   "famille": "peinture",
+   "cas": "avec-repli",
+   "valeur": 0
+  },
+  {
+   "moteur": "chrome",
+   "passage": 1,
+   "famille": "peinture",
+   "cas": "diese-brut",
+   "valeur": 0
+  },
+  {
+   "moteur": "chrome",
+   "passage": 1,
+   "famille": "peinture",
+   "cas": "sans-xmlns",
+   "valeur": 0
+  },
+  {
+   "moteur": "chrome",
+   "passage": 1,
+   "famille": "peinture",
+   "cas": "fichier",
+   "valeur": 0.513
+  },
+  {
+   "moteur": "chrome",
+   "passage": 1,
+   "famille": "peinture",
+   "cas": "introuvable",
+   "valeur": 0
+  },
+  {
+   "moteur": "chrome",
+   "passage": 1,
+   "famille": "peinture",
+   "cas": "cors-sans",
+   "valeur": 0
+  },
+  {
+   "moteur": "chrome",
+   "passage": 1,
+   "famille": "peinture",
+   "cas": "cors-avec",
+   "valeur": 0.513
+  },
+  {
+   "moteur": "chrome",
+   "passage": 1,
+   "famille": "cors-requete",
+   "cas": "/sans/i-cors.svg",
+   "valeur": "mode cors, Origin présent"
+  },
+  {
+   "moteur": "chrome",
+   "passage": 1,
+   "famille": "cors-requete",
+   "cas": "/avec/i-cors.svg",
+   "valeur": "mode cors, Origin présent"
+  },
+  {
+   "moteur": "chrome",
+   "passage": 1,
+   "famille": "marker",
+   "cas": "temoin",
+   "valeur": 0.105
+  },
+  {
+   "moteur": "chrome",
+   "passage": 1,
+   "famille": "marker",
+   "cas": "masque",
+   "valeur": 0.105
+  },
+  {
+   "moteur": "chrome",
+   "passage": 1,
+   "famille": "marker",
+   "cas": "vide",
+   "valeur": 0
+  },
+  {
+   "moteur": "chrome",
+   "passage": 1,
+   "famille": "marker",
+   "cas": "avant",
+   "valeur": 0.279
+  },
+  {
+   "moteur": "chrome",
+   "passage": 1,
+   "famille": "marker",
+   "cas": "styles-calcules-masque",
+   "valeur": "width auto, background-color rgba(0, 0, 0, 0), mask-image none"
+  },
+  {
+   "moteur": "chrome",
+   "passage": 1,
+   "famille": "url",
+   "cas": "non-enregistree",
+   "valeur": "/css/composants/"
+  },
+  {
+   "moteur": "chrome",
+   "passage": 1,
+   "famille": "url-peinture",
+   "cas": "non-enregistree",
+   "valeur": 0.513
+  },
+  {
+   "moteur": "chrome",
+   "passage": 1,
+   "famille": "url",
+   "cas": "image",
+   "valeur": "/css/composants/"
+  },
+  {
+   "moteur": "chrome",
+   "passage": 1,
+   "famille": "url-peinture",
+   "cas": "image",
+   "valeur": 0.513
+  },
+  {
+   "moteur": "chrome",
+   "passage": 1,
+   "famille": "url",
+   "cas": "image-url",
+   "valeur": "/css/composants/"
+  },
+  {
+   "moteur": "chrome",
+   "passage": 1,
+   "famille": "url-peinture",
+   "cas": "image-url",
+   "valeur": 0.513
+  },
+  {
+   "moteur": "chrome",
+   "passage": 1,
+   "famille": "url",
+   "cas": "url",
+   "valeur": "/css/jetons/"
+  },
+  {
+   "moteur": "chrome",
+   "passage": 1,
+   "famille": "url-peinture",
+   "cas": "url",
+   "valeur": 0.513
+  },
+  {
+   "moteur": "chrome",
+   "passage": 1,
+   "famille": "url",
+   "cas": "url-image",
+   "valeur": "/css/jetons/"
+  },
+  {
+   "moteur": "chrome",
+   "passage": 1,
+   "famille": "url-peinture",
+   "cas": "url-image",
+   "valeur": 0.513
+  },
+  {
+   "moteur": "chrome",
+   "passage": 1,
+   "famille": "url",
+   "cas": "url-image-none",
+   "valeur": "/css/jetons/"
+  },
+  {
+   "moteur": "chrome",
+   "passage": 1,
+   "famille": "url-peinture",
+   "cas": "url-image-none",
+   "valeur": 0.513
+  },
+  {
+   "moteur": "chrome",
+   "passage": 1,
+   "famille": "url",
+   "cas": "initiale-url",
+   "valeur": "/p/"
+  },
+  {
+   "moteur": "chrome",
+   "passage": 1,
+   "famille": "url-peinture",
+   "cas": "initiale-url",
+   "valeur": 0.513
+  },
+  {
+   "moteur": "chrome",
+   "passage": 1,
+   "famille": "url",
+   "cas": "initiale-image",
+   "valeur": "/css/composants/"
+  },
+  {
+   "moteur": "chrome",
+   "passage": 1,
+   "famille": "url-peinture",
+   "cas": "initiale-image",
+   "valeur": 0.513
+  },
+  {
+   "moteur": "chrome",
+   "passage": 1,
+   "famille": "url",
+   "cas": "initiale-hors-syntaxe",
+   "valeur": "/css/composants/"
+  },
+  {
+   "moteur": "chrome",
+   "passage": 1,
+   "famille": "url-peinture",
+   "cas": "initiale-hors-syntaxe",
+   "valeur": 0.513
+  },
+  {
+   "moteur": "chrome",
+   "passage": 1,
+   "famille": "couleurs-none",
+   "cas": "media forced-colors: active",
+   "valeur": "false"
+  },
+  {
+   "moteur": "chrome",
+   "passage": 1,
+   "famille": "couleurs-none",
+   "cas": "CSS.supports none / preserve-parent-color",
+   "valeur": "true / true"
+  },
+  {
+   "moteur": "chrome",
+   "passage": 1,
+   "famille": "couleurs-none",
+   "cas": "page (fond / texte)",
+   "valeur": "rgb(255, 255, 255) / rgb(0, 0, 0)"
+  },
+  {
+   "moteur": "chrome",
+   "passage": 1,
+   "famille": "couleurs-none",
+   "cas": "aucun",
+   "valeur": "texte du bouton rgb(204, 0, 0), fond de l'icône rgb(204, 0, 0)"
+  },
+  {
+   "moteur": "chrome",
+   "passage": 1,
+   "famille": "couleurs-none",
+   "cas": "none",
+   "valeur": "texte du bouton rgb(204, 0, 0), fond de l'icône rgb(204, 0, 0)"
+  },
+  {
+   "moteur": "chrome",
+   "passage": 1,
+   "famille": "couleurs-none",
+   "cas": "ppc",
+   "valeur": "texte du bouton rgb(204, 0, 0), fond de l'icône rgb(204, 0, 0)"
+  },
+  {
+   "moteur": "chrome",
+   "passage": 1,
+   "famille": "couleurs-none",
+   "cas": "ppc-couleur",
+   "valeur": "texte du bouton rgb(204, 0, 0), fond de l'icône rgb(204, 0, 0)"
+  },
+  {
+   "moteur": "chrome",
+   "passage": 1,
+   "famille": "couleurs-active",
+   "cas": "media forced-colors: active",
+   "valeur": "true"
+  },
+  {
+   "moteur": "chrome",
+   "passage": 1,
+   "famille": "couleurs-active",
+   "cas": "CSS.supports none / preserve-parent-color",
+   "valeur": "true / true"
+  },
+  {
+   "moteur": "chrome",
+   "passage": 1,
+   "famille": "couleurs-active",
+   "cas": "page (fond / texte)",
+   "valeur": "rgb(255, 255, 255) / rgb(0, 0, 0)"
+  },
+  {
+   "moteur": "chrome",
+   "passage": 1,
+   "famille": "couleurs-active",
+   "cas": "aucun",
+   "valeur": "texte du bouton rgb(0, 0, 0), fond de l'icône rgb(255, 255, 255)"
+  },
+  {
+   "moteur": "chrome",
+   "passage": 1,
+   "famille": "couleurs-active",
+   "cas": "none",
+   "valeur": "texte du bouton rgb(0, 0, 0), fond de l'icône rgb(204, 0, 0)"
+  },
+  {
+   "moteur": "chrome",
+   "passage": 1,
+   "famille": "couleurs-active",
+   "cas": "ppc",
+   "valeur": "texte du bouton rgb(0, 0, 0), fond de l'icône rgb(0, 0, 0)"
+  },
+  {
+   "moteur": "chrome",
+   "passage": 1,
+   "famille": "couleurs-active",
+   "cas": "ppc-couleur",
+   "valeur": "texte du bouton rgb(0, 0, 0), fond de l'icône rgb(204, 0, 0)"
+  },
+  {
+   "moteur": "chrome",
+   "passage": 2,
+   "famille": "flex",
+   "cas": "ar-court",
+   "valeur": "13.3 × 15.0"
+  },
+  {
+   "moteur": "chrome",
+   "passage": 2,
+   "famille": "flex",
+   "cas": "ar-long",
+   "valeur": "6.6 × 45.0"
+  },
+  {
+   "moteur": "chrome",
+   "passage": 2,
+   "famille": "flex",
+   "cas": "wh-long",
+   "valeur": "6.6 × 13.3"
+  },
+  {
+   "moteur": "chrome",
+   "passage": 2,
+   "famille": "flex",
+   "cas": "fn-long",
+   "valeur": "13.3 × 13.3"
+  },
+  {
+   "moteur": "chrome",
+   "passage": 2,
+   "famille": "flex",
+   "cas": "grille",
+   "valeur": "13.3 × 13.3"
+  },
+  {
+   "moteur": "chrome",
+   "passage": 2,
+   "famille": "flex",
+   "cas": "bloc",
+   "valeur": "13.3 × 13.3"
+  },
+  {
+   "moteur": "chrome",
+   "passage": 2,
+   "famille": "peinture",
+   "cas": "temoin-carre",
+   "valeur": 1
+  },
+  {
+   "moteur": "chrome",
+   "passage": 2,
+   "famille": "peinture",
+   "cas": "temoin-vide",
+   "valeur": 0
+  },
+  {
+   "moteur": "chrome",
+   "passage": 2,
+   "famille": "peinture",
+   "cas": "icone",
+   "valeur": 0.513
+  },
+  {
+   "moteur": "chrome",
+   "passage": 2,
+   "famille": "peinture",
+   "cas": "sans-repli",
+   "valeur": 1
+  },
+  {
+   "moteur": "chrome",
+   "passage": 2,
+   "famille": "peinture",
+   "cas": "avec-repli",
+   "valeur": 0
+  },
+  {
+   "moteur": "chrome",
+   "passage": 2,
+   "famille": "peinture",
+   "cas": "diese-brut",
+   "valeur": 0
+  },
+  {
+   "moteur": "chrome",
+   "passage": 2,
+   "famille": "peinture",
+   "cas": "sans-xmlns",
+   "valeur": 0
+  },
+  {
+   "moteur": "chrome",
+   "passage": 2,
+   "famille": "peinture",
+   "cas": "fichier",
+   "valeur": 0.513
+  },
+  {
+   "moteur": "chrome",
+   "passage": 2,
+   "famille": "peinture",
+   "cas": "introuvable",
+   "valeur": 0
+  },
+  {
+   "moteur": "chrome",
+   "passage": 2,
+   "famille": "peinture",
+   "cas": "cors-sans",
+   "valeur": 0
+  },
+  {
+   "moteur": "chrome",
+   "passage": 2,
+   "famille": "peinture",
+   "cas": "cors-avec",
+   "valeur": 0.513
+  },
+  {
+   "moteur": "chrome",
+   "passage": 2,
+   "famille": "cors-requete",
+   "cas": "/sans/i-cors.svg",
+   "valeur": "mode cors, Origin présent"
+  },
+  {
+   "moteur": "chrome",
+   "passage": 2,
+   "famille": "cors-requete",
+   "cas": "/avec/i-cors.svg",
+   "valeur": "mode cors, Origin présent"
+  },
+  {
+   "moteur": "chrome",
+   "passage": 2,
+   "famille": "marker",
+   "cas": "temoin",
+   "valeur": 0.105
+  },
+  {
+   "moteur": "chrome",
+   "passage": 2,
+   "famille": "marker",
+   "cas": "masque",
+   "valeur": 0.105
+  },
+  {
+   "moteur": "chrome",
+   "passage": 2,
+   "famille": "marker",
+   "cas": "vide",
+   "valeur": 0
+  },
+  {
+   "moteur": "chrome",
+   "passage": 2,
+   "famille": "marker",
+   "cas": "avant",
+   "valeur": 0.279
+  },
+  {
+   "moteur": "chrome",
+   "passage": 2,
+   "famille": "marker",
+   "cas": "styles-calcules-masque",
+   "valeur": "width auto, background-color rgba(0, 0, 0, 0), mask-image none"
+  },
+  {
+   "moteur": "chrome",
+   "passage": 2,
+   "famille": "url",
+   "cas": "non-enregistree",
+   "valeur": "/css/composants/"
+  },
+  {
+   "moteur": "chrome",
+   "passage": 2,
+   "famille": "url-peinture",
+   "cas": "non-enregistree",
+   "valeur": 0.513
+  },
+  {
+   "moteur": "chrome",
+   "passage": 2,
+   "famille": "url",
+   "cas": "image",
+   "valeur": "/css/composants/"
+  },
+  {
+   "moteur": "chrome",
+   "passage": 2,
+   "famille": "url-peinture",
+   "cas": "image",
+   "valeur": 0.513
+  },
+  {
+   "moteur": "chrome",
+   "passage": 2,
+   "famille": "url",
+   "cas": "image-url",
+   "valeur": "/css/composants/"
+  },
+  {
+   "moteur": "chrome",
+   "passage": 2,
+   "famille": "url-peinture",
+   "cas": "image-url",
+   "valeur": 0.513
+  },
+  {
+   "moteur": "chrome",
+   "passage": 2,
+   "famille": "url",
+   "cas": "url",
+   "valeur": "/css/jetons/"
+  },
+  {
+   "moteur": "chrome",
+   "passage": 2,
+   "famille": "url-peinture",
+   "cas": "url",
+   "valeur": 0.513
+  },
+  {
+   "moteur": "chrome",
+   "passage": 2,
+   "famille": "url",
+   "cas": "url-image",
+   "valeur": "/css/jetons/"
+  },
+  {
+   "moteur": "chrome",
+   "passage": 2,
+   "famille": "url-peinture",
+   "cas": "url-image",
+   "valeur": 0.513
+  },
+  {
+   "moteur": "chrome",
+   "passage": 2,
+   "famille": "url",
+   "cas": "url-image-none",
+   "valeur": "/css/jetons/"
+  },
+  {
+   "moteur": "chrome",
+   "passage": 2,
+   "famille": "url-peinture",
+   "cas": "url-image-none",
+   "valeur": 0.513
+  },
+  {
+   "moteur": "chrome",
+   "passage": 2,
+   "famille": "url",
+   "cas": "initiale-url",
+   "valeur": "/p/"
+  },
+  {
+   "moteur": "chrome",
+   "passage": 2,
+   "famille": "url-peinture",
+   "cas": "initiale-url",
+   "valeur": 0.513
+  },
+  {
+   "moteur": "chrome",
+   "passage": 2,
+   "famille": "url",
+   "cas": "initiale-image",
+   "valeur": "/css/composants/"
+  },
+  {
+   "moteur": "chrome",
+   "passage": 2,
+   "famille": "url-peinture",
+   "cas": "initiale-image",
+   "valeur": 0.513
+  },
+  {
+   "moteur": "chrome",
+   "passage": 2,
+   "famille": "url",
+   "cas": "initiale-hors-syntaxe",
+   "valeur": "/css/composants/"
+  },
+  {
+   "moteur": "chrome",
+   "passage": 2,
+   "famille": "url-peinture",
+   "cas": "initiale-hors-syntaxe",
+   "valeur": 0.513
+  },
+  {
+   "moteur": "chrome",
+   "passage": 2,
+   "famille": "couleurs-none",
+   "cas": "media forced-colors: active",
+   "valeur": "false"
+  },
+  {
+   "moteur": "chrome",
+   "passage": 2,
+   "famille": "couleurs-none",
+   "cas": "CSS.supports none / preserve-parent-color",
+   "valeur": "true / true"
+  },
+  {
+   "moteur": "chrome",
+   "passage": 2,
+   "famille": "couleurs-none",
+   "cas": "page (fond / texte)",
+   "valeur": "rgb(255, 255, 255) / rgb(0, 0, 0)"
+  },
+  {
+   "moteur": "chrome",
+   "passage": 2,
+   "famille": "couleurs-none",
+   "cas": "aucun",
+   "valeur": "texte du bouton rgb(204, 0, 0), fond de l'icône rgb(204, 0, 0)"
+  },
+  {
+   "moteur": "chrome",
+   "passage": 2,
+   "famille": "couleurs-none",
+   "cas": "none",
+   "valeur": "texte du bouton rgb(204, 0, 0), fond de l'icône rgb(204, 0, 0)"
+  },
+  {
+   "moteur": "chrome",
+   "passage": 2,
+   "famille": "couleurs-none",
+   "cas": "ppc",
+   "valeur": "texte du bouton rgb(204, 0, 0), fond de l'icône rgb(204, 0, 0)"
+  },
+  {
+   "moteur": "chrome",
+   "passage": 2,
+   "famille": "couleurs-none",
+   "cas": "ppc-couleur",
+   "valeur": "texte du bouton rgb(204, 0, 0), fond de l'icône rgb(204, 0, 0)"
+  },
+  {
+   "moteur": "chrome",
+   "passage": 2,
+   "famille": "couleurs-active",
+   "cas": "media forced-colors: active",
+   "valeur": "true"
+  },
+  {
+   "moteur": "chrome",
+   "passage": 2,
+   "famille": "couleurs-active",
+   "cas": "CSS.supports none / preserve-parent-color",
+   "valeur": "true / true"
+  },
+  {
+   "moteur": "chrome",
+   "passage": 2,
+   "famille": "couleurs-active",
+   "cas": "page (fond / texte)",
+   "valeur": "rgb(255, 255, 255) / rgb(0, 0, 0)"
+  },
+  {
+   "moteur": "chrome",
+   "passage": 2,
+   "famille": "couleurs-active",
+   "cas": "aucun",
+   "valeur": "texte du bouton rgb(0, 0, 0), fond de l'icône rgb(255, 255, 255)"
+  },
+  {
+   "moteur": "chrome",
+   "passage": 2,
+   "famille": "couleurs-active",
+   "cas": "none",
+   "valeur": "texte du bouton rgb(0, 0, 0), fond de l'icône rgb(204, 0, 0)"
+  },
+  {
+   "moteur": "chrome",
+   "passage": 2,
+   "famille": "couleurs-active",
+   "cas": "ppc",
+   "valeur": "texte du bouton rgb(0, 0, 0), fond de l'icône rgb(0, 0, 0)"
+  },
+  {
+   "moteur": "chrome",
+   "passage": 2,
+   "famille": "couleurs-active",
+   "cas": "ppc-couleur",
+   "valeur": "texte du bouton rgb(0, 0, 0), fond de l'icône rgb(204, 0, 0)"
+  },
+  {
+   "moteur": "chrome",
+   "passage": 3,
+   "famille": "flex",
+   "cas": "ar-court",
+   "valeur": "13.3 × 15.0"
+  },
+  {
+   "moteur": "chrome",
+   "passage": 3,
+   "famille": "flex",
+   "cas": "ar-long",
+   "valeur": "6.6 × 45.0"
+  },
+  {
+   "moteur": "chrome",
+   "passage": 3,
+   "famille": "flex",
+   "cas": "wh-long",
+   "valeur": "6.6 × 13.3"
+  },
+  {
+   "moteur": "chrome",
+   "passage": 3,
+   "famille": "flex",
+   "cas": "fn-long",
+   "valeur": "13.3 × 13.3"
+  },
+  {
+   "moteur": "chrome",
+   "passage": 3,
+   "famille": "flex",
+   "cas": "grille",
+   "valeur": "13.3 × 13.3"
+  },
+  {
+   "moteur": "chrome",
+   "passage": 3,
+   "famille": "flex",
+   "cas": "bloc",
+   "valeur": "13.3 × 13.3"
+  },
+  {
+   "moteur": "chrome",
+   "passage": 3,
+   "famille": "peinture",
+   "cas": "temoin-carre",
+   "valeur": 1
+  },
+  {
+   "moteur": "chrome",
+   "passage": 3,
+   "famille": "peinture",
+   "cas": "temoin-vide",
+   "valeur": 0
+  },
+  {
+   "moteur": "chrome",
+   "passage": 3,
+   "famille": "peinture",
+   "cas": "icone",
+   "valeur": 0.513
+  },
+  {
+   "moteur": "chrome",
+   "passage": 3,
+   "famille": "peinture",
+   "cas": "sans-repli",
+   "valeur": 1
+  },
+  {
+   "moteur": "chrome",
+   "passage": 3,
+   "famille": "peinture",
+   "cas": "avec-repli",
+   "valeur": 0
+  },
+  {
+   "moteur": "chrome",
+   "passage": 3,
+   "famille": "peinture",
+   "cas": "diese-brut",
+   "valeur": 0
+  },
+  {
+   "moteur": "chrome",
+   "passage": 3,
+   "famille": "peinture",
+   "cas": "sans-xmlns",
+   "valeur": 0
+  },
+  {
+   "moteur": "chrome",
+   "passage": 3,
+   "famille": "peinture",
+   "cas": "fichier",
+   "valeur": 0.513
+  },
+  {
+   "moteur": "chrome",
+   "passage": 3,
+   "famille": "peinture",
+   "cas": "introuvable",
+   "valeur": 0
+  },
+  {
+   "moteur": "chrome",
+   "passage": 3,
+   "famille": "peinture",
+   "cas": "cors-sans",
+   "valeur": 0
+  },
+  {
+   "moteur": "chrome",
+   "passage": 3,
+   "famille": "peinture",
+   "cas": "cors-avec",
+   "valeur": 0.513
+  },
+  {
+   "moteur": "chrome",
+   "passage": 3,
+   "famille": "cors-requete",
+   "cas": "/sans/i-cors.svg",
+   "valeur": "mode cors, Origin présent"
+  },
+  {
+   "moteur": "chrome",
+   "passage": 3,
+   "famille": "cors-requete",
+   "cas": "/avec/i-cors.svg",
+   "valeur": "mode cors, Origin présent"
+  },
+  {
+   "moteur": "chrome",
+   "passage": 3,
+   "famille": "marker",
+   "cas": "temoin",
+   "valeur": 0.105
+  },
+  {
+   "moteur": "chrome",
+   "passage": 3,
+   "famille": "marker",
+   "cas": "masque",
+   "valeur": 0.105
+  },
+  {
+   "moteur": "chrome",
+   "passage": 3,
+   "famille": "marker",
+   "cas": "vide",
+   "valeur": 0
+  },
+  {
+   "moteur": "chrome",
+   "passage": 3,
+   "famille": "marker",
+   "cas": "avant",
+   "valeur": 0.279
+  },
+  {
+   "moteur": "chrome",
+   "passage": 3,
+   "famille": "marker",
+   "cas": "styles-calcules-masque",
+   "valeur": "width auto, background-color rgba(0, 0, 0, 0), mask-image none"
+  },
+  {
+   "moteur": "chrome",
+   "passage": 3,
+   "famille": "url",
+   "cas": "non-enregistree",
+   "valeur": "/css/composants/"
+  },
+  {
+   "moteur": "chrome",
+   "passage": 3,
+   "famille": "url-peinture",
+   "cas": "non-enregistree",
+   "valeur": 0.513
+  },
+  {
+   "moteur": "chrome",
+   "passage": 3,
+   "famille": "url",
+   "cas": "image",
+   "valeur": "/css/composants/"
+  },
+  {
+   "moteur": "chrome",
+   "passage": 3,
+   "famille": "url-peinture",
+   "cas": "image",
+   "valeur": 0.513
+  },
+  {
+   "moteur": "chrome",
+   "passage": 3,
+   "famille": "url",
+   "cas": "image-url",
+   "valeur": "/css/composants/"
+  },
+  {
+   "moteur": "chrome",
+   "passage": 3,
+   "famille": "url-peinture",
+   "cas": "image-url",
+   "valeur": 0.513
+  },
+  {
+   "moteur": "chrome",
+   "passage": 3,
+   "famille": "url",
+   "cas": "url",
+   "valeur": "/css/jetons/"
+  },
+  {
+   "moteur": "chrome",
+   "passage": 3,
+   "famille": "url-peinture",
+   "cas": "url",
+   "valeur": 0.513
+  },
+  {
+   "moteur": "chrome",
+   "passage": 3,
+   "famille": "url",
+   "cas": "url-image",
+   "valeur": "/css/jetons/"
+  },
+  {
+   "moteur": "chrome",
+   "passage": 3,
+   "famille": "url-peinture",
+   "cas": "url-image",
+   "valeur": 0.513
+  },
+  {
+   "moteur": "chrome",
+   "passage": 3,
+   "famille": "url",
+   "cas": "url-image-none",
+   "valeur": "/css/jetons/"
+  },
+  {
+   "moteur": "chrome",
+   "passage": 3,
+   "famille": "url-peinture",
+   "cas": "url-image-none",
+   "valeur": 0.513
+  },
+  {
+   "moteur": "chrome",
+   "passage": 3,
+   "famille": "url",
+   "cas": "initiale-url",
+   "valeur": "/p/"
+  },
+  {
+   "moteur": "chrome",
+   "passage": 3,
+   "famille": "url-peinture",
+   "cas": "initiale-url",
+   "valeur": 0.513
+  },
+  {
+   "moteur": "chrome",
+   "passage": 3,
+   "famille": "url",
+   "cas": "initiale-image",
+   "valeur": "/css/composants/"
+  },
+  {
+   "moteur": "chrome",
+   "passage": 3,
+   "famille": "url-peinture",
+   "cas": "initiale-image",
+   "valeur": 0.513
+  },
+  {
+   "moteur": "chrome",
+   "passage": 3,
+   "famille": "url",
+   "cas": "initiale-hors-syntaxe",
+   "valeur": "/css/composants/"
+  },
+  {
+   "moteur": "chrome",
+   "passage": 3,
+   "famille": "url-peinture",
+   "cas": "initiale-hors-syntaxe",
+   "valeur": 0.513
+  },
+  {
+   "moteur": "chrome",
+   "passage": 3,
+   "famille": "couleurs-none",
+   "cas": "media forced-colors: active",
+   "valeur": "false"
+  },
+  {
+   "moteur": "chrome",
+   "passage": 3,
+   "famille": "couleurs-none",
+   "cas": "CSS.supports none / preserve-parent-color",
+   "valeur": "true / true"
+  },
+  {
+   "moteur": "chrome",
+   "passage": 3,
+   "famille": "couleurs-none",
+   "cas": "page (fond / texte)",
+   "valeur": "rgb(255, 255, 255) / rgb(0, 0, 0)"
+  },
+  {
+   "moteur": "chrome",
+   "passage": 3,
+   "famille": "couleurs-none",
+   "cas": "aucun",
+   "valeur": "texte du bouton rgb(204, 0, 0), fond de l'icône rgb(204, 0, 0)"
+  },
+  {
+   "moteur": "chrome",
+   "passage": 3,
+   "famille": "couleurs-none",
+   "cas": "none",
+   "valeur": "texte du bouton rgb(204, 0, 0), fond de l'icône rgb(204, 0, 0)"
+  },
+  {
+   "moteur": "chrome",
+   "passage": 3,
+   "famille": "couleurs-none",
+   "cas": "ppc",
+   "valeur": "texte du bouton rgb(204, 0, 0), fond de l'icône rgb(204, 0, 0)"
+  },
+  {
+   "moteur": "chrome",
+   "passage": 3,
+   "famille": "couleurs-none",
+   "cas": "ppc-couleur",
+   "valeur": "texte du bouton rgb(204, 0, 0), fond de l'icône rgb(204, 0, 0)"
+  },
+  {
+   "moteur": "chrome",
+   "passage": 3,
+   "famille": "couleurs-active",
+   "cas": "media forced-colors: active",
+   "valeur": "true"
+  },
+  {
+   "moteur": "chrome",
+   "passage": 3,
+   "famille": "couleurs-active",
+   "cas": "CSS.supports none / preserve-parent-color",
+   "valeur": "true / true"
+  },
+  {
+   "moteur": "chrome",
+   "passage": 3,
+   "famille": "couleurs-active",
+   "cas": "page (fond / texte)",
+   "valeur": "rgb(255, 255, 255) / rgb(0, 0, 0)"
+  },
+  {
+   "moteur": "chrome",
+   "passage": 3,
+   "famille": "couleurs-active",
+   "cas": "aucun",
+   "valeur": "texte du bouton rgb(0, 0, 0), fond de l'icône rgb(255, 255, 255)"
+  },
+  {
+   "moteur": "chrome",
+   "passage": 3,
+   "famille": "couleurs-active",
+   "cas": "none",
+   "valeur": "texte du bouton rgb(0, 0, 0), fond de l'icône rgb(204, 0, 0)"
+  },
+  {
+   "moteur": "chrome",
+   "passage": 3,
+   "famille": "couleurs-active",
+   "cas": "ppc",
+   "valeur": "texte du bouton rgb(0, 0, 0), fond de l'icône rgb(0, 0, 0)"
+  },
+  {
+   "moteur": "chrome",
+   "passage": 3,
+   "famille": "couleurs-active",
+   "cas": "ppc-couleur",
+   "valeur": "texte du bouton rgb(0, 0, 0), fond de l'icône rgb(204, 0, 0)"
+  },
+  {
+   "moteur": "firefox",
+   "passage": 1,
+   "famille": "flex",
+   "cas": "ar-court",
+   "valeur": "13.3 × 15.0"
+  },
+  {
+   "moteur": "firefox",
+   "passage": 1,
+   "famille": "flex",
+   "cas": "ar-long",
+   "valeur": "6.7 × 45.0"
+  },
+  {
+   "moteur": "firefox",
+   "passage": 1,
+   "famille": "flex",
+   "cas": "wh-long",
+   "valeur": "6.7 × 13.3"
+  },
+  {
+   "moteur": "firefox",
+   "passage": 1,
+   "famille": "flex",
+   "cas": "fn-long",
+   "valeur": "13.3 × 13.3"
+  },
+  {
+   "moteur": "firefox",
+   "passage": 1,
+   "famille": "flex",
+   "cas": "grille",
+   "valeur": "13.3 × 13.3"
+  },
+  {
+   "moteur": "firefox",
+   "passage": 1,
+   "famille": "flex",
+   "cas": "bloc",
+   "valeur": "13.3 × 13.3"
+  },
+  {
+   "moteur": "firefox",
+   "passage": 1,
+   "famille": "peinture",
+   "cas": "temoin-carre",
+   "valeur": 1
+  },
+  {
+   "moteur": "firefox",
+   "passage": 1,
+   "famille": "peinture",
+   "cas": "temoin-vide",
+   "valeur": 0
+  },
+  {
+   "moteur": "firefox",
+   "passage": 1,
+   "famille": "peinture",
+   "cas": "icone",
+   "valeur": 0.513
+  },
+  {
+   "moteur": "firefox",
+   "passage": 1,
+   "famille": "peinture",
+   "cas": "sans-repli",
+   "valeur": 1
+  },
+  {
+   "moteur": "firefox",
+   "passage": 1,
+   "famille": "peinture",
+   "cas": "avec-repli",
+   "valeur": 0
+  },
+  {
+   "moteur": "firefox",
+   "passage": 1,
+   "famille": "peinture",
+   "cas": "diese-brut",
+   "valeur": 0
+  },
+  {
+   "moteur": "firefox",
+   "passage": 1,
+   "famille": "peinture",
+   "cas": "sans-xmlns",
+   "valeur": 0
+  },
+  {
+   "moteur": "firefox",
+   "passage": 1,
+   "famille": "peinture",
+   "cas": "fichier",
+   "valeur": 0.513
+  },
+  {
+   "moteur": "firefox",
+   "passage": 1,
+   "famille": "peinture",
+   "cas": "introuvable",
+   "valeur": 0
+  },
+  {
+   "moteur": "firefox",
+   "passage": 1,
+   "famille": "peinture",
+   "cas": "cors-sans",
+   "valeur": 0
+  },
+  {
+   "moteur": "firefox",
+   "passage": 1,
+   "famille": "peinture",
+   "cas": "cors-avec",
+   "valeur": 0.513
+  },
+  {
+   "moteur": "firefox",
+   "passage": 1,
+   "famille": "cors-requete",
+   "cas": "/sans/i-cors.svg",
+   "valeur": "mode cors, Origin présent"
+  },
+  {
+   "moteur": "firefox",
+   "passage": 1,
+   "famille": "cors-requete",
+   "cas": "/avec/i-cors.svg",
+   "valeur": "mode cors, Origin présent"
+  },
+  {
+   "moteur": "firefox",
+   "passage": 1,
+   "famille": "marker",
+   "cas": "temoin",
+   "valeur": 0.071
+  },
+  {
+   "moteur": "firefox",
+   "passage": 1,
+   "famille": "marker",
+   "cas": "masque",
+   "valeur": 0.071
+  },
+  {
+   "moteur": "firefox",
+   "passage": 1,
+   "famille": "marker",
+   "cas": "vide",
+   "valeur": 0
+  },
+  {
+   "moteur": "firefox",
+   "passage": 1,
+   "famille": "marker",
+   "cas": "avant",
+   "valeur": 0.273
+  },
+  {
+   "moteur": "firefox",
+   "passage": 1,
+   "famille": "marker",
+   "cas": "styles-calcules-masque",
+   "valeur": "width auto, background-color rgba(0, 0, 0, 0), mask-image none"
+  },
+  {
+   "moteur": "firefox",
+   "passage": 1,
+   "famille": "url",
+   "cas": "non-enregistree",
+   "valeur": "/css/composants/"
+  },
+  {
+   "moteur": "firefox",
+   "passage": 1,
+   "famille": "url-peinture",
+   "cas": "non-enregistree",
+   "valeur": 0.513
+  },
+  {
+   "moteur": "firefox",
+   "passage": 1,
+   "famille": "url",
+   "cas": "image",
+   "valeur": "/css/jetons/"
+  },
+  {
+   "moteur": "firefox",
+   "passage": 1,
+   "famille": "url-peinture",
+   "cas": "image",
+   "valeur": 0.513
+  },
+  {
+   "moteur": "firefox",
+   "passage": 1,
+   "famille": "url",
+   "cas": "image-url",
+   "valeur": "/css/jetons/"
+  },
+  {
+   "moteur": "firefox",
+   "passage": 1,
+   "famille": "url-peinture",
+   "cas": "image-url",
+   "valeur": 0.513
+  },
+  {
+   "moteur": "firefox",
+   "passage": 1,
+   "famille": "url",
+   "cas": "url",
+   "valeur": "/css/jetons/"
+  },
+  {
+   "moteur": "firefox",
+   "passage": 1,
+   "famille": "url-peinture",
+   "cas": "url",
+   "valeur": 0.513
+  },
+  {
+   "moteur": "firefox",
+   "passage": 1,
+   "famille": "url",
+   "cas": "url-image",
+   "valeur": "/css/jetons/"
+  },
+  {
+   "moteur": "firefox",
+   "passage": 1,
+   "famille": "url-peinture",
+   "cas": "url-image",
+   "valeur": 0.513
+  },
+  {
+   "moteur": "firefox",
+   "passage": 1,
+   "famille": "url",
+   "cas": "url-image-none",
+   "valeur": "/css/jetons/"
+  },
+  {
+   "moteur": "firefox",
+   "passage": 1,
+   "famille": "url-peinture",
+   "cas": "url-image-none",
+   "valeur": 0.513
+  },
+  {
+   "moteur": "firefox",
+   "passage": 1,
+   "famille": "url",
+   "cas": "initiale-url",
+   "valeur": "/css/jetons/"
+  },
+  {
+   "moteur": "firefox",
+   "passage": 1,
+   "famille": "url-peinture",
+   "cas": "initiale-url",
+   "valeur": 0.513
+  },
+  {
+   "moteur": "firefox",
+   "passage": 1,
+   "famille": "url",
+   "cas": "initiale-image",
+   "valeur": "/css/jetons/"
+  },
+  {
+   "moteur": "firefox",
+   "passage": 1,
+   "famille": "url-peinture",
+   "cas": "initiale-image",
+   "valeur": 0.513
+  },
+  {
+   "moteur": "firefox",
+   "passage": 1,
+   "famille": "url",
+   "cas": "initiale-hors-syntaxe",
+   "valeur": "/css/composants/"
+  },
+  {
+   "moteur": "firefox",
+   "passage": 1,
+   "famille": "url-peinture",
+   "cas": "initiale-hors-syntaxe",
+   "valeur": 0.513
+  },
+  {
+   "moteur": "firefox",
+   "passage": 1,
+   "famille": "couleurs-none",
+   "cas": "media forced-colors: active",
+   "valeur": "false"
+  },
+  {
+   "moteur": "firefox",
+   "passage": 1,
+   "famille": "couleurs-none",
+   "cas": "CSS.supports none / preserve-parent-color",
+   "valeur": "true / false"
+  },
+  {
+   "moteur": "firefox",
+   "passage": 1,
+   "famille": "couleurs-none",
+   "cas": "page (fond / texte)",
+   "valeur": "rgb(255, 255, 255) / rgb(0, 0, 0)"
+  },
+  {
+   "moteur": "firefox",
+   "passage": 1,
+   "famille": "couleurs-none",
+   "cas": "aucun",
+   "valeur": "texte du bouton rgb(204, 0, 0), fond de l'icône rgb(204, 0, 0)"
+  },
+  {
+   "moteur": "firefox",
+   "passage": 1,
+   "famille": "couleurs-none",
+   "cas": "none",
+   "valeur": "texte du bouton rgb(204, 0, 0), fond de l'icône rgb(204, 0, 0)"
+  },
+  {
+   "moteur": "firefox",
+   "passage": 1,
+   "famille": "couleurs-none",
+   "cas": "ppc",
+   "valeur": "texte du bouton rgb(204, 0, 0), fond de l'icône rgb(204, 0, 0)"
+  },
+  {
+   "moteur": "firefox",
+   "passage": 1,
+   "famille": "couleurs-none",
+   "cas": "ppc-couleur",
+   "valeur": "texte du bouton rgb(204, 0, 0), fond de l'icône rgb(204, 0, 0)"
+  },
+  {
+   "moteur": "firefox",
+   "passage": 1,
+   "famille": "couleurs-active",
+   "cas": "media forced-colors: active",
+   "valeur": "true"
+  },
+  {
+   "moteur": "firefox",
+   "passage": 1,
+   "famille": "couleurs-active",
+   "cas": "CSS.supports none / preserve-parent-color",
+   "valeur": "true / false"
+  },
+  {
+   "moteur": "firefox",
+   "passage": 1,
+   "famille": "couleurs-active",
+   "cas": "page (fond / texte)",
+   "valeur": "rgb(255, 255, 255) / rgb(0, 0, 0)"
+  },
+  {
+   "moteur": "firefox",
+   "passage": 1,
+   "famille": "couleurs-active",
+   "cas": "aucun",
+   "valeur": "texte du bouton rgb(0, 0, 0), fond de l'icône rgb(0, 0, 0)"
+  },
+  {
+   "moteur": "firefox",
+   "passage": 1,
+   "famille": "couleurs-active",
+   "cas": "none",
+   "valeur": "texte du bouton rgb(0, 0, 0), fond de l'icône rgb(0, 0, 0)"
+  },
+  {
+   "moteur": "firefox",
+   "passage": 1,
+   "famille": "couleurs-active",
+   "cas": "ppc",
+   "valeur": "texte du bouton rgb(0, 0, 0), fond de l'icône rgb(0, 0, 0)"
+  },
+  {
+   "moteur": "firefox",
+   "passage": 1,
+   "famille": "couleurs-active",
+   "cas": "ppc-couleur",
+   "valeur": "texte du bouton rgb(0, 0, 0), fond de l'icône rgb(0, 0, 0)"
+  },
+  {
+   "moteur": "firefox",
+   "passage": 2,
+   "famille": "flex",
+   "cas": "ar-court",
+   "valeur": "13.3 × 15.0"
+  },
+  {
+   "moteur": "firefox",
+   "passage": 2,
+   "famille": "flex",
+   "cas": "ar-long",
+   "valeur": "6.7 × 45.0"
+  },
+  {
+   "moteur": "firefox",
+   "passage": 2,
+   "famille": "flex",
+   "cas": "wh-long",
+   "valeur": "6.7 × 13.3"
+  },
+  {
+   "moteur": "firefox",
+   "passage": 2,
+   "famille": "flex",
+   "cas": "fn-long",
+   "valeur": "13.3 × 13.3"
+  },
+  {
+   "moteur": "firefox",
+   "passage": 2,
+   "famille": "flex",
+   "cas": "grille",
+   "valeur": "13.3 × 13.3"
+  },
+  {
+   "moteur": "firefox",
+   "passage": 2,
+   "famille": "flex",
+   "cas": "bloc",
+   "valeur": "13.3 × 13.3"
+  },
+  {
+   "moteur": "firefox",
+   "passage": 2,
+   "famille": "peinture",
+   "cas": "temoin-carre",
+   "valeur": 1
+  },
+  {
+   "moteur": "firefox",
+   "passage": 2,
+   "famille": "peinture",
+   "cas": "temoin-vide",
+   "valeur": 0
+  },
+  {
+   "moteur": "firefox",
+   "passage": 2,
+   "famille": "peinture",
+   "cas": "icone",
+   "valeur": 0.513
+  },
+  {
+   "moteur": "firefox",
+   "passage": 2,
+   "famille": "peinture",
+   "cas": "sans-repli",
+   "valeur": 1
+  },
+  {
+   "moteur": "firefox",
+   "passage": 2,
+   "famille": "peinture",
+   "cas": "avec-repli",
+   "valeur": 0
+  },
+  {
+   "moteur": "firefox",
+   "passage": 2,
+   "famille": "peinture",
+   "cas": "diese-brut",
+   "valeur": 0
+  },
+  {
+   "moteur": "firefox",
+   "passage": 2,
+   "famille": "peinture",
+   "cas": "sans-xmlns",
+   "valeur": 0
+  },
+  {
+   "moteur": "firefox",
+   "passage": 2,
+   "famille": "peinture",
+   "cas": "fichier",
+   "valeur": 0.513
+  },
+  {
+   "moteur": "firefox",
+   "passage": 2,
+   "famille": "peinture",
+   "cas": "introuvable",
+   "valeur": 0
+  },
+  {
+   "moteur": "firefox",
+   "passage": 2,
+   "famille": "peinture",
+   "cas": "cors-sans",
+   "valeur": 0
+  },
+  {
+   "moteur": "firefox",
+   "passage": 2,
+   "famille": "peinture",
+   "cas": "cors-avec",
+   "valeur": 0.513
+  },
+  {
+   "moteur": "firefox",
+   "passage": 2,
+   "famille": "cors-requete",
+   "cas": "/sans/i-cors.svg",
+   "valeur": "mode cors, Origin présent"
+  },
+  {
+   "moteur": "firefox",
+   "passage": 2,
+   "famille": "cors-requete",
+   "cas": "/avec/i-cors.svg",
+   "valeur": "mode cors, Origin présent"
+  },
+  {
+   "moteur": "firefox",
+   "passage": 2,
+   "famille": "marker",
+   "cas": "temoin",
+   "valeur": 0.071
+  },
+  {
+   "moteur": "firefox",
+   "passage": 2,
+   "famille": "marker",
+   "cas": "masque",
+   "valeur": 0.071
+  },
+  {
+   "moteur": "firefox",
+   "passage": 2,
+   "famille": "marker",
+   "cas": "vide",
+   "valeur": 0
+  },
+  {
+   "moteur": "firefox",
+   "passage": 2,
+   "famille": "marker",
+   "cas": "avant",
+   "valeur": 0.273
+  },
+  {
+   "moteur": "firefox",
+   "passage": 2,
+   "famille": "marker",
+   "cas": "styles-calcules-masque",
+   "valeur": "width auto, background-color rgba(0, 0, 0, 0), mask-image none"
+  },
+  {
+   "moteur": "firefox",
+   "passage": 2,
+   "famille": "url",
+   "cas": "non-enregistree",
+   "valeur": "/css/composants/"
+  },
+  {
+   "moteur": "firefox",
+   "passage": 2,
+   "famille": "url-peinture",
+   "cas": "non-enregistree",
+   "valeur": 0.513
+  },
+  {
+   "moteur": "firefox",
+   "passage": 2,
+   "famille": "url",
+   "cas": "image",
+   "valeur": "/css/jetons/"
+  },
+  {
+   "moteur": "firefox",
+   "passage": 2,
+   "famille": "url-peinture",
+   "cas": "image",
+   "valeur": 0.513
+  },
+  {
+   "moteur": "firefox",
+   "passage": 2,
+   "famille": "url",
+   "cas": "image-url",
+   "valeur": "/css/jetons/"
+  },
+  {
+   "moteur": "firefox",
+   "passage": 2,
+   "famille": "url-peinture",
+   "cas": "image-url",
+   "valeur": 0.513
+  },
+  {
+   "moteur": "firefox",
+   "passage": 2,
+   "famille": "url",
+   "cas": "url",
+   "valeur": "/css/jetons/"
+  },
+  {
+   "moteur": "firefox",
+   "passage": 2,
+   "famille": "url-peinture",
+   "cas": "url",
+   "valeur": 0.513
+  },
+  {
+   "moteur": "firefox",
+   "passage": 2,
+   "famille": "url",
+   "cas": "url-image",
+   "valeur": "/css/jetons/"
+  },
+  {
+   "moteur": "firefox",
+   "passage": 2,
+   "famille": "url-peinture",
+   "cas": "url-image",
+   "valeur": 0.513
+  },
+  {
+   "moteur": "firefox",
+   "passage": 2,
+   "famille": "url",
+   "cas": "url-image-none",
+   "valeur": "/css/jetons/"
+  },
+  {
+   "moteur": "firefox",
+   "passage": 2,
+   "famille": "url-peinture",
+   "cas": "url-image-none",
+   "valeur": 0.513
+  },
+  {
+   "moteur": "firefox",
+   "passage": 2,
+   "famille": "url",
+   "cas": "initiale-url",
+   "valeur": "/css/jetons/"
+  },
+  {
+   "moteur": "firefox",
+   "passage": 2,
+   "famille": "url-peinture",
+   "cas": "initiale-url",
+   "valeur": 0.513
+  },
+  {
+   "moteur": "firefox",
+   "passage": 2,
+   "famille": "url",
+   "cas": "initiale-image",
+   "valeur": "/css/jetons/"
+  },
+  {
+   "moteur": "firefox",
+   "passage": 2,
+   "famille": "url-peinture",
+   "cas": "initiale-image",
+   "valeur": 0.513
+  },
+  {
+   "moteur": "firefox",
+   "passage": 2,
+   "famille": "url",
+   "cas": "initiale-hors-syntaxe",
+   "valeur": "/css/composants/"
+  },
+  {
+   "moteur": "firefox",
+   "passage": 2,
+   "famille": "url-peinture",
+   "cas": "initiale-hors-syntaxe",
+   "valeur": 0.513
+  },
+  {
+   "moteur": "firefox",
+   "passage": 2,
+   "famille": "couleurs-none",
+   "cas": "media forced-colors: active",
+   "valeur": "false"
+  },
+  {
+   "moteur": "firefox",
+   "passage": 2,
+   "famille": "couleurs-none",
+   "cas": "CSS.supports none / preserve-parent-color",
+   "valeur": "true / false"
+  },
+  {
+   "moteur": "firefox",
+   "passage": 2,
+   "famille": "couleurs-none",
+   "cas": "page (fond / texte)",
+   "valeur": "rgb(255, 255, 255) / rgb(0, 0, 0)"
+  },
+  {
+   "moteur": "firefox",
+   "passage": 2,
+   "famille": "couleurs-none",
+   "cas": "aucun",
+   "valeur": "texte du bouton rgb(204, 0, 0), fond de l'icône rgb(204, 0, 0)"
+  },
+  {
+   "moteur": "firefox",
+   "passage": 2,
+   "famille": "couleurs-none",
+   "cas": "none",
+   "valeur": "texte du bouton rgb(204, 0, 0), fond de l'icône rgb(204, 0, 0)"
+  },
+  {
+   "moteur": "firefox",
+   "passage": 2,
+   "famille": "couleurs-none",
+   "cas": "ppc",
+   "valeur": "texte du bouton rgb(204, 0, 0), fond de l'icône rgb(204, 0, 0)"
+  },
+  {
+   "moteur": "firefox",
+   "passage": 2,
+   "famille": "couleurs-none",
+   "cas": "ppc-couleur",
+   "valeur": "texte du bouton rgb(204, 0, 0), fond de l'icône rgb(204, 0, 0)"
+  },
+  {
+   "moteur": "firefox",
+   "passage": 2,
+   "famille": "couleurs-active",
+   "cas": "media forced-colors: active",
+   "valeur": "true"
+  },
+  {
+   "moteur": "firefox",
+   "passage": 2,
+   "famille": "couleurs-active",
+   "cas": "CSS.supports none / preserve-parent-color",
+   "valeur": "true / false"
+  },
+  {
+   "moteur": "firefox",
+   "passage": 2,
+   "famille": "couleurs-active",
+   "cas": "page (fond / texte)",
+   "valeur": "rgb(255, 255, 255) / rgb(0, 0, 0)"
+  },
+  {
+   "moteur": "firefox",
+   "passage": 2,
+   "famille": "couleurs-active",
+   "cas": "aucun",
+   "valeur": "texte du bouton rgb(0, 0, 0), fond de l'icône rgb(0, 0, 0)"
+  },
+  {
+   "moteur": "firefox",
+   "passage": 2,
+   "famille": "couleurs-active",
+   "cas": "none",
+   "valeur": "texte du bouton rgb(0, 0, 0), fond de l'icône rgb(0, 0, 0)"
+  },
+  {
+   "moteur": "firefox",
+   "passage": 2,
+   "famille": "couleurs-active",
+   "cas": "ppc",
+   "valeur": "texte du bouton rgb(0, 0, 0), fond de l'icône rgb(0, 0, 0)"
+  },
+  {
+   "moteur": "firefox",
+   "passage": 2,
+   "famille": "couleurs-active",
+   "cas": "ppc-couleur",
+   "valeur": "texte du bouton rgb(0, 0, 0), fond de l'icône rgb(0, 0, 0)"
+  },
+  {
+   "moteur": "firefox",
+   "passage": 3,
+   "famille": "flex",
+   "cas": "ar-court",
+   "valeur": "13.3 × 15.0"
+  },
+  {
+   "moteur": "firefox",
+   "passage": 3,
+   "famille": "flex",
+   "cas": "ar-long",
+   "valeur": "6.7 × 45.0"
+  },
+  {
+   "moteur": "firefox",
+   "passage": 3,
+   "famille": "flex",
+   "cas": "wh-long",
+   "valeur": "6.7 × 13.3"
+  },
+  {
+   "moteur": "firefox",
+   "passage": 3,
+   "famille": "flex",
+   "cas": "fn-long",
+   "valeur": "13.3 × 13.3"
+  },
+  {
+   "moteur": "firefox",
+   "passage": 3,
+   "famille": "flex",
+   "cas": "grille",
+   "valeur": "13.3 × 13.3"
+  },
+  {
+   "moteur": "firefox",
+   "passage": 3,
+   "famille": "flex",
+   "cas": "bloc",
+   "valeur": "13.3 × 13.3"
+  },
+  {
+   "moteur": "firefox",
+   "passage": 3,
+   "famille": "peinture",
+   "cas": "temoin-carre",
+   "valeur": 1
+  },
+  {
+   "moteur": "firefox",
+   "passage": 3,
+   "famille": "peinture",
+   "cas": "temoin-vide",
+   "valeur": 0
+  },
+  {
+   "moteur": "firefox",
+   "passage": 3,
+   "famille": "peinture",
+   "cas": "icone",
+   "valeur": 0.513
+  },
+  {
+   "moteur": "firefox",
+   "passage": 3,
+   "famille": "peinture",
+   "cas": "sans-repli",
+   "valeur": 1
+  },
+  {
+   "moteur": "firefox",
+   "passage": 3,
+   "famille": "peinture",
+   "cas": "avec-repli",
+   "valeur": 0
+  },
+  {
+   "moteur": "firefox",
+   "passage": 3,
+   "famille": "peinture",
+   "cas": "diese-brut",
+   "valeur": 0
+  },
+  {
+   "moteur": "firefox",
+   "passage": 3,
+   "famille": "peinture",
+   "cas": "sans-xmlns",
+   "valeur": 0
+  },
+  {
+   "moteur": "firefox",
+   "passage": 3,
+   "famille": "peinture",
+   "cas": "fichier",
+   "valeur": 0.513
+  },
+  {
+   "moteur": "firefox",
+   "passage": 3,
+   "famille": "peinture",
+   "cas": "introuvable",
+   "valeur": 0
+  },
+  {
+   "moteur": "firefox",
+   "passage": 3,
+   "famille": "peinture",
+   "cas": "cors-sans",
+   "valeur": 0
+  },
+  {
+   "moteur": "firefox",
+   "passage": 3,
+   "famille": "peinture",
+   "cas": "cors-avec",
+   "valeur": 0.513
+  },
+  {
+   "moteur": "firefox",
+   "passage": 3,
+   "famille": "cors-requete",
+   "cas": "/sans/i-cors.svg",
+   "valeur": "mode cors, Origin présent"
+  },
+  {
+   "moteur": "firefox",
+   "passage": 3,
+   "famille": "cors-requete",
+   "cas": "/avec/i-cors.svg",
+   "valeur": "mode cors, Origin présent"
+  },
+  {
+   "moteur": "firefox",
+   "passage": 3,
+   "famille": "marker",
+   "cas": "temoin",
+   "valeur": 0.071
+  },
+  {
+   "moteur": "firefox",
+   "passage": 3,
+   "famille": "marker",
+   "cas": "masque",
+   "valeur": 0.071
+  },
+  {
+   "moteur": "firefox",
+   "passage": 3,
+   "famille": "marker",
+   "cas": "vide",
+   "valeur": 0
+  },
+  {
+   "moteur": "firefox",
+   "passage": 3,
+   "famille": "marker",
+   "cas": "avant",
+   "valeur": 0.273
+  },
+  {
+   "moteur": "firefox",
+   "passage": 3,
+   "famille": "marker",
+   "cas": "styles-calcules-masque",
+   "valeur": "width auto, background-color rgba(0, 0, 0, 0), mask-image none"
+  },
+  {
+   "moteur": "firefox",
+   "passage": 3,
+   "famille": "url",
+   "cas": "non-enregistree",
+   "valeur": "/css/composants/"
+  },
+  {
+   "moteur": "firefox",
+   "passage": 3,
+   "famille": "url-peinture",
+   "cas": "non-enregistree",
+   "valeur": 0.513
+  },
+  {
+   "moteur": "firefox",
+   "passage": 3,
+   "famille": "url",
+   "cas": "image",
+   "valeur": "/css/jetons/"
+  },
+  {
+   "moteur": "firefox",
+   "passage": 3,
+   "famille": "url-peinture",
+   "cas": "image",
+   "valeur": 0.513
+  },
+  {
+   "moteur": "firefox",
+   "passage": 3,
+   "famille": "url",
+   "cas": "image-url",
+   "valeur": "/css/jetons/"
+  },
+  {
+   "moteur": "firefox",
+   "passage": 3,
+   "famille": "url-peinture",
+   "cas": "image-url",
+   "valeur": 0.513
+  },
+  {
+   "moteur": "firefox",
+   "passage": 3,
+   "famille": "url",
+   "cas": "url",
+   "valeur": "/css/jetons/"
+  },
+  {
+   "moteur": "firefox",
+   "passage": 3,
+   "famille": "url-peinture",
+   "cas": "url",
+   "valeur": 0.513
+  },
+  {
+   "moteur": "firefox",
+   "passage": 3,
+   "famille": "url",
+   "cas": "url-image",
+   "valeur": "/css/jetons/"
+  },
+  {
+   "moteur": "firefox",
+   "passage": 3,
+   "famille": "url-peinture",
+   "cas": "url-image",
+   "valeur": 0.513
+  },
+  {
+   "moteur": "firefox",
+   "passage": 3,
+   "famille": "url",
+   "cas": "url-image-none",
+   "valeur": "/css/jetons/"
+  },
+  {
+   "moteur": "firefox",
+   "passage": 3,
+   "famille": "url-peinture",
+   "cas": "url-image-none",
+   "valeur": 0.513
+  },
+  {
+   "moteur": "firefox",
+   "passage": 3,
+   "famille": "url",
+   "cas": "initiale-url",
+   "valeur": "/css/jetons/"
+  },
+  {
+   "moteur": "firefox",
+   "passage": 3,
+   "famille": "url-peinture",
+   "cas": "initiale-url",
+   "valeur": 0.513
+  },
+  {
+   "moteur": "firefox",
+   "passage": 3,
+   "famille": "url",
+   "cas": "initiale-image",
+   "valeur": "/css/jetons/"
+  },
+  {
+   "moteur": "firefox",
+   "passage": 3,
+   "famille": "url-peinture",
+   "cas": "initiale-image",
+   "valeur": 0.513
+  },
+  {
+   "moteur": "firefox",
+   "passage": 3,
+   "famille": "url",
+   "cas": "initiale-hors-syntaxe",
+   "valeur": "/css/composants/"
+  },
+  {
+   "moteur": "firefox",
+   "passage": 3,
+   "famille": "url-peinture",
+   "cas": "initiale-hors-syntaxe",
+   "valeur": 0.513
+  },
+  {
+   "moteur": "firefox",
+   "passage": 3,
+   "famille": "couleurs-none",
+   "cas": "media forced-colors: active",
+   "valeur": "false"
+  },
+  {
+   "moteur": "firefox",
+   "passage": 3,
+   "famille": "couleurs-none",
+   "cas": "CSS.supports none / preserve-parent-color",
+   "valeur": "true / false"
+  },
+  {
+   "moteur": "firefox",
+   "passage": 3,
+   "famille": "couleurs-none",
+   "cas": "page (fond / texte)",
+   "valeur": "rgb(255, 255, 255) / rgb(0, 0, 0)"
+  },
+  {
+   "moteur": "firefox",
+   "passage": 3,
+   "famille": "couleurs-none",
+   "cas": "aucun",
+   "valeur": "texte du bouton rgb(204, 0, 0), fond de l'icône rgb(204, 0, 0)"
+  },
+  {
+   "moteur": "firefox",
+   "passage": 3,
+   "famille": "couleurs-none",
+   "cas": "none",
+   "valeur": "texte du bouton rgb(204, 0, 0), fond de l'icône rgb(204, 0, 0)"
+  },
+  {
+   "moteur": "firefox",
+   "passage": 3,
+   "famille": "couleurs-none",
+   "cas": "ppc",
+   "valeur": "texte du bouton rgb(204, 0, 0), fond de l'icône rgb(204, 0, 0)"
+  },
+  {
+   "moteur": "firefox",
+   "passage": 3,
+   "famille": "couleurs-none",
+   "cas": "ppc-couleur",
+   "valeur": "texte du bouton rgb(204, 0, 0), fond de l'icône rgb(204, 0, 0)"
+  },
+  {
+   "moteur": "firefox",
+   "passage": 3,
+   "famille": "couleurs-active",
+   "cas": "media forced-colors: active",
+   "valeur": "true"
+  },
+  {
+   "moteur": "firefox",
+   "passage": 3,
+   "famille": "couleurs-active",
+   "cas": "CSS.supports none / preserve-parent-color",
+   "valeur": "true / false"
+  },
+  {
+   "moteur": "firefox",
+   "passage": 3,
+   "famille": "couleurs-active",
+   "cas": "page (fond / texte)",
+   "valeur": "rgb(255, 255, 255) / rgb(0, 0, 0)"
+  },
+  {
+   "moteur": "firefox",
+   "passage": 3,
+   "famille": "couleurs-active",
+   "cas": "aucun",
+   "valeur": "texte du bouton rgb(0, 0, 0), fond de l'icône rgb(0, 0, 0)"
+  },
+  {
+   "moteur": "firefox",
+   "passage": 3,
+   "famille": "couleurs-active",
+   "cas": "none",
+   "valeur": "texte du bouton rgb(0, 0, 0), fond de l'icône rgb(0, 0, 0)"
+  },
+  {
+   "moteur": "firefox",
+   "passage": 3,
+   "famille": "couleurs-active",
+   "cas": "ppc",
+   "valeur": "texte du bouton rgb(0, 0, 0), fond de l'icône rgb(0, 0, 0)"
+  },
+  {
+   "moteur": "firefox",
+   "passage": 3,
+   "famille": "couleurs-active",
+   "cas": "ppc-couleur",
+   "valeur": "texte du bouton rgb(0, 0, 0), fond de l'icône rgb(0, 0, 0)"
+  },
+  {
+   "moteur": "webkit",
+   "passage": 1,
+   "famille": "flex",
+   "cas": "ar-court",
+   "valeur": "13.3 × 15.0"
+  },
+  {
+   "moteur": "webkit",
+   "passage": 1,
+   "famille": "flex",
+   "cas": "ar-long",
+   "valeur": "6.6 × 45.0"
+  },
+  {
+   "moteur": "webkit",
+   "passage": 1,
+   "famille": "flex",
+   "cas": "wh-long",
+   "valeur": "6.6 × 13.3"
+  },
+  {
+   "moteur": "webkit",
+   "passage": 1,
+   "famille": "flex",
+   "cas": "fn-long",
+   "valeur": "13.3 × 13.3"
+  },
+  {
+   "moteur": "webkit",
+   "passage": 1,
+   "famille": "flex",
+   "cas": "grille",
+   "valeur": "13.3 × 13.3"
+  },
+  {
+   "moteur": "webkit",
+   "passage": 1,
+   "famille": "flex",
+   "cas": "bloc",
+   "valeur": "13.3 × 13.3"
+  },
+  {
+   "moteur": "webkit",
+   "passage": 1,
+   "famille": "peinture",
+   "cas": "temoin-carre",
+   "valeur": 1
+  },
+  {
+   "moteur": "webkit",
+   "passage": 1,
+   "famille": "peinture",
+   "cas": "temoin-vide",
+   "valeur": 0
+  },
+  {
+   "moteur": "webkit",
+   "passage": 1,
+   "famille": "peinture",
+   "cas": "icone",
+   "valeur": 0.513
+  },
+  {
+   "moteur": "webkit",
+   "passage": 1,
+   "famille": "peinture",
+   "cas": "sans-repli",
+   "valeur": 1
+  },
+  {
+   "moteur": "webkit",
+   "passage": 1,
+   "famille": "peinture",
+   "cas": "avec-repli",
+   "valeur": 0
+  },
+  {
+   "moteur": "webkit",
+   "passage": 1,
+   "famille": "peinture",
+   "cas": "diese-brut",
+   "valeur": 0
+  },
+  {
+   "moteur": "webkit",
+   "passage": 1,
+   "famille": "peinture",
+   "cas": "sans-xmlns",
+   "valeur": 0
+  },
+  {
+   "moteur": "webkit",
+   "passage": 1,
+   "famille": "peinture",
+   "cas": "fichier",
+   "valeur": 0.513
+  },
+  {
+   "moteur": "webkit",
+   "passage": 1,
+   "famille": "peinture",
+   "cas": "introuvable",
+   "valeur": 0
+  },
+  {
+   "moteur": "webkit",
+   "passage": 1,
+   "famille": "peinture",
+   "cas": "cors-sans",
+   "valeur": 0
+  },
+  {
+   "moteur": "webkit",
+   "passage": 1,
+   "famille": "peinture",
+   "cas": "cors-avec",
+   "valeur": 0.513
+  },
+  {
+   "moteur": "webkit",
+   "passage": 1,
+   "famille": "cors-requete",
+   "cas": "/sans/i-cors.svg",
+   "valeur": "mode cors, Origin présent"
+  },
+  {
+   "moteur": "webkit",
+   "passage": 1,
+   "famille": "cors-requete",
+   "cas": "/avec/i-cors.svg",
+   "valeur": "mode cors, Origin présent"
+  },
+  {
+   "moteur": "webkit",
+   "passage": 1,
+   "famille": "marker",
+   "cas": "temoin",
+   "valeur": 0.135
+  },
+  {
+   "moteur": "webkit",
+   "passage": 1,
+   "famille": "marker",
+   "cas": "masque",
+   "valeur": 0.135
+  },
+  {
+   "moteur": "webkit",
+   "passage": 1,
+   "famille": "marker",
+   "cas": "vide",
+   "valeur": 0
+  },
+  {
+   "moteur": "webkit",
+   "passage": 1,
+   "famille": "marker",
+   "cas": "avant",
+   "valeur": 0.279
+  },
+  {
+   "moteur": "webkit",
+   "passage": 1,
+   "famille": "marker",
+   "cas": "styles-calcules-masque",
+   "valeur": "width auto, background-color rgba(0, 0, 0, 0), mask-image none"
+  },
+  {
+   "moteur": "webkit",
+   "passage": 1,
+   "famille": "url",
+   "cas": "non-enregistree",
+   "valeur": "/css/composants/"
+  },
+  {
+   "moteur": "webkit",
+   "passage": 1,
+   "famille": "url-peinture",
+   "cas": "non-enregistree",
+   "valeur": 0.513
+  },
+  {
+   "moteur": "webkit",
+   "passage": 1,
+   "famille": "url",
+   "cas": "image",
+   "valeur": "/css/jetons/"
+  },
+  {
+   "moteur": "webkit",
+   "passage": 1,
+   "famille": "url-peinture",
+   "cas": "image",
+   "valeur": 0.513
+  },
+  {
+   "moteur": "webkit",
+   "passage": 1,
+   "famille": "url",
+   "cas": "image-url",
+   "valeur": "/css/jetons/"
+  },
+  {
+   "moteur": "webkit",
+   "passage": 1,
+   "famille": "url-peinture",
+   "cas": "image-url",
+   "valeur": 0.513
+  },
+  {
+   "moteur": "webkit",
+   "passage": 1,
+   "famille": "url",
+   "cas": "url",
+   "valeur": "/css/jetons/"
+  },
+  {
+   "moteur": "webkit",
+   "passage": 1,
+   "famille": "url-peinture",
+   "cas": "url",
+   "valeur": 0.513
+  },
+  {
+   "moteur": "webkit",
+   "passage": 1,
+   "famille": "url",
+   "cas": "url-image",
+   "valeur": "/css/jetons/"
+  },
+  {
+   "moteur": "webkit",
+   "passage": 1,
+   "famille": "url-peinture",
+   "cas": "url-image",
+   "valeur": 0.513
+  },
+  {
+   "moteur": "webkit",
+   "passage": 1,
+   "famille": "url",
+   "cas": "url-image-none",
+   "valeur": "/css/jetons/"
+  },
+  {
+   "moteur": "webkit",
+   "passage": 1,
+   "famille": "url-peinture",
+   "cas": "url-image-none",
+   "valeur": 0.513
+  },
+  {
+   "moteur": "webkit",
+   "passage": 1,
+   "famille": "url",
+   "cas": "initiale-url",
+   "valeur": "/p/"
+  },
+  {
+   "moteur": "webkit",
+   "passage": 1,
+   "famille": "url-peinture",
+   "cas": "initiale-url",
+   "valeur": 0.513
+  },
+  {
+   "moteur": "webkit",
+   "passage": 1,
+   "famille": "url",
+   "cas": "initiale-image",
+   "valeur": "/p/"
+  },
+  {
+   "moteur": "webkit",
+   "passage": 1,
+   "famille": "url-peinture",
+   "cas": "initiale-image",
+   "valeur": 0.513
+  },
+  {
+   "moteur": "webkit",
+   "passage": 1,
+   "famille": "url",
+   "cas": "initiale-hors-syntaxe",
+   "valeur": "/css/composants/"
+  },
+  {
+   "moteur": "webkit",
+   "passage": 1,
+   "famille": "url-peinture",
+   "cas": "initiale-hors-syntaxe",
+   "valeur": 0.513
+  },
+  {
+   "moteur": "webkit",
+   "passage": 1,
+   "famille": "couleurs-none",
+   "cas": "media forced-colors: active",
+   "valeur": "false"
+  },
+  {
+   "moteur": "webkit",
+   "passage": 1,
+   "famille": "couleurs-none",
+   "cas": "CSS.supports none / preserve-parent-color",
+   "valeur": "false / false"
+  },
+  {
+   "moteur": "webkit",
+   "passage": 1,
+   "famille": "couleurs-none",
+   "cas": "page (fond / texte)",
+   "valeur": "rgb(255, 255, 255) / rgb(0, 0, 0)"
+  },
+  {
+   "moteur": "webkit",
+   "passage": 1,
+   "famille": "couleurs-none",
+   "cas": "aucun",
+   "valeur": "texte du bouton rgb(204, 0, 0), fond de l'icône rgb(204, 0, 0)"
+  },
+  {
+   "moteur": "webkit",
+   "passage": 1,
+   "famille": "couleurs-none",
+   "cas": "none",
+   "valeur": "texte du bouton rgb(204, 0, 0), fond de l'icône rgb(204, 0, 0)"
+  },
+  {
+   "moteur": "webkit",
+   "passage": 1,
+   "famille": "couleurs-none",
+   "cas": "ppc",
+   "valeur": "texte du bouton rgb(204, 0, 0), fond de l'icône rgb(204, 0, 0)"
+  },
+  {
+   "moteur": "webkit",
+   "passage": 1,
+   "famille": "couleurs-none",
+   "cas": "ppc-couleur",
+   "valeur": "texte du bouton rgb(204, 0, 0), fond de l'icône rgb(204, 0, 0)"
+  },
+  {
+   "moteur": "webkit",
+   "passage": 1,
+   "famille": "couleurs-active",
+   "cas": "media forced-colors: active",
+   "valeur": "true"
+  },
+  {
+   "moteur": "webkit",
+   "passage": 1,
+   "famille": "couleurs-active",
+   "cas": "CSS.supports none / preserve-parent-color",
+   "valeur": "false / false"
+  },
+  {
+   "moteur": "webkit",
+   "passage": 1,
+   "famille": "couleurs-active",
+   "cas": "page (fond / texte)",
+   "valeur": "rgb(255, 255, 255) / rgb(0, 0, 0)"
+  },
+  {
+   "moteur": "webkit",
+   "passage": 1,
+   "famille": "couleurs-active",
+   "cas": "aucun",
+   "valeur": "texte du bouton rgb(204, 0, 0), fond de l'icône rgb(204, 0, 0)"
+  },
+  {
+   "moteur": "webkit",
+   "passage": 1,
+   "famille": "couleurs-active",
+   "cas": "none",
+   "valeur": "texte du bouton rgb(204, 0, 0), fond de l'icône rgb(204, 0, 0)"
+  },
+  {
+   "moteur": "webkit",
+   "passage": 1,
+   "famille": "couleurs-active",
+   "cas": "ppc",
+   "valeur": "texte du bouton rgb(204, 0, 0), fond de l'icône rgb(204, 0, 0)"
+  },
+  {
+   "moteur": "webkit",
+   "passage": 1,
+   "famille": "couleurs-active",
+   "cas": "ppc-couleur",
+   "valeur": "texte du bouton rgb(204, 0, 0), fond de l'icône rgb(204, 0, 0)"
+  },
+  {
+   "moteur": "webkit",
+   "passage": 2,
+   "famille": "flex",
+   "cas": "ar-court",
+   "valeur": "13.3 × 15.0"
+  },
+  {
+   "moteur": "webkit",
+   "passage": 2,
+   "famille": "flex",
+   "cas": "ar-long",
+   "valeur": "6.6 × 45.0"
+  },
+  {
+   "moteur": "webkit",
+   "passage": 2,
+   "famille": "flex",
+   "cas": "wh-long",
+   "valeur": "6.6 × 13.3"
+  },
+  {
+   "moteur": "webkit",
+   "passage": 2,
+   "famille": "flex",
+   "cas": "fn-long",
+   "valeur": "13.3 × 13.3"
+  },
+  {
+   "moteur": "webkit",
+   "passage": 2,
+   "famille": "flex",
+   "cas": "grille",
+   "valeur": "13.3 × 13.3"
+  },
+  {
+   "moteur": "webkit",
+   "passage": 2,
+   "famille": "flex",
+   "cas": "bloc",
+   "valeur": "13.3 × 13.3"
+  },
+  {
+   "moteur": "webkit",
+   "passage": 2,
+   "famille": "peinture",
+   "cas": "temoin-carre",
+   "valeur": 1
+  },
+  {
+   "moteur": "webkit",
+   "passage": 2,
+   "famille": "peinture",
+   "cas": "temoin-vide",
+   "valeur": 0
+  },
+  {
+   "moteur": "webkit",
+   "passage": 2,
+   "famille": "peinture",
+   "cas": "icone",
+   "valeur": 0.513
+  },
+  {
+   "moteur": "webkit",
+   "passage": 2,
+   "famille": "peinture",
+   "cas": "sans-repli",
+   "valeur": 1
+  },
+  {
+   "moteur": "webkit",
+   "passage": 2,
+   "famille": "peinture",
+   "cas": "avec-repli",
+   "valeur": 0
+  },
+  {
+   "moteur": "webkit",
+   "passage": 2,
+   "famille": "peinture",
+   "cas": "diese-brut",
+   "valeur": 0
+  },
+  {
+   "moteur": "webkit",
+   "passage": 2,
+   "famille": "peinture",
+   "cas": "sans-xmlns",
+   "valeur": 0
+  },
+  {
+   "moteur": "webkit",
+   "passage": 2,
+   "famille": "peinture",
+   "cas": "fichier",
+   "valeur": 0.513
+  },
+  {
+   "moteur": "webkit",
+   "passage": 2,
+   "famille": "peinture",
+   "cas": "introuvable",
+   "valeur": 0
+  },
+  {
+   "moteur": "webkit",
+   "passage": 2,
+   "famille": "peinture",
+   "cas": "cors-sans",
+   "valeur": 0
+  },
+  {
+   "moteur": "webkit",
+   "passage": 2,
+   "famille": "peinture",
+   "cas": "cors-avec",
+   "valeur": 0.513
+  },
+  {
+   "moteur": "webkit",
+   "passage": 2,
+   "famille": "cors-requete",
+   "cas": "/sans/i-cors.svg",
+   "valeur": "mode cors, Origin présent"
+  },
+  {
+   "moteur": "webkit",
+   "passage": 2,
+   "famille": "cors-requete",
+   "cas": "/avec/i-cors.svg",
+   "valeur": "mode cors, Origin présent"
+  },
+  {
+   "moteur": "webkit",
+   "passage": 2,
+   "famille": "marker",
+   "cas": "temoin",
+   "valeur": 0.135
+  },
+  {
+   "moteur": "webkit",
+   "passage": 2,
+   "famille": "marker",
+   "cas": "masque",
+   "valeur": 0.135
+  },
+  {
+   "moteur": "webkit",
+   "passage": 2,
+   "famille": "marker",
+   "cas": "vide",
+   "valeur": 0
+  },
+  {
+   "moteur": "webkit",
+   "passage": 2,
+   "famille": "marker",
+   "cas": "avant",
+   "valeur": 0.279
+  },
+  {
+   "moteur": "webkit",
+   "passage": 2,
+   "famille": "marker",
+   "cas": "styles-calcules-masque",
+   "valeur": "width auto, background-color rgba(0, 0, 0, 0), mask-image none"
+  },
+  {
+   "moteur": "webkit",
+   "passage": 2,
+   "famille": "url",
+   "cas": "non-enregistree",
+   "valeur": "/css/composants/"
+  },
+  {
+   "moteur": "webkit",
+   "passage": 2,
+   "famille": "url-peinture",
+   "cas": "non-enregistree",
+   "valeur": 0.513
+  },
+  {
+   "moteur": "webkit",
+   "passage": 2,
+   "famille": "url",
+   "cas": "image",
+   "valeur": "/css/jetons/"
+  },
+  {
+   "moteur": "webkit",
+   "passage": 2,
+   "famille": "url-peinture",
+   "cas": "image",
+   "valeur": 0.513
+  },
+  {
+   "moteur": "webkit",
+   "passage": 2,
+   "famille": "url",
+   "cas": "image-url",
+   "valeur": "/css/jetons/"
+  },
+  {
+   "moteur": "webkit",
+   "passage": 2,
+   "famille": "url-peinture",
+   "cas": "image-url",
+   "valeur": 0.513
+  },
+  {
+   "moteur": "webkit",
+   "passage": 2,
+   "famille": "url",
+   "cas": "url",
+   "valeur": "/css/jetons/"
+  },
+  {
+   "moteur": "webkit",
+   "passage": 2,
+   "famille": "url-peinture",
+   "cas": "url",
+   "valeur": 0.513
+  },
+  {
+   "moteur": "webkit",
+   "passage": 2,
+   "famille": "url",
+   "cas": "url-image",
+   "valeur": "/css/jetons/"
+  },
+  {
+   "moteur": "webkit",
+   "passage": 2,
+   "famille": "url-peinture",
+   "cas": "url-image",
+   "valeur": 0.513
+  },
+  {
+   "moteur": "webkit",
+   "passage": 2,
+   "famille": "url",
+   "cas": "url-image-none",
+   "valeur": "/css/jetons/"
+  },
+  {
+   "moteur": "webkit",
+   "passage": 2,
+   "famille": "url-peinture",
+   "cas": "url-image-none",
+   "valeur": 0.513
+  },
+  {
+   "moteur": "webkit",
+   "passage": 2,
+   "famille": "url",
+   "cas": "initiale-url",
+   "valeur": "/p/"
+  },
+  {
+   "moteur": "webkit",
+   "passage": 2,
+   "famille": "url-peinture",
+   "cas": "initiale-url",
+   "valeur": 0.513
+  },
+  {
+   "moteur": "webkit",
+   "passage": 2,
+   "famille": "url",
+   "cas": "initiale-image",
+   "valeur": "/p/"
+  },
+  {
+   "moteur": "webkit",
+   "passage": 2,
+   "famille": "url-peinture",
+   "cas": "initiale-image",
+   "valeur": 0.513
+  },
+  {
+   "moteur": "webkit",
+   "passage": 2,
+   "famille": "url",
+   "cas": "initiale-hors-syntaxe",
+   "valeur": "/css/composants/"
+  },
+  {
+   "moteur": "webkit",
+   "passage": 2,
+   "famille": "url-peinture",
+   "cas": "initiale-hors-syntaxe",
+   "valeur": 0.513
+  },
+  {
+   "moteur": "webkit",
+   "passage": 2,
+   "famille": "couleurs-none",
+   "cas": "media forced-colors: active",
+   "valeur": "false"
+  },
+  {
+   "moteur": "webkit",
+   "passage": 2,
+   "famille": "couleurs-none",
+   "cas": "CSS.supports none / preserve-parent-color",
+   "valeur": "false / false"
+  },
+  {
+   "moteur": "webkit",
+   "passage": 2,
+   "famille": "couleurs-none",
+   "cas": "page (fond / texte)",
+   "valeur": "rgb(255, 255, 255) / rgb(0, 0, 0)"
+  },
+  {
+   "moteur": "webkit",
+   "passage": 2,
+   "famille": "couleurs-none",
+   "cas": "aucun",
+   "valeur": "texte du bouton rgb(204, 0, 0), fond de l'icône rgb(204, 0, 0)"
+  },
+  {
+   "moteur": "webkit",
+   "passage": 2,
+   "famille": "couleurs-none",
+   "cas": "none",
+   "valeur": "texte du bouton rgb(204, 0, 0), fond de l'icône rgb(204, 0, 0)"
+  },
+  {
+   "moteur": "webkit",
+   "passage": 2,
+   "famille": "couleurs-none",
+   "cas": "ppc",
+   "valeur": "texte du bouton rgb(204, 0, 0), fond de l'icône rgb(204, 0, 0)"
+  },
+  {
+   "moteur": "webkit",
+   "passage": 2,
+   "famille": "couleurs-none",
+   "cas": "ppc-couleur",
+   "valeur": "texte du bouton rgb(204, 0, 0), fond de l'icône rgb(204, 0, 0)"
+  },
+  {
+   "moteur": "webkit",
+   "passage": 2,
+   "famille": "couleurs-active",
+   "cas": "media forced-colors: active",
+   "valeur": "true"
+  },
+  {
+   "moteur": "webkit",
+   "passage": 2,
+   "famille": "couleurs-active",
+   "cas": "CSS.supports none / preserve-parent-color",
+   "valeur": "false / false"
+  },
+  {
+   "moteur": "webkit",
+   "passage": 2,
+   "famille": "couleurs-active",
+   "cas": "page (fond / texte)",
+   "valeur": "rgb(255, 255, 255) / rgb(0, 0, 0)"
+  },
+  {
+   "moteur": "webkit",
+   "passage": 2,
+   "famille": "couleurs-active",
+   "cas": "aucun",
+   "valeur": "texte du bouton rgb(204, 0, 0), fond de l'icône rgb(204, 0, 0)"
+  },
+  {
+   "moteur": "webkit",
+   "passage": 2,
+   "famille": "couleurs-active",
+   "cas": "none",
+   "valeur": "texte du bouton rgb(204, 0, 0), fond de l'icône rgb(204, 0, 0)"
+  },
+  {
+   "moteur": "webkit",
+   "passage": 2,
+   "famille": "couleurs-active",
+   "cas": "ppc",
+   "valeur": "texte du bouton rgb(204, 0, 0), fond de l'icône rgb(204, 0, 0)"
+  },
+  {
+   "moteur": "webkit",
+   "passage": 2,
+   "famille": "couleurs-active",
+   "cas": "ppc-couleur",
+   "valeur": "texte du bouton rgb(204, 0, 0), fond de l'icône rgb(204, 0, 0)"
+  },
+  {
+   "moteur": "webkit",
+   "passage": 3,
+   "famille": "flex",
+   "cas": "ar-court",
+   "valeur": "13.3 × 15.0"
+  },
+  {
+   "moteur": "webkit",
+   "passage": 3,
+   "famille": "flex",
+   "cas": "ar-long",
+   "valeur": "6.6 × 45.0"
+  },
+  {
+   "moteur": "webkit",
+   "passage": 3,
+   "famille": "flex",
+   "cas": "wh-long",
+   "valeur": "6.6 × 13.3"
+  },
+  {
+   "moteur": "webkit",
+   "passage": 3,
+   "famille": "flex",
+   "cas": "fn-long",
+   "valeur": "13.3 × 13.3"
+  },
+  {
+   "moteur": "webkit",
+   "passage": 3,
+   "famille": "flex",
+   "cas": "grille",
+   "valeur": "13.3 × 13.3"
+  },
+  {
+   "moteur": "webkit",
+   "passage": 3,
+   "famille": "flex",
+   "cas": "bloc",
+   "valeur": "13.3 × 13.3"
+  },
+  {
+   "moteur": "webkit",
+   "passage": 3,
+   "famille": "peinture",
+   "cas": "temoin-carre",
+   "valeur": 1
+  },
+  {
+   "moteur": "webkit",
+   "passage": 3,
+   "famille": "peinture",
+   "cas": "temoin-vide",
+   "valeur": 0
+  },
+  {
+   "moteur": "webkit",
+   "passage": 3,
+   "famille": "peinture",
+   "cas": "icone",
+   "valeur": 0.513
+  },
+  {
+   "moteur": "webkit",
+   "passage": 3,
+   "famille": "peinture",
+   "cas": "sans-repli",
+   "valeur": 1
+  },
+  {
+   "moteur": "webkit",
+   "passage": 3,
+   "famille": "peinture",
+   "cas": "avec-repli",
+   "valeur": 0
+  },
+  {
+   "moteur": "webkit",
+   "passage": 3,
+   "famille": "peinture",
+   "cas": "diese-brut",
+   "valeur": 0
+  },
+  {
+   "moteur": "webkit",
+   "passage": 3,
+   "famille": "peinture",
+   "cas": "sans-xmlns",
+   "valeur": 0
+  },
+  {
+   "moteur": "webkit",
+   "passage": 3,
+   "famille": "peinture",
+   "cas": "fichier",
+   "valeur": 0.513
+  },
+  {
+   "moteur": "webkit",
+   "passage": 3,
+   "famille": "peinture",
+   "cas": "introuvable",
+   "valeur": 0
+  },
+  {
+   "moteur": "webkit",
+   "passage": 3,
+   "famille": "peinture",
+   "cas": "cors-sans",
+   "valeur": 0
+  },
+  {
+   "moteur": "webkit",
+   "passage": 3,
+   "famille": "peinture",
+   "cas": "cors-avec",
+   "valeur": 0.513
+  },
+  {
+   "moteur": "webkit",
+   "passage": 3,
+   "famille": "cors-requete",
+   "cas": "/sans/i-cors.svg",
+   "valeur": "mode cors, Origin présent"
+  },
+  {
+   "moteur": "webkit",
+   "passage": 3,
+   "famille": "cors-requete",
+   "cas": "/avec/i-cors.svg",
+   "valeur": "mode cors, Origin présent"
+  },
+  {
+   "moteur": "webkit",
+   "passage": 3,
+   "famille": "marker",
+   "cas": "temoin",
+   "valeur": 0.135
+  },
+  {
+   "moteur": "webkit",
+   "passage": 3,
+   "famille": "marker",
+   "cas": "masque",
+   "valeur": 0.135
+  },
+  {
+   "moteur": "webkit",
+   "passage": 3,
+   "famille": "marker",
+   "cas": "vide",
+   "valeur": 0
+  },
+  {
+   "moteur": "webkit",
+   "passage": 3,
+   "famille": "marker",
+   "cas": "avant",
+   "valeur": 0.279
+  },
+  {
+   "moteur": "webkit",
+   "passage": 3,
+   "famille": "marker",
+   "cas": "styles-calcules-masque",
+   "valeur": "width auto, background-color rgba(0, 0, 0, 0), mask-image none"
+  },
+  {
+   "moteur": "webkit",
+   "passage": 3,
+   "famille": "url",
+   "cas": "non-enregistree",
+   "valeur": "/css/composants/"
+  },
+  {
+   "moteur": "webkit",
+   "passage": 3,
+   "famille": "url-peinture",
+   "cas": "non-enregistree",
+   "valeur": 0.513
+  },
+  {
+   "moteur": "webkit",
+   "passage": 3,
+   "famille": "url",
+   "cas": "image",
+   "valeur": "/css/jetons/"
+  },
+  {
+   "moteur": "webkit",
+   "passage": 3,
+   "famille": "url-peinture",
+   "cas": "image",
+   "valeur": 0.513
+  },
+  {
+   "moteur": "webkit",
+   "passage": 3,
+   "famille": "url",
+   "cas": "image-url",
+   "valeur": "/css/jetons/"
+  },
+  {
+   "moteur": "webkit",
+   "passage": 3,
+   "famille": "url-peinture",
+   "cas": "image-url",
+   "valeur": 0.513
+  },
+  {
+   "moteur": "webkit",
+   "passage": 3,
+   "famille": "url",
+   "cas": "url",
+   "valeur": "/css/jetons/"
+  },
+  {
+   "moteur": "webkit",
+   "passage": 3,
+   "famille": "url-peinture",
+   "cas": "url",
+   "valeur": 0.513
+  },
+  {
+   "moteur": "webkit",
+   "passage": 3,
+   "famille": "url",
+   "cas": "url-image",
+   "valeur": "/css/jetons/"
+  },
+  {
+   "moteur": "webkit",
+   "passage": 3,
+   "famille": "url-peinture",
+   "cas": "url-image",
+   "valeur": 0.513
+  },
+  {
+   "moteur": "webkit",
+   "passage": 3,
+   "famille": "url",
+   "cas": "url-image-none",
+   "valeur": "/css/jetons/"
+  },
+  {
+   "moteur": "webkit",
+   "passage": 3,
+   "famille": "url-peinture",
+   "cas": "url-image-none",
+   "valeur": 0.513
+  },
+  {
+   "moteur": "webkit",
+   "passage": 3,
+   "famille": "url",
+   "cas": "initiale-url",
+   "valeur": "/p/"
+  },
+  {
+   "moteur": "webkit",
+   "passage": 3,
+   "famille": "url-peinture",
+   "cas": "initiale-url",
+   "valeur": 0.513
+  },
+  {
+   "moteur": "webkit",
+   "passage": 3,
+   "famille": "url",
+   "cas": "initiale-image",
+   "valeur": "/p/"
+  },
+  {
+   "moteur": "webkit",
+   "passage": 3,
+   "famille": "url-peinture",
+   "cas": "initiale-image",
+   "valeur": 0.513
+  },
+  {
+   "moteur": "webkit",
+   "passage": 3,
+   "famille": "url",
+   "cas": "initiale-hors-syntaxe",
+   "valeur": "/css/composants/"
+  },
+  {
+   "moteur": "webkit",
+   "passage": 3,
+   "famille": "url-peinture",
+   "cas": "initiale-hors-syntaxe",
+   "valeur": 0.513
+  },
+  {
+   "moteur": "webkit",
+   "passage": 3,
+   "famille": "couleurs-none",
+   "cas": "media forced-colors: active",
+   "valeur": "false"
+  },
+  {
+   "moteur": "webkit",
+   "passage": 3,
+   "famille": "couleurs-none",
+   "cas": "CSS.supports none / preserve-parent-color",
+   "valeur": "false / false"
+  },
+  {
+   "moteur": "webkit",
+   "passage": 3,
+   "famille": "couleurs-none",
+   "cas": "page (fond / texte)",
+   "valeur": "rgb(255, 255, 255) / rgb(0, 0, 0)"
+  },
+  {
+   "moteur": "webkit",
+   "passage": 3,
+   "famille": "couleurs-none",
+   "cas": "aucun",
+   "valeur": "texte du bouton rgb(204, 0, 0), fond de l'icône rgb(204, 0, 0)"
+  },
+  {
+   "moteur": "webkit",
+   "passage": 3,
+   "famille": "couleurs-none",
+   "cas": "none",
+   "valeur": "texte du bouton rgb(204, 0, 0), fond de l'icône rgb(204, 0, 0)"
+  },
+  {
+   "moteur": "webkit",
+   "passage": 3,
+   "famille": "couleurs-none",
+   "cas": "ppc",
+   "valeur": "texte du bouton rgb(204, 0, 0), fond de l'icône rgb(204, 0, 0)"
+  },
+  {
+   "moteur": "webkit",
+   "passage": 3,
+   "famille": "couleurs-none",
+   "cas": "ppc-couleur",
+   "valeur": "texte du bouton rgb(204, 0, 0), fond de l'icône rgb(204, 0, 0)"
+  },
+  {
+   "moteur": "webkit",
+   "passage": 3,
+   "famille": "couleurs-active",
+   "cas": "media forced-colors: active",
+   "valeur": "true"
+  },
+  {
+   "moteur": "webkit",
+   "passage": 3,
+   "famille": "couleurs-active",
+   "cas": "CSS.supports none / preserve-parent-color",
+   "valeur": "false / false"
+  },
+  {
+   "moteur": "webkit",
+   "passage": 3,
+   "famille": "couleurs-active",
+   "cas": "page (fond / texte)",
+   "valeur": "rgb(255, 255, 255) / rgb(0, 0, 0)"
+  },
+  {
+   "moteur": "webkit",
+   "passage": 3,
+   "famille": "couleurs-active",
+   "cas": "aucun",
+   "valeur": "texte du bouton rgb(204, 0, 0), fond de l'icône rgb(204, 0, 0)"
+  },
+  {
+   "moteur": "webkit",
+   "passage": 3,
+   "famille": "couleurs-active",
+   "cas": "none",
+   "valeur": "texte du bouton rgb(204, 0, 0), fond de l'icône rgb(204, 0, 0)"
+  },
+  {
+   "moteur": "webkit",
+   "passage": 3,
+   "famille": "couleurs-active",
+   "cas": "ppc",
+   "valeur": "texte du bouton rgb(204, 0, 0), fond de l'icône rgb(204, 0, 0)"
+  },
+  {
+   "moteur": "webkit",
+   "passage": 3,
+   "famille": "couleurs-active",
+   "cas": "ppc-couleur",
+   "valeur": "texte du bouton rgb(204, 0, 0), fond de l'icône rgb(204, 0, 0)"
+  }
+ ]
+}

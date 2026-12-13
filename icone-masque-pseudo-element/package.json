@@ -1,0 +1,11 @@
+{
+  "name": "banc-icone-masque-pseudo-element",
+  "version": "1.0.0",
+  "description": "Banc : icône CSS posée sur ::before par un carré currentColor masqué (taille en flex, repli du masque, data-URL, CORS, ::marker, URL relative dans une variable enregistrée ou non, couleurs forcées), Chrome, Firefox, WebKit",
+  "scripts": { "banc": "bash run.sh" },
+  "license": "MIT",
+  "type": "module",
+  "repository": { "type": "git", "url": "https://github.com/Eroan/bancs-webperf.git", "directory": "icone-masque-pseudo-element" },
+  "author": "Eroan Boyer (Agence Web Performance)",
+  "dependencies": { "playwright": "1.65.0" }
+}
