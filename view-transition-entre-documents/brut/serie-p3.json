@@ -1,0 +1,504 @@
+{
+ "date": "2026-12-13T20:55:31.178Z",
+ "passages": 3,
+ "playwright": "1.65.0",
+ "versions": {
+  "chrome": "159.0.8154.58",
+  "firefox": "159.0",
+  "webkit": "27.2"
+ },
+ "mesures": [
+  {
+   "moteur": "chrome",
+   "passage": 1,
+   "cas": "deux pages inscrites, un nom partagé (témoin)",
+   "nomPrisEnCharge": true,
+   "evenementExpose": true,
+   "pagereveal": true,
+   "viewTransition": true,
+   "ready": "tenue",
+   "finished": "tenue"
+  },
+  {
+   "moteur": "chrome",
+   "passage": 1,
+   "cas": "départ non inscrit, arrivée inscrite",
+   "nomPrisEnCharge": true,
+   "evenementExpose": true,
+   "pagereveal": true,
+   "viewTransition": false
+  },
+  {
+   "moteur": "chrome",
+   "passage": 1,
+   "cas": "départ inscrit, arrivée non inscrite",
+   "nomPrisEnCharge": true,
+   "evenementExpose": true,
+   "pagereveal": true,
+   "viewTransition": false
+  },
+  {
+   "moteur": "chrome",
+   "passage": 1,
+   "cas": "aucune page inscrite",
+   "nomPrisEnCharge": true,
+   "evenementExpose": true,
+   "pagereveal": true,
+   "viewTransition": false
+  },
+  {
+   "moteur": "chrome",
+   "passage": 1,
+   "cas": "deux pages inscrites, nom dupliqué sur la page d'arrivée",
+   "nomPrisEnCharge": true,
+   "evenementExpose": true,
+   "pagereveal": true,
+   "viewTransition": true,
+   "ready": "rejetée : InvalidStateError",
+   "finished": "tenue"
+  },
+  {
+   "moteur": "chrome",
+   "passage": 1,
+   "cas": "deux pages inscrites, arrivée sur une autre origine",
+   "nomPrisEnCharge": true,
+   "evenementExpose": true,
+   "pagereveal": true,
+   "viewTransition": false
+  },
+  {
+   "moteur": "chrome",
+   "passage": 2,
+   "cas": "deux pages inscrites, un nom partagé (témoin)",
+   "nomPrisEnCharge": true,
+   "evenementExpose": true,
+   "pagereveal": true,
+   "viewTransition": true,
+   "ready": "tenue",
+   "finished": "tenue"
+  },
+  {
+   "moteur": "chrome",
+   "passage": 2,
+   "cas": "départ non inscrit, arrivée inscrite",
+   "nomPrisEnCharge": true,
+   "evenementExpose": true,
+   "pagereveal": true,
+   "viewTransition": false
+  },
+  {
+   "moteur": "chrome",
+   "passage": 2,
+   "cas": "départ inscrit, arrivée non inscrite",
+   "nomPrisEnCharge": true,
+   "evenementExpose": true,
+   "pagereveal": true,
+   "viewTransition": false
+  },
+  {
+   "moteur": "chrome",
+   "passage": 2,
+   "cas": "aucune page inscrite",
+   "nomPrisEnCharge": true,
+   "evenementExpose": true,
+   "pagereveal": true,
+   "viewTransition": false
+  },
+  {
+   "moteur": "chrome",
+   "passage": 2,
+   "cas": "deux pages inscrites, nom dupliqué sur la page d'arrivée",
+   "nomPrisEnCharge": true,
+   "evenementExpose": true,
+   "pagereveal": true,
+   "viewTransition": true,
+   "ready": "rejetée : InvalidStateError",
+   "finished": "tenue"
+  },
+  {
+   "moteur": "chrome",
+   "passage": 2,
+   "cas": "deux pages inscrites, arrivée sur une autre origine",
+   "nomPrisEnCharge": true,
+   "evenementExpose": true,
+   "pagereveal": true,
+   "viewTransition": false
+  },
+  {
+   "moteur": "chrome",
+   "passage": 3,
+   "cas": "deux pages inscrites, un nom partagé (témoin)",
+   "nomPrisEnCharge": true,
+   "evenementExpose": true,
+   "pagereveal": true,
+   "viewTransition": true,
+   "ready": "tenue",
+   "finished": "tenue"
+  },
+  {
+   "moteur": "chrome",
+   "passage": 3,
+   "cas": "départ non inscrit, arrivée inscrite",
+   "nomPrisEnCharge": true,
+   "evenementExpose": true,
+   "pagereveal": true,
+   "viewTransition": false
+  },
+  {
+   "moteur": "chrome",
+   "passage": 3,
+   "cas": "départ inscrit, arrivée non inscrite",
+   "nomPrisEnCharge": true,
+   "evenementExpose": true,
+   "pagereveal": true,
+   "viewTransition": false
+  },
+  {
+   "moteur": "chrome",
+   "passage": 3,
+   "cas": "aucune page inscrite",
+   "nomPrisEnCharge": true,
+   "evenementExpose": true,
+   "pagereveal": true,
+   "viewTransition": false
+  },
+  {
+   "moteur": "chrome",
+   "passage": 3,
+   "cas": "deux pages inscrites, nom dupliqué sur la page d'arrivée",
+   "nomPrisEnCharge": true,
+   "evenementExpose": true,
+   "pagereveal": true,
+   "viewTransition": true,
+   "ready": "rejetée : InvalidStateError",
+   "finished": "tenue"
+  },
+  {
+   "moteur": "chrome",
+   "passage": 3,
+   "cas": "deux pages inscrites, arrivée sur une autre origine",
+   "nomPrisEnCharge": true,
+   "evenementExpose": true,
+   "pagereveal": true,
+   "viewTransition": false
+  },
+  {
+   "moteur": "firefox",
+   "passage": 1,
+   "cas": "deux pages inscrites, un nom partagé (témoin)",
+   "nomPrisEnCharge": true,
+   "evenementExpose": false,
+   "pagereveal": false
+  },
+  {
+   "moteur": "firefox",
+   "passage": 1,
+   "cas": "départ non inscrit, arrivée inscrite",
+   "nomPrisEnCharge": true,
+   "evenementExpose": false,
+   "pagereveal": false
+  },
+  {
+   "moteur": "firefox",
+   "passage": 1,
+   "cas": "départ inscrit, arrivée non inscrite",
+   "nomPrisEnCharge": true,
+   "evenementExpose": false,
+   "pagereveal": false
+  },
+  {
+   "moteur": "firefox",
+   "passage": 1,
+   "cas": "aucune page inscrite",
+   "nomPrisEnCharge": true,
+   "evenementExpose": false,
+   "pagereveal": false
+  },
+  {
+   "moteur": "firefox",
+   "passage": 1,
+   "cas": "deux pages inscrites, nom dupliqué sur la page d'arrivée",
+   "nomPrisEnCharge": true,
+   "evenementExpose": false,
+   "pagereveal": false
+  },
+  {
+   "moteur": "firefox",
+   "passage": 1,
+   "cas": "deux pages inscrites, arrivée sur une autre origine",
+   "nomPrisEnCharge": true,
+   "evenementExpose": false,
+   "pagereveal": false
+  },
+  {
+   "moteur": "firefox",
+   "passage": 2,
+   "cas": "deux pages inscrites, un nom partagé (témoin)",
+   "nomPrisEnCharge": true,
+   "evenementExpose": false,
+   "pagereveal": false
+  },
+  {
+   "moteur": "firefox",
+   "passage": 2,
+   "cas": "départ non inscrit, arrivée inscrite",
+   "nomPrisEnCharge": true,
+   "evenementExpose": false,
+   "pagereveal": false
+  },
+  {
+   "moteur": "firefox",
+   "passage": 2,
+   "cas": "départ inscrit, arrivée non inscrite",
+   "nomPrisEnCharge": true,
+   "evenementExpose": false,
+   "pagereveal": false
+  },
+  {
+   "moteur": "firefox",
+   "passage": 2,
+   "cas": "aucune page inscrite",
+   "nomPrisEnCharge": true,
+   "evenementExpose": false,
+   "pagereveal": false
+  },
+  {
+   "moteur": "firefox",
+   "passage": 2,
+   "cas": "deux pages inscrites, nom dupliqué sur la page d'arrivée",
+   "nomPrisEnCharge": true,
+   "evenementExpose": false,
+   "pagereveal": false
+  },
+  {
+   "moteur": "firefox",
+   "passage": 2,
+   "cas": "deux pages inscrites, arrivée sur une autre origine",
+   "nomPrisEnCharge": true,
+   "evenementExpose": false,
+   "pagereveal": false
+  },
+  {
+   "moteur": "firefox",
+   "passage": 3,
+   "cas": "deux pages inscrites, un nom partagé (témoin)",
+   "nomPrisEnCharge": true,
+   "evenementExpose": false,
+   "pagereveal": false
+  },
+  {
+   "moteur": "firefox",
+   "passage": 3,
+   "cas": "départ non inscrit, arrivée inscrite",
+   "nomPrisEnCharge": true,
+   "evenementExpose": false,
+   "pagereveal": false
+  },
+  {
+   "moteur": "firefox",
+   "passage": 3,
+   "cas": "départ inscrit, arrivée non inscrite",
+   "nomPrisEnCharge": true,
+   "evenementExpose": false,
+   "pagereveal": false
+  },
+  {
+   "moteur": "firefox",
+   "passage": 3,
+   "cas": "aucune page inscrite",
+   "nomPrisEnCharge": true,
+   "evenementExpose": false,
+   "pagereveal": false
+  },
+  {
+   "moteur": "firefox",
+   "passage": 3,
+   "cas": "deux pages inscrites, nom dupliqué sur la page d'arrivée",
+   "nomPrisEnCharge": true,
+   "evenementExpose": false,
+   "pagereveal": false
+  },
+  {
+   "moteur": "firefox",
+   "passage": 3,
+   "cas": "deux pages inscrites, arrivée sur une autre origine",
+   "nomPrisEnCharge": true,
+   "evenementExpose": false,
+   "pagereveal": false
+  },
+  {
+   "moteur": "webkit",
+   "passage": 1,
+   "cas": "deux pages inscrites, un nom partagé (témoin)",
+   "nomPrisEnCharge": true,
+   "evenementExpose": true,
+   "pagereveal": true,
+   "viewTransition": true,
+   "ready": "tenue",
+   "finished": "tenue"
+  },
+  {
+   "moteur": "webkit",
+   "passage": 1,
+   "cas": "départ non inscrit, arrivée inscrite",
+   "nomPrisEnCharge": true,
+   "evenementExpose": true,
+   "pagereveal": true,
+   "viewTransition": false
+  },
+  {
+   "moteur": "webkit",
+   "passage": 1,
+   "cas": "départ inscrit, arrivée non inscrite",
+   "nomPrisEnCharge": true,
+   "evenementExpose": true,
+   "pagereveal": true,
+   "viewTransition": false
+  },
+  {
+   "moteur": "webkit",
+   "passage": 1,
+   "cas": "aucune page inscrite",
+   "nomPrisEnCharge": true,
+   "evenementExpose": true,
+   "pagereveal": true,
+   "viewTransition": false
+  },
+  {
+   "moteur": "webkit",
+   "passage": 1,
+   "cas": "deux pages inscrites, nom dupliqué sur la page d'arrivée",
+   "nomPrisEnCharge": true,
+   "evenementExpose": true,
+   "pagereveal": true,
+   "viewTransition": true,
+   "ready": "rejetée : InvalidStateError",
+   "finished": "tenue"
+  },
+  {
+   "moteur": "webkit",
+   "passage": 1,
+   "cas": "deux pages inscrites, arrivée sur une autre origine",
+   "nomPrisEnCharge": true,
+   "evenementExpose": true,
+   "pagereveal": true,
+   "viewTransition": false
+  },
+  {
+   "moteur": "webkit",
+   "passage": 2,
+   "cas": "deux pages inscrites, un nom partagé (témoin)",
+   "nomPrisEnCharge": true,
+   "evenementExpose": true,
+   "pagereveal": true,
+   "viewTransition": true,
+   "ready": "tenue",
+   "finished": "tenue"
+  },
+  {
+   "moteur": "webkit",
+   "passage": 2,
+   "cas": "départ non inscrit, arrivée inscrite",
+   "nomPrisEnCharge": true,
+   "evenementExpose": true,
+   "pagereveal": true,
+   "viewTransition": false
+  },
+  {
+   "moteur": "webkit",
+   "passage": 2,
+   "cas": "départ inscrit, arrivée non inscrite",
+   "nomPrisEnCharge": true,
+   "evenementExpose": true,
+   "pagereveal": true,
+   "viewTransition": false
+  },
+  {
+   "moteur": "webkit",
+   "passage": 2,
+   "cas": "aucune page inscrite",
+   "nomPrisEnCharge": true,
+   "evenementExpose": true,
+   "pagereveal": true,
+   "viewTransition": false
+  },
+  {
+   "moteur": "webkit",
+   "passage": 2,
+   "cas": "deux pages inscrites, nom dupliqué sur la page d'arrivée",
+   "nomPrisEnCharge": true,
+   "evenementExpose": true,
+   "pagereveal": true,
+   "viewTransition": true,
+   "ready": "rejetée : InvalidStateError",
+   "finished": "tenue"
+  },
+  {
+   "moteur": "webkit",
+   "passage": 2,
+   "cas": "deux pages inscrites, arrivée sur une autre origine",
+   "nomPrisEnCharge": true,
+   "evenementExpose": true,
+   "pagereveal": true,
+   "viewTransition": false
+  },
+  {
+   "moteur": "webkit",
+   "passage": 3,
+   "cas": "deux pages inscrites, un nom partagé (témoin)",
+   "nomPrisEnCharge": true,
+   "evenementExpose": true,
+   "pagereveal": true,
+   "viewTransition": true,
+   "ready": "tenue",
+   "finished": "tenue"
+  },
+  {
+   "moteur": "webkit",
+   "passage": 3,
+   "cas": "départ non inscrit, arrivée inscrite",
+   "nomPrisEnCharge": true,
+   "evenementExpose": true,
+   "pagereveal": true,
+   "viewTransition": false
+  },
+  {
+   "moteur": "webkit",
+   "passage": 3,
+   "cas": "départ inscrit, arrivée non inscrite",
+   "nomPrisEnCharge": true,
+   "evenementExpose": true,
+   "pagereveal": true,
+   "viewTransition": false
+  },
+  {
+   "moteur": "webkit",
+   "passage": 3,
+   "cas": "aucune page inscrite",
+   "nomPrisEnCharge": true,
+   "evenementExpose": true,
+   "pagereveal": true,
+   "viewTransition": false
+  },
+  {
+   "moteur": "webkit",
+   "passage": 3,
+   "cas": "deux pages inscrites, nom dupliqué sur la page d'arrivée",
+   "nomPrisEnCharge": true,
+   "evenementExpose": true,
+   "pagereveal": true,
+   "viewTransition": true,
+   "ready": "rejetée : InvalidStateError",
+   "finished": "tenue"
+  },
+  {
+   "moteur": "webkit",
+   "passage": 3,
+   "cas": "deux pages inscrites, arrivée sur une autre origine",
+   "nomPrisEnCharge": true,
+   "evenementExpose": true,
+   "pagereveal": true,
+   "viewTransition": false
+  }
+ ]
+}
