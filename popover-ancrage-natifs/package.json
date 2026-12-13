@@ -1,0 +1,11 @@
+{
+  "name": "banc-popover-ancrage-natifs",
+  "version": "1.0.0",
+  "description": "Banc : Popover API (couche supérieure, fermeture douce, focus, arbre d'accessibilité, hint, interestfor), popovers imbriqués, ancrage CSS (anchor(), position-area, position-try-fallbacks) et repli sans ancrage, dans Chrome, Firefox et WebKit",
+  "scripts": { "banc": "bash run.sh" },
+  "license": "MIT",
+  "type": "module",
+  "repository": { "type": "git", "url": "https://github.com/Eroan/bancs-webperf.git", "directory": "popover-ancrage-natifs" },
+  "author": "Eroan Boyer (Agence Web Performance)",
+  "dependencies": { "playwright": "1.65.0" }
+}

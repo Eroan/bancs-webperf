@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="fr"><head><meta charset="utf-8"><title>Banc popover</title>
+<style>
+  body { margin: 0; font: 16px sans-serif; }
+  #cage { position: relative; overflow: hidden; height: 30px; width: 300px; transform: translateZ(0); z-index: 1; margin: 10px 20px; }
+  #couvercle { position: absolute; top: 40px; left: 0; width: 600px; height: 80px; z-index: 2147483647; background: rgb(255 0 0 / .2); }
+  #reste { margin-top: 110px; }
+  [popover] { margin: 0; inset: auto; }
+  #p1 { position-area: bottom; }
+  #avant, #apres { display: block; margin: 8px 20px; }
+</style></head>
+<body>
+<div id="couvercle"></div>
+<div id="cage">
+  <button id="b1" popovertarget="p1">Menu 1</button>
+  <!-- popover enfermé dans un ancêtre overflow:hidden + transform + z-index faible, sous un calque à z-index maximal -->
+  <div id="p1" popover><button id="p1a">Action A</button> <button id="p1b">Action B</button> <button id="b1n" popovertarget="p1n">Sous-menu</button></div>
+</div>
+<div id="reste"><button id="avant">Avant</button>
+<button id="b2" popovertarget="p2">Menu 2</button>
+<button id="apres">Après</button>
+<div id="p1n" popover><button id="p1na">Sous-action</button></div>
+<div id="p2" popover><button id="p2a">Action 2</button></div>
+<button id="bh" >Avec infobulle</button>
+<div id="h1" popover="hint" role="tooltip">Infobulle 1</div>
+<div id="h2" popover="hint" role="tooltip">Infobulle 2</div>
+<button id="bm" popovertarget="pm">Manuel</button>
+<div id="pm" popover="manual"><button id="pma">Dans manuel</button></div>
+<button id="bi" interestfor="pi">Survol (interestfor)</button>
+<div id="pi" popover="hint">Aperçu au survol</div>
+<button id="bd">Ouvrir dialog</button>
+<dialog id="d1"><button id="d1a">Dans dialog</button> <button id="d1b">Fermer</button></dialog>
+<dialog id="d2" closedby="any"><button id="d2a">Dialog closedby=any</button></dialog>
+</div>
+<script>window.clicsAvant=0;document.getElementById('avant').onclick=()=>clicsAvant++;
+document.getElementById('bd').onclick = () => document.getElementById('d1').showModal();</script>
+</body></html>

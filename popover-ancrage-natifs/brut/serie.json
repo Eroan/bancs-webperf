@@ -1,0 +1,857 @@
+{
+ "date": "2026-12-13T19:09:09.891Z",
+ "playwright": "1.65.0",
+ "moteurs": {
+  "chrome": "159.0.8154.58",
+  "firefox": "159.0",
+  "webkit": "27.2"
+ },
+ "tests": {
+  "popover": {
+   "chrome": {
+    "support": {
+     "popover": true,
+     "hint": "hint",
+     "interestfor": true,
+     "commandfor": true,
+     "closedby": true,
+     "anchor": true,
+     "positionArea": true,
+     "ariaExpandedAttr": null
+    },
+    "temoinAvant": "couvercle",
+    "ouvertApresClic": true,
+    "pointApres": "p1",
+    "rects": {
+     "boutonBas": 31,
+     "popoverHaut": 31,
+     "boutonGauche": 20,
+     "popoverGauche": 0,
+     "boutonCentre": 50,
+     "popoverCentre": 119
+    },
+    "focusApresClic": "b1",
+    "axOuvert": {
+     "b1": {
+      "role": "button",
+      "name": "Menu 1",
+      "ignored": false,
+      "props": {
+       "invalid": "false",
+       "focusable": true,
+       "focused": true,
+       "expanded": true
+      }
+     },
+     "p1": {
+      "role": "group",
+      "name": "",
+      "ignored": false,
+      "props": {}
+     },
+     "b2": {
+      "role": "button",
+      "name": "Menu 2",
+      "ignored": false,
+      "props": {
+       "invalid": "false",
+       "focusable": true,
+       "expanded": false
+      }
+     },
+     "p2": {
+      "role": "none",
+      "ignored": true,
+      "props": {}
+     }
+    },
+    "focusApresTab": "p1a",
+    "imbrique": {
+     "p1": true,
+     "p1n": true,
+     "p2": false,
+     "h1": false,
+     "h2": false,
+     "pm": false,
+     "pi": false
+    },
+    "echap1": {
+     "p1": true,
+     "p1n": false,
+     "p2": false,
+     "h1": false,
+     "h2": false,
+     "pm": false,
+     "pi": false,
+     "focus": "BODY"
+    },
+    "echap2": {
+     "p1": false,
+     "p1n": false,
+     "p2": false,
+     "h1": false,
+     "h2": false,
+     "pm": false,
+     "pi": false,
+     "focus": "BODY"
+    },
+    "axFerme": {
+     "b1": {
+      "role": "button",
+      "name": "Menu 1",
+      "ignored": false,
+      "props": {
+       "invalid": "false",
+       "focusable": true,
+       "expanded": false
+      }
+     },
+     "p1": {
+      "role": "none",
+      "ignored": true,
+      "props": {}
+     },
+     "b2": {
+      "role": "button",
+      "name": "Menu 2",
+      "ignored": false,
+      "props": {
+       "invalid": "false",
+       "focusable": true,
+       "expanded": false
+      }
+     },
+     "p2": {
+      "role": "none",
+      "ignored": true,
+      "props": {}
+     }
+    },
+    "lightDismiss": true,
+    "exclusivite": {
+     "p1": false,
+     "p2": true
+    },
+    "hint": {
+     "p2": true,
+     "h1": true,
+     "apresH2": {
+      "p2": true,
+      "h1": false,
+      "h2": true
+     },
+     "valeur": "hint"
+    },
+    "manual": {
+     "apresClicExterieur": true,
+     "apresEchap": true
+    },
+    "tabPopover": {
+     "suite": [
+      "p1a",
+      "p1b",
+      "b1n",
+      "avant",
+      "b2",
+      "apres"
+     ],
+     "p1Ouvert": true
+    },
+    "dialogModal": {
+     "suite": [
+      "d1a",
+      "d1b",
+      "BODY",
+      "d1a",
+      "d1b"
+     ],
+     "clicsAvant": 0,
+     "ouvertApresClicFond": true
+    },
+    "dialogEchap": {
+     "ouvert": false,
+     "focus": "bd"
+    },
+    "closedbyAny": {
+     "fermeApresClicExterieur": true
+    },
+    "interestSurvol": true,
+    "axInterest": {
+     "bi": {
+      "role": "button",
+      "name": "Survol (interestfor)",
+      "ignored": false,
+      "props": {
+       "invalid": "false",
+       "focusable": true
+      }
+     },
+     "pi": {
+      "role": "group",
+      "name": "",
+      "ignored": false,
+      "props": {}
+     }
+    },
+    "interestApresSortie": false,
+    "interestFocusClavier": {
+     "focus": "bi",
+     "ouvert": true
+    }
+   },
+   "firefox": {
+    "support": {
+     "popover": true,
+     "hint": "hint",
+     "interestfor": false,
+     "commandfor": true,
+     "closedby": true,
+     "anchor": true,
+     "positionArea": true,
+     "ariaExpandedAttr": null
+    },
+    "temoinAvant": "couvercle",
+    "ouvertApresClic": true,
+    "pointApres": "p1",
+    "rects": {
+     "boutonBas": 32,
+     "popoverHaut": 32,
+     "boutonGauche": 20,
+     "popoverGauche": 0,
+     "boutonCentre": 48,
+     "popoverCentre": 117
+    },
+    "focusApresClic": "b1",
+    "focusApresTab": "p1a",
+    "imbrique": {
+     "p1": true,
+     "p1n": true,
+     "p2": false,
+     "h1": false,
+     "h2": false,
+     "pm": false,
+     "pi": false
+    },
+    "echap1": {
+     "p1": true,
+     "p1n": false,
+     "p2": false,
+     "h1": false,
+     "h2": false,
+     "pm": false,
+     "pi": false,
+     "focus": "BODY"
+    },
+    "echap2": {
+     "p1": false,
+     "p1n": false,
+     "p2": false,
+     "h1": false,
+     "h2": false,
+     "pm": false,
+     "pi": false,
+     "focus": "BODY"
+    },
+    "lightDismiss": true,
+    "exclusivite": {
+     "p1": false,
+     "p2": true
+    },
+    "hint": {
+     "p2": true,
+     "h1": true,
+     "apresH2": {
+      "p2": true,
+      "h1": false,
+      "h2": true
+     },
+     "valeur": "hint"
+    },
+    "manual": {
+     "apresClicExterieur": true,
+     "apresEchap": true
+    },
+    "tabPopover": {
+     "suite": [
+      "p1a",
+      "p1b",
+      "b1n",
+      "avant",
+      "b2",
+      "apres"
+     ],
+     "p1Ouvert": true
+    },
+    "dialogModal": {
+     "suite": [
+      "d1a",
+      "d1b",
+      "BODY",
+      "d1",
+      "d1a"
+     ],
+     "clicsAvant": 0,
+     "ouvertApresClicFond": true
+    },
+    "dialogEchap": {
+     "ouvert": false,
+     "focus": "bd"
+    },
+    "closedbyAny": {
+     "fermeApresClicExterieur": true
+    },
+    "interestSurvol": false,
+    "interestApresSortie": false,
+    "interestFocusClavier": {
+     "focus": "bi",
+     "ouvert": false
+    }
+   },
+   "webkit": {
+    "support": {
+     "popover": true,
+     "hint": "hint",
+     "interestfor": false,
+     "commandfor": true,
+     "closedby": true,
+     "anchor": true,
+     "positionArea": true,
+     "ariaExpandedAttr": null
+    },
+    "temoinAvant": "couvercle",
+    "ouvertApresClic": true,
+    "pointApres": "p1",
+    "rects": {
+     "boutonBas": 30,
+     "popoverHaut": 30,
+     "boutonGauche": 20,
+     "popoverGauche": 0,
+     "boutonCentre": 47,
+     "popoverCentre": 109
+    },
+    "focusApresClic": "BODY",
+    "focusApresTab": "BODY",
+    "imbrique": {
+     "p1": true,
+     "p1n": true,
+     "p2": false,
+     "h1": false,
+     "h2": false,
+     "pm": false,
+     "pi": false
+    },
+    "echap1": {
+     "p1": true,
+     "p1n": false,
+     "p2": false,
+     "h1": false,
+     "h2": false,
+     "pm": false,
+     "pi": false,
+     "focus": "BODY"
+    },
+    "echap2": {
+     "p1": false,
+     "p1n": false,
+     "p2": false,
+     "h1": false,
+     "h2": false,
+     "pm": false,
+     "pi": false,
+     "focus": "BODY"
+    },
+    "lightDismiss": true,
+    "exclusivite": {
+     "p1": false,
+     "p2": true
+    },
+    "hint": {
+     "p2": true,
+     "h1": true,
+     "apresH2": {
+      "p2": true,
+      "h1": false,
+      "h2": true
+     },
+     "valeur": "hint"
+    },
+    "manual": {
+     "apresClicExterieur": true,
+     "apresEchap": true
+    },
+    "tabPopover": {
+     "suite": [
+      "BODY",
+      "BODY",
+      "BODY",
+      "BODY",
+      "BODY",
+      "BODY"
+     ],
+     "p1Ouvert": true
+    },
+    "dialogModal": {
+     "suite": [
+      "d1a",
+      "BODY",
+      "d1",
+      "BODY",
+      "d1"
+     ],
+     "clicsAvant": 0,
+     "ouvertApresClicFond": true
+    },
+    "dialogEchap": {
+     "ouvert": false,
+     "focus": "BODY"
+    },
+    "closedbyAny": {
+     "fermeApresClicExterieur": true
+    },
+    "interestSurvol": false,
+    "interestApresSortie": false,
+    "interestFocusClavier": {
+     "focus": "BODY",
+     "ouvert": false
+    }
+   }
+  },
+  "imbrique": {
+   "chrome": {
+    "ouvertsApresSousMenu": "pm,ps",
+    "echap1": {
+     "focus": "BODY",
+     "ouverts": "pm"
+    },
+    "echap2": {
+     "focus": "BODY",
+     "ouverts": ""
+    },
+    "tabDepuisBs": "s1",
+    "echapApresTab": {
+     "focus": "BODY",
+     "ouverts": "pm"
+    },
+    "suiteTab": [
+     "a1",
+     "bs",
+     "fin",
+     "BODY"
+    ]
+   },
+   "firefox": {
+    "ouvertsApresSousMenu": "pm,ps",
+    "echap1": {
+     "focus": "BODY",
+     "ouverts": "pm"
+    },
+    "echap2": {
+     "focus": "BODY",
+     "ouverts": ""
+    },
+    "tabDepuisBs": "s1",
+    "echapApresTab": {
+     "focus": "BODY",
+     "ouverts": "pm"
+    },
+    "suiteTab": [
+     "a1",
+     "bs",
+     "fin",
+     "BODY"
+    ]
+   },
+   "webkit": {
+    "ouvertsApresSousMenu": "pm,ps",
+    "echap1": {
+     "focus": "BODY",
+     "ouverts": "pm"
+    },
+    "echap2": {
+     "focus": "BODY",
+     "ouverts": ""
+    },
+    "tabDepuisBs": "BODY",
+    "echapApresTab": {
+     "focus": "BODY",
+     "ouverts": "pm"
+    },
+    "suiteTab": [
+     "BODY",
+     "BODY",
+     "BODY",
+     "BODY"
+    ]
+   }
+  },
+  "ancrage": {
+   "chrome": {
+    "vh": 800,
+    "explicite": {
+     "ancre": {
+      "top": 20,
+      "bottom": 41,
+      "left": 30,
+      "right": 133
+     },
+     "positionne": {
+      "top": 41,
+      "bottom": 59,
+      "left": 30,
+      "right": 196
+     }
+    },
+    "avecRepli": {
+     "ancre": {
+      "top": 760,
+      "bottom": 781,
+      "left": 30,
+      "right": 130
+     },
+     "bulle": {
+      "top": 658,
+      "bottom": 760,
+      "left": 0,
+      "right": 162
+     }
+    },
+    "sansRepli": {
+     "ancre": {
+      "top": 760,
+      "bottom": 781,
+      "left": 300,
+      "right": 400
+     },
+     "bulle": {
+      "top": 698,
+      "bottom": 800,
+      "left": 269,
+      "right": 431
+     }
+    },
+    "defilement": {
+     "avant": {
+      "ancre": {
+       "top": 181,
+       "bottom": 202,
+       "left": 31,
+       "right": 136
+      },
+      "bulle": {
+       "top": 171,
+       "bottom": 213,
+       "left": 136,
+       "right": 298
+      }
+     },
+     "apres40": {
+      "ancre": {
+       "top": 141,
+       "bottom": 162,
+       "left": 31,
+       "right": 136
+      },
+      "bulle": {
+       "top": 131,
+       "bottom": 173,
+       "left": 136,
+       "right": 298
+      }
+     },
+     "ancreSortie": "visible / elementFromPoint=undefined"
+    }
+   },
+   "firefox": {
+    "vh": 800,
+    "explicite": {
+     "ancre": {
+      "top": 20,
+      "bottom": 42,
+      "left": 30,
+      "right": 133
+     },
+     "positionne": {
+      "top": 42,
+      "bottom": 59,
+      "left": 30,
+      "right": 196
+     }
+    },
+    "avecRepli": {
+     "ancre": {
+      "top": 760,
+      "bottom": 782,
+      "left": 30,
+      "right": 128
+     },
+     "bulle": {
+      "top": 658,
+      "bottom": 760,
+      "left": 0,
+      "right": 162
+     }
+    },
+    "sansRepli": {
+     "ancre": {
+      "top": 760,
+      "bottom": 782,
+      "left": 300,
+      "right": 398
+     },
+     "bulle": {
+      "top": 698,
+      "bottom": 800,
+      "left": 268,
+      "right": 430
+     }
+    },
+    "defilement": {
+     "avant": {
+      "ancre": {
+       "top": 181,
+       "bottom": 203,
+       "left": 31,
+       "right": 137
+      },
+      "bulle": {
+       "top": 171,
+       "bottom": 213,
+       "left": 137,
+       "right": 299
+      }
+     },
+     "apres40": {
+      "ancre": {
+       "top": 141,
+       "bottom": 163,
+       "left": 31,
+       "right": 137
+      },
+      "bulle": {
+       "top": 131,
+       "bottom": 173,
+       "left": 137,
+       "right": 299
+      }
+     },
+     "ancreSortie": "visible / elementFromPoint=undefined"
+    }
+   },
+   "webkit": {
+    "vh": 800,
+    "explicite": {
+     "ancre": {
+      "top": 20,
+      "bottom": 38,
+      "left": 30,
+      "right": 123
+     },
+     "positionne": {
+      "top": 38,
+      "bottom": 56,
+      "left": 30,
+      "right": 196
+     }
+    },
+    "avecRepli": {
+     "ancre": {
+      "top": 760,
+      "bottom": 778,
+      "left": 30,
+      "right": 119
+     },
+     "bulle": {
+      "top": 658,
+      "bottom": 760,
+      "left": 0,
+      "right": 162
+     }
+    },
+    "sansRepli": {
+     "ancre": {
+      "top": 760,
+      "bottom": 778,
+      "left": 300,
+      "right": 389
+     },
+     "bulle": {
+      "top": 698,
+      "bottom": 800,
+      "left": 263,
+      "right": 425
+     }
+    },
+    "defilement": {
+     "avant": {
+      "ancre": {
+       "top": 183,
+       "bottom": 201,
+       "left": 31,
+       "right": 127
+      },
+      "bulle": {
+       "top": 171,
+       "bottom": 213,
+       "left": 127,
+       "right": 289
+      }
+     },
+     "apres40": {
+      "ancre": {
+       "top": 143,
+       "bottom": 161,
+       "left": 31,
+       "right": 127
+      },
+      "bulle": {
+       "top": 131,
+       "bottom": 173,
+       "left": 127,
+       "right": 289
+      }
+     },
+     "ancreSortie": "visible / elementFromPoint=undefined"
+    }
+   }
+  },
+  "repli": {
+   "chrome": {
+    "vue": [
+     1000,
+     800
+    ],
+    "ancre": {
+     "bouton": [
+      20,
+      20,
+      72,
+      41
+     ],
+     "popover": [
+      20,
+      41,
+      144,
+      73
+     ]
+    },
+    "simulationSansAncrage": {
+     "popover": [
+      415,
+      384,
+      585,
+      416
+     ]
+    },
+    "delaiInteret": [
+     [
+      100,
+      false
+     ],
+     [
+      200,
+      false
+     ],
+     [
+      300,
+      true
+     ],
+     [
+      400,
+      true
+     ],
+     [
+      500,
+      true
+     ],
+     [
+      600,
+      true
+     ],
+     [
+      800,
+      true
+     ]
+    ],
+    "interestDelayCalcule": "normal",
+    "delaiPerte": [
+     [
+      100,
+      true
+     ],
+     [
+      300,
+      false
+     ],
+     [
+      500,
+      false
+     ],
+     [
+      700,
+      false
+     ],
+     [
+      900,
+      false
+     ]
+    ]
+   },
+   "firefox": {
+    "vue": [
+     1000,
+     800
+    ],
+    "ancre": {
+     "bouton": [
+      20,
+      20,
+      70,
+      42
+     ],
+     "popover": [
+      20,
+      42,
+      144,
+      75
+     ]
+    },
+    "simulationSansAncrage": {
+     "popover": [
+      415,
+      383,
+      585,
+      417
+     ]
+    }
+   },
+   "webkit": {
+    "vue": [
+     1000,
+     800
+    ],
+    "ancre": {
+     "bouton": [
+      20,
+      20,
+      68,
+      38
+     ],
+     "popover": [
+      20,
+      38,
+      144,
+      70
+     ]
+    },
+    "simulationSansAncrage": {
+     "popover": [
+      415,
+      384,
+      585,
+      416
+     ]
+    }
+   }
+  }
+ }
+}

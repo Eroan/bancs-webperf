@@ -1,0 +1,18 @@
+<!doctype html><html lang="fr"><head><meta charset="utf-8"><title>Repli</title>
+<style>
+  body { margin: 0; }
+  #b { margin: 20px; }
+  @supports (anchor-name: --a) {
+    .ancre-si-possible { margin: 0; inset: auto; position-area: bottom span-right; position-try-fallbacks: flip-block; }
+  }
+  @supports (anchor-name: --a) and (not (anchor-name: --a)) {
+    .jamais { margin: 0; inset: auto; position-area: bottom; }
+  }
+</style></head><body>
+<button id="b" popovertarget="p">Ouvrir</button>
+<div id="p" popover class="ancre-si-possible">Ancré si possible</div>
+<button id="b2" popovertarget="p2">Ouvrir 2</button>
+<div id="p2" popover class="jamais">Simulation sans ancrage</div>
+<button id="bi" interestfor="pi">Survol</button>
+<div id="pi" popover="hint">Aperçu</div>
+</body></html>

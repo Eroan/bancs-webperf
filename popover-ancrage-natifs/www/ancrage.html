@@ -1,0 +1,21 @@
+<!doctype html><html lang="fr"><head><meta charset="utf-8"><title>Banc ancrage</title>
+<style>
+  body { margin: 0; font: 16px sans-serif; height: 100vh; }
+  #a1 { position: absolute; top: 20px; left: 30px; anchor-name: --a1; }
+  #t1 { position: absolute; position-anchor: --a1; top: anchor(bottom); left: anchor(left); margin: 0; }
+  #a2, #a3 { position: absolute; top: calc(100vh - 40px); }
+  #a2 { left: 30px; } #a3 { left: 300px; }
+  .bulle { margin: 0; inset: auto; height: 100px; width: 160px; padding: 0; border: 1px solid; }
+  #t2 { position-area: bottom; position-try-fallbacks: flip-block; }
+  #t3 { position-area: bottom; }
+  #sc { position: absolute; top: 120px; left: 30px; width: 300px; height: 150px; overflow: auto; border: 1px solid; }
+  #sc .long { height: 600px; padding-top: 60px; }
+  #a4 { anchor-name: --a4; }
+  #t4 { position-anchor: --a4; position-area: right; height: 40px; position-visibility: anchors-visible; }
+</style></head><body>
+<button id="a1">Ancre explicite</button><div id="t1">Positionné par anchor()</div>
+<button id="a2" popovertarget="t2">Bas avec repli</button><div id="t2" class="bulle" popover>Repli flip-block</div>
+<button id="a3" popovertarget="t3">Bas sans repli</button><div id="t3" class="bulle" popover>Sans repli</div>
+<div id="sc"><div class="long"><button id="a4">Ancre défilante</button></div></div>
+<div id="t4" class="bulle" popover="manual">Suit l'ancre</div>
+</body></html>
