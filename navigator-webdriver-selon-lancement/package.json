@@ -1,0 +1,11 @@
+{
+  "name": "banc-navigator-webdriver-selon-lancement",
+  "version": "1.0.0",
+  "description": "Banc : valeur de navigator.webdriver et taille de fenêtre dans un Chrome sans fenêtre lancé par chrome-launcher (comme Lighthouse en ligne de commande) et par Playwright, pour savoir ce que voit un script tiers qui s'arrête devant un navigateur piloté",
+  "scripts": { "banc": "bash run.sh" },
+  "license": "MIT",
+  "type": "module",
+  "repository": { "type": "git", "url": "https://github.com/Eroan/bancs-webperf.git", "directory": "navigator-webdriver-selon-lancement" },
+  "author": "Eroan Boyer (Agence Web Performance)",
+  "dependencies": { "chrome-launcher": "1.2.3", "playwright": "1.65.0" }
+}

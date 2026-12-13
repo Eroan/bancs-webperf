@@ -56,6 +56,7 @@ qui en tire chaque chiffre.
 | [`spof-tiers-muet/`](spof-tiers-muet/) | Ressource tierce dont le serveur accepte la connexion sans jamais répondre : script synchrone, `async blocking="render"`, feuille de style, `async`, `defer`, module ; premier rendu, `DOMContentLoaded` et `load` sur 100 s ; requête mise en échec, adresse non routable (Chrome 159, Firefox 159, WebKit 27.2) |
 | [`view-transition-entre-documents/`](view-transition-entre-documents/) | Transition de vue entre deux documents (`@view-transition`) : `pagereveal` et son `viewTransition`, page non inscrite, nom dupliqué, autre origine (Chrome 159, Firefox 159, WebKit 27.2) |
 | [`web-worker-calcul-au-clic/`](web-worker-calcul-au-clic/) | Filtrer et trier 200 000 objets au clic : thread principal, worker à données résidentes, tableau cloné, Comlink ; INP du clic et d'un second clic, coût du `postMessage`, objets globaux d'un worker (Chrome 159) |
+| [`navigator-webdriver-selon-lancement/`](navigator-webdriver-selon-lancement/) | `navigator.webdriver` et taille de fenêtre dans un Chrome sans fenêtre lancé par chrome-launcher (lanceur de Lighthouse) ou par Playwright : ce que voit un script tiers qui s'arrête devant un navigateur piloté |
 
 ## Principes communs
 

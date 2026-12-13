@@ -1,0 +1,37 @@
+{
+ "date": "2026-12-13T21:09:04.740Z",
+ "chromeLauncher": "1.2.3",
+ "playwright": "1.65.0",
+ "mesures": [
+  {
+   "cas": "chrome-launcher, --headless=new",
+   "webdriver": true,
+   "agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/158.0.0.0 Safari/537.36",
+   "fenetre": [
+    756,
+    556
+   ],
+   "visibilite": "visible"
+  },
+  {
+   "cas": "chrome-launcher, --headless=new --disable-blink-features=AutomationControlled",
+   "webdriver": false,
+   "agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/158.0.0.0 Safari/537.36",
+   "fenetre": [
+    756,
+    556
+   ],
+   "visibilite": "visible"
+  },
+  {
+   "cas": "Playwright, Chrome installé, sans fenêtre",
+   "webdriver": true,
+   "agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/159.0.0.0 Safari/537.36",
+   "fenetre": [
+    1280,
+    720
+   ],
+   "visibilite": "visible"
+  }
+ ]
+}
