@@ -1,0 +1,21 @@
+chrome Chrome/159.0.8154.58  port 64006
+chargement p1 react  lignes=1000 prêt=208 tâches longues=80,64,190
+chargement p1 flushsync  lignes=1000 prêt=175 tâches longues=236
+chargement p2 flushsync  lignes=1000 prêt=163 tâches longues=212
+chargement p2 react  lignes=1000 prêt=156 tâches longues=52,56,136
+chargement p3 react  lignes=1000 prêt=178 tâches longues=61,64,168
+chargement p3 flushsync  lignes=1000 prêt=133 tâches longues=326
+chargement p4 flushsync  lignes=1000 prêt=119 tâches longues=289
+chargement p4 react  lignes=1000 prêt=172 tâches longues=60,62,151
+chargement p5 react  lignes=1000 prêt=178 tâches longues=59,142
+chargement p5 flushsync  lignes=1000 prêt=184 tâches longues=232
+chargement p6 flushsync  lignes=1000 prêt=174 tâches longues=236
+chargement p6 react  lignes=1000 prêt=186 tâches longues=65,65,156
+chargement p7 react  lignes=1000 prêt=166 tâches longues=58,59,144
+chargement p7 flushsync  lignes=1000 prêt=184 tâches longues=231
+chargement p8 flushsync  lignes=1000 prêt=178 tâches longues=249
+chargement p8 react  lignes=1000 prêt=170 tâches longues=59,59,143
+chargement p9 react  lignes=1000 prêt=181 tâches longues=59,141
+chargement p9 flushsync  lignes=1000 prêt=117 tâches longues=267
+chargement p10 flushsync  lignes=1000 prêt=168 tâches longues=228
+chargement p10 react  lignes=1000 prêt=189 tâches longues=63,152

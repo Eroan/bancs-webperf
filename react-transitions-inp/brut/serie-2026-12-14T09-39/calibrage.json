@@ -1,0 +1,127 @@
+{
+ "chrome": "Chrome/159.0.8154.58",
+ "sansFenetre": true,
+ "date": "2026-12-14T08:40:32.971Z",
+ "res": [
+  {
+   "taux": 1,
+   "repet": 1,
+   "bi": 4049.5
+  },
+  {
+   "taux": 4,
+   "repet": 1,
+   "bi": 987.5
+  },
+  {
+   "taux": 6,
+   "repet": 1,
+   "bi": 644
+  },
+  {
+   "taux": 7,
+   "repet": 1,
+   "bi": 559
+  },
+  {
+   "taux": 8,
+   "repet": 1,
+   "bi": 482
+  },
+  {
+   "taux": 9,
+   "repet": 1,
+   "bi": 426
+  },
+  {
+   "taux": 10,
+   "repet": 1,
+   "bi": 398.5
+  },
+  {
+   "taux": 12,
+   "repet": 1,
+   "bi": 317
+  },
+  {
+   "taux": 1,
+   "repet": 2,
+   "bi": 4097
+  },
+  {
+   "taux": 4,
+   "repet": 2,
+   "bi": 945
+  },
+  {
+   "taux": 6,
+   "repet": 2,
+   "bi": 620.5
+  },
+  {
+   "taux": 7,
+   "repet": 2,
+   "bi": 540
+  },
+  {
+   "taux": 8,
+   "repet": 2,
+   "bi": 473.5
+  },
+  {
+   "taux": 9,
+   "repet": 2,
+   "bi": 431
+  },
+  {
+   "taux": 10,
+   "repet": 2,
+   "bi": 382.5
+  },
+  {
+   "taux": 12,
+   "repet": 2,
+   "bi": 318.5
+  },
+  {
+   "taux": 1,
+   "repet": 3,
+   "bi": 4081.5
+  },
+  {
+   "taux": 4,
+   "repet": 3,
+   "bi": 983
+  },
+  {
+   "taux": 6,
+   "repet": 3,
+   "bi": 658.5
+  },
+  {
+   "taux": 7,
+   "repet": 3,
+   "bi": 569
+  },
+  {
+   "taux": 8,
+   "repet": 3,
+   "bi": 488
+  },
+  {
+   "taux": 9,
+   "repet": 3,
+   "bi": 416.5
+  },
+  {
+   "taux": 10,
+   "repet": 3,
+   "bi": 365.5
+  },
+  {
+   "taux": 12,
+   "repet": 3,
+   "bi": 299
+  }
+ ]
+}

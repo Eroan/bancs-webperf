@@ -1,0 +1,625 @@
+{
+ "chrome": "Chrome/159.0.8154.58",
+ "taux": 8,
+ "res": [
+  {
+   "passage": 1,
+   "variante": "react",
+   "taux": 8,
+   "pret": {
+    "t": 237,
+    "n": 1000
+   },
+   "lt": [
+    {
+     "s": 73.40000009536743,
+     "d": 73
+    },
+    {
+     "s": 165.10000038146973,
+     "d": 72
+    },
+    {
+     "s": 238.90000009536743,
+     "d": 171
+    }
+   ],
+   "loaf": [
+    {
+     "s": 59.5,
+     "d": 90.60000038146973,
+     "b": 26.7,
+     "rs": 146.7000002861023,
+     "sls": 150,
+     "scripts": [
+      {
+       "invoker": "http://127.0.0.1:64130/dist/chargement-react/app.js",
+       "invokerType": "module-script",
+       "sourceURL": "http://127.0.0.1:64130/dist/chargement-react/app.js",
+       "fn": "",
+       "s": 73.40000009536743,
+       "es": 73.40000009536743,
+       "d": 21.09999990463257
+      }
+     ]
+    },
+    {
+     "s": 165.10000038146973,
+     "d": 261.7999997138977,
+     "b": 158.3,
+     "rs": 412.90000009536743,
+     "sls": 412.90000009536743,
+     "scripts": [
+      {
+       "invoker": "MessagePort.onmessage",
+       "invokerType": "event-listener",
+       "sourceURL": "http://127.0.0.1:64130/dist/chargement-react/app.js",
+       "fn": "S",
+       "s": 165.2000002861023,
+       "es": 165.2000002861023,
+       "d": 72.40000009536743
+      }
+     ]
+    }
+   ],
+   "lignes": 1000,
+   "largeur": 412,
+   "origine": 1797239725186.2,
+   "taches": [
+    {
+     "pid": 18480,
+     "debut": 11,
+     "duree": 41,
+     "haut": [
+      "DocumentLoader::CommitNavigation 30",
+      "DocumentLoader::StartLoadingResponse 24",
+      "DocumentLoader::CreateParserPostCommit 24",
+      "NavigationBodyLoader::StartLoadingBody 9",
+      "NavigationBodyLoader::OnReadable 9",
+      "NavigationBodyLoader::ReadFromDataPipe 9"
+     ],
+     "scripts": []
+    },
+    {
+     "pid": 18480,
+     "debut": 73,
+     "duree": 73,
+     "haut": [
+      "Layout 47",
+      "v8.evaluateModule 16",
+      "RunMicrotasks 5",
+      "UpdateLayoutTree 3",
+      "FunctionCall 3",
+      "EventDispatch 0"
+     ],
+     "scripts": [
+      "v8.evaluateModule chargement-react/app.js",
+      "FunctionCall chargement-react/app.js"
+     ]
+    },
+    {
+     "pid": 18480,
+     "debut": 165,
+     "duree": 72,
+     "haut": [
+      "FunctionCall 72",
+      "MinorGC 6",
+      "V8.GC_SCAVENGER 4",
+      "V8.GC_SCAVENGER_SCAVENGE 4",
+      "V8.GC_SCAVENGER_SCAVENGE_PARALLEL_PHASE 2",
+      "V8.GC_HEAP_PROLOGUE 1"
+     ],
+     "scripts": [
+      "FunctionCall chargement-react/app.js S",
+      "FunctionCall chargement-react/app.js"
+     ]
+    },
+    {
+     "pid": 18480,
+     "debut": 239,
+     "duree": 172,
+     "haut": [
+      "Layout 154",
+      "UpdateLayoutTree 18"
+     ],
+     "scripts": []
+    },
+    {
+     "pid": 18480,
+     "debut": 413,
+     "duree": 35,
+     "haut": [
+      "Paint 18",
+      "PrePaint 14",
+      "Commit 2",
+      "HitTest 2",
+      "Layerize 1",
+      "UpdateLayer 0"
+     ],
+     "scripts": []
+    }
+   ],
+   "complet": true
+  },
+  {
+   "passage": 1,
+   "variante": "flushsync",
+   "taux": 8,
+   "pret": {
+    "t": 160.90000009536743,
+    "n": 1000
+   },
+   "lt": [
+    {
+     "s": 90.30000019073486,
+     "d": 226
+    }
+   ],
+   "loaf": [
+    {
+     "s": 30.5,
+     "d": 56.59999990463257,
+     "b": 2.1,
+     "rs": 39.59999990463257,
+     "sls": 40,
+     "scripts": []
+    },
+    {
+     "s": 90.30000019073486,
+     "d": 239.7999997138977,
+     "b": 189.7,
+     "rs": 316.90000009536743,
+     "sls": 317,
+     "scripts": [
+      {
+       "invoker": "http://127.0.0.1:64130/dist/chargement-flushsync/app.js",
+       "invokerType": "module-script",
+       "sourceURL": "http://127.0.0.1:64130/dist/chargement-flushsync/app.js",
+       "fn": "",
+       "s": 90.40000009536743,
+       "es": 90.40000009536743,
+       "d": 74
+      }
+     ]
+    }
+   ],
+   "lignes": 1000,
+   "largeur": 412,
+   "origine": 1797239726565,
+   "taches": [
+    {
+     "pid": 18491,
+     "debut": 40,
+     "duree": 49,
+     "haut": [
+      "Layout 47",
+      "Paint 2",
+      "UpdateLayoutTree 0",
+      "PrePaint 0",
+      "Commit 0",
+      "Layerize 0"
+     ],
+     "scripts": []
+    },
+    {
+     "pid": 18491,
+     "debut": 90,
+     "duree": 227,
+     "haut": [
+      "Layout 127",
+      "v8.evaluateModule 71",
+      "UpdateLayoutTree 14",
+      "MinorGC 5",
+      "V8.GC_SCAVENGER 4",
+      "V8.GC_SCAVENGER_SCAVENGE 4"
+     ],
+     "scripts": [
+      "v8.evaluateModule chargement-flushsync/app.js",
+      "FunctionCall chargement-flushsync/app.js"
+     ]
+    },
+    {
+     "pid": 18491,
+     "debut": 317,
+     "duree": 36,
+     "haut": [
+      "Paint 14",
+      "PrePaint 13",
+      "Layerize 0",
+      "Commit 0",
+      "UpdateLayer 0"
+     ],
+     "scripts": []
+    }
+   ],
+   "complet": true
+  },
+  {
+   "passage": 2,
+   "variante": "flushsync",
+   "taux": 8,
+   "pret": {
+    "t": 120,
+    "n": 1000
+   },
+   "lt": [
+    {
+     "s": 37.09999990463257,
+     "d": 280
+    }
+   ],
+   "loaf": [
+    {
+     "s": 28.699999809265137,
+     "d": 306.09999990463257,
+     "b": 245.3,
+     "rs": 320.19999980926514,
+     "sls": 320.2999997138977,
+     "scripts": [
+      {
+       "invoker": "http://127.0.0.1:64130/dist/chargement-flushsync/app.js",
+       "invokerType": "module-script",
+       "sourceURL": "http://127.0.0.1:64130/dist/chargement-flushsync/app.js",
+       "fn": "",
+       "s": 37.09999990463257,
+       "es": 37.09999990463257,
+       "d": 84.59999990463257
+      }
+     ]
+    }
+   ],
+   "lignes": 1000,
+   "largeur": 412,
+   "origine": 1797239728072.5,
+   "taches": [
+    {
+     "pid": 18514,
+     "debut": 37,
+     "duree": 281,
+     "haut": [
+      "Layout 131",
+      "v8.evaluateModule 83",
+      "UpdateLayoutTree 52",
+      "MinorGC 4",
+      "V8.GC_SCAVENGER 4",
+      "V8.GC_SCAVENGER_SCAVENGE 4"
+     ],
+     "scripts": [
+      "v8.evaluateModule chargement-flushsync/app.js",
+      "FunctionCall chargement-flushsync/app.js"
+     ]
+    },
+    {
+     "pid": 18514,
+     "debut": 320,
+     "duree": 38,
+     "haut": [
+      "PrePaint 15",
+      "Paint 13",
+      "Commit 1",
+      "Layerize 0",
+      "EventDispatch 0",
+      "UpdateLayer 0"
+     ],
+     "scripts": []
+    }
+   ],
+   "complet": true
+  },
+  {
+   "passage": 2,
+   "variante": "react",
+   "taux": 8,
+   "pret": {
+    "t": 165.10000038146973,
+    "n": 1000
+   },
+   "lt": [
+    {
+     "s": 36.10000038146973,
+     "d": 62
+    },
+    {
+     "s": 104.40000009536743,
+     "d": 62
+    },
+    {
+     "s": 167,
+     "d": 148
+    }
+   ],
+   "loaf": [
+    {
+     "s": 26.100000381469727,
+     "d": 73.2999997138977,
+     "b": 13.1,
+     "rs": 98.2000002861023,
+     "sls": 98.2000002861023,
+     "scripts": [
+      {
+       "invoker": "http://127.0.0.1:64130/dist/chargement-react/app.js",
+       "invokerType": "module-script",
+       "sourceURL": "http://127.0.0.1:64130/dist/chargement-react/app.js",
+       "fn": "",
+       "s": 36.200000286102295,
+       "es": 36.200000286102295,
+       "d": 15.199999809265137
+      }
+     ]
+    },
+    {
+     "s": 104.40000009536743,
+     "d": 223.40000009536743,
+     "b": 123.1,
+     "rs": 315.5,
+     "sls": 317,
+     "scripts": [
+      {
+       "invoker": "MessagePort.onmessage",
+       "invokerType": "event-listener",
+       "sourceURL": "http://127.0.0.1:64130/dist/chargement-react/app.js",
+       "fn": "S",
+       "s": 104.40000009536743,
+       "es": 104.40000009536743,
+       "d": 62.5
+      }
+     ]
+    }
+   ],
+   "lignes": 1000,
+   "largeur": 412,
+   "origine": 1797239729552.3,
+   "taches": [
+    {
+     "pid": 18518,
+     "debut": 36,
+     "duree": 62,
+     "haut": [
+      "Layout 43",
+      "v8.evaluateModule 13",
+      "RunMicrotasks 2",
+      "FunctionCall 2",
+      "UpdateLayoutTree 2",
+      "V8.BytecodeBudgetInterrupt 0"
+     ],
+     "scripts": [
+      "v8.evaluateModule chargement-react/app.js",
+      "FunctionCall chargement-react/app.js"
+     ]
+    },
+    {
+     "pid": 18518,
+     "debut": 104,
+     "duree": 62,
+     "haut": [
+      "FunctionCall 62",
+      "MinorGC 5",
+      "V8.GC_SCAVENGER 5",
+      "V8.GC_SCAVENGER_SCAVENGE 5",
+      "V8.GC_SCAVENGER_SCAVENGE_PARALLEL_PHASE 5",
+      "V8.GC_SCAVENGER_SCAVENGE_ROOTS 1"
+     ],
+     "scripts": [
+      "FunctionCall chargement-react/app.js S",
+      "FunctionCall chargement-react/app.js"
+     ]
+    },
+    {
+     "pid": 18518,
+     "debut": 167,
+     "duree": 148,
+     "haut": [
+      "Layout 132",
+      "UpdateLayoutTree 16"
+     ],
+     "scripts": []
+    }
+   ],
+   "complet": true
+  },
+  {
+   "passage": 3,
+   "variante": "react",
+   "taux": 8,
+   "pret": {
+    "t": 165.59999990463257,
+    "n": 1000
+   },
+   "lt": [
+    {
+     "s": 42.19999980926514,
+     "d": 56
+    },
+    {
+     "s": 106.69999980926514,
+     "d": 59
+    },
+    {
+     "s": 166.5,
+     "d": 151
+    }
+   ],
+   "loaf": [
+    {
+     "s": 31.299999713897705,
+     "d": 70.30000019073486,
+     "b": 7.3,
+     "rs": 100.7999997138977,
+     "sls": 100.7999997138977,
+     "scripts": [
+      {
+       "invoker": "http://127.0.0.1:64130/dist/chargement-react/app.js",
+       "invokerType": "module-script",
+       "sourceURL": "http://127.0.0.1:64130/dist/chargement-react/app.js",
+       "fn": "",
+       "s": 42.19999980926514,
+       "es": 42.19999980926514,
+       "d": 14.099999904632568
+      }
+     ]
+    },
+    {
+     "s": 106.69999980926514,
+     "d": 224.40000009536743,
+     "b": 123.2,
+     "rs": 318.69999980926514,
+     "sls": 318.69999980926514,
+     "scripts": [
+      {
+       "invoker": "MessagePort.onmessage",
+       "invokerType": "event-listener",
+       "sourceURL": "http://127.0.0.1:64130/dist/chargement-react/app.js",
+       "fn": "S",
+       "s": 106.69999980926514,
+       "es": 106.69999980926514,
+       "d": 59.80000019073486
+      }
+     ]
+    }
+   ],
+   "lignes": 1000,
+   "largeur": 412,
+   "origine": 1797239730830.4,
+   "taches": [
+    {
+     "pid": 18522,
+     "debut": 42,
+     "duree": 57,
+     "haut": [
+      "Layout 39",
+      "v8.evaluateModule 11",
+      "RunMicrotasks 3",
+      "FunctionCall 3",
+      "UpdateLayoutTree 2",
+      "V8.BytecodeBudgetInterrupt 0"
+     ],
+     "scripts": [
+      "v8.evaluateModule chargement-react/app.js",
+      "FunctionCall chargement-react/app.js"
+     ]
+    },
+    {
+     "pid": 18522,
+     "debut": 107,
+     "duree": 60,
+     "haut": [
+      "FunctionCall 60",
+      "MinorGC 4",
+      "V8.GC_SCAVENGER 4",
+      "V8.GC_SCAVENGER_SCAVENGE 3",
+      "V8.GC_SCAVENGER_SCAVENGE_PARALLEL_PHASE 3",
+      "V8.StackGuard 2"
+     ],
+     "scripts": [
+      "FunctionCall chargement-react/app.js S",
+      "FunctionCall chargement-react/app.js"
+     ]
+    },
+    {
+     "pid": 18522,
+     "debut": 167,
+     "duree": 151,
+     "haut": [
+      "Layout 136",
+      "UpdateLayoutTree 16"
+     ],
+     "scripts": []
+    }
+   ],
+   "complet": true
+  },
+  {
+   "passage": 3,
+   "variante": "flushsync",
+   "taux": 8,
+   "pret": {
+    "t": 162.30000019073486,
+    "n": 1000
+   },
+   "lt": [
+    {
+     "s": 90.40000009536743,
+     "d": 228
+    }
+   ],
+   "loaf": [
+    {
+     "s": 31,
+     "d": 57.10000038146973,
+     "b": 2.7,
+     "rs": 40.80000019073486,
+     "sls": 40.80000019073486,
+     "scripts": []
+    },
+    {
+     "s": 90.30000019073486,
+     "d": 242.59999990463257,
+     "b": 192.5,
+     "rs": 319.2000002861023,
+     "sls": 319.2000002861023,
+     "scripts": [
+      {
+       "invoker": "http://127.0.0.1:64130/dist/chargement-flushsync/app.js",
+       "invokerType": "module-script",
+       "sourceURL": "http://127.0.0.1:64130/dist/chargement-flushsync/app.js",
+       "fn": "",
+       "s": 90.40000009536743,
+       "es": 90.40000009536743,
+       "d": 73.30000019073486
+      }
+     ]
+    }
+   ],
+   "lignes": 1000,
+   "largeur": 412,
+   "origine": 1797239732114.6,
+   "taches": [
+    {
+     "pid": 18527,
+     "debut": 41,
+     "duree": 49,
+     "haut": [
+      "Layout 46",
+      "UpdateLayoutTree 2",
+      "Layerize 1",
+      "PrePaint 0",
+      "Paint 0",
+      "Commit 0"
+     ],
+     "scripts": []
+    },
+    {
+     "pid": 18527,
+     "debut": 90,
+     "duree": 229,
+     "haut": [
+      "Layout 128",
+      "v8.evaluateModule 72",
+      "UpdateLayoutTree 15",
+      "MinorGC 3",
+      "V8.GC_SCAVENGER 3",
+      "V8.GC_SCAVENGER_SCAVENGE 3"
+     ],
+     "scripts": [
+      "v8.evaluateModule chargement-flushsync/app.js",
+      "FunctionCall chargement-flushsync/app.js"
+     ]
+    },
+    {
+     "pid": 18527,
+     "debut": 319,
+     "duree": 36,
+     "haut": [
+      "PrePaint 14",
+      "Paint 12",
+      "Commit 1",
+      "UpdateLayer 1",
+      "Layerize 0"
+     ],
+     "scripts": []
+    }
+   ],
+   "complet": true
+  }
+ ]
+}

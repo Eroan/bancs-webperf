@@ -1,0 +1,19 @@
+chrome Chrome/159.0.8154.58  port 63937
+trace p1 cpu/urgent  complet=true pistes=4307 entrées=24
+trace p1 cpu/transition  complet=true pistes=193 entrées=24
+trace p1 cpu/deferred  complet=true pistes=185 entrées=24
+trace p1 dom/urgent  complet=true pistes=1037 entrées=24
+trace p1 dom/transition  complet=true pistes=606 entrées=24
+trace p1 dom/deferred  complet=true pistes=537 entrées=24
+trace p2 cpu/transition  complet=true pistes=196 entrées=24
+trace p2 cpu/deferred  complet=true pistes=190 entrées=24
+trace p2 dom/urgent  complet=true pistes=1014 entrées=24
+trace p2 dom/transition  complet=true pistes=594 entrées=24
+trace p2 dom/deferred  complet=true pistes=702 entrées=24
+trace p2 cpu/urgent  complet=true pistes=4310 entrées=24
+trace p3 cpu/deferred  complet=true pistes=190 entrées=24
+trace p3 dom/urgent  complet=true pistes=1004 entrées=24
+trace p3 dom/transition  complet=true pistes=602 entrées=24
+trace p3 dom/deferred  complet=true pistes=593 entrées=24
+trace p3 cpu/urgent  complet=true pistes=4312 entrées=24
+trace p3 cpu/transition  complet=true pistes=204 entrées=24

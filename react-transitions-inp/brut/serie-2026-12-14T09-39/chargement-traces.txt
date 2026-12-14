@@ -1,0 +1,7 @@
+chrome Chrome/159.0.8154.58  port 64130
+chargement p1 react  lignes=1000 prêt=237 tâches longues=73,72,171
+chargement p1 flushsync  lignes=1000 prêt=161 tâches longues=226
+chargement p2 flushsync  lignes=1000 prêt=120 tâches longues=280
+chargement p2 react  lignes=1000 prêt=165 tâches longues=62,62,148
+chargement p3 react  lignes=1000 prêt=166 tâches longues=56,59,151
+chargement p3 flushsync  lignes=1000 prêt=162 tâches longues=228

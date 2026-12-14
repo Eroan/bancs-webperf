@@ -1,0 +1,36 @@
+x1  BI 4049.5
+x4  BI 987.5
+x6  BI 644
+x7  BI 559
+x8  BI 482
+x9  BI 426
+x10  BI 398.5
+x12  BI 317
+x1  BI 4097
+x4  BI 945
+x6  BI 620.5
+x7  BI 540
+x8  BI 473.5
+x9  BI 431
+x10  BI 382.5
+x12  BI 318.5
+x1  BI 4081.5
+x4  BI 983
+x6  BI 658.5
+x7  BI 569
+x8  BI 488
+x9  BI 416.5
+x10  BI 365.5
+x12  BI 299
+x1   médiane 4081.5 [4049.5, 4097]
+x4   médiane 983 [945, 987.5]
+x6   médiane 644 [620.5, 658.5]
+x7   médiane 559 [540, 569]
+x8   médiane 482 [473.5, 488]
+x9   médiane 426 [416.5, 431]
+x10  médiane 382.5 [365.5, 398.5]
+x12  médiane 317 [299, 318.5]
+CHROME Chrome/159.0.8154.58
+BI_X1 4081.5
+TAUX 460 8 (indice 482)
+taux retenu : ×8

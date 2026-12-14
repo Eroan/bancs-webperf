@@ -1,0 +1,34 @@
+# calibrage : 2026-12-14 09:39:25
+inactivité médiane 82.2 %
+inactivité médiane 90.0 %
+# série production ×8 : 2026-12-14 09:40:32
+inactivité médiane 79.5 %
+inactivité médiane 84.6 %
+inactivité médiane 86.7 %
+# série profilage ×8 : 2026-12-14 09:58:46
+inactivité médiane 85.2 %
+# traces ×8 : 2026-12-14 10:05:25
+inactivité médiane 84.4 %
+inactivité médiane 86.4 %
+# chargement ×8 : 2026-12-14 10:07:51
+inactivité médiane 82.8 %
+inactivité médiane 84.5 %
+inactivité médiane 89.2 %
+# chargement tracé ×8 : 2026-12-14 10:09:36
+inactivité médiane 82.7 %
+inactivité médiane 78.9 %
+inactivité médiane 73.4 %
+inactivité médiane 82.3 %
+inactivité médiane 73.1 %
+inactivité médiane 76.4 %
+inactivité médiane 76.7 %
+inactivité médiane 75.8 %
+inactivité médiane 73.1 %
+inactivité médiane 74.2 %
+GARDE : machine chargée après 10 relevés, série refusée
+# chargement tracé ×8, relancé sous charge (composition des tâches seulement, aucune durée citée) : 2026-12-14 10:15:18
+inactivité médiane 85.8 %
+# fin : 2026-12-14 10:15:33
+# relance série prod ×8 : 2026-12-14 10:16:30
+inactivité médiane 87.7 %
+# fin de la relance : 2026-12-14 10:33:38

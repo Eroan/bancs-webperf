@@ -1,0 +1,9 @@
+ProductName:		macOS
+ProductVersion:		27.2.1
+BuildVersion:		26B131
+Apple M4 Max
+14
+38654705664
+Google Chrome 159.0.8154.58 
+v26.13.0
+react 19.3.1, react-dom 19.3.1, scheduler 0.28.0, vite 8.3.8

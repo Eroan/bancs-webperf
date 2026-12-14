@@ -1,0 +1,8 @@
+8d39fbca1eb2137a0ca95e0592e52df237b428c36a95581dbd658283d9b0bdd9  dist/page-prod/app.js  (220435 octets)
+00ae6514b0c30e9f200d5a585eda1b29e096195cb3f1f3ee1ee295abea991fbc  dist/page-profiling/app.js  (237924 octets)
+83edc6c1cb62ae29f2609a1018847ac16cbb7acca52ace5a2bb39fcadc294668  dist/chargement-react/app.js  (220207 octets)
+acc41fb5d281263a1c9620e35f161c9bc186a375e203c76d84b4171e46925b6f  dist/chargement-flushsync/app.js  (220244 octets)
+OK     page-profiling porte les pistes de React (« Interrupted Render »)
+OK     page-prod ne les porte pas
+OK     chargement-flushsync appelle flushSync, chargement-react non
+chargement-react IDENTIQUE au fichier du banc composant-interactif-frameworks (83edc6c1cb62)
