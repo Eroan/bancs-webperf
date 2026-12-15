@@ -61,6 +61,7 @@ qui en tire chaque chiffre.
 | [`wordpress-kses-deux-analyseurs/`](wordpress-kses-deux-analyseurs/) | WordPress 7.2 : ce que `wp_kses()` rend avec la liste `$allowedposttags` sous l'analyseur par défaut et sous l'ancien (`wp_kses_force_legacy_parser`) : entités, esperluette nue, `script`, `style`, `noscript`, chevrons, SVG, commentaires de blocs, entrée tronquée |
 | [`wordpress-revisions-prune-et-sql/`](wordpress-revisions-prune-et-sql/) | WordPress 7.2 et WP-CLI 3 : garder cinq révisions par contenu par `wp post revision prune` ou par une suppression SQL à `ROW_NUMBER()`, crochets déclenchés, métas laissées, confirmation demandée sans `--yes` |
 | [`react-transitions-inp/`](react-transitions-inp/) | React 19 : ce que `startTransition` et `useDeferredValue` retirent de l'INP d'une liste filtrée coûteuse en calcul ou en DOM (phases de la pire frappe, rendus jetés, pistes de React, build de profilage), et tâches du chargement d'un composant React rendu par `createRoot().render()` ou `flushSync` (Chrome 159, processeur calibré) |
+| [`yoast-indexables-hors-production/`](yoast-indexables-hors-production/) | Yoast SEO 29.1 hors production (`WP_ENVIRONMENT_TYPE` à `staging`) : article programmé publié, rubrique renommée, slug de type changé laissés à l'ancienne adresse dans `wp_yoast_indexable` et la canonique, écarts gardés au retour en production et après `wp yoast index`, réparés par `build_for_id_and_type()` ou `--reindex` (WordPress 7.2) |
 
 ## Principes communs
 
