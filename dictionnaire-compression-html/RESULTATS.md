@@ -2,6 +2,8 @@
 
 Produit par `synthese.py` ; protocole et attendus dans `PROTOCOLE.md`.
 
+Compression : zlib de Node 26.13.0 (Brotli 1.2.1, Zstandard 1.5.7).
+
 ## Corpus
 
 | Site | Pages de test | Taille médiane brute | Captures de l'accueil (date réelle) |

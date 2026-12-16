@@ -111,6 +111,7 @@ function qualites() { // effet du dictionnaire selon la qualité Brotli et le ni
 
 const principal = process.argv[1] && new URL(import.meta.url).pathname === (await import('node:fs')).realpathSync(process.argv[1]);
 const cmd = principal ? process.argv[2] : undefined;
+if (cmd) writeFileSync(new URL('./brut/versions.txt', import.meta.url), `node ${process.versions.node}\nbrotli ${process.versions.brotli}\nzstd ${process.versions.zstd}\n`);
 if (cmd === 'tailles') tailles();
 else if (cmd === 'durees') durees();
 else if (cmd === 'qualites') qualites();
