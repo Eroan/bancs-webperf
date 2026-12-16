@@ -1,0 +1,482 @@
+{
+  "date": "2026-12-16T08:44:19.754Z",
+  "spki": "XJ4pfPc8/wJ+dO03m95Gqhuib07QZyMrdjhiU8nGNyw=",
+  "port": 54419,
+  "dict": {
+    "taille": 145891,
+    "grand": 1100000
+  },
+  "cas": [
+    {
+      "cas": "temoin-br",
+      "version": "Chrome/159.0.8154.60",
+      "erreurA": "",
+      "navA": {
+        "contentEncoding": "br",
+        "encodedBodySize": 35426,
+        "decodedBodySize": 175294,
+        "transferSize": 35726,
+        "load": 686
+      },
+      "titreA": "WordPress 7.0.4 Release | WordPress News",
+      "chargeA": 5765,
+      "dictDemande": true,
+      "requeteDict": {
+        "t": 5531,
+        "url": "/dict.dat",
+        "ae": "gzip, deflate, br, zstd",
+        "ad": "",
+        "id": "",
+        "dest": "empty"
+      },
+      "dictApresLoadA": false,
+      "erreurB": "",
+      "echecsB": [
+        {
+          "type": "Font",
+          "erreur": "net::ERR_FAILED"
+        },
+        {
+          "type": "Script",
+          "erreur": "net::ERR_FAILED"
+        },
+        {
+          "type": "Script",
+          "erreur": "net::ERR_FAILED"
+        },
+        {
+          "type": "Font",
+          "erreur": "net::ERR_FAILED"
+        },
+        {
+          "type": "Font",
+          "erreur": "net::ERR_FAILED"
+        },
+        {
+          "type": "Font",
+          "erreur": "net::ERR_FAILED"
+        }
+      ],
+      "navB": {
+        "contentEncoding": "br",
+        "encodedBodySize": 52503,
+        "decodedBodySize": 257431,
+        "transferSize": 52803,
+        "load": 554
+      },
+      "titreB": "WordPress 7.1 “Mary Lou” | WordPress News",
+      "requeteB": {
+        "t": 7322,
+        "url": "/p/b/",
+        "ae": "gzip, deflate, br, zstd, dcb, dcz",
+        "ad": ":p8EfS3eIx1SPzZh/XBYRBx4ZIlNdUrWjiqHKq/Y0te0=:",
+        "id": "\"banc\"",
+        "dest": "document",
+        "envoi": {
+          "encodage": "br",
+          "octets": 52503,
+          "empreinteReconnue": true
+        }
+      },
+      "titreAttenduB": "WordPress 7.1 “Mary Lou” &#124; WordPress News"
+    },
+    {
+      "cas": "dcb",
+      "version": "Chrome/159.0.8154.60",
+      "erreurA": "",
+      "navA": {
+        "contentEncoding": "br",
+        "encodedBodySize": 35426,
+        "decodedBodySize": 175294,
+        "transferSize": 35726,
+        "load": 712
+      },
+      "titreA": "WordPress 7.0.4 Release | WordPress News",
+      "chargeA": 9501,
+      "dictDemande": true,
+      "requeteDict": {
+        "t": 9264,
+        "url": "/dict.dat",
+        "ae": "gzip, deflate, br, zstd",
+        "ad": "",
+        "id": "",
+        "dest": "empty"
+      },
+      "dictApresLoadA": false,
+      "erreurB": "",
+      "echecsB": [
+        {
+          "type": "Font",
+          "erreur": "net::ERR_FAILED"
+        },
+        {
+          "type": "Script",
+          "erreur": "net::ERR_FAILED"
+        },
+        {
+          "type": "Script",
+          "erreur": "net::ERR_FAILED"
+        },
+        {
+          "type": "Font",
+          "erreur": "net::ERR_FAILED"
+        },
+        {
+          "type": "Font",
+          "erreur": "net::ERR_FAILED"
+        },
+        {
+          "type": "Font",
+          "erreur": "net::ERR_FAILED"
+        }
+      ],
+      "navB": {
+        "contentEncoding": "dcb",
+        "encodedBodySize": 24558,
+        "decodedBodySize": 257431,
+        "transferSize": 24858,
+        "load": 470
+      },
+      "titreB": "WordPress 7.1 “Mary Lou” | WordPress News",
+      "requeteB": {
+        "t": 11059,
+        "url": "/p/b/",
+        "ae": "gzip, deflate, br, zstd, dcb, dcz",
+        "ad": ":p8EfS3eIx1SPzZh/XBYRBx4ZIlNdUrWjiqHKq/Y0te0=:",
+        "id": "\"banc\"",
+        "dest": "document",
+        "envoi": {
+          "encodage": "dcb",
+          "octets": 24558,
+          "empreinteReconnue": true
+        }
+      },
+      "titreAttenduB": "WordPress 7.1 “Mary Lou” &#124; WordPress News"
+    },
+    {
+      "cas": "dcz",
+      "version": "Chrome/159.0.8154.60",
+      "erreurA": "",
+      "navA": {
+        "contentEncoding": "br",
+        "encodedBodySize": 35426,
+        "decodedBodySize": 175294,
+        "transferSize": 35726,
+        "load": 756
+      },
+      "titreA": "WordPress 7.0.4 Release | WordPress News",
+      "chargeA": 13209,
+      "dictDemande": true,
+      "requeteDict": {
+        "t": 13001,
+        "url": "/dict.dat",
+        "ae": "gzip, deflate, br, zstd",
+        "ad": "",
+        "id": "",
+        "dest": "empty"
+      },
+      "dictApresLoadA": false,
+      "erreurB": "",
+      "echecsB": [
+        {
+          "type": "Font",
+          "erreur": "net::ERR_FAILED"
+        },
+        {
+          "type": "Script",
+          "erreur": "net::ERR_FAILED"
+        },
+        {
+          "type": "Script",
+          "erreur": "net::ERR_FAILED"
+        },
+        {
+          "type": "Font",
+          "erreur": "net::ERR_FAILED"
+        },
+        {
+          "type": "Font",
+          "erreur": "net::ERR_FAILED"
+        },
+        {
+          "type": "Font",
+          "erreur": "net::ERR_FAILED"
+        }
+      ],
+      "navB": {
+        "contentEncoding": "dcz",
+        "encodedBodySize": 28176,
+        "decodedBodySize": 257431,
+        "transferSize": 28476,
+        "load": 504
+      },
+      "titreB": "WordPress 7.1 “Mary Lou” | WordPress News",
+      "requeteB": {
+        "t": 14767,
+        "url": "/p/b/",
+        "ae": "gzip, deflate, br, zstd, dcb, dcz",
+        "ad": ":p8EfS3eIx1SPzZh/XBYRBx4ZIlNdUrWjiqHKq/Y0te0=:",
+        "id": "\"banc\"",
+        "dest": "document",
+        "envoi": {
+          "encodage": "dcz",
+          "octets": 28176,
+          "empreinteReconnue": true
+        }
+      },
+      "titreAttenduB": "WordPress 7.1 “Mary Lou” &#124; WordPress News"
+    },
+    {
+      "cas": "en-tete-link",
+      "version": "Chrome/159.0.8154.60",
+      "erreurA": "",
+      "navA": {
+        "contentEncoding": "br",
+        "encodedBodySize": 35412,
+        "decodedBodySize": 175241,
+        "transferSize": 35712,
+        "load": 724
+      },
+      "titreA": "WordPress 7.0.4 Release | WordPress News",
+      "chargeA": 16875,
+      "dictDemande": true,
+      "requeteDict": {
+        "t": 16855,
+        "url": "/dict.dat",
+        "ae": "gzip, deflate, br, zstd",
+        "ad": "",
+        "id": "",
+        "dest": "empty"
+      },
+      "dictApresLoadA": true,
+      "erreurB": "",
+      "echecsB": [
+        {
+          "type": "Font",
+          "erreur": "net::ERR_FAILED"
+        },
+        {
+          "type": "Script",
+          "erreur": "net::ERR_FAILED"
+        },
+        {
+          "type": "Script",
+          "erreur": "net::ERR_FAILED"
+        },
+        {
+          "type": "Font",
+          "erreur": "net::ERR_FAILED"
+        },
+        {
+          "type": "Font",
+          "erreur": "net::ERR_FAILED"
+        },
+        {
+          "type": "Font",
+          "erreur": "net::ERR_FAILED"
+        }
+      ],
+      "navB": {
+        "contentEncoding": "dcb",
+        "encodedBodySize": 24558,
+        "decodedBodySize": 257431,
+        "transferSize": 24858,
+        "load": 482
+      },
+      "titreB": "WordPress 7.1 “Mary Lou” | WordPress News",
+      "requeteB": {
+        "t": 18434,
+        "url": "/p/b/",
+        "ae": "gzip, deflate, br, zstd, dcb, dcz",
+        "ad": ":p8EfS3eIx1SPzZh/XBYRBx4ZIlNdUrWjiqHKq/Y0te0=:",
+        "id": "\"banc\"",
+        "dest": "document",
+        "envoi": {
+          "encodage": "dcb",
+          "octets": 24558,
+          "empreinteReconnue": true
+        }
+      },
+      "titreAttenduB": "WordPress 7.1 “Mary Lou” &#124; WordPress News"
+    },
+    {
+      "cas": "grand-dict",
+      "version": "Chrome/159.0.8154.60",
+      "erreurA": "",
+      "navA": {
+        "contentEncoding": "br",
+        "encodedBodySize": 35426,
+        "decodedBodySize": 175294,
+        "transferSize": 35726,
+        "load": 690
+      },
+      "titreA": "WordPress 7.0.4 Release | WordPress News",
+      "chargeA": 20530,
+      "dictDemande": true,
+      "requeteDict": {
+        "t": 20304,
+        "url": "/dict.dat",
+        "ae": "gzip, deflate, br, zstd",
+        "ad": "",
+        "id": "",
+        "dest": "empty"
+      },
+      "dictApresLoadA": false,
+      "erreurB": "",
+      "echecsB": [
+        {
+          "type": "Font",
+          "erreur": "net::ERR_FAILED"
+        },
+        {
+          "type": "Script",
+          "erreur": "net::ERR_FAILED"
+        },
+        {
+          "type": "Script",
+          "erreur": "net::ERR_FAILED"
+        },
+        {
+          "type": "Font",
+          "erreur": "net::ERR_FAILED"
+        },
+        {
+          "type": "Font",
+          "erreur": "net::ERR_FAILED"
+        },
+        {
+          "type": "Font",
+          "erreur": "net::ERR_FAILED"
+        }
+      ],
+      "navB": {
+        "contentEncoding": "dcb",
+        "encodedBodySize": 24665,
+        "decodedBodySize": 257431,
+        "transferSize": 24965,
+        "load": 554
+      },
+      "titreB": "WordPress 7.1 “Mary Lou” | WordPress News",
+      "requeteB": {
+        "t": 22090,
+        "url": "/p/b/",
+        "ae": "gzip, deflate, br, zstd, dcb, dcz",
+        "ad": ":Q3av8WiKL2PEhacZyXz7VWEbkAEDhGFKO8m+MIZw/HA=:",
+        "id": "\"banc\"",
+        "dest": "document",
+        "envoi": {
+          "encodage": "dcb",
+          "octets": 24665,
+          "empreinteReconnue": true
+        }
+      },
+      "titreAttenduB": "WordPress 7.1 “Mary Lou” &#124; WordPress News"
+    },
+    {
+      "cas": "sans-trame",
+      "version": "Chrome/159.0.8154.60",
+      "erreurA": "",
+      "navA": {
+        "contentEncoding": "br",
+        "encodedBodySize": 35426,
+        "decodedBodySize": 175294,
+        "transferSize": 35726,
+        "load": 727
+      },
+      "titreA": "WordPress 7.0.4 Release | WordPress News",
+      "chargeA": 24327,
+      "dictDemande": true,
+      "requeteDict": {
+        "t": 24094,
+        "url": "/dict.dat",
+        "ae": "gzip, deflate, br, zstd",
+        "ad": "",
+        "id": "",
+        "dest": "empty"
+      },
+      "dictApresLoadA": false,
+      "erreurB": "",
+      "echecsB": [
+        {
+          "type": "Document",
+          "erreur": "net::ERR_UNEXPECTED_CONTENT_DICTIONARY_HEADER"
+        }
+      ],
+      "navB": {
+        "contentEncoding": "dcb",
+        "encodedBodySize": 0,
+        "decodedBodySize": 0,
+        "transferSize": 300,
+        "load": 0
+      },
+      "titreB": "",
+      "requeteB": {
+        "t": 25882,
+        "url": "/p/b/",
+        "ae": "gzip, deflate, br, zstd, dcb, dcz",
+        "ad": ":p8EfS3eIx1SPzZh/XBYRBx4ZIlNdUrWjiqHKq/Y0te0=:",
+        "id": "\"banc\"",
+        "dest": "document",
+        "envoi": {
+          "encodage": "dcb",
+          "octets": 24522,
+          "empreinteReconnue": true
+        }
+      },
+      "titreAttenduB": "WordPress 7.1 “Mary Lou” &#124; WordPress News"
+    },
+    {
+      "cas": "corps-vide",
+      "version": "Chrome/159.0.8154.60",
+      "erreurA": "",
+      "navA": {
+        "contentEncoding": "br",
+        "encodedBodySize": 35426,
+        "decodedBodySize": 175294,
+        "transferSize": 35726,
+        "load": 682
+      },
+      "titreA": "WordPress 7.0.4 Release | WordPress News",
+      "chargeA": 42798,
+      "dictDemande": true,
+      "requeteDict": {
+        "t": 42568,
+        "url": "/dict.dat",
+        "ae": "gzip, deflate, br, zstd",
+        "ad": "",
+        "id": "",
+        "dest": "empty"
+      },
+      "dictApresLoadA": false,
+      "erreurB": "",
+      "echecsB": [
+        {
+          "type": "Document",
+          "erreur": "net::ERR_UNEXPECTED_CONTENT_DICTIONARY_HEADER"
+        }
+      ],
+      "navB": {
+        "contentEncoding": "dcb",
+        "encodedBodySize": 0,
+        "decodedBodySize": 0,
+        "transferSize": 300,
+        "load": 0
+      },
+      "titreB": "",
+      "requeteB": {
+        "t": 44354,
+        "url": "/p/b/",
+        "ae": "gzip, deflate, br, zstd, dcb, dcz",
+        "ad": ":p8EfS3eIx1SPzZh/XBYRBx4ZIlNdUrWjiqHKq/Y0te0=:",
+        "id": "\"banc\"",
+        "dest": "document",
+        "envoi": {
+          "encodage": "dcb",
+          "octets": 0,
+          "empreinteReconnue": true
+        }
+      },
+      "titreAttenduB": "WordPress 7.1 “Mary Lou” &#124; WordPress News"
+    }
+  ]
+}
