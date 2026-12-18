@@ -1,0 +1,86 @@
+{
+ "debut": "2026-12-18T19:37:24.129Z",
+ "fin": "2026-12-18T19:37:29.325Z",
+ "plateforme": "darwin 27.2.0 arm64",
+ "node": "v26.13.0",
+ "charge": {
+  "debut": [
+   5.7958984375,
+   5.7373046875,
+   5.4580078125
+  ],
+  "fin": [
+   5.41162109375,
+   5.658203125,
+   5.431640625
+  ],
+  "garde": null
+ },
+ "params": {
+  "N": 1,
+  "NX": 0,
+  "NT": 0,
+  "DELAI": 1500,
+  "ATTENTE": 3000,
+  "choix": [
+   "hs159"
+  ],
+  "ORIGINES": [
+   "locale"
+  ],
+  "DISTANT": {
+   "script": "https://cdn.jsdelivr.net/npm/js-cookie@3.0.5/dist/js.cookie.min.js",
+   "police": "https://cdn.jsdelivr.net/npm/@fontsource/inter@5.1.0/files/inter-latin-400-normal.woff2",
+   "origine": "https://cdn.jsdelivr.net"
+  }
+ },
+ "origines_locales": {
+  "A": "http://127.0.0.1:<port A>",
+  "B": "http://localhost:<port B>"
+ },
+ "cas": [
+  {
+   "nav": "hs159",
+   "version": "HeadlessChrome/159.0.8154.59",
+   "origine": "locale",
+   "indice": "avec",
+   "ressource": "police",
+   "double": false,
+   "marqueur": true,
+   "page_servie": 1,
+   "reponses": [
+    {
+     "url": "<B>/police.woff2",
+     "status": 200,
+     "mime": "font/woff2",
+     "protocole": "http/1.1",
+     "connectionId": 30,
+     "connectionReused": false,
+     "dnsStart": 0.159,
+     "dnsEnd": 0.179,
+     "connectStart": 0.179,
+     "connectEnd": 0.506,
+     "sslStart": -1,
+     "sslEnd": -1,
+     "ms": 1898
+    }
+   ],
+   "connexions_B": [
+    {
+     "connexion": 1,
+     "ms": 1545,
+     "fermee_ms": null
+    }
+   ],
+   "requetes_B": [
+    {
+     "chemin": "/police.woff2",
+     "connexion": 1,
+     "ms": 1545
+    }
+   ],
+   "serie": "cas",
+   "passage": 1
+  }
+ ]
+}

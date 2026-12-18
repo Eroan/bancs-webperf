@@ -1,0 +1,90 @@
+{
+ "debut": "2026-12-18T19:34:35.224Z",
+ "fin": "2026-12-18T19:34:37.547Z",
+ "plateforme": "darwin 27.2.0 arm64",
+ "node": "v26.13.0",
+ "charge": {
+  "debut": [
+   4.0908203125,
+   5.66064453125,
+   5.3623046875
+  ],
+  "fin": [
+   6.80615234375,
+   6.197265625,
+   5.55322265625
+  ],
+  "garde": null
+ },
+ "params": {
+  "N": 1,
+  "NX": 0,
+  "NT": 0,
+  "DELAI": 1500,
+  "choix": [
+   "chrome159"
+  ],
+  "ORIGINES": [
+   "locale"
+  ],
+  "DISTANT": {
+   "script": "https://cdn.jsdelivr.net/npm/js-cookie@3.0.5/dist/js.cookie.min.js",
+   "police": "https://cdn.jsdelivr.net/npm/@fontsource/inter@5.1.0/files/inter-latin-400-normal.woff2",
+   "origine": "https://cdn.jsdelivr.net"
+  }
+ },
+ "origines_locales": {
+  "A": "http://127.0.0.1:<port A>",
+  "B": "http://localhost:<port B>"
+ },
+ "cas": [
+  {
+   "nav": "chrome159",
+   "version": "Chrome/159.0.8154.108",
+   "origine": "locale",
+   "indice": "sans",
+   "ressource": "script",
+   "double": false,
+   "marqueur": true,
+   "page_servie": 1,
+   "reponses": [
+    {
+     "url": "<B>/script.js",
+     "status": 200,
+     "mime": "text/javascript",
+     "protocole": "http/1.1",
+     "connectionId": 304,
+     "connectionReused": false,
+     "dnsStart": 0.198,
+     "dnsEnd": 0.444,
+     "connectStart": 0.444,
+     "connectEnd": 0.876,
+     "sslStart": -1,
+     "sslEnd": -1,
+     "ms": 1858
+    }
+   ],
+   "connexions_B": [
+    {
+     "connexion": 1,
+     "ms": 8,
+     "fermee_ms": 14
+    },
+    {
+     "connexion": 2,
+     "ms": 1514,
+     "fermee_ms": null
+    }
+   ],
+   "requetes_B": [
+    {
+     "chemin": "/script.js",
+     "connexion": 2,
+     "ms": 1515
+    }
+   ],
+   "serie": "cas",
+   "passage": 1
+  }
+ ]
+}

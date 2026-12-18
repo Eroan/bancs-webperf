@@ -1,0 +1,947 @@
+{
+ "debut": "2026-12-18T19:32:09.360Z",
+ "fin": "2026-12-18T19:33:01.997Z",
+ "plateforme": "darwin 27.2.0 arm64",
+ "node": "v26.13.0",
+ "charge": {
+  "debut": [
+   10.7734375,
+   6.92529296875,
+   5.68017578125
+  ],
+  "fin": [
+   6.95556640625,
+   6.53076171875,
+   5.61083984375
+  ],
+  "garde": null
+ },
+ "params": {
+  "N": 1,
+  "NX": 0,
+  "NT": 1,
+  "choix": [
+   "hs159",
+   "chrome159"
+  ],
+  "ORIGINES": [
+   "locale",
+   "distante"
+  ],
+  "DISTANT": {
+   "script": "https://cdn.jsdelivr.net/npm/js-cookie@3.0.5/dist/js.cookie.min.js",
+   "police": "https://cdn.jsdelivr.net/npm/@fontsource/inter@5.1.0/files/inter-latin-400-normal.woff2",
+   "origine": "https://cdn.jsdelivr.net"
+  }
+ },
+ "origines_locales": {
+  "A": "http://127.0.0.1:<port A>",
+  "B": "http://localhost:<port B>"
+ },
+ "cas": [
+  {
+   "nav": "hs159",
+   "version": "HeadlessChrome/159.0.8154.59",
+   "origine": "locale",
+   "indice": "aucun",
+   "ressource": "script",
+   "double": true,
+   "marqueur": true,
+   "page_servie": 1,
+   "reponses": [
+    {
+     "url": "<B>/script.js",
+     "status": 200,
+     "mime": "text/javascript",
+     "protocole": "http/1.1",
+     "connectionId": 28,
+     "connectionReused": false,
+     "dnsStart": 0.292,
+     "connectStart": 0.437,
+     "sslStart": -1,
+     "ms": 1859
+    },
+    {
+     "url": "<B>/script.js?b=2",
+     "status": 200,
+     "mime": "text/javascript",
+     "protocole": "http/1.1",
+     "connectionId": 28,
+     "connectionReused": true,
+     "dnsStart": -1,
+     "connectStart": -1,
+     "sslStart": -1,
+     "ms": 1859
+    }
+   ],
+   "connexions_B": [
+    {
+     "connexion": 1,
+     "ms": 1534
+    }
+   ],
+   "requetes_B": [
+    {
+     "chemin": "/script.js",
+     "connexion": 1,
+     "ms": 1534
+    },
+    {
+     "chemin": "/script.js?b=2",
+     "connexion": 1,
+     "ms": 1536
+    }
+   ],
+   "serie": "temoin",
+   "passage": 1
+  },
+  {
+   "nav": "hs159",
+   "version": "HeadlessChrome/159.0.8154.59",
+   "origine": "locale",
+   "indice": "aucun",
+   "ressource": "police",
+   "double": true,
+   "marqueur": true,
+   "page_servie": 1,
+   "reponses": [
+    {
+     "url": "<B>/police.woff2",
+     "status": 200,
+     "mime": "font/woff2",
+     "protocole": "http/1.1",
+     "connectionId": 30,
+     "connectionReused": false,
+     "dnsStart": 0.105,
+     "connectStart": 0.112,
+     "sslStart": -1,
+     "ms": 1887
+    },
+    {
+     "url": "<B>/police.woff2?b=2",
+     "status": 200,
+     "mime": "font/woff2",
+     "protocole": "http/1.1",
+     "connectionId": 30,
+     "connectionReused": true,
+     "dnsStart": -1,
+     "connectStart": -1,
+     "sslStart": -1,
+     "ms": 1887
+    }
+   ],
+   "connexions_B": [
+    {
+     "connexion": 1,
+     "ms": 1534
+    }
+   ],
+   "requetes_B": [
+    {
+     "chemin": "/police.woff2",
+     "connexion": 1,
+     "ms": 1535
+    },
+    {
+     "chemin": "/police.woff2?b=2",
+     "connexion": 1,
+     "ms": 1538
+    }
+   ],
+   "serie": "temoin",
+   "passage": 1
+  },
+  {
+   "nav": "hs159",
+   "version": "HeadlessChrome/159.0.8154.59",
+   "origine": "locale",
+   "indice": "aucun",
+   "ressource": "script",
+   "double": false,
+   "marqueur": true,
+   "page_servie": 1,
+   "reponses": [
+    {
+     "url": "<B>/script.js",
+     "status": 200,
+     "mime": "text/javascript",
+     "protocole": "http/1.1",
+     "connectionId": 28,
+     "connectionReused": false,
+     "dnsStart": 0.276,
+     "connectStart": 0.821,
+     "sslStart": -1,
+     "ms": 1881
+    }
+   ],
+   "connexions_B": [
+    {
+     "connexion": 1,
+     "ms": 1537
+    }
+   ],
+   "requetes_B": [
+    {
+     "chemin": "/script.js",
+     "connexion": 1,
+     "ms": 1537
+    }
+   ],
+   "serie": "cas",
+   "passage": 1
+  },
+  {
+   "nav": "hs159",
+   "version": "HeadlessChrome/159.0.8154.59",
+   "origine": "locale",
+   "indice": "sans",
+   "ressource": "script",
+   "double": false,
+   "marqueur": true,
+   "page_servie": 1,
+   "reponses": [
+    {
+     "url": "<B>/script.js",
+     "status": 200,
+     "mime": "text/javascript",
+     "protocole": "http/1.1",
+     "connectionId": 28,
+     "connectionReused": false,
+     "dnsStart": 0.125,
+     "connectStart": 0.357,
+     "sslStart": -1,
+     "ms": 1883
+    }
+   ],
+   "connexions_B": [
+    {
+     "connexion": 1,
+     "ms": 1533
+    }
+   ],
+   "requetes_B": [
+    {
+     "chemin": "/script.js",
+     "connexion": 1,
+     "ms": 1533
+    }
+   ],
+   "serie": "cas",
+   "passage": 1
+  },
+  {
+   "nav": "hs159",
+   "version": "HeadlessChrome/159.0.8154.59",
+   "origine": "locale",
+   "indice": "avec",
+   "ressource": "police",
+   "double": false,
+   "marqueur": true,
+   "page_servie": 1,
+   "reponses": [
+    {
+     "url": "<B>/police.woff2",
+     "status": 200,
+     "mime": "font/woff2",
+     "protocole": "http/1.1",
+     "connectionId": 30,
+     "connectionReused": false,
+     "dnsStart": 0.064,
+     "connectStart": 0.068,
+     "sslStart": -1,
+     "ms": 1874
+    }
+   ],
+   "connexions_B": [
+    {
+     "connexion": 1,
+     "ms": 1528
+    }
+   ],
+   "requetes_B": [
+    {
+     "chemin": "/police.woff2",
+     "connexion": 1,
+     "ms": 1528
+    }
+   ],
+   "serie": "cas",
+   "passage": 1
+  },
+  {
+   "nav": "hs159",
+   "version": "HeadlessChrome/159.0.8154.59",
+   "origine": "locale",
+   "indice": "aucun",
+   "ressource": "police",
+   "double": false,
+   "marqueur": true,
+   "page_servie": 1,
+   "reponses": [
+    {
+     "url": "<B>/police.woff2",
+     "status": 200,
+     "mime": "font/woff2",
+     "protocole": "http/1.1",
+     "connectionId": 30,
+     "connectionReused": false,
+     "dnsStart": 0.048,
+     "connectStart": 0.052,
+     "sslStart": -1,
+     "ms": 1878
+    }
+   ],
+   "connexions_B": [
+    {
+     "connexion": 1,
+     "ms": 1527
+    }
+   ],
+   "requetes_B": [
+    {
+     "chemin": "/police.woff2",
+     "connexion": 1,
+     "ms": 1527
+    }
+   ],
+   "serie": "cas",
+   "passage": 1
+  },
+  {
+   "nav": "hs159",
+   "version": "HeadlessChrome/159.0.8154.59",
+   "origine": "distante",
+   "indice": "aucun",
+   "ressource": "script",
+   "double": true,
+   "marqueur": true,
+   "page_servie": 1,
+   "reponses": [
+    {
+     "url": "https://cdn.jsdelivr.net/npm/js-cookie@3.0.5/dist/js.cookie.min.js",
+     "status": 200,
+     "mime": "application/javascript",
+     "protocole": "h2",
+     "connectionId": 30,
+     "connectionReused": false,
+     "dnsStart": 0.546,
+     "connectStart": 3.075,
+     "sslStart": 10.779,
+     "ms": 1959
+    },
+    {
+     "url": "https://cdn.jsdelivr.net/npm/js-cookie@3.0.5/dist/js.cookie.min.js?b=2",
+     "status": 200,
+     "mime": "application/javascript",
+     "protocole": "h2",
+     "connectionId": 30,
+     "connectionReused": true,
+     "dnsStart": -1,
+     "connectStart": -1,
+     "sslStart": -1,
+     "ms": 1959
+    }
+   ],
+   "serie": "temoin",
+   "passage": 1
+  },
+  {
+   "nav": "hs159",
+   "version": "HeadlessChrome/159.0.8154.59",
+   "origine": "distante",
+   "indice": "aucun",
+   "ressource": "police",
+   "double": true,
+   "marqueur": true,
+   "page_servie": 1,
+   "reponses": [
+    {
+     "url": "https://cdn.jsdelivr.net/npm/@fontsource/inter@5.1.0/files/inter-latin-400-normal.woff2",
+     "status": 200,
+     "mime": "font/woff2",
+     "protocole": "h2",
+     "connectionId": 32,
+     "connectionReused": false,
+     "dnsStart": 0.119,
+     "connectStart": 3.938,
+     "sslStart": 10.643,
+     "ms": 1929
+    },
+    {
+     "url": "https://cdn.jsdelivr.net/npm/@fontsource/inter@5.1.0/files/inter-latin-400-normal.woff2?b=2",
+     "status": 200,
+     "mime": "font/woff2",
+     "protocole": "h2",
+     "connectionId": 32,
+     "connectionReused": true,
+     "dnsStart": -1,
+     "connectStart": -1,
+     "sslStart": -1,
+     "ms": 1929
+    }
+   ],
+   "serie": "temoin",
+   "passage": 1
+  },
+  {
+   "nav": "hs159",
+   "version": "HeadlessChrome/159.0.8154.59",
+   "origine": "distante",
+   "indice": "aucun",
+   "ressource": "script",
+   "double": false,
+   "marqueur": true,
+   "page_servie": 1,
+   "reponses": [
+    {
+     "url": "https://cdn.jsdelivr.net/npm/js-cookie@3.0.5/dist/js.cookie.min.js",
+     "status": 200,
+     "mime": "application/javascript",
+     "protocole": "h2",
+     "connectionId": 30,
+     "connectionReused": false,
+     "dnsStart": 0.214,
+     "connectStart": 4.141,
+     "sslStart": 12.08,
+     "ms": 1930
+    }
+   ],
+   "serie": "cas",
+   "passage": 1
+  },
+  {
+   "nav": "hs159",
+   "version": "HeadlessChrome/159.0.8154.59",
+   "origine": "distante",
+   "indice": "sans",
+   "ressource": "script",
+   "double": false,
+   "marqueur": true,
+   "page_servie": 1,
+   "reponses": [
+    {
+     "url": "https://cdn.jsdelivr.net/npm/js-cookie@3.0.5/dist/js.cookie.min.js",
+     "status": 200,
+     "mime": "application/javascript",
+     "protocole": "h2",
+     "connectionId": 30,
+     "connectionReused": false,
+     "dnsStart": 0.116,
+     "connectStart": 2.686,
+     "sslStart": 9.143,
+     "ms": 1928
+    }
+   ],
+   "serie": "cas",
+   "passage": 1
+  },
+  {
+   "nav": "hs159",
+   "version": "HeadlessChrome/159.0.8154.59",
+   "origine": "distante",
+   "indice": "avec",
+   "ressource": "police",
+   "double": false,
+   "marqueur": true,
+   "page_servie": 1,
+   "reponses": [
+    {
+     "url": "https://cdn.jsdelivr.net/npm/@fontsource/inter@5.1.0/files/inter-latin-400-normal.woff2",
+     "status": 200,
+     "mime": "font/woff2",
+     "protocole": "h2",
+     "connectionId": 32,
+     "connectionReused": false,
+     "dnsStart": 0.084,
+     "connectStart": 1.904,
+     "sslStart": 9.102,
+     "ms": 1928
+    }
+   ],
+   "serie": "cas",
+   "passage": 1
+  },
+  {
+   "nav": "hs159",
+   "version": "HeadlessChrome/159.0.8154.59",
+   "origine": "distante",
+   "indice": "aucun",
+   "ressource": "police",
+   "double": false,
+   "marqueur": true,
+   "page_servie": 1,
+   "reponses": [
+    {
+     "url": "https://cdn.jsdelivr.net/npm/@fontsource/inter@5.1.0/files/inter-latin-400-normal.woff2",
+     "status": 200,
+     "mime": "font/woff2",
+     "protocole": "h2",
+     "connectionId": 32,
+     "connectionReused": false,
+     "dnsStart": 0.088,
+     "connectStart": 1.807,
+     "sslStart": 8.937,
+     "ms": 1930
+    }
+   ],
+   "serie": "cas",
+   "passage": 1
+  },
+  {
+   "nav": "chrome159",
+   "version": "Chrome/159.0.8154.108",
+   "origine": "locale",
+   "indice": "aucun",
+   "ressource": "script",
+   "double": true,
+   "marqueur": true,
+   "page_servie": 1,
+   "reponses": [
+    {
+     "url": "<B>/script.js",
+     "status": 200,
+     "mime": "text/javascript",
+     "protocole": "http/1.1",
+     "connectionId": 298,
+     "connectionReused": false,
+     "dnsStart": 1.074,
+     "connectStart": 1.238,
+     "sslStart": -1,
+     "ms": 1854
+    },
+    {
+     "url": "<B>/script.js?b=2",
+     "status": 200,
+     "mime": "text/javascript",
+     "protocole": "http/1.1",
+     "connectionId": 298,
+     "connectionReused": true,
+     "dnsStart": -1,
+     "connectStart": -1,
+     "sslStart": -1,
+     "ms": 1854
+    }
+   ],
+   "connexions_B": [
+    {
+     "connexion": 1,
+     "ms": 1511
+    }
+   ],
+   "requetes_B": [
+    {
+     "chemin": "/script.js",
+     "connexion": 1,
+     "ms": 1511
+    },
+    {
+     "chemin": "/script.js?b=2",
+     "connexion": 1,
+     "ms": 1512
+    }
+   ],
+   "serie": "temoin",
+   "passage": 1
+  },
+  {
+   "nav": "chrome159",
+   "version": "Chrome/159.0.8154.108",
+   "origine": "locale",
+   "indice": "aucun",
+   "ressource": "police",
+   "double": true,
+   "marqueur": true,
+   "page_servie": 1,
+   "reponses": [
+    {
+     "url": "<B>/police.woff2",
+     "status": 200,
+     "mime": "font/woff2",
+     "protocole": "http/1.1",
+     "connectionId": 300,
+     "connectionReused": false,
+     "dnsStart": 0.078,
+     "connectStart": 0.086,
+     "sslStart": -1,
+     "ms": 1855
+    },
+    {
+     "url": "<B>/police.woff2?b=2",
+     "status": 200,
+     "mime": "font/woff2",
+     "protocole": "http/1.1",
+     "connectionId": 300,
+     "connectionReused": true,
+     "dnsStart": -1,
+     "connectStart": -1,
+     "sslStart": -1,
+     "ms": 1855
+    }
+   ],
+   "connexions_B": [
+    {
+     "connexion": 1,
+     "ms": 1512
+    }
+   ],
+   "requetes_B": [
+    {
+     "chemin": "/police.woff2",
+     "connexion": 1,
+     "ms": 1512
+    },
+    {
+     "chemin": "/police.woff2?b=2",
+     "connexion": 1,
+     "ms": 1514
+    }
+   ],
+   "serie": "temoin",
+   "passage": 1
+  },
+  {
+   "nav": "chrome159",
+   "version": "Chrome/159.0.8154.108",
+   "origine": "locale",
+   "indice": "aucun",
+   "ressource": "script",
+   "double": false,
+   "marqueur": true,
+   "page_servie": 1,
+   "reponses": [
+    {
+     "url": "<B>/script.js",
+     "status": 200,
+     "mime": "text/javascript",
+     "protocole": "http/1.1",
+     "connectionId": 301,
+     "connectionReused": false,
+     "dnsStart": 0.166,
+     "connectStart": 0.476,
+     "sslStart": -1,
+     "ms": 1858
+    }
+   ],
+   "connexions_B": [
+    {
+     "connexion": 1,
+     "ms": 1513
+    }
+   ],
+   "requetes_B": [
+    {
+     "chemin": "/script.js",
+     "connexion": 1,
+     "ms": 1513
+    }
+   ],
+   "serie": "cas",
+   "passage": 1
+  },
+  {
+   "nav": "chrome159",
+   "version": "Chrome/159.0.8154.108",
+   "origine": "locale",
+   "indice": "sans",
+   "ressource": "script",
+   "double": false,
+   "marqueur": true,
+   "page_servie": 1,
+   "reponses": [
+    {
+     "url": "<B>/script.js",
+     "status": 200,
+     "mime": "text/javascript",
+     "protocole": "http/1.1",
+     "connectionId": 307,
+     "connectionReused": false,
+     "dnsStart": 0.076,
+     "connectStart": 0.21,
+     "sslStart": -1,
+     "ms": 1824
+    }
+   ],
+   "connexions_B": [
+    {
+     "connexion": 1,
+     "ms": 29
+    },
+    {
+     "connexion": 2,
+     "ms": 1512
+    }
+   ],
+   "requetes_B": [
+    {
+     "chemin": "/script.js",
+     "connexion": 2,
+     "ms": 1512
+    }
+   ],
+   "serie": "cas",
+   "passage": 1
+  },
+  {
+   "nav": "chrome159",
+   "version": "Chrome/159.0.8154.108",
+   "origine": "locale",
+   "indice": "avec",
+   "ressource": "police",
+   "double": false,
+   "marqueur": true,
+   "page_servie": 1,
+   "reponses": [
+    {
+     "url": "<B>/police.woff2",
+     "status": 200,
+     "mime": "font/woff2",
+     "protocole": "http/1.1",
+     "connectionId": 306,
+     "connectionReused": false,
+     "dnsStart": 0.08,
+     "connectStart": 0.087,
+     "sslStart": -1,
+     "ms": 1861
+    }
+   ],
+   "connexions_B": [
+    {
+     "connexion": 1,
+     "ms": 30
+    },
+    {
+     "connexion": 2,
+     "ms": 1514
+    }
+   ],
+   "requetes_B": [
+    {
+     "chemin": "/police.woff2",
+     "connexion": 2,
+     "ms": 1515
+    }
+   ],
+   "serie": "cas",
+   "passage": 1
+  },
+  {
+   "nav": "chrome159",
+   "version": "Chrome/159.0.8154.108",
+   "origine": "locale",
+   "indice": "aucun",
+   "ressource": "police",
+   "double": false,
+   "marqueur": true,
+   "page_servie": 1,
+   "reponses": [
+    {
+     "url": "<B>/police.woff2",
+     "status": 200,
+     "mime": "font/woff2",
+     "protocole": "http/1.1",
+     "connectionId": 304,
+     "connectionReused": false,
+     "dnsStart": 0.042,
+     "connectStart": 0.045,
+     "sslStart": -1,
+     "ms": 1824
+    }
+   ],
+   "connexions_B": [
+    {
+     "connexion": 1,
+     "ms": 1508
+    }
+   ],
+   "requetes_B": [
+    {
+     "chemin": "/police.woff2",
+     "connexion": 1,
+     "ms": 1508
+    }
+   ],
+   "serie": "cas",
+   "passage": 1
+  },
+  {
+   "nav": "chrome159",
+   "version": "Chrome/159.0.8154.108",
+   "origine": "distante",
+   "indice": "aucun",
+   "ressource": "script",
+   "double": true,
+   "marqueur": true,
+   "page_servie": 1,
+   "reponses": [
+    {
+     "url": "https://cdn.jsdelivr.net/npm/js-cookie@3.0.5/dist/js.cookie.min.js",
+     "status": 200,
+     "mime": "application/javascript",
+     "protocole": "h2",
+     "connectionId": 306,
+     "connectionReused": false,
+     "dnsStart": 0.087,
+     "connectStart": 7.444,
+     "sslStart": 14.409,
+     "ms": 1906
+    },
+    {
+     "url": "https://cdn.jsdelivr.net/npm/js-cookie@3.0.5/dist/js.cookie.min.js?b=2",
+     "status": 200,
+     "mime": "application/javascript",
+     "protocole": "h2",
+     "connectionId": 306,
+     "connectionReused": true,
+     "dnsStart": -1,
+     "connectStart": -1,
+     "sslStart": -1,
+     "ms": 1906
+    }
+   ],
+   "serie": "temoin",
+   "passage": 1
+  },
+  {
+   "nav": "chrome159",
+   "version": "Chrome/159.0.8154.108",
+   "origine": "distante",
+   "indice": "aucun",
+   "ressource": "police",
+   "double": true,
+   "marqueur": true,
+   "page_servie": 1,
+   "reponses": [
+    {
+     "url": "https://cdn.jsdelivr.net/npm/@fontsource/inter@5.1.0/files/inter-latin-400-normal.woff2",
+     "status": 200,
+     "mime": "font/woff2",
+     "protocole": "h2",
+     "connectionId": 315,
+     "connectionReused": false,
+     "dnsStart": 0.054,
+     "connectStart": 9.637,
+     "sslStart": 16.639,
+     "ms": 1906
+    },
+    {
+     "url": "https://cdn.jsdelivr.net/npm/@fontsource/inter@5.1.0/files/inter-latin-400-normal.woff2?b=2",
+     "status": 200,
+     "mime": "font/woff2",
+     "protocole": "h2",
+     "connectionId": 315,
+     "connectionReused": true,
+     "dnsStart": -1,
+     "connectStart": -1,
+     "sslStart": -1,
+     "ms": 1906
+    }
+   ],
+   "serie": "temoin",
+   "passage": 1
+  },
+  {
+   "nav": "chrome159",
+   "version": "Chrome/159.0.8154.108",
+   "origine": "distante",
+   "indice": "aucun",
+   "ressource": "script",
+   "double": false,
+   "marqueur": true,
+   "page_servie": 1,
+   "reponses": [
+    {
+     "url": "https://cdn.jsdelivr.net/npm/js-cookie@3.0.5/dist/js.cookie.min.js",
+     "status": 200,
+     "mime": "application/javascript",
+     "protocole": "h2",
+     "connectionId": 319,
+     "connectionReused": false,
+     "dnsStart": 0.178,
+     "connectStart": 10.777,
+     "sslStart": 138.198,
+     "ms": 2280
+    }
+   ],
+   "serie": "cas",
+   "passage": 1
+  },
+  {
+   "nav": "chrome159",
+   "version": "Chrome/159.0.8154.108",
+   "origine": "distante",
+   "indice": "sans",
+   "ressource": "script",
+   "double": false,
+   "marqueur": true,
+   "page_servie": 1,
+   "reponses": [
+    {
+     "url": "https://cdn.jsdelivr.net/npm/js-cookie@3.0.5/dist/js.cookie.min.js",
+     "status": 200,
+     "mime": "application/javascript",
+     "protocole": "h2",
+     "connectionId": 317,
+     "connectionReused": false,
+     "dnsStart": 0.55,
+     "connectStart": 0.557,
+     "sslStart": 7.422,
+     "ms": 1857
+    }
+   ],
+   "serie": "cas",
+   "passage": 1
+  },
+  {
+   "nav": "chrome159",
+   "version": "Chrome/159.0.8154.108",
+   "origine": "distante",
+   "indice": "avec",
+   "ressource": "police",
+   "double": false,
+   "marqueur": true,
+   "page_servie": 1,
+   "reponses": [
+    {
+     "url": "https://cdn.jsdelivr.net/npm/@fontsource/inter@5.1.0/files/inter-latin-400-normal.woff2",
+     "status": 200,
+     "mime": "font/woff2",
+     "protocole": "h2",
+     "connectionId": 330,
+     "connectionReused": false,
+     "dnsStart": 0.098,
+     "connectStart": 0.103,
+     "sslStart": 6.775,
+     "ms": 1870
+    }
+   ],
+   "serie": "cas",
+   "passage": 1
+  },
+  {
+   "nav": "chrome159",
+   "version": "Chrome/159.0.8154.108",
+   "origine": "distante",
+   "indice": "aucun",
+   "ressource": "police",
+   "double": false,
+   "marqueur": true,
+   "page_servie": 1,
+   "reponses": [
+    {
+     "url": "https://cdn.jsdelivr.net/npm/@fontsource/inter@5.1.0/files/inter-latin-400-normal.woff2",
+     "status": 200,
+     "mime": "font/woff2",
+     "protocole": "h2",
+     "connectionId": 306,
+     "connectionReused": false,
+     "dnsStart": 0.065,
+     "connectStart": 7.722,
+     "sslStart": 14.704,
+     "ms": 1908
+    }
+   ],
+   "serie": "cas",
+   "passage": 1
+  }
+ ]
+}
