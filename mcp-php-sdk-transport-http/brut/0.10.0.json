@@ -1,0 +1,113 @@
+{
+    "version": "0.10.0",
+    "php": "8.5.13",
+    "classe": "Mcp\\Server\\Server",
+    "psr7": "1.8.3",
+    "psr7_server": "1.1.0",
+    "cas": {
+        "liste d'hôtes par défaut, hôte public": {
+            "statut": 403,
+            "session": "",
+            "allow": "",
+            "corps": "Forbidden: Invalid Host header."
+        },
+        "liste réglée, sans Origin": {
+            "statut": 200,
+            "session": "ead733c5-2a98-443e-b9a6-441718d942da",
+            "allow": "",
+            "corps": "{\"jsonrpc\":\"2.0\",\"id\":1,\"result\":{\"protocolVersion\":\"2025-11-25\",\"capabilities\":{\"logging\":{},\"completions\":{},\"tools\":{}},\"serverInfo\":{\"name\":\"banc\",\"version\":\"1.0\"}}}"
+        },
+        "liste réglée, Origin du même hôte": {
+            "statut": 200,
+            "session": "8d3c063d-7091-4bfa-9be3-736ebb107fa2",
+            "allow": "",
+            "corps": "{\"jsonrpc\":\"2.0\",\"id\":1,\"result\":{\"protocolVersion\":\"2025-11-25\",\"capabilities\":{\"logging\":{},\"completions\":{},\"tools\":{}},\"serverInfo\":{\"name\":\"banc\",\"version\":\"1.0\"}}}"
+        },
+        "liste réglée, Origin d'un autre site": {
+            "statut": 403,
+            "session": "",
+            "allow": "",
+            "corps": "Forbidden: Invalid Origin header."
+        },
+        "requête de fromGlobals(), Host tel quel": {
+            "statut": 403,
+            "session": "",
+            "allow": "",
+            "corps": "Forbidden: Invalid Host header.",
+            "host": "mcp.exemple.com, mcp.exemple.com"
+        },
+        "requête de fromGlobals(), Host ramené à une valeur": {
+            "statut": 200,
+            "session": "a495f47e-86a1-4ca9-953a-4105e490076b",
+            "allow": "",
+            "corps": "{\"jsonrpc\":\"2.0\",\"id\":1,\"result\":{\"protocolVersion\":\"2025-11-25\",\"capabilities\":{\"logging\":{},\"completions\":{},\"tools\":{}},\"serverInfo\":{\"name\":\"banc\",\"version\":\"1.0\"}}}",
+            "host": "mcp.exemple.com"
+        },
+        "sans setSession() : initialize": {
+            "statut": 200,
+            "session": "",
+            "allow": "",
+            "corps": "{\"jsonrpc\":\"2.0\",\"id\":1,\"result\":{\"protocolVersion\":\"2025-11-25\",\"capabilities\":{\"completions\":{},\"tools\":{}},\"serverInfo\":{\"name\":\"banc\",\"version\":\"1.0\"}}}"
+        },
+        "sans setSession() : tools/list ensuite": {
+            "statut": 200,
+            "session": "",
+            "allow": "",
+            "corps": "{\"jsonrpc\":\"2.0\",\"id\":2,\"result\":{\"tools\":[{\"name\":\"ping\",\"inputSchema\":{\"type\":\"object\",\"properties\":{}},\"description\":\"R\\u00e9pond pong\"}]}}"
+        },
+        "sans setSession() : GET": {
+            "statut": 405,
+            "session": "",
+            "allow": "POST, OPTIONS",
+            "corps": "{\"jsonrpc\":\"2.0\",\"error\":{\"code\":-32600,\"message\":\"Method Not Allowed\"}}"
+        },
+        "sans setSession() : DELETE": {
+            "statut": 405,
+            "session": "",
+            "allow": "POST, OPTIONS",
+            "corps": "{\"jsonrpc\":\"2.0\",\"error\":{\"code\":-32600,\"message\":\"Method Not Allowed\"}}"
+        },
+        "avec FileSessionStore : initialize": {
+            "statut": 200,
+            "session": "7623953e-19d5-4b06-bd1e-335f986aada4",
+            "allow": "",
+            "corps": "{\"jsonrpc\":\"2.0\",\"id\":1,\"result\":{\"protocolVersion\":\"2025-11-25\",\"capabilities\":{\"logging\":{},\"completions\":{},\"tools\":{}},\"serverInfo\":{\"name\":\"banc\",\"version\":\"1.0\"}}}"
+        },
+        "avec FileSessionStore : tools/list ensuite": {
+            "statut": 200,
+            "session": "7623953e-19d5-4b06-bd1e-335f986aada4",
+            "allow": "",
+            "corps": "{\"jsonrpc\":\"2.0\",\"id\":2,\"result\":{\"tools\":[{\"name\":\"ping\",\"inputSchema\":{\"type\":\"object\",\"properties\":{}},\"description\":\"R\\u00e9pond pong\"}]}}"
+        },
+        "avec FileSessionStore : GET": {
+            "statut": 405,
+            "session": "",
+            "allow": "POST, DELETE, OPTIONS",
+            "corps": "{\"jsonrpc\":\"2.0\",\"error\":{\"code\":-32600,\"message\":\"Method Not Allowed\"}}"
+        },
+        "avec FileSessionStore : DELETE": {
+            "statut": 200,
+            "session": "",
+            "allow": "",
+            "corps": ""
+        },
+        "lot JSON-RPC (tableau)": {
+            "statut": 400,
+            "session": "",
+            "allow": "",
+            "corps": "{\"jsonrpc\":\"2.0\",\"error\":{\"code\":-32600,\"message\":\"JSON-RPC batching is not supported; send one message per request.\"}}"
+        },
+        "JSON malformé": {
+            "statut": 400,
+            "session": "",
+            "allow": "",
+            "corps": "{\"jsonrpc\":\"2.0\",\"error\":{\"code\":-32700,\"message\":\"Syntax error\"}}"
+        },
+        "tools/list de la révision 2026-07-28": {
+            "statut": 200,
+            "session": "",
+            "allow": "",
+            "corps": "{\"jsonrpc\":\"2.0\",\"id\":3,\"result\":{\"tools\":[{\"name\":\"ping\",\"inputSchema\":{\"type\":\"object\",\"properties\":{}},\"description\":\"R\\u00e9pond pong\"}],\"resultType\":\"complete\",\"ttlMs\":0,\"cacheScope\":\"private\",\"_meta\":{\"io.modelcont"
+        }
+    }
+}
