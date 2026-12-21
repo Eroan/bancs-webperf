@@ -1,0 +1,972 @@
+{
+ "date": "2026-12-21T08:00:01.686Z",
+ "passages": 1,
+ "playwright": "1.65.0",
+ "chrome": "159.0.8154.108",
+ "charge": {
+  "debut": [
+   5.30810546875,
+   5.15625,
+   5.0693359375
+  ],
+  "fin": [
+   6.7158203125,
+   5.4658203125,
+   5.181640625
+  ]
+ },
+ "support": [
+  "element",
+  "event",
+  "first-input",
+  "interaction-contentful-paint",
+  "largest-contentful-paint",
+  "layout-shift",
+  "long-animation-frame",
+  "longtask",
+  "mark",
+  "measure",
+  "navigation",
+  "paint",
+  "resource",
+  "soft-navigation",
+  "visibility-state"
+ ],
+ "mesures": [
+  {
+   "passage": 1,
+   "cas": "synchrone",
+   "erreursPage": [],
+   "j": {
+    "icp": [
+     {
+      "name": "",
+      "startTime": 881.4000000953674,
+      "duration": 74.59999990463257,
+      "interactionId": 9614,
+      "paintTime": 950.7000002861023,
+      "presentationTime": 956,
+      "navigationId": 8895,
+      "lcp": {
+       "el": "P#grand",
+       "size": 115209,
+       "url": "",
+       "renderTime": 956
+      }
+     }
+    ],
+    "ev": [
+     {
+      "name": "pointerdown",
+      "startTime": 881.4000000953674,
+      "duration": 72,
+      "interactionId": 9614,
+      "cible": "BUTTON#bouton"
+     },
+     {
+      "name": "pointerup",
+      "startTime": 881.4000000953674,
+      "duration": 72,
+      "interactionId": 9614,
+      "cible": "BUTTON#bouton"
+     },
+     {
+      "name": "click",
+      "startTime": 881.4000000953674,
+      "duration": 72,
+      "interactionId": 9614,
+      "cible": "BUTTON#bouton"
+     }
+    ],
+    "sn": [],
+    "lcp": [
+     {
+      "startTime": 248,
+      "el": "H1#entete",
+      "size": 4945
+     },
+     {
+      "startTime": 252,
+      "el": "IMG#initiale",
+      "size": 30000
+     }
+    ],
+    "scroll": [],
+    "erreurs": []
+   },
+   "chemin": "/cas/synchrone.html",
+   "scrollY": 0,
+   "grand": {
+    "haut": 208.796875,
+    "hauteur": 153.5625,
+    "visible": true
+   },
+   "image": null,
+   "affichages": [
+    [
+     9614,
+     75
+    ]
+   ]
+  },
+  {
+   "passage": 1,
+   "cas": "charger-plus",
+   "erreursPage": [],
+   "j": {
+    "icp": [
+     {
+      "name": "",
+      "startTime": 880.5999999046326,
+      "duration": 355.40000009536743,
+      "interactionId": 3878,
+      "paintTime": 1226,
+      "presentationTime": 1236,
+      "navigationId": 2035,
+      "lcp": {
+       "el": "P#item1",
+       "size": 1918,
+       "url": "",
+       "renderTime": 1236
+      }
+     },
+     {
+      "name": "",
+      "startTime": 880.5999999046326,
+      "duration": 691.4000000953674,
+      "interactionId": 3878,
+      "paintTime": 1567.4000000953674,
+      "presentationTime": 1572,
+      "navigationId": 2035,
+      "lcp": {
+       "el": "IMG#image",
+       "size": 208800,
+       "url": "http://127.0.0.1:51328/img/bruit-600x400.png?d=300",
+       "renderTime": 1572
+      }
+     }
+    ],
+    "ev": [
+     {
+      "name": "pointerdown",
+      "startTime": 880.5,
+      "duration": 40,
+      "interactionId": 3878,
+      "cible": "BUTTON#bouton"
+     },
+     {
+      "name": "pointerup",
+      "startTime": 880.5999999046326,
+      "duration": 40,
+      "interactionId": 3878,
+      "cible": "BUTTON#bouton"
+     },
+     {
+      "name": "click",
+      "startTime": 880.5999999046326,
+      "duration": 40,
+      "interactionId": 3878,
+      "cible": "BUTTON#bouton"
+     }
+    ],
+    "sn": [],
+    "lcp": [
+     {
+      "startTime": 48,
+      "el": "IMG#initiale",
+      "size": 30000
+     }
+    ],
+    "scroll": [],
+    "erreurs": []
+   },
+   "chemin": "/cas/charger-plus.html",
+   "scrollY": 0,
+   "grand": null,
+   "image": 600,
+   "affichages": [
+    [
+     3878,
+     691
+    ]
+   ]
+  },
+  {
+   "passage": 1,
+   "cas": "minuterie-anterieure",
+   "erreursPage": [],
+   "j": {
+    "icp": [],
+    "ev": [
+     {
+      "name": "pointerdown",
+      "startTime": 891.1999998092651,
+      "duration": 40,
+      "interactionId": 6835,
+      "cible": "BUTTON#bouton"
+     },
+     {
+      "name": "pointerup",
+      "startTime": 891.1999998092651,
+      "duration": 40,
+      "interactionId": 6835,
+      "cible": "BUTTON#bouton"
+     },
+     {
+      "name": "click",
+      "startTime": 891.1999998092651,
+      "duration": 40,
+      "interactionId": 6835,
+      "cible": "BUTTON#bouton"
+     }
+    ],
+    "sn": [],
+    "lcp": [
+     {
+      "startTime": 56,
+      "el": "H1#entete",
+      "size": 4945
+     },
+     {
+      "startTime": 72,
+      "el": "IMG#initiale",
+      "size": 30000
+     }
+    ],
+    "scroll": [],
+    "erreurs": []
+   },
+   "chemin": "/cas/minuterie-anterieure.html",
+   "scrollY": 0,
+   "grand": {
+    "haut": 208.796875,
+    "hauteur": 153.5625,
+    "visible": true
+   },
+   "image": null,
+   "affichages": []
+  },
+  {
+   "passage": 1,
+   "cas": "couleur",
+   "erreursPage": [],
+   "j": {
+    "icp": [],
+    "ev": [
+     {
+      "name": "pointerdown",
+      "startTime": 888.7999997138977,
+      "duration": 40,
+      "interactionId": 8214,
+      "cible": "BUTTON#bouton"
+     },
+     {
+      "name": "pointerup",
+      "startTime": 888.7999997138977,
+      "duration": 40,
+      "interactionId": 8214,
+      "cible": "BUTTON#bouton"
+     },
+     {
+      "name": "click",
+      "startTime": 888.7999997138977,
+      "duration": 40,
+      "interactionId": 8214,
+      "cible": "BUTTON#bouton"
+     }
+    ],
+    "sn": [],
+    "lcp": [
+     {
+      "startTime": 56,
+      "el": "IMG#initiale",
+      "size": 30000
+     }
+    ],
+    "scroll": [],
+    "erreurs": []
+   },
+   "chemin": "/cas/couleur.html",
+   "scrollY": 0,
+   "grand": null,
+   "image": null,
+   "affichages": []
+  },
+  {
+   "passage": 1,
+   "cas": "decroissante",
+   "erreursPage": [],
+   "j": {
+    "icp": [
+     {
+      "name": "",
+      "startTime": 881.5,
+      "duration": 70.5,
+      "interactionId": 5868,
+      "paintTime": 948.8000001907349,
+      "presentationTime": 952,
+      "navigationId": 1865,
+      "lcp": {
+       "el": "P#grand",
+       "size": 115209,
+       "url": "",
+       "renderTime": 952
+      }
+     }
+    ],
+    "ev": [
+     {
+      "name": "pointerdown",
+      "startTime": 881.5,
+      "duration": 72,
+      "interactionId": 5868,
+      "cible": "BUTTON#bouton"
+     },
+     {
+      "name": "pointerup",
+      "startTime": 881.5,
+      "duration": 72,
+      "interactionId": 5868,
+      "cible": "BUTTON#bouton"
+     },
+     {
+      "name": "click",
+      "startTime": 881.5,
+      "duration": 72,
+      "interactionId": 5868,
+      "cible": "BUTTON#bouton"
+     }
+    ],
+    "sn": [],
+    "lcp": [
+     {
+      "startTime": 48,
+      "el": "IMG#initiale",
+      "size": 30000
+     }
+    ],
+    "scroll": [],
+    "erreurs": []
+   },
+   "chemin": "/cas/decroissante.html",
+   "scrollY": 0,
+   "grand": {
+    "haut": 208.796875,
+    "hauteur": 153.5625,
+    "visible": true
+   },
+   "image": null,
+   "affichages": [
+    [
+     5868,
+     71
+    ]
+   ]
+  },
+  {
+   "passage": 1,
+   "cas": "croissante",
+   "erreursPage": [],
+   "j": {
+    "icp": [
+     {
+      "name": "",
+      "startTime": 839.8000001907349,
+      "duration": 68.19999980926514,
+      "interactionId": 848,
+      "paintTime": 905.5999999046326,
+      "presentationTime": 908,
+      "navigationId": 3677,
+      "lcp": {
+       "el": "P#petit",
+       "size": 742,
+       "url": "",
+       "renderTime": 908
+      }
+     },
+     {
+      "name": "",
+      "startTime": 839.8000001907349,
+      "duration": 348.19999980926514,
+      "interactionId": 848,
+      "paintTime": 1183.0999999046326,
+      "presentationTime": 1188,
+      "navigationId": 3677,
+      "lcp": {
+       "el": "P#grand",
+       "size": 115209,
+       "url": "",
+       "renderTime": 1188
+      }
+     }
+    ],
+    "ev": [
+     {
+      "name": "pointerdown",
+      "startTime": 839.8000001907349,
+      "duration": 64,
+      "interactionId": 848,
+      "cible": "BUTTON#bouton"
+     },
+     {
+      "name": "pointerup",
+      "startTime": 839.8000001907349,
+      "duration": 64,
+      "interactionId": 848,
+      "cible": "BUTTON#bouton"
+     },
+     {
+      "name": "click",
+      "startTime": 839.8000001907349,
+      "duration": 64,
+      "interactionId": 848,
+      "cible": "BUTTON#bouton"
+     }
+    ],
+    "sn": [],
+    "lcp": [
+     {
+      "startTime": 56,
+      "el": "IMG#initiale",
+      "size": 30000
+     }
+    ],
+    "scroll": [],
+    "erreurs": []
+   },
+   "chemin": "/cas/croissante.html",
+   "scrollY": 0,
+   "grand": {
+    "haut": 223.1875,
+    "hauteur": 153.5625,
+    "visible": true
+   },
+   "image": null,
+   "affichages": [
+    [
+     848,
+     348
+    ]
+   ]
+  },
+  {
+   "passage": 1,
+   "cas": "geste-apres-peinture",
+   "erreursPage": [],
+   "j": {
+    "icp": [
+     {
+      "name": "",
+      "startTime": 844.4000000953674,
+      "duration": 67.59999990463257,
+      "interactionId": 979,
+      "paintTime": 907.7000002861023,
+      "presentationTime": 912,
+      "navigationId": 3930,
+      "lcp": {
+       "el": "P#petit",
+       "size": 742,
+       "url": "",
+       "renderTime": 912
+      }
+     }
+    ],
+    "ev": [
+     {
+      "name": "pointerdown",
+      "startTime": 844.4000000953674,
+      "duration": 64,
+      "interactionId": 979,
+      "cible": "BUTTON#bouton"
+     },
+     {
+      "name": "pointerup",
+      "startTime": 844.4000000953674,
+      "duration": 64,
+      "interactionId": 979,
+      "cible": "BUTTON#bouton"
+     },
+     {
+      "name": "click",
+      "startTime": 844.4000000953674,
+      "duration": 64,
+      "interactionId": 979,
+      "cible": "BUTTON#bouton"
+     }
+    ],
+    "sn": [],
+    "lcp": [
+     {
+      "startTime": 48,
+      "el": "IMG#initiale",
+      "size": 30000
+     }
+    ],
+    "scroll": [],
+    "erreurs": []
+   },
+   "chemin": "/cas/geste-apres-peinture.html",
+   "scrollY": 0,
+   "grand": {
+    "haut": 223.1875,
+    "hauteur": 153.5625,
+    "visible": true
+   },
+   "image": null,
+   "affichages": [
+    [
+     979,
+     68
+    ]
+   ]
+  },
+  {
+   "passage": 1,
+   "cas": "defilement-apres-peinture",
+   "erreursPage": [],
+   "j": {
+    "icp": [
+     {
+      "name": "",
+      "startTime": 889.5,
+      "duration": 70.5,
+      "interactionId": 1591,
+      "paintTime": 958.2999997138977,
+      "presentationTime": 960,
+      "navigationId": 3763,
+      "lcp": {
+       "el": "P#petit",
+       "size": 742,
+       "url": "",
+       "renderTime": 960
+      }
+     }
+    ],
+    "ev": [
+     {
+      "name": "pointerdown",
+      "startTime": 889.3999996185303,
+      "duration": 72,
+      "interactionId": 1591,
+      "cible": "BUTTON#bouton"
+     },
+     {
+      "name": "pointerup",
+      "startTime": 889.5,
+      "duration": 72,
+      "interactionId": 1591,
+      "cible": "BUTTON#bouton"
+     },
+     {
+      "name": "click",
+      "startTime": 889.5,
+      "duration": 72,
+      "interactionId": 1591,
+      "cible": "BUTTON#bouton"
+     }
+    ],
+    "sn": [],
+    "lcp": [
+     {
+      "startTime": 56,
+      "el": "H1#entete",
+      "size": 4945
+     },
+     {
+      "startTime": 72,
+      "el": "IMG#initiale",
+      "size": 30000
+     }
+    ],
+    "scroll": [
+     {
+      "t": 1137.5999999046326,
+      "isTrusted": true,
+      "y": 100
+     }
+    ],
+    "erreurs": []
+   },
+   "chemin": "/cas/defilement-apres-peinture.html",
+   "scrollY": 100,
+   "grand": {
+    "haut": 123.1875,
+    "hauteur": 153.5625,
+    "visible": true
+   },
+   "image": null,
+   "affichages": [
+    [
+     1591,
+     71
+    ]
+   ]
+  },
+  {
+   "passage": 1,
+   "cas": "defilement-programme",
+   "erreursPage": [],
+   "j": {
+    "icp": [
+     {
+      "name": "",
+      "startTime": 851,
+      "duration": 65,
+      "interactionId": 7436,
+      "paintTime": 913.3000001907349,
+      "presentationTime": 916,
+      "navigationId": 8949,
+      "lcp": {
+       "el": "P#petit",
+       "size": 742,
+       "url": "",
+       "renderTime": 916
+      }
+     },
+     {
+      "name": "",
+      "startTime": 851,
+      "duration": 353,
+      "interactionId": 7436,
+      "paintTime": 1197.2000002861023,
+      "presentationTime": 1204,
+      "navigationId": 8949,
+      "lcp": {
+       "el": "P#grand",
+       "size": 115209,
+       "url": "",
+       "renderTime": 1204
+      }
+     }
+    ],
+    "ev": [
+     {
+      "name": "pointerdown",
+      "startTime": 851,
+      "duration": 64,
+      "interactionId": 7436,
+      "cible": "BUTTON#bouton"
+     },
+     {
+      "name": "pointerup",
+      "startTime": 851,
+      "duration": 64,
+      "interactionId": 7436,
+      "cible": "BUTTON#bouton"
+     },
+     {
+      "name": "click",
+      "startTime": 851,
+      "duration": 64,
+      "interactionId": 7436,
+      "cible": "BUTTON#bouton"
+     }
+    ],
+    "sn": [],
+    "lcp": [
+     {
+      "startTime": 52,
+      "el": "IMG#initiale",
+      "size": 30000
+     }
+    ],
+    "scroll": [
+     {
+      "t": 1068.2000002861023,
+      "isTrusted": true,
+      "y": 100
+     }
+    ],
+    "erreurs": []
+   },
+   "chemin": "/cas/defilement-programme.html",
+   "scrollY": 100,
+   "grand": {
+    "haut": 123.1875,
+    "hauteur": 153.5625,
+    "visible": true
+   },
+   "image": null,
+   "affichages": [
+    [
+     7436,
+     353
+    ]
+   ]
+  },
+  {
+   "passage": 1,
+   "cas": "geste-avant-peinture",
+   "erreursPage": [],
+   "j": {
+    "icp": [
+     {
+      "name": "",
+      "startTime": 853.3000001907349,
+      "duration": 378.69999980926514,
+      "interactionId": 7022,
+      "paintTime": 1225.8000001907349,
+      "presentationTime": 1232,
+      "navigationId": 1265,
+      "lcp": {
+       "el": "P#grand",
+       "size": 115209,
+       "url": "",
+       "renderTime": 1232
+      }
+     }
+    ],
+    "ev": [
+     {
+      "name": "pointerdown",
+      "startTime": 853.3000001907349,
+      "duration": 40,
+      "interactionId": 7022,
+      "cible": "BUTTON#bouton"
+     },
+     {
+      "name": "pointerup",
+      "startTime": 853.3000001907349,
+      "duration": 40,
+      "interactionId": 7022,
+      "cible": "BUTTON#bouton"
+     },
+     {
+      "name": "click",
+      "startTime": 853.3000001907349,
+      "duration": 40,
+      "interactionId": 7022,
+      "cible": "BUTTON#bouton"
+     }
+    ],
+    "sn": [],
+    "lcp": [
+     {
+      "startTime": 52,
+      "el": "IMG#initiale",
+      "size": 30000
+     }
+    ],
+    "scroll": [],
+    "erreurs": []
+   },
+   "chemin": "/cas/geste-avant-peinture.html",
+   "scrollY": 0,
+   "grand": {
+    "haut": 208.796875,
+    "hauteur": 153.5625,
+    "visible": true
+   },
+   "image": null,
+   "affichages": [
+    [
+     7022,
+     379
+    ]
+   ]
+  },
+  {
+   "passage": 1,
+   "cas": "revele-classe",
+   "erreursPage": [],
+   "j": {
+    "icp": [
+     {
+      "name": "",
+      "startTime": 856.5999999046326,
+      "duration": 67.40000009536743,
+      "interactionId": 9672,
+      "paintTime": 919.5,
+      "presentationTime": 924,
+      "navigationId": 7784,
+      "lcp": {
+       "el": "P#grand",
+       "size": 115209,
+       "url": "",
+       "renderTime": 924
+      }
+     }
+    ],
+    "ev": [
+     {
+      "name": "pointerdown",
+      "startTime": 856.5999999046326,
+      "duration": 64,
+      "interactionId": 9672,
+      "cible": "BUTTON#bouton"
+     },
+     {
+      "name": "pointerup",
+      "startTime": 856.5999999046326,
+      "duration": 64,
+      "interactionId": 9672,
+      "cible": "BUTTON#bouton"
+     },
+     {
+      "name": "click",
+      "startTime": 856.5999999046326,
+      "duration": 64,
+      "interactionId": 9672,
+      "cible": "BUTTON#bouton"
+     }
+    ],
+    "sn": [],
+    "lcp": [
+     {
+      "startTime": 56,
+      "el": "IMG#initiale",
+      "size": 30000
+     }
+    ],
+    "scroll": [],
+    "erreurs": []
+   },
+   "chemin": "/cas/revele-classe.html",
+   "scrollY": 0,
+   "grand": {
+    "haut": 208.796875,
+    "hauteur": 153.5625,
+    "visible": true
+   },
+   "image": null,
+   "affichages": [
+    [
+     9672,
+     67
+    ]
+   ]
+  },
+  {
+   "passage": 1,
+   "cas": "revele-hidden",
+   "erreursPage": [],
+   "j": {
+    "icp": [],
+    "ev": [
+     {
+      "name": "pointerdown",
+      "startTime": 890.4000000953674,
+      "duration": 64,
+      "interactionId": 824,
+      "cible": "BUTTON#bouton"
+     },
+     {
+      "name": "pointerup",
+      "startTime": 890.4000000953674,
+      "duration": 64,
+      "interactionId": 824,
+      "cible": "BUTTON#bouton"
+     },
+     {
+      "name": "click",
+      "startTime": 890.4000000953674,
+      "duration": 64,
+      "interactionId": 824,
+      "cible": "BUTTON#bouton"
+     }
+    ],
+    "sn": [],
+    "lcp": [
+     {
+      "startTime": 60,
+      "el": "IMG#initiale",
+      "size": 30000
+     }
+    ],
+    "scroll": [],
+    "erreurs": []
+   },
+   "chemin": "/cas/revele-hidden.html",
+   "scrollY": 0,
+   "grand": {
+    "haut": 208.796875,
+    "hauteur": 153.5625,
+    "visible": true
+   },
+   "image": null,
+   "affichages": []
+  },
+  {
+   "passage": 1,
+   "cas": "navigation-douce",
+   "erreursPage": [],
+   "j": {
+    "icp": [
+     {
+      "name": "",
+      "startTime": 845.5,
+      "duration": 66.5,
+      "interactionId": 9934,
+      "paintTime": 909.2000002861023,
+      "presentationTime": 912,
+      "navigationId": 8806,
+      "lcp": {
+       "el": "P#grand",
+       "size": 115209,
+       "url": "",
+       "renderTime": 912
+      }
+     }
+    ],
+    "ev": [
+     {
+      "name": "pointerdown",
+      "startTime": 845.5,
+      "duration": 64,
+      "interactionId": 9934,
+      "cible": "BUTTON#bouton"
+     },
+     {
+      "name": "pointerup",
+      "startTime": 845.5,
+      "duration": 64,
+      "interactionId": 9934,
+      "cible": "BUTTON#bouton"
+     },
+     {
+      "name": "click",
+      "startTime": 845.5,
+      "duration": 64,
+      "interactionId": 9934,
+      "cible": "BUTTON#bouton"
+     }
+    ],
+    "sn": [
+     {
+      "name": "http://127.0.0.1:51328/vue-2",
+      "startTime": 845.5,
+      "interactionId": 9934,
+      "navigationId": 8806,
+      "plusGrande": {
+       "interactionId": 9934,
+       "el": "P#grand"
+      }
+     }
+    ],
+    "lcp": [
+     {
+      "startTime": 64,
+      "el": "IMG#initiale",
+      "size": 30000
+     }
+    ],
+    "scroll": [],
+    "erreurs": []
+   },
+   "chemin": "/vue-2",
+   "scrollY": 0,
+   "grand": {
+    "haut": 208.796875,
+    "hauteur": 153.5625,
+    "visible": true
+   },
+   "image": null,
+   "affichages": [
+    [
+     9934,
+     67
+    ]
+   ]
+  }
+ ]
+}

@@ -1,0 +1,19 @@
+{
+  "name": "banc-interaction-contentful-paint",
+  "version": "1.0.0",
+  "description": "Banc : ce que l'entrée interaction-contentful-paint (Chrome) rattache à une interaction : sans changement d'URL, suites asynchrones, minuterie antérieure, tailles croissantes, gestes suivants, éléments révélés, navigation douce",
+  "scripts": {
+    "banc": "bash run.sh"
+  },
+  "license": "MIT",
+  "type": "module",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/Eroan/bancs-webperf.git",
+    "directory": "interaction-contentful-paint"
+  },
+  "author": "Eroan Boyer (Agence Web Performance)",
+  "dependencies": {
+    "playwright": "1.65.0"
+  }
+}
