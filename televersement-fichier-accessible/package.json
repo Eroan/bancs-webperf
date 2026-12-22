@@ -1,0 +1,20 @@
+{
+  "name": "televersement-fichier-accessible",
+  "version": "1.0.0",
+  "description": "Banc : bouton de partage natif (navigator.share), copie du lien et liens de repli, Chrome, Firefox, WebKit",
+  "type": "module",
+  "license": "MIT",
+  "author": "Eroan Boyer (Agence Web Performance)",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/Eroan/bancs-webperf.git",
+    "directory": "partage-natif-navigator-share"
+  },
+  "scripts": {
+    "banc": "bash run.sh"
+  },
+  "dependencies": {
+    "axe-core": "4.14.1",
+    "playwright": "1.65.0"
+  }
+}

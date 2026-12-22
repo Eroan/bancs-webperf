@@ -1,0 +1,10 @@
+<form method="post" enctype="multipart/form-data" class="envoi">
+  <label for="pieces">Pièces jointes</label>
+  <p id="pieces-aide">PDF, JPG ou PNG. 5 fichiers au plus, 2 Mo chacun.</p>
+  <input type="file" id="pieces" name="pieces[]" multiple accept=".pdf,.jpg,.jpeg,.png"
+    data-max-octets="2097152" data-max-fichiers="5" aria-describedby="pieces-aide pieces-erreur">
+  <p id="pieces-erreur" class="envoi-erreur" role="alert"></p>
+  <ul class="envoi-liste" aria-label="Fichiers choisis"></ul>
+  <p class="lecteur envoi-etat" role="status"></p>
+  <button>Envoyer</button>
+</form>

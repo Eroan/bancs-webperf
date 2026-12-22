@@ -1,0 +1,268 @@
+{
+ "date": "2026-12-22",
+ "moteurs": [
+  {
+   "moteur": "Chrome",
+   "version": "159.0.8154.113",
+   "premier_choix": {
+    "champ": [
+     "a.pdf"
+    ],
+    "liste": [
+     "Retirer a.pdf"
+    ],
+    "erreur": "",
+    "etat": "1 fichier prêt à l'envoi.",
+    "invalide": null
+   },
+   "second_choix_cumule": {
+    "champ": [
+     "a.pdf",
+     "b.png"
+    ],
+    "liste": [
+     "Retirer a.pdf",
+     "Retirer b.png"
+    ],
+    "erreur": "",
+    "etat": "2 fichiers prêts à l'envoi.",
+    "invalide": null
+   },
+   "refuses": {
+    "champ": [
+     "a.pdf",
+     "b.png"
+    ],
+    "liste": [
+     "Retirer a.pdf",
+     "Retirer b.png"
+    ],
+    "erreur": "c.txt : format refusé. lourd.pdf : 3 Mo, trop lourd.",
+    "etat": "2 fichiers prêts à l'envoi.",
+    "invalide": "true"
+   },
+   "retrait": {
+    "champ": [
+     "b.png"
+    ],
+    "liste": [
+     "Retirer b.png"
+    ],
+    "erreur": "",
+    "etat": "1 fichier prêt à l'envoi.",
+    "invalide": null,
+    "focus": "Retirer b.png"
+   },
+   "retrait_du_dernier": {
+    "champ": [],
+    "liste": [],
+    "erreur": "",
+    "etat": "0 fichier prêt à l'envoi.",
+    "invalide": null,
+    "focus": "pieces"
+   },
+   "champ_nu_second_choix": [
+    "b.png"
+   ],
+   "focus_possible": {
+    "hidden": false,
+    "masque_a_l_oeil": true
+   },
+   "hauteur_zone": 128,
+   "clic_hors_du_bouton_ouvre": true,
+   "axe": [],
+   "depot_sur_le_champ": {
+    "champ": [
+     "a.pdf"
+    ],
+    "liste": [
+     "Retirer a.pdf"
+    ],
+    "erreur": "c.txt : format refusé.",
+    "etat": "1 fichier prêt à l'envoi.",
+    "invalide": "true"
+   },
+   "depot_hors_accept_sur_champ_nu": [
+    "c.txt"
+   ],
+   "reception": [
+    "<32 hexa>.pdf"
+   ],
+   "envoi_sans_fichier": [],
+   "progression": {
+    "complete": true,
+    "recus": 1
+   },
+   "erreurs": 0,
+   "php_png": [
+    "<32 hexa>.png"
+   ],
+   "php_code_nomme_jpg": [
+    "format refusé"
+   ],
+   "php_trop_lourd": [
+    "trop lourd"
+   ]
+  },
+  {
+   "moteur": "Firefox",
+   "version": "159.0",
+   "premier_choix": {
+    "champ": [
+     "a.pdf"
+    ],
+    "liste": [
+     "Retirer a.pdf"
+    ],
+    "erreur": "",
+    "etat": "1 fichier prêt à l'envoi.",
+    "invalide": null
+   },
+   "second_choix_cumule": {
+    "champ": [
+     "a.pdf",
+     "b.png"
+    ],
+    "liste": [
+     "Retirer a.pdf",
+     "Retirer b.png"
+    ],
+    "erreur": "",
+    "etat": "2 fichiers prêts à l'envoi.",
+    "invalide": null
+   },
+   "refuses": {
+    "champ": [
+     "a.pdf",
+     "b.png"
+    ],
+    "liste": [
+     "Retirer a.pdf",
+     "Retirer b.png"
+    ],
+    "erreur": "c.txt : format refusé. lourd.pdf : 3 Mo, trop lourd.",
+    "etat": "2 fichiers prêts à l'envoi.",
+    "invalide": "true"
+   },
+   "retrait": {
+    "champ": [
+     "b.png"
+    ],
+    "liste": [
+     "Retirer b.png"
+    ],
+    "erreur": "",
+    "etat": "1 fichier prêt à l'envoi.",
+    "invalide": null,
+    "focus": "Retirer b.png"
+   },
+   "retrait_du_dernier": {
+    "champ": [],
+    "liste": [],
+    "erreur": "",
+    "etat": "0 fichier prêt à l'envoi.",
+    "invalide": null,
+    "focus": "pieces"
+   },
+   "champ_nu_second_choix": [
+    "b.png"
+   ],
+   "focus_possible": {
+    "hidden": false,
+    "masque_a_l_oeil": true
+   },
+   "hauteur_zone": 128,
+   "clic_hors_du_bouton_ouvre": true,
+   "axe": [],
+   "reception": [
+    "<32 hexa>.pdf"
+   ],
+   "envoi_sans_fichier": [],
+   "progression": {
+    "complete": true,
+    "recus": 1
+   },
+   "erreurs": 0
+  },
+  {
+   "moteur": "WebKit",
+   "version": "27.2",
+   "premier_choix": {
+    "champ": [
+     "a.pdf"
+    ],
+    "liste": [
+     "Retirer a.pdf"
+    ],
+    "erreur": "",
+    "etat": "1 fichier prêt à l'envoi.",
+    "invalide": null
+   },
+   "second_choix_cumule": {
+    "champ": [
+     "a.pdf",
+     "b.png"
+    ],
+    "liste": [
+     "Retirer a.pdf",
+     "Retirer b.png"
+    ],
+    "erreur": "",
+    "etat": "2 fichiers prêts à l'envoi.",
+    "invalide": null
+   },
+   "refuses": {
+    "champ": [
+     "a.pdf",
+     "b.png"
+    ],
+    "liste": [
+     "Retirer a.pdf",
+     "Retirer b.png"
+    ],
+    "erreur": "c.txt : format refusé. lourd.pdf : 3 Mo, trop lourd.",
+    "etat": "2 fichiers prêts à l'envoi.",
+    "invalide": "true"
+   },
+   "retrait": {
+    "champ": [
+     "b.png"
+    ],
+    "liste": [
+     "Retirer b.png"
+    ],
+    "erreur": "",
+    "etat": "1 fichier prêt à l'envoi.",
+    "invalide": null,
+    "focus": "Retirer b.png"
+   },
+   "retrait_du_dernier": {
+    "champ": [],
+    "liste": [],
+    "erreur": "",
+    "etat": "0 fichier prêt à l'envoi.",
+    "invalide": null,
+    "focus": "pieces"
+   },
+   "champ_nu_second_choix": [
+    "b.png"
+   ],
+   "focus_possible": {
+    "hidden": false,
+    "masque_a_l_oeil": true
+   },
+   "hauteur_zone": 128,
+   "clic_hors_du_bouton_ouvre": true,
+   "axe": [],
+   "reception": [
+    "<32 hexa>.pdf"
+   ],
+   "envoi_sans_fichier": [],
+   "progression": {
+    "complete": true,
+    "recus": 1
+   },
+   "erreurs": 0
+  }
+ ]
+}

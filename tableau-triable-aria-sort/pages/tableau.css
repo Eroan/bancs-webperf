@@ -1,0 +1,10 @@
+.triable th:has(> button) { padding: 0; }
+.triable th > button {
+  display: flex; gap: .5em; align-items: center; inline-size: 100%; min-block-size: 2.75rem;
+  padding: .5rem .75rem; border: 0; background: none; color: inherit; font: inherit; text-align: start; cursor: pointer;
+}
+.triable th > button:focus-visible { outline: 2px solid; outline-offset: -2px; }
+.triable th > button::after { content: "↕"; content: "↕" / ""; opacity: .6; }
+.triable th[aria-sort] > button::after { content: "▲"; content: "▲" / ""; opacity: 1; }
+.triable th[aria-sort="descending"] > button::after { content: "▼"; content: "▼" / ""; }
+.lecteur { position: absolute; inline-size: 1px; block-size: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }

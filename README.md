@@ -93,6 +93,11 @@ qui en tire chaque chiffre.
 | [`composants-au-clavier/`](composants-au-clavier/) | Composants au clavier dans trois moteurs : carte cliquable, radio stylée, `dialog` sans nom, lien d'évitement, tiroir de menu fermé, contour en couleurs forcées, régions `status` et `alert` |
 | [`partage-natif-navigator-share/`](partage-natif-navigator-share/) | Bouton de partage natif, copie du lien et liens de repli dans trois moteurs : partage accepté, annulé, refusé, sans geste, page HTTP, iframe avec et sans `allow` |
 | [`scripts-anciens-reperage/`](scripts-anciens-reperage/) | Extrait de console qui repère les services arrêtés et les rustines d'anciens navigateurs : 27 adresses à trouver, 11 voisines à laisser ; ce que demande encore un `analytics.js` oublié |
+| [`wordpress-erreur-fatale-pannes/`](wordpress-erreur-fatale-pannes/) | WordPress 7.2 : 25 cas d'erreur 500, d'écran blanc et d'« erreur critique » provoqués exprès ; code, texte affiché, journal, courriel, mode de récupération |
+| [`tableau-triable-aria-sort/`](tableau-triable-aria-sort/) | Tableau triable par script : ordre, valeurs vides, clavier, `aria-sort`, annonce, saisies conservées |
+| [`televersement-fichier-accessible/`](televersement-fichier-accessible/) | Champ de fichiers natif : second choix, retrait, dépôt, clavier, progression ; contrôle du contenu côté PHP |
+| [`impression-css-et-pdf/`](impression-css-et-pdf/) | Page imprimée avec et sans feuille d'impression : blocs coupés, liens, `<details>`, images différées, numéros de page |
+| [`contenu-redige-styles/`](contenu-redige-styles/) | Feuille de style d'un contenu d'éditeur après remise à zéro : puces, titres, tableaux larges, composants épargnés |
 | [`audit-accessibilite-defauts-plantes/`](audit-accessibilite-defauts-plantes/) | 26 défauts d'accessibilité plantés : lesquels axe-core, HTML_CodeSniffer (Pa11y) et Lighthouse signalent, lesquels aucun ne voit |
 | [`parcours-achat-accessibilite/`](parcours-achat-accessibilite/) | Parcours d'achat au clavier et sous axe-core sur les thèmes d'origine de WooCommerce (Storefront), Shopify (Dawn) et PrestaShop |
 | [`extensions-seo-donnees-filtres/`](extensions-seo-donnees-filtres/) | Yoast SEO, Rank Math, All in One SEO, SEOPress et The SEO Framework : une valeur écrite par WP-CLI dans la clé lue dans le code change-t-elle la page, et chaque filtre agit-il ? |

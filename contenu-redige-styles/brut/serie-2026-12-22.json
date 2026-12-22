@@ -1,0 +1,191 @@
+{
+ "date": "2026-12-22",
+ "moteurs": [
+  {
+   "moteur": "Chrome",
+   "version": "159.0.8154.113",
+   "sans_feuille": {
+    "drapeau_s": false,
+    "page_deborde": true,
+    "puce": "none",
+    "numero": "none",
+    "lettres": "none",
+    "romains": "none",
+    "titre_taille": 16,
+    "premier_titre_marge_haute": 0,
+    "titre_marges": [
+     0,
+     0
+    ],
+    "titre_apres_titre": 0,
+    "tableau_defile": true,
+    "code_defile": true,
+    "image": [
+     1600,
+     900
+    ],
+    "composant_puce": "none",
+    "composant_padding": 7,
+    "composant_titre_marge": 0,
+    "classe_seule_l_emporte": 33,
+    "fin": 0
+   },
+   "avec_feuille": {
+    "drapeau_s": false,
+    "page_deborde": false,
+    "puce": "disc",
+    "numero": "decimal",
+    "lettres": "lower-alpha",
+    "romains": "lower-roman",
+    "titre_taille": 25.6,
+    "premier_titre_marge_haute": 0,
+    "titre_marges": [
+     41.6,
+     10.4
+    ],
+    "titre_apres_titre": 15.6,
+    "tableau_defile": true,
+    "code_defile": true,
+    "image": [
+     288,
+     162
+    ],
+    "composant_puce": "none",
+    "composant_padding": 7,
+    "composant_titre_marge": 0,
+    "classe_seule_l_emporte": 33,
+    "fin": 0
+   },
+   "arbre_tableau": [
+    "- region \"Tableau\":",
+    "- table:"
+   ],
+   "arbre_liste": "- list:",
+   "axe": []
+  },
+  {
+   "moteur": "Firefox",
+   "version": "159.0",
+   "sans_feuille": {
+    "drapeau_s": true,
+    "page_deborde": true,
+    "puce": "none",
+    "numero": "none",
+    "lettres": "none",
+    "romains": "none",
+    "titre_taille": 16,
+    "premier_titre_marge_haute": 0,
+    "titre_marges": [
+     0,
+     0
+    ],
+    "titre_apres_titre": 0,
+    "tableau_defile": true,
+    "code_defile": true,
+    "image": [
+     1600,
+     900
+    ],
+    "composant_puce": "none",
+    "composant_padding": 7,
+    "composant_titre_marge": 0,
+    "classe_seule_l_emporte": 33,
+    "fin": 0
+   },
+   "avec_feuille": {
+    "drapeau_s": true,
+    "page_deborde": false,
+    "puce": "disc",
+    "numero": "decimal",
+    "lettres": "lower-alpha",
+    "romains": "upper-roman",
+    "titre_taille": 25.6,
+    "premier_titre_marge_haute": 0,
+    "titre_marges": [
+     41.6,
+     10.4
+    ],
+    "titre_apres_titre": 15.6,
+    "tableau_defile": true,
+    "code_defile": true,
+    "image": [
+     288,
+     162
+    ],
+    "composant_puce": "none",
+    "composant_padding": 7,
+    "composant_titre_marge": 0,
+    "classe_seule_l_emporte": 33,
+    "fin": 0
+   },
+   "arbre_tableau": [
+    "- region \"Tableau\":",
+    "- table:"
+   ],
+   "arbre_liste": "- list:",
+   "axe": []
+  },
+  {
+   "moteur": "WebKit",
+   "version": "27.2",
+   "sans_feuille": {
+    "drapeau_s": true,
+    "page_deborde": true,
+    "puce": "none",
+    "numero": "none",
+    "lettres": "none",
+    "romains": "none",
+    "titre_taille": 16,
+    "premier_titre_marge_haute": 0,
+    "titre_marges": [
+     0,
+     0
+    ],
+    "titre_apres_titre": 0,
+    "tableau_defile": true,
+    "code_defile": true,
+    "image": [
+     1600,
+     900
+    ],
+    "composant_puce": "none",
+    "composant_padding": 7,
+    "composant_titre_marge": 0,
+    "classe_seule_l_emporte": 33,
+    "fin": 0
+   },
+   "avec_feuille": {
+    "drapeau_s": true,
+    "page_deborde": false,
+    "puce": "disc",
+    "numero": "decimal",
+    "lettres": "lower-alpha",
+    "romains": "upper-roman",
+    "titre_taille": 25.6,
+    "premier_titre_marge_haute": 0,
+    "titre_marges": [
+     41.6,
+     10.4
+    ],
+    "titre_apres_titre": 15.6,
+    "tableau_defile": true,
+    "code_defile": true,
+    "image": [
+     288,
+     162
+    ],
+    "composant_puce": "none",
+    "composant_padding": 7,
+    "composant_titre_marge": 0,
+    "classe_seule_l_emporte": 33,
+    "fin": 0
+   },
+   "arbre_tableau": [
+    "- region \"Tableau\":",
+    "- table:"
+   ],
+   "arbre_liste": "- list:",
+   "axe": []
+  }
+ ]
+}

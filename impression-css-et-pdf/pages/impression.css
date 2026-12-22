@@ -1,0 +1,23 @@
+@page {
+  size: A4;
+  margin: 18mm 15mm 20mm;
+  @bottom-right { content: counter(page) " / " counter(pages); font: 9pt sans-serif; }
+}
+
+@media print {
+  :root { color-scheme: light; }
+  body { background: none; color: #000; font-size: 11pt; line-height: 1.4; }
+  nav, .sans-impression { display: none !important; }
+  main, article, .defilant { display: block; inline-size: auto; max-inline-size: none; max-block-size: none; overflow: visible; }
+  header, .fixe { position: static !important; } /* tout ce qui est fixe ou collant à l'écran */
+  .apparition { opacity: 1 !important; transform: none !important; animation: none !important; transition: none !important; }
+
+  h1, h2, h3, h4 { break-after: avoid; }
+  p, li { orphans: 3; widows: 3; }
+  figure, blockquote, tr, img { break-inside: avoid; }
+  img { max-inline-size: 100%; max-block-size: 200mm; object-fit: contain; }
+
+  main a[href^="http"]::after { content: " (" attr(href) ")"; font-size: .85em; overflow-wrap: anywhere; }
+  details::details-content { content-visibility: visible; block-size: auto; opacity: 1; }
+  .garder-couleurs { print-color-adjust: exact; }
+}

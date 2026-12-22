@@ -1,0 +1,9 @@
+.envoi input[type="file"] {
+  display: block; box-sizing: border-box; inline-size: 100%; min-block-size: 8rem; padding: 2rem 1rem;
+  border: 2px dashed; border-radius: .5rem; font: inherit; cursor: pointer; /* toute la zone reçoit le clic et le dépôt */
+}
+.envoi input[type="file"]:focus-visible { outline: 3px solid; outline-offset: 2px; }
+.envoi ::file-selector-button { min-block-size: 2.75rem; margin-inline-end: 1rem; padding-inline: 1rem; font: inherit; }
+.envoi-erreur:empty, .envoi-liste:empty { display: none; }
+.envoi-liste button { min-block-size: 1.5rem; }
+.lecteur { position: absolute; inline-size: 1px; block-size: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }

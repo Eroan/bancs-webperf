@@ -1,0 +1,468 @@
+{
+ "date": "2026-12-22",
+ "versions": {
+  "wordpress": "7.2",
+  "php": "8.4.29",
+  "apache": "Server version: Apache/2.4.72 (Debian)",
+  "wpcli": "WP-CLI 3.0.1",
+  "theme": "ipsum",
+  "temoin": {
+   "code": 200,
+   "octets": 82980,
+   "fini": true,
+   "retry": null,
+   "texte": "Aller au contenu Banc Sample Page Banc Sample Page Posts Hello world! décembre 22, 2026 · Uncategorized Welcome to WordPress. This is your first post. Edit or delete it, then start writing! 1 commentaire sur Hello world! · Join the conversation on Hello world!"
+  }
+ },
+ "cas": {
+  "extension_fonction_absente": {
+   "/": {
+    "code": 500,
+    "octets": 2697,
+    "fini": true,
+    "retry": null,
+    "texte": "Il y a eu une erreur critique sur ce site. En apprendre plus sur le débogage de WordPress."
+   },
+   "journal": [
+    "PHP Fatal error:  Uncaught Error: Call to undefined function fonction_absente() in <racine>/wp-content/plugins/panne/panne.php:3"
+   ],
+   "apache": [],
+   "courriels": [],
+   "retour": true
+  },
+  "extension_fonction_absente_connexion": {
+   "/wp-login.php": {
+    "code": 500,
+    "octets": 2917,
+    "fini": true,
+    "retry": null,
+    "texte": "Il y a eu une erreur critique sur ce site. Veuillez vérifier la boîte de réception de votre e-mail d’administration pour obtenir des instructions. Si vous continuez à avoir des problèmes, essayez le forum de support . En apprendre plus sur le débogage de WordP"
+   },
+   "/wp-admin/": {
+    "code": 500,
+    "octets": 2917,
+    "fini": true,
+    "retry": null,
+    "texte": "Il y a eu une erreur critique sur ce site. Veuillez vérifier la boîte de réception de votre e-mail d’administration pour obtenir des instructions. Si vous continuez à avoir des problèmes, essayez le forum de support . En apprendre plus sur le débogage de WordP"
+   },
+   "journal": [
+    "PHP Fatal error:  Uncaught Error: Call to undefined function fonction_absente() in <racine>/wp-content/plugins/panne/panne.php:3",
+    "PHP Fatal error:  Uncaught Error: Call to undefined function fonction_absente() in <racine>/wp-content/plugins/panne/panne.php:3",
+    "PHP Fatal error:  Uncaught Error: Call to undefined function fonction_absente() in <racine>/wp-content/plugins/panne/panne.php:3"
+   ],
+   "apache": [],
+   "courriels": [
+    {
+     "to": "banc@example.com",
+     "subject": "[Banc] Votre site connaît un problème technique"
+    }
+   ],
+   "retour": true
+  },
+  "courriel_limite_un_par_jour": {
+   "/wp-login.php": {
+    "code": 500,
+    "octets": 2917,
+    "fini": true,
+    "retry": null,
+    "texte": "Il y a eu une erreur critique sur ce site. Veuillez vérifier la boîte de réception de votre e-mail d’administration pour obtenir des instructions. Si vous continuez à avoir des problèmes, essayez le forum de support . En apprendre plus sur le débogage de WordP"
+   },
+   "journal": [
+    "PHP Fatal error:  Uncaught Error: Call to undefined function fonction_absente() in <racine>/wp-content/plugins/panne/panne.php:3"
+   ],
+   "apache": [],
+   "courriels": [],
+   "retour": true
+  },
+  "extension_syntaxe": {
+   "/": {
+    "code": 500,
+    "octets": 2697,
+    "fini": true,
+    "retry": null,
+    "texte": "Il y a eu une erreur critique sur ce site. En apprendre plus sur le débogage de WordPress."
+   },
+   "journal": [
+    "PHP Parse error:  Unclosed '(' in <racine>/wp-content/plugins/panne/panne.php on line 3"
+   ],
+   "apache": [],
+   "courriels": [],
+   "retour": true
+  },
+  "memoire": {
+   "/": {
+    "code": 500,
+    "octets": 2697,
+    "fini": true,
+    "retry": null,
+    "texte": "Il y a eu une erreur critique sur ce site. En apprendre plus sur le débogage de WordPress."
+   },
+   "journal": [
+    "PHP Fatal error:  Allowed memory size of 67108864 bytes exhausted (tried to allocate 94375936 bytes) in <racine>/wp-content/plugins/panne/panne.php on line 3"
+   ],
+   "apache": [],
+   "courriels": [],
+   "retour": true
+  },
+  "duree": {
+   "/": {
+    "code": 500,
+    "octets": 2697,
+    "fini": true,
+    "retry": null,
+    "texte": "Il y a eu une erreur critique sur ce site. En apprendre plus sur le débogage de WordPress."
+   },
+   "journal": [
+    "PHP Fatal error:  Maximum execution time of 1 second exceeded in <racine>/wp-content/plugins/panne/panne.php on line 3"
+   ],
+   "apache": [],
+   "courriels": [],
+   "retour": true
+  },
+  "exit_silencieux": {
+   "/": {
+    "code": 200,
+    "octets": 0,
+    "fini": false,
+    "retry": null,
+    "texte": ""
+   },
+   "journal": [],
+   "apache": [],
+   "courriels": [],
+   "retour": true
+  },
+  "erreur_masquee": {
+   "/": {
+    "code": 500,
+    "octets": 2697,
+    "fini": true,
+    "retry": null,
+    "texte": "Il y a eu une erreur critique sur ce site. En apprendre plus sur le débogage de WordPress."
+   },
+   "journal": [],
+   "apache": [],
+   "courriels": [],
+   "retour": true
+  },
+  "fatale_en_pied_theme_blocs": {
+   "/": {
+    "code": 200,
+    "octets": 78848,
+    "fini": false,
+    "retry": null,
+    "texte": "Aller au contenu Banc Sample Page Banc Sample Page Posts Hello world! décembre 22, 2026 · Uncategorized Welcome to WordPress. This is your first post. Edit or delete it, then start writing! 1 commentaire sur Hello world! · Join the conversation on Hello world!"
+   },
+   "journal": [
+    "PHP Fatal error:  Uncaught Error: Call to undefined function fonction_absente() in <racine>/wp-content/plugins/panne/panne.php:3"
+   ],
+   "apache": [],
+   "courriels": [],
+   "retour": true
+  },
+  "fatale_en_pied_theme_classique": {
+   "/": {
+    "code": 500,
+    "octets": 14393,
+    "fini": true,
+    "retry": null,
+    "texte": "Skip to content Banc Hello world! Welcome to WordPress. This is your first post. Edit or delete it, then start writing! Published décembre 22, 2026 Categorized as Uncategorized Rechercher Rechercher Recent Posts Hello world! Recent Comments A WordPress Comment"
+   },
+   "journal": [
+    "PHP Fatal error:  Uncaught Error: Call to undefined function fonction_absente() in <racine>/wp-content/plugins/panne/panne.php:3"
+   ],
+   "apache": [],
+   "courriels": [],
+   "retour": true
+  },
+  "theme_functions_syntaxe": {
+   "/": {
+    "code": 500,
+    "octets": 2697,
+    "fini": true,
+    "retry": null,
+    "texte": "Il y a eu une erreur critique sur ce site. En apprendre plus sur le débogage de WordPress."
+   },
+   "/wp-login.php": {
+    "code": 500,
+    "octets": 2917,
+    "fini": true,
+    "retry": null,
+    "texte": "Il y a eu une erreur critique sur ce site. Veuillez vérifier la boîte de réception de votre e-mail d’administration pour obtenir des instructions. Si vous continuez à avoir des problèmes, essayez le forum de support . En apprendre plus sur le débogage de WordP"
+   },
+   "journal": [
+    "PHP Parse error:  Unclosed '(' on line 631 in <racine>/wp-content/themes/twentytwentyone/functions.php on line 632",
+    "PHP Parse error:  Unclosed '(' on line 631 in <racine>/wp-content/themes/twentytwentyone/functions.php on line 632"
+   ],
+   "apache": [],
+   "courriels": [],
+   "retour": true
+  },
+  "theme_dossier_absent": {
+   "/": {
+    "code": 200,
+    "octets": 0,
+    "fini": false,
+    "retry": null,
+    "texte": ""
+   },
+   "journal": [],
+   "apache": [],
+   "courriels": [],
+   "retour": true
+  },
+  "wp_config_syntaxe": {
+   "/": {
+    "code": 500,
+    "octets": 0,
+    "fini": false,
+    "retry": null,
+    "texte": ""
+   },
+   "/wp-login.php": {
+    "code": 500,
+    "octets": 0,
+    "fini": false,
+    "retry": null,
+    "texte": ""
+   },
+   "journal": [
+    "PHP Parse error:  syntax error, unexpected integer \"1\", expecting \")\" in <racine>/wp-config.php on line 131",
+    "PHP Parse error:  syntax error, unexpected integer \"1\", expecting \")\" in <racine>/wp-config.php on line 131"
+   ],
+   "apache": [],
+   "courriels": [],
+   "retour": true
+  },
+  "htaccess_directive_inconnue": {
+   "/": {
+    "code": 500,
+    "octets": 650,
+    "fini": true,
+    "retry": null,
+    "texte": "Internal Server Error The server encountered an internal error or misconfiguration and was unable to complete your request. Please contact the server administrator at webmaster@localhost to inform them of the time this error occurred, and the actions you perfo"
+   },
+   "/wp-includes/images/blank.gif": {
+    "code": 500,
+    "octets": 650,
+    "fini": true,
+    "retry": null,
+    "texte": "Internal Server Error The server encountered an internal error or misconfiguration and was unable to complete your request. Please contact the server administrator at webmaster@localhost to inform them of the time this error occurred, and the actions you perfo"
+   },
+   "journal": [],
+   "apache": [
+    "[core:alert] [pid 108:tid 108] [client 172.26.0.1:57100] <racine>/.htaccess: Invalid command 'DirectiveInconnue', perhaps misspelled or defined by a module not included in the server configuration",
+    "[core:alert] [pid 109:tid 109] [client 172.26.0.1:57110] <racine>/.htaccess: Invalid command 'DirectiveInconnue', perhaps misspelled or defined by a module not included in the server configuration"
+   ],
+   "courriels": [],
+   "retour": true
+  },
+  "fichier_illisible_opcache_chaud": {
+   "/": {
+    "code": 200,
+    "octets": 82980,
+    "fini": true,
+    "retry": null,
+    "texte": "Aller au contenu Banc Sample Page Banc Sample Page Posts Hello world! décembre 22, 2026 · Uncategorized Welcome to WordPress. This is your first post. Edit or delete it, then start writing! 1 commentaire sur Hello world! · Join the conversation on Hello world!"
+   },
+   "journal": [],
+   "apache": [
+    "[core:alert] [pid 108:tid 108] [client 172.26.0.1:57100] <racine>/.htaccess: Invalid command 'DirectiveInconnue', perhaps misspelled or defined by a module not included in the server configuration",
+    "[core:alert] [pid 109:tid 109] [client 172.26.0.1:57110] <racine>/.htaccess: Invalid command 'DirectiveInconnue', perhaps misspelled or defined by a module not included in the server configuration"
+   ],
+   "courriels": [],
+   "retour": true
+  },
+  "fichier_illisible_opcache_vide": {
+   "/": {
+    "code": 500,
+    "octets": 0,
+    "fini": false,
+    "retry": null,
+    "texte": ""
+   },
+   "journal": [
+    "PHP Warning:  require_once(<racine>/wp-includes/plugin.php): Failed to open stream: Permission denied in <racine>/wp-settings.php on line 53",
+    "PHP Fatal error:  Uncaught Error: Failed opening required '<racine>/wp-includes/plugin.php' (include_path='.:/usr/local/lib/php') in <racine>/wp-settings.php:53"
+   ],
+   "apache": [],
+   "courriels": [],
+   "retour": true
+  },
+  "fichier_du_coeur_absent": {
+   "/": {
+    "code": 500,
+    "octets": 0,
+    "fini": false,
+    "retry": null,
+    "texte": ""
+   },
+   "journal": [
+    "PHP Warning:  require(<racine>/wp-includes/rest-api.php): Failed to open stream: No such file or directory in <racine>/wp-settings.php on line 330",
+    "PHP Fatal error:  Uncaught Error: Failed opening required '<racine>/wp-includes/rest-api.php' (include_path='.:/usr/local/lib/php') in <racine>/wp-settings.php:330",
+    "PHP Fatal error:  Uncaught Error: Call to a member function set() on null in <racine>/wp-includes/l10n.php:964"
+   ],
+   "apache": [],
+   "courriels": [],
+   "retour": true
+  },
+  "base_mot_de_passe_faux": {
+   "/": {
+    "code": 500,
+    "octets": 2482,
+    "fini": true,
+    "retry": null,
+    "texte": "Error establishing a database connection"
+   },
+   "journal": [],
+   "apache": [],
+   "courriels": [],
+   "retour": true
+  },
+  "maintenance": {
+   "/": {
+    "code": 503,
+    "octets": 2500,
+    "fini": true,
+    "retry": "600",
+    "texte": "Briefly unavailable for scheduled maintenance. Check back in a minute."
+   },
+   "/wp-admin/": {
+    "code": 503,
+    "octets": 2500,
+    "fini": true,
+    "retry": "600",
+    "texte": "Briefly unavailable for scheduled maintenance. Check back in a minute."
+   },
+   "journal": [],
+   "apache": [],
+   "courriels": [],
+   "retour": true
+  },
+  "maintenance_perimee": {
+   "/": {
+    "code": 200,
+    "octets": 82980,
+    "fini": true,
+    "retry": null,
+    "texte": "Aller au contenu Banc Sample Page Banc Sample Page Posts Hello world! décembre 22, 2026 · Uncategorized Welcome to WordPress. This is your first post. Edit or delete it, then start writing! 1 commentaire sur Hello world! · Join the conversation on Hello world!"
+   },
+   "journal": [],
+   "apache": [],
+   "courriels": [],
+   "retour": true
+  },
+  "sans_gestionnaire": {
+   "/": {
+    "code": 500,
+    "octets": 0,
+    "fini": false,
+    "retry": null,
+    "texte": ""
+   },
+   "journal": [
+    "PHP Fatal error:  Uncaught Error: Call to undefined function fonction_absente() in <racine>/wp-content/plugins/panne/panne.php:3"
+   ],
+   "apache": [],
+   "courriels": [],
+   "retour": true
+  },
+  "debug_affiche": {
+   "/": {
+    "code": 200,
+    "octets": 839,
+    "fini": false,
+    "retry": null,
+    "texte": "Fatal error: Uncaught Error: Call to undefined function fonction_absente() in /var/www/html/wp-content/plugins/panne/panne.php:3 Stack trace: #0 /var/www/html/wp-includes/class-wp-hook.php(369): {closure:/var/www/html/wp-content/plugins/panne/panne.php:3}('') "
+   },
+   "journal": [
+    "PHP Fatal error:  Uncaught Error: Call to undefined function fonction_absente() in <racine>/wp-content/plugins/panne/panne.php:3"
+   ],
+   "apache": [],
+   "courriels": [],
+   "retour": true
+  },
+  "debug_journal_seul": {
+   "/": {
+    "code": 500,
+    "octets": 2697,
+    "fini": true,
+    "retry": null,
+    "texte": "Il y a eu une erreur critique sur ce site. En apprendre plus sur le débogage de WordPress."
+   },
+   "journal": [],
+   "apache": [],
+   "courriels": [],
+   "retour": true,
+   "debug_log": true
+  },
+  "debug_journal_hors_racine": {
+   "/": {
+    "code": 500,
+    "octets": 2697,
+    "fini": true,
+    "retry": null,
+    "texte": "Il y a eu une erreur critique sur ce site. En apprendre plus sur le débogage de WordPress."
+   },
+   "journal": [],
+   "apache": [],
+   "courriels": [],
+   "retour": true,
+   "debug_log": true,
+   "debug_log_public": false
+  },
+  "debug_log_sans_debug": {
+   "/": {
+    "code": 500,
+    "octets": 2697,
+    "fini": true,
+    "retry": null,
+    "texte": "Il y a eu une erreur critique sur ce site. En apprendre plus sur le débogage de WordPress."
+   },
+   "journal": [
+    "PHP Fatal error:  Uncaught Error: Call to undefined function fonction_absente() in <racine>/wp-content/plugins/panne/panne.php:3"
+   ],
+   "apache": [],
+   "courriels": [],
+   "retour": true,
+   "debug_log": false
+  },
+  "reprise": {
+   "plugin_list": {
+    "sortie": 1,
+    "texte": "Error: There has been a critical error on this website.\n\nUncaught Error: Call to undefined function fonction_absente() in /var/www/html/wp-content/plugins/panne/panne.php:3\nStack trace:\n#0 /var/www/html/wp-includes/class-wp-hook.php(369): WP_CLI\\Runner->{closure:/var/www/html/wp-content/plugins/panne/panne.php:3}('')\n#1 /var/www/html/wp-includes/class-wp-hook.php(393): WP_Hook->apply_filters(NULL, Array)\n#2 /var/www/html/wp-includes/plugin.php(528): WP_Hook->do_action(Array)\n#3 /var/www/html/wp-settings.php(807): do_action('init')\n#4 phar:///tmp/wp/vendor/wp-cli/wp-cli/php/WP_CLI/Runner.php(2460): require('/var/www/html/w...')\n#5 phar:///tmp/wp/vendor/wp-cli/wp-cli/php/WP_CLI/Runner.php(2331"
+   },
+   "plugin_list_sans_extensions": {
+    "sortie": 0,
+    "texte": "akismet\nhello\npanne\ncourriels"
+   },
+   "boucle": "sans panne, WordPress se charge",
+   "verify_checksums": {
+    "sortie": 0,
+    "texte": "Success: WordPress installation verifies against checksums.\nWarning: File should not exist: wp-config-docker.php"
+   },
+   "desactive": {
+    "sortie": 0,
+    "texte": "Plugin 'panne' deactivated.\nSuccess: Deactivated 1 of 1 plugins."
+   },
+   "facade_apres": 200,
+   "facade_panne": 500,
+   "dossier_renomme": 200,
+   "toujours_active": "[\"panne\\/panne.php\"]",
+   "dossier_remis": 500,
+   "lien": {
+    "code": 200,
+    "formulaire": true,
+    "cause": true
+   },
+   "admin": {
+    "code": 200,
+    "suspendue": true,
+    "avis": "Vous êtes en mode de récupération. Cela signifie qu’il pourrait y avoir une erreur avec un thème ou une extension. Pour sortir du mode de récupération, déconnec"
+   },
+   "facade_du_connecte": 200,
+   "facade_visiteur": 500,
+   "facade_corrigee": 200
+  }
+ }
+}

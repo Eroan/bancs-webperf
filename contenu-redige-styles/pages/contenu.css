@@ -1,0 +1,30 @@
+/* Contenu rédigé dans un éditeur. Spécificité d'une seule classe partout : l'emporte sur une remise
+   à zéro écrite par balise, et cède devant une classe de composant chargée après. */
+.contenu { overflow-wrap: break-word; line-height: 1.6; }
+.contenu :where(p, ul, ol, dl, blockquote, figure, pre, table, hr, details):not(:where(.hors-contenu *)) { margin-block: 0 1.25em; }
+.contenu :where(h2, h3, h4, h5, h6):not(:where(.hors-contenu *)) { margin-block: 2em .5em; font-weight: 700; line-height: 1.25; text-wrap: balance; }
+.contenu :where(h2):not(:where(.hors-contenu *)) { font-size: 1.6em; }
+.contenu :where(h3):not(:where(.hors-contenu *)) { font-size: 1.3em; }
+.contenu :where(h2 + h3, h3 + h4, h4 + h5) { margin-block-start: .75em; }
+.contenu > :where(:first-child) { margin-block-start: 0; }
+.contenu > :where(:last-child) { margin-block-end: 0; }
+
+.contenu :where(ul, ol):not(:where(.hors-contenu *)) { padding-inline-start: 1.5em; }
+.contenu :where(ul):not(:where(.hors-contenu *)) { list-style: disc; }
+.contenu :where(ol):not(:where(.hors-contenu *)) { list-style: decimal; }
+.contenu :where(ol[type="a"]) { list-style: lower-alpha; } /* type="A" compris : la casse est ignorée */
+.contenu :where(ol[type="i"]) { list-style: lower-roman; }
+.contenu :where(ol[type="A" s]) { list-style: upper-alpha; } /* « s » : casse respectée, pas dans Chrome */
+.contenu :where(ol[type="I" s]) { list-style: upper-roman; }
+.contenu :where(li) :where(ul, ol) { margin-block: .25em 0; }
+.contenu :where(li + li) { margin-block-start: .25em; }
+
+.contenu :where(blockquote) { margin-inline: 0; padding-inline-start: 1em; border-inline-start: .25em solid; }
+.contenu :where(img, video, iframe) { max-inline-size: 100%; }
+.contenu :where(img, video) { block-size: auto; }
+.contenu :where(figure) { margin-inline: 0; }
+.contenu :where(figcaption) { margin-block-start: .5em; font-size: .9em; }
+.contenu :where(pre, .defilant, figure:has(> table)) { overflow-x: auto; }
+.contenu :where(table) { border-collapse: collapse; }
+.contenu :where(th, td) { padding: .5em .75em; border-block-end: 1px solid; text-align: start; }
+.contenu :where(sub, sup) { line-height: 0; }

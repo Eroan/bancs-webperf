@@ -1,0 +1,356 @@
+{
+ "date": "2026-12-22",
+ "moteurs": [
+  {
+   "moteur": "Chrome",
+   "version": "159.0.8154.113",
+   "depart": {
+    "ordre": [
+     "Élan",
+     "Zénith",
+     "eco 10",
+     "Eco 2"
+    ],
+    "sens": [
+     null,
+     null,
+     null,
+     null
+    ],
+    "annonce": "",
+    "focus": "page"
+   },
+   "offre_croissant": {
+    "ordre": [
+     "Eco 2",
+     "eco 10",
+     "Élan",
+     "Zénith"
+    ],
+    "sens": [
+     "ascending",
+     null,
+     null,
+     null
+    ],
+    "annonce": "Tableau trié par Offre, ordre croissant.",
+    "focus": "Offre"
+   },
+   "offre_decroissant": {
+    "ordre": [
+     "Zénith",
+     "Élan",
+     "eco 10",
+     "Eco 2"
+    ],
+    "sens": [
+     "descending",
+     null,
+     null,
+     null
+    ],
+    "annonce": "Tableau trié par Offre, ordre décroissant.",
+    "focus": "Offre"
+   },
+   "prix_croissant_clavier": {
+    "ordre": [
+     "Zénith",
+     "Eco 2",
+     "Élan",
+     "eco 10"
+    ],
+    "sens": [
+     null,
+     "ascending",
+     null,
+     null
+    ],
+    "annonce": "Tableau trié par Prix, ordre croissant.",
+    "focus": "Prix"
+   },
+   "prix_decroissant_clavier": {
+    "ordre": [
+     "Élan",
+     "Eco 2",
+     "Zénith",
+     "eco 10"
+    ],
+    "sens": [
+     null,
+     "descending",
+     null,
+     null
+    ],
+    "annonce": "Tableau trié par Prix, ordre décroissant.",
+    "focus": "Prix"
+   },
+   "date_croissant": {
+    "ordre": [
+     "Zénith",
+     "eco 10",
+     "Élan",
+     "Eco 2"
+    ],
+    "sens": [
+     null,
+     null,
+     "ascending",
+     null
+    ],
+    "annonce": "Tableau trié par Mise à jour, ordre croissant.",
+    "focus": "Mise à jour"
+   },
+   "saisie_conservee": "saisi",
+   "meme_ligne": true,
+   "axe": [],
+   "arbre": [
+    "- 'table \"Tarifs des offres (colonnes à bouton : triables)\"':",
+    "- caption: \"Tarifs des offres (colonnes à bouton : triables)\"",
+    "- rowgroup:",
+    "- row \"Offre Prix Mise à jour Notes\":",
+    "- columnheader \"Offre\":",
+    "- button \"Offre\""
+   ],
+   "hauteur_bouton": 44,
+   "erreurs": 0,
+   "sans_javascript": {
+    "boutons": 0,
+    "lignes": 4
+   }
+  },
+  {
+   "moteur": "Firefox",
+   "version": "159.0",
+   "depart": {
+    "ordre": [
+     "Élan",
+     "Zénith",
+     "eco 10",
+     "Eco 2"
+    ],
+    "sens": [
+     null,
+     null,
+     null,
+     null
+    ],
+    "annonce": "",
+    "focus": "page"
+   },
+   "offre_croissant": {
+    "ordre": [
+     "Eco 2",
+     "eco 10",
+     "Élan",
+     "Zénith"
+    ],
+    "sens": [
+     "ascending",
+     null,
+     null,
+     null
+    ],
+    "annonce": "Tableau trié par Offre, ordre croissant.",
+    "focus": "Offre"
+   },
+   "offre_decroissant": {
+    "ordre": [
+     "Zénith",
+     "Élan",
+     "eco 10",
+     "Eco 2"
+    ],
+    "sens": [
+     "descending",
+     null,
+     null,
+     null
+    ],
+    "annonce": "Tableau trié par Offre, ordre décroissant.",
+    "focus": "Offre"
+   },
+   "prix_croissant_clavier": {
+    "ordre": [
+     "Zénith",
+     "Eco 2",
+     "Élan",
+     "eco 10"
+    ],
+    "sens": [
+     null,
+     "ascending",
+     null,
+     null
+    ],
+    "annonce": "Tableau trié par Prix, ordre croissant.",
+    "focus": "Prix"
+   },
+   "prix_decroissant_clavier": {
+    "ordre": [
+     "Élan",
+     "Eco 2",
+     "Zénith",
+     "eco 10"
+    ],
+    "sens": [
+     null,
+     "descending",
+     null,
+     null
+    ],
+    "annonce": "Tableau trié par Prix, ordre décroissant.",
+    "focus": "Prix"
+   },
+   "date_croissant": {
+    "ordre": [
+     "Zénith",
+     "eco 10",
+     "Élan",
+     "Eco 2"
+    ],
+    "sens": [
+     null,
+     null,
+     "ascending",
+     null
+    ],
+    "annonce": "Tableau trié par Mise à jour, ordre croissant.",
+    "focus": "Mise à jour"
+   },
+   "saisie_conservee": "saisi",
+   "meme_ligne": true,
+   "axe": [],
+   "arbre": [
+    "- 'table \"Tarifs des offres (colonnes à bouton : triables)\"':",
+    "- caption: \"Tarifs des offres (colonnes à bouton : triables)\"",
+    "- rowgroup:",
+    "- row \"Offre Prix Mise à jour Notes\":",
+    "- columnheader \"Offre\":",
+    "- button \"Offre\""
+   ],
+   "hauteur_bouton": 44,
+   "erreurs": 0,
+   "sans_javascript": {
+    "boutons": 0,
+    "lignes": 4
+   }
+  },
+  {
+   "moteur": "WebKit",
+   "version": "27.2",
+   "depart": {
+    "ordre": [
+     "Élan",
+     "Zénith",
+     "eco 10",
+     "Eco 2"
+    ],
+    "sens": [
+     null,
+     null,
+     null,
+     null
+    ],
+    "annonce": "",
+    "focus": "page"
+   },
+   "offre_croissant": {
+    "ordre": [
+     "Eco 2",
+     "eco 10",
+     "Élan",
+     "Zénith"
+    ],
+    "sens": [
+     "ascending",
+     null,
+     null,
+     null
+    ],
+    "annonce": "Tableau trié par Offre, ordre croissant.",
+    "focus": "page"
+   },
+   "offre_decroissant": {
+    "ordre": [
+     "Zénith",
+     "Élan",
+     "eco 10",
+     "Eco 2"
+    ],
+    "sens": [
+     "descending",
+     null,
+     null,
+     null
+    ],
+    "annonce": "Tableau trié par Offre, ordre décroissant.",
+    "focus": "page"
+   },
+   "prix_croissant_clavier": {
+    "ordre": [
+     "Zénith",
+     "Eco 2",
+     "Élan",
+     "eco 10"
+    ],
+    "sens": [
+     null,
+     "ascending",
+     null,
+     null
+    ],
+    "annonce": "Tableau trié par Prix, ordre croissant.",
+    "focus": "Prix"
+   },
+   "prix_decroissant_clavier": {
+    "ordre": [
+     "Élan",
+     "Eco 2",
+     "Zénith",
+     "eco 10"
+    ],
+    "sens": [
+     null,
+     "descending",
+     null,
+     null
+    ],
+    "annonce": "Tableau trié par Prix, ordre décroissant.",
+    "focus": "Prix"
+   },
+   "date_croissant": {
+    "ordre": [
+     "Zénith",
+     "eco 10",
+     "Élan",
+     "Eco 2"
+    ],
+    "sens": [
+     null,
+     null,
+     "ascending",
+     null
+    ],
+    "annonce": "Tableau trié par Mise à jour, ordre croissant.",
+    "focus": "page"
+   },
+   "saisie_conservee": "saisi",
+   "meme_ligne": true,
+   "axe": [],
+   "arbre": [
+    "- 'table \"Tarifs des offres (colonnes à bouton : triables)\"':",
+    "- caption: \"Tarifs des offres (colonnes à bouton : triables)\"",
+    "- rowgroup:",
+    "- row \"Offre Prix Mise à jour Notes\":",
+    "- columnheader \"Offre\":",
+    "- button \"Offre\""
+   ],
+   "hauteur_bouton": 44,
+   "erreurs": 0,
+   "sans_javascript": {
+    "boutons": 0,
+    "lignes": 4
+   }
+  }
+ ]
+}
