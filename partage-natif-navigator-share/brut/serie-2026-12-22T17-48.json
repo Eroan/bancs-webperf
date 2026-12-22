@@ -1,0 +1,331 @@
+{
+ "moteurs": [
+  {
+   "moteur": "chrome",
+   "version": "159.0.8154.113",
+   "sans_doublure": {
+    "share": true,
+    "canShare": true,
+    "securise": true,
+    "natif": true,
+    "copier": true,
+    "champ": false,
+    "message": "",
+    "selection": "",
+    "erreurs": 0
+   },
+   "sans_geste": "NotAllowedError",
+   "geste_perime": "NotAllowedError",
+   "axe": [],
+   "partage_accepte": {
+    "natif": true,
+    "copier": true,
+    "champ": false,
+    "message": "",
+    "selection": "",
+    "recu": [
+     {
+      "title": "Titre de l'article",
+      "url": "https://exemple.com/article/"
+     }
+    ],
+    "erreurs": 0
+   },
+   "partage_annule": {
+    "natif": true,
+    "copier": true,
+    "champ": false,
+    "message": "",
+    "selection": "",
+    "recu": [
+     {
+      "title": "Titre de l'article",
+      "url": "https://exemple.com/article/"
+     }
+    ],
+    "erreurs": 0
+   },
+   "partage_deja_ouvert": {
+    "natif": true,
+    "copier": true,
+    "champ": false,
+    "message": "",
+    "selection": "",
+    "recu": [
+     {
+      "title": "Titre de l'article",
+      "url": "https://exemple.com/article/"
+     }
+    ],
+    "erreurs": 0
+   },
+   "partage_refuse": {
+    "natif": true,
+    "copier": true,
+    "champ": true,
+    "message": "Copiez l’adresse affichée.",
+    "selection": "https://exemple.com/article/",
+    "recu": [
+     {
+      "title": "Titre de l'article",
+      "url": "https://exemple.com/article/"
+     }
+    ],
+    "erreurs": 0
+   },
+   "copie_acceptee": {
+    "natif": true,
+    "copier": true,
+    "champ": false,
+    "message": "Lien copié.",
+    "selection": "",
+    "copie": "https://exemple.com/article/",
+    "erreurs": 0
+   },
+   "copie_refusee": {
+    "natif": true,
+    "copier": true,
+    "champ": true,
+    "message": "Copiez l’adresse affichée.",
+    "selection": "https://exemple.com/article/",
+    "copie": "",
+    "erreurs": 0
+   },
+   "page_http": {
+    "securise": false,
+    "presse_papiers": false,
+    "natif": false,
+    "copier": true,
+    "champ": true,
+    "message": "Copiez l’adresse affichée.",
+    "selection": "https://exemple.com/article/",
+    "erreurs": 0
+   },
+   "sans_javascript": {
+    "liens": 3,
+    "boutons": 0
+   },
+   "iframe_sans_allow": false,
+   "iframe_avec_allow": true,
+   "en_tete_ferme": false
+  },
+  {
+   "moteur": "firefox",
+   "version": "159.0",
+   "sans_doublure": {
+    "share": false,
+    "canShare": false,
+    "securise": true,
+    "natif": false,
+    "copier": true,
+    "champ": false,
+    "message": "",
+    "selection": "",
+    "erreurs": 0
+   },
+   "sans_geste": "absent",
+   "geste_perime": "absent",
+   "axe": [],
+   "partage_accepte": {
+    "natif": true,
+    "copier": true,
+    "champ": false,
+    "message": "",
+    "selection": "",
+    "recu": [
+     {
+      "title": "Titre de l'article",
+      "url": "https://exemple.com/article/"
+     }
+    ],
+    "erreurs": 0
+   },
+   "partage_annule": {
+    "natif": true,
+    "copier": true,
+    "champ": false,
+    "message": "",
+    "selection": "",
+    "recu": [
+     {
+      "title": "Titre de l'article",
+      "url": "https://exemple.com/article/"
+     }
+    ],
+    "erreurs": 0
+   },
+   "partage_deja_ouvert": {
+    "natif": true,
+    "copier": true,
+    "champ": false,
+    "message": "",
+    "selection": "",
+    "recu": [
+     {
+      "title": "Titre de l'article",
+      "url": "https://exemple.com/article/"
+     }
+    ],
+    "erreurs": 0
+   },
+   "partage_refuse": {
+    "natif": true,
+    "copier": true,
+    "champ": true,
+    "message": "Copiez l’adresse affichée.",
+    "selection": "https://exemple.com/article/",
+    "recu": [
+     {
+      "title": "Titre de l'article",
+      "url": "https://exemple.com/article/"
+     }
+    ],
+    "erreurs": 0
+   },
+   "copie_acceptee": {
+    "natif": false,
+    "copier": true,
+    "champ": false,
+    "message": "Lien copié.",
+    "selection": "",
+    "copie": "https://exemple.com/article/",
+    "erreurs": 0
+   },
+   "copie_refusee": {
+    "natif": false,
+    "copier": true,
+    "champ": true,
+    "message": "Copiez l’adresse affichée.",
+    "selection": "https://exemple.com/article/",
+    "copie": "",
+    "erreurs": 0
+   },
+   "page_http": {
+    "securise": false,
+    "presse_papiers": false,
+    "natif": false,
+    "copier": true,
+    "champ": true,
+    "message": "Copiez l’adresse affichée.",
+    "selection": "https://exemple.com/article/",
+    "erreurs": 0
+   },
+   "sans_javascript": {
+    "liens": 3,
+    "boutons": 0
+   },
+   "iframe_sans_allow": "absent",
+   "iframe_avec_allow": "absent",
+   "en_tete_ferme": "absent"
+  },
+  {
+   "moteur": "webkit",
+   "version": "27.2",
+   "sans_doublure": {
+    "share": true,
+    "canShare": true,
+    "securise": true,
+    "natif": true,
+    "copier": true,
+    "champ": false,
+    "message": "",
+    "selection": "",
+    "erreurs": 0
+   },
+   "sans_geste": "NotAllowedError",
+   "geste_perime": "NotAllowedError",
+   "axe": [],
+   "partage_accepte": {
+    "natif": true,
+    "copier": true,
+    "champ": false,
+    "message": "",
+    "selection": "",
+    "recu": [
+     {
+      "title": "Titre de l'article",
+      "url": "https://exemple.com/article/"
+     }
+    ],
+    "erreurs": 0
+   },
+   "partage_annule": {
+    "natif": true,
+    "copier": true,
+    "champ": false,
+    "message": "",
+    "selection": "",
+    "recu": [
+     {
+      "title": "Titre de l'article",
+      "url": "https://exemple.com/article/"
+     }
+    ],
+    "erreurs": 0
+   },
+   "partage_deja_ouvert": {
+    "natif": true,
+    "copier": true,
+    "champ": false,
+    "message": "",
+    "selection": "",
+    "recu": [
+     {
+      "title": "Titre de l'article",
+      "url": "https://exemple.com/article/"
+     }
+    ],
+    "erreurs": 0
+   },
+   "partage_refuse": {
+    "natif": true,
+    "copier": true,
+    "champ": true,
+    "message": "Copiez l’adresse affichée.",
+    "selection": "https://exemple.com/article/",
+    "recu": [
+     {
+      "title": "Titre de l'article",
+      "url": "https://exemple.com/article/"
+     }
+    ],
+    "erreurs": 0
+   },
+   "copie_acceptee": {
+    "natif": true,
+    "copier": true,
+    "champ": false,
+    "message": "Lien copié.",
+    "selection": "",
+    "copie": "https://exemple.com/article/",
+    "erreurs": 0
+   },
+   "copie_refusee": {
+    "natif": true,
+    "copier": true,
+    "champ": true,
+    "message": "Copiez l’adresse affichée.",
+    "selection": "https://exemple.com/article/",
+    "copie": "",
+    "erreurs": 0
+   },
+   "page_http": {
+    "securise": false,
+    "presse_papiers": false,
+    "natif": false,
+    "copier": true,
+    "champ": true,
+    "message": "Copiez l’adresse affichée.",
+    "selection": "https://exemple.com/article/",
+    "erreurs": 0
+   },
+   "sans_javascript": {
+    "liens": 3,
+    "boutons": 0
+   },
+   "iframe_sans_allow": false,
+   "iframe_avec_allow": true,
+   "en_tete_ferme": true
+  }
+ ]
+}
