@@ -1,0 +1,94 @@
+{
+ "date": "2026-12-22T11:59:11.315Z",
+ "navigateur": "HeadlessChrome/159.0.8154.59",
+ "cas": [
+  {
+   "variante": "origine",
+   "script": "bloqué",
+   "opacite": "0",
+   "images": 4,
+   "affichees": 4,
+   "hauteur": 1467,
+   "carrousel": false,
+   "lcp": "NAV",
+   "cls": 0
+  },
+  {
+   "variante": "origine",
+   "script": "exécuté",
+   "opacite": "1",
+   "images": 4,
+   "affichees": 4,
+   "hauteur": 471,
+   "carrousel": true,
+   "lcp": "NAV",
+   "cls": 0
+  },
+  {
+   "variante": "css",
+   "script": "bloqué",
+   "opacite": "1",
+   "images": 4,
+   "affichees": 4,
+   "hauteur": 1467,
+   "carrousel": false,
+   "lcp": "IMG banc-0-768x768.jpg",
+   "cls": 0
+  },
+  {
+   "variante": "css",
+   "script": "exécuté",
+   "opacite": "1",
+   "images": 4,
+   "affichees": 4,
+   "hauteur": 471,
+   "carrousel": true,
+   "lcp": "IMG banc-0-768x768.jpg",
+   "cls": 0
+  },
+  {
+   "variante": "css, images suivantes cachées",
+   "script": "bloqué",
+   "opacite": "1",
+   "images": 4,
+   "affichees": 1,
+   "hauteur": 367,
+   "carrousel": false,
+   "lcp": "IMG banc-0-768x768.jpg",
+   "cls": 0
+  },
+  {
+   "variante": "css, images suivantes cachées",
+   "script": "exécuté",
+   "opacite": "1",
+   "images": 4,
+   "affichees": 4,
+   "hauteur": 471,
+   "carrousel": true,
+   "lcp": "IMG banc-0-768x768.jpg",
+   "cls": 0
+  },
+  {
+   "variante": "sans zoom, carrousel ni visionneuse",
+   "script": "bloqué",
+   "opacite": "0",
+   "images": 4,
+   "affichees": 4,
+   "hauteur": 667,
+   "carrousel": false,
+   "lcp": "NAV",
+   "cls": 0
+  },
+  {
+   "variante": "sans zoom, carrousel ni visionneuse",
+   "script": "exécuté",
+   "opacite": "1",
+   "images": 4,
+   "affichees": 4,
+   "hauteur": 667,
+   "carrousel": false,
+   "lcp": "IMG banc-0-768x768.jpg",
+   "cls": 0
+  }
+ ]
+}

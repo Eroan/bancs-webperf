@@ -75,6 +75,9 @@ qui en tire chaque chiffre.
 | [`constructeurs-poids-des-modeles/`](constructeurs-poids-des-modeles/) | Poids de la page d'accueil de vingt modèles publics Wix, Squarespace, Webflow et Framer : HTML, scripts, styles et polices référencés |
 | [`joomla-cache-de-page/`](joomla-cache-de-page/) | Cache de page de Joomla : en-têtes d'un site neuf, plugin « Page Cache », délai avant qu'un article modifié apparaisse, ressources du thème par défaut |
 | [`hydratation-ecarts-react-vue/`](hydratation-ecarts-react-vue/) | Écart entre le HTML du serveur et le rendu du client en React et Vue : DOM gardé, corrigé ou reconstruit, signalement en production, temps ajouté à l'hydratation |
+| [`smarty-fonctions-php-gabarits/`](smarty-fonctions-php-gabarits/) | Fonctions PHP appelées dans un gabarit Smarty 4 : avis levés avec et sans enregistrement de la fonction |
+| [`prestashop-update-assistant/`](prestashop-update-assistant/) | Mise à jour d'une boutique PrestaShop 8.2.6 vers 8.2.9 puis 9.2.2 par Update Assistant 7.6.7 : sort des gabarits et modules retouchés, restauration |
+| [`woocommerce-page-produit-galerie-et-stripe/`](woocommerce-page-produit-galerie-et-stripe/) | WooCommerce : pages où l'extension Stripe charge ses scripts, réponses du webhook à une signature refusée, galerie de la fiche produit masquée jusqu'au script et élément LCP retenu |
 
 ## Principes communs
 

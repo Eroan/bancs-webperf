@@ -1,0 +1,133 @@
+  L'action Install sur le module bancmaison a réussi.  
+                                                       
+== État : départ
+  version en base : 8.2.6 ; fichiers : 8.2.6
+  accueil : 200 ; produit : 200 ; maintenance : levée
+  module maison en base : 1 ligne, actif 1
+  surcharge override/classes/Product.php : gardé
+  retouche dans themes/classic : gardé
+  retouche dans modules/ps_banner : gardé
+  thème à part themes/bancenfant : gardé
+  module maison, fichiers : gardés
+$ backup:create admin-banc
+INFO - Backup files in progress. 2476 files left
+INFO - Backup files in progress. 2076 files left
+INFO - Backup files in progress. 1676 files left
+INFO - Backup files in progress. 1276 files left
+INFO - Backup files in progress. 876 files left
+INFO - Backup files in progress. 476 files left
+INFO - Backup files in progress. 76 files left
+INFO - Backup files in progress. 0 files left
+INFO - All files saved. Now backing up database
+INFO - 271 tables have been saved.
+INFO - Database backup done in filename V8.2.6_20261222-124441-2e2d983d.
+INFO - Backup completed successfully.
+  sortie 0, 15 s
+$ update:check-requirements admin-banc
+Result of prerequisite checks:
+WARNING - /var/www/html/modules/autoupgrade/classes/Services/MarketplaceService.php line 49 - file_get_contents(https://api.addons.prestashop.com/v2/products/bancmaison): Failed to open stream: HTTP request failed! HTTP/1.1 400 Bad Request
+
+<warning>⚠</warning> Some theme files have been altered or removed. Any changes made to these files may be overwritten during the update.
+	1 files are altered:
+		themes/classic/templates/index.tpl
+<warning>⚠</warning> Some core files have been altered or removed. Any changes made to these files may be overwritten during the update.
+	1 files are missing:
+		img/tmp/CACHEDIR.TAG
+<warning>⚠</warning> Some installed modules are incompatible or have uncertain compatibility with the target version. Incompatible ones will be uninstalled. Run bin/console update:check-modules
+<success>✔</success> All prerequisites meet the conditions for an update.
+  sortie 0, 1 s
+$ update:start admin-banc
+INFO - Module dashactivity does not need to be migrated. Module is up to date.
+INFO - 3 modules updates to apply.
+INFO - Module contactform does not need to be migrated. Module is up to date.
+INFO - 2 modules updates to apply.
+INFO - Module blockwishlist does not need to be migrated. Module is up to date.
+INFO - 1 modules updates to apply.
+NOTICE - (1/1) Applying migration file upgrade-6.0.0.php.
+INFO - All modules have been updated.
+INFO - The database has been cleaned.
+INFO - Shop updated to 8.2.9, but some warnings have been found.
+INFO - Running opcache_reset
+We recommend you to visit the Post-update checklist page in the developer documentation for any further help: https://devdocs.prestashop-project.org/8/basics/keeping-up-to-date/update/post-update-checklist
+  sortie 0, 25 s
+== État : après la version recommandée
+  version en base : 8.2.9 ; fichiers : 8.2.9
+  accueil : 200 ; produit : 200 ; maintenance : levée
+  module maison en base : 1 ligne, actif 0
+  surcharge override/classes/Product.php : gardé
+  retouche dans themes/classic : perdu
+  retouche dans modules/ps_banner : perdu
+  thème à part themes/bancenfant : gardé
+  module maison, fichiers : gardés
+$ update:check-requirements admin-banc --channel=online
+INFO - Configuration successfully updated.
+Result of prerequisite checks:
+WARNING - /var/www/html/modules/autoupgrade/classes/Services/MarketplaceService.php line 49 - file_get_contents(https://api.addons.prestashop.com/v2/products/bancmaison): Failed to open stream: HTTP request failed! HTTP/1.1 400 Bad Request
+
+<warning>⚠</warning> Some core files have been altered or removed. Any changes made to these files may be overwritten during the update.
+	2 files are missing:
+		modules/gsitemap/gsitemap-cron.php
+		var/cache/CACHEDIR.TAG
+<warning>⚠</warning> Some installed modules are incompatible or have uncertain compatibility with the target version. Incompatible ones will be uninstalled. Run bin/console update:check-modules
+<success>✔</success> All prerequisites meet the conditions for an update.
+  sortie 0, 1 s
+$ update:check-modules admin-banc --channel=online
+INFO - Configuration successfully updated.
+Prestashop version: 9.2.2
+ Retrieving modules informations, please wait...
+WARNING - /var/www/html/modules/autoupgrade/classes/Services/MarketplaceService.php line 49 - file_get_contents(https://api.addons.prestashop.com/v2/products/bancmaison): Failed to open stream: HTTP request failed! HTTP/1.1 400 Bad Request
+
+ Retrieving modules informations: Done.
+
+	<warning>⚠</warning> 1 uncertain modules
+	  The compatibility of the following modules with the destination version of PrestaShop could not be verified using data from the PrestaShop Marketplace. Please review them via the Module Manager and confirm their compatibility with their 
+		bancmaison
+  sortie 0, 1 s
+$ update:start admin-banc --channel=online
+WARNING - Warning detected during update.
+INFO - Database updated. Now updating your Addons modules...
+INFO - Restart requested. Please run the following command to continue your update:
+INFO - $ modules/autoupgrade/bin/console update:start admin-banc --channel=online --no-ansi --no-interaction --action=UpdateModules
+INFO - Module ps_linklist does not need to be migrated. Module is up to date.
+INFO - 1 modules updates to apply.
+NOTICE - (1/1) Applying migration file upgrade-2.1.0.php.
+INFO - All modules have been updated.
+INFO - The database has been cleaned.
+INFO - Shop updated to 9.2.2, but some warnings have been found.
+INFO - Running opcache_reset
+We recommend you to visit the Post-update checklist page in the developer documentation for any further help: https://devdocs.prestashop-project.org/9/basics/keeping-up-to-date/update/post-update-checklist
+  sortie 0, 17 s
+== État : après le canal online
+  version en base : 9.2.2 ; fichiers : 9.2.2
+  accueil : 200 ; produit : 200 ; maintenance : levée
+  module maison en base : 1 ligne, actif 0
+  surcharge override/classes/Product.php : gardé
+  retouche dans themes/classic : perdu
+  retouche dans modules/ps_banner : perdu
+  thème à part themes/bancenfant : gardé
+  module maison, fichiers : gardés
+$ backup:list admin-banc
++--------------------+---------+---------------------------------+
+| Date               | Version | File name                       |
++--------------------+---------+---------------------------------+
+| 12/22/26, 12:44 PM | 8.2.6   | V8.2.6_20261222-124441-2e2d983d |
++--------------------+---------+---------------------------------+
+  sortie 0, 0 s
+sauvegarde : V8.2.6_20261222-124441-2e2d983d
+$ backup:restore admin-banc --backup=V8.2.6_20261222-124441-2e2d983d
+INFO - Restoring files ...
+INFO - Files restored. Now restoring database...
+INFO - Database restoration done.
+INFO - Restoration process done. Congratulations! You can now reactivate your store.
+INFO - Running opcache_reset
+We recommend you to visit the Post-restore checklist page in the developer documentation for any further help: https://devdocs.prestashop-project.org/8/basics/keeping-up-to-date/update/post-restore-checklist
+  sortie 0, 4 s
+== État : après restauration
+  version en base : 8.2.6 ; fichiers : 8.2.6
+  accueil : 200 ; produit : 200 ; maintenance : levée
+  module maison en base : 1 ligne, actif 1
+  surcharge override/classes/Product.php : gardé
+  retouche dans themes/classic : gardé
+  retouche dans modules/ps_banner : gardé
+  thème à part themes/bancenfant : gardé
+  module maison, fichiers : gardés

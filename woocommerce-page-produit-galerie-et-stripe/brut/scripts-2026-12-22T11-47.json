@@ -1,0 +1,183 @@
+{
+ "meta": {
+  "date": "2026-12-22T11:47+00:00",
+  "wordpress": "7.2",
+  "woocommerce": "11.4.1",
+  "stripe": "11.3.0"
+ },
+ "etats": {
+  "extension désactivée": {
+   "accueil": {
+    "stripe_js": false,
+    "scripts": [],
+    "octets_html": 60808,
+    "indices": []
+   },
+   "boutique": {
+    "stripe_js": false,
+    "scripts": [],
+    "octets_html": 63391,
+    "indices": []
+   },
+   "fiche produit": {
+    "stripe_js": false,
+    "scripts": [],
+    "octets_html": 81859,
+    "indices": []
+   },
+   "panier": {
+    "stripe_js": false,
+    "scripts": [],
+    "octets_html": 128717,
+    "indices": [],
+    "article_au_panier": true
+   },
+   "commande": {
+    "stripe_js": false,
+    "scripts": [],
+    "octets_html": 144423,
+    "indices": [],
+    "article_au_panier": true
+   }
+  },
+  "emplacements par défaut": {
+   "accueil": {
+    "stripe_js": false,
+    "scripts": [],
+    "octets_html": 60808,
+    "indices": []
+   },
+   "boutique": {
+    "stripe_js": false,
+    "scripts": [],
+    "octets_html": 63391,
+    "indices": []
+   },
+   "fiche produit": {
+    "stripe_js": true,
+    "scripts": [
+     "https://js.stripe.com/dahlia/stripe.js",
+     "…/build/express-checkout.js"
+    ],
+    "octets_html": 103088,
+    "indices": [
+     "<link rel='preload' href='http://localhost:8928/wp-content/plugins/woocommerce-gateway-stripe/build/express-checkout.js?ver=da62fc645a6fb821dfe1' as='script' />",
+     "<link href='https://js.stripe.com' crossorigin='anonymous' rel='preconnect' />",
+     "<link href='https://m.stripe.network' crossorigin='anonymous' rel='preconnect' />",
+     "<link href='https://q.stripe.com' rel='preconnect' />",
+     "<link href='https://b.stripecdn.com' crossorigin='anonymous' rel='preconnect' />"
+    ]
+   },
+   "panier": {
+    "stripe_js": true,
+    "scripts": [
+     "https://js.stripe.com/dahlia/stripe.js",
+     "…/build/express-checkout.js"
+    ],
+    "octets_html": 149857,
+    "indices": [
+     "<link rel='preload' href='http://localhost:8928/wp-content/plugins/woocommerce-gateway-stripe/build/express-checkout.js?ver=da62fc645a6fb821dfe1' as='script' />",
+     "<link href='https://js.stripe.com' crossorigin='anonymous' rel='preconnect' />",
+     "<link href='https://m.stripe.network' crossorigin='anonymous' rel='preconnect' />",
+     "<link href='https://q.stripe.com' rel='preconnect' />",
+     "<link href='https://b.stripecdn.com' crossorigin='anonymous' rel='preconnect' />"
+    ],
+    "article_au_panier": true
+   },
+   "commande": {
+    "stripe_js": true,
+    "scripts": [
+     "https://js.stripe.com/dahlia/stripe.js",
+     "…/build/upe-classic.js"
+    ],
+    "octets_html": 166692,
+    "indices": [],
+    "article_au_panier": true
+   }
+  },
+  "aucun emplacement": {
+   "accueil": {
+    "stripe_js": false,
+    "scripts": [],
+    "octets_html": 60808,
+    "indices": []
+   },
+   "boutique": {
+    "stripe_js": false,
+    "scripts": [],
+    "octets_html": 63391,
+    "indices": []
+   },
+   "fiche produit": {
+    "stripe_js": true,
+    "scripts": [
+     "https://js.stripe.com/dahlia/stripe.js"
+    ],
+    "octets_html": 81937,
+    "indices": []
+   },
+   "panier": {
+    "stripe_js": true,
+    "scripts": [
+     "https://js.stripe.com/dahlia/stripe.js"
+    ],
+    "octets_html": 128795,
+    "indices": [],
+    "article_au_panier": true
+   },
+   "commande": {
+    "stripe_js": true,
+    "scripts": [
+     "https://js.stripe.com/dahlia/stripe.js",
+     "…/build/upe-classic.js"
+    ],
+    "octets_html": 166692,
+    "indices": [],
+    "article_au_panier": true
+   }
+  },
+  "aucun emplacement, filtres à false": {
+   "accueil": {
+    "stripe_js": false,
+    "scripts": [],
+    "octets_html": 60808,
+    "indices": []
+   },
+   "boutique": {
+    "stripe_js": false,
+    "scripts": [],
+    "octets_html": 63391,
+    "indices": []
+   },
+   "fiche produit": {
+    "stripe_js": false,
+    "scripts": [],
+    "octets_html": 81859,
+    "indices": []
+   },
+   "panier": {
+    "stripe_js": false,
+    "scripts": [],
+    "octets_html": 128717,
+    "indices": [],
+    "article_au_panier": true
+   },
+   "commande": {
+    "stripe_js": true,
+    "scripts": [
+     "https://js.stripe.com/dahlia/stripe.js",
+     "…/build/upe-classic.js"
+    ],
+    "octets_html": 166692,
+    "indices": [],
+    "article_au_panier": true
+   }
+  }
+ },
+ "webhook": {
+  "sans signature": "204",
+  "signé avec un autre secret": "204",
+  "signé il y a dix minutes": "204",
+  "bien signé": "200"
+ }
+}
