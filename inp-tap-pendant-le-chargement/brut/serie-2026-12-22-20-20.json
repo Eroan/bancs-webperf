@@ -1,0 +1,545 @@
+{
+ "date": "2026-12-22T20:20:24.623Z",
+ "charge": {
+  "debut": 4.20849609375,
+  "fin": 4.361328125
+ },
+ "mesures": {
+  "boucle": [
+   {
+    "T": 1100,
+    "passage": 1,
+    "envoiReel": 1100,
+    "finDuDOM": 177,
+    "load": 178,
+    "cibleTouchee": true,
+    "inp": 320,
+    "evenement": "pointerdown",
+    "attente": 315,
+    "attenteVueParLaPage": 315,
+    "traitement": 0,
+    "rendu": 5,
+    "recuA": 1100,
+    "retardHorodatage": 1,
+    "pendant": [
+     [
+      "127.0.0.1:64591/",
+      "TimerHandler:setTimeout",
+      400
+     ]
+    ],
+    "tache": {
+     "debut": 1007,
+     "fin": 1408,
+     "infobulles": 0
+    }
+   },
+   {
+    "T": 1100,
+    "passage": 2,
+    "envoiReel": 1101,
+    "finDuDOM": 176,
+    "load": 177,
+    "cibleTouchee": true,
+    "inp": 312,
+    "evenement": "pointerdown",
+    "attente": 309,
+    "attenteVueParLaPage": 310,
+    "traitement": 2,
+    "rendu": 2,
+    "recuA": 1101,
+    "retardHorodatage": 1,
+    "pendant": [
+     [
+      "127.0.0.1:64591/",
+      "TimerHandler:setTimeout",
+      400
+     ]
+    ],
+    "tache": {
+     "debut": 1005,
+     "fin": 1405,
+     "infobulles": 0
+    }
+   },
+   {
+    "T": 1100,
+    "passage": 3,
+    "envoiReel": 1101,
+    "finDuDOM": 175,
+    "load": 177,
+    "cibleTouchee": true,
+    "inp": 312,
+    "evenement": "pointerdown",
+    "attente": 310,
+    "attenteVueParLaPage": 310,
+    "traitement": 1,
+    "rendu": 1,
+    "recuA": 1100,
+    "retardHorodatage": 0,
+    "pendant": [
+     [
+      "127.0.0.1:64591/",
+      "TimerHandler:setTimeout",
+      400
+     ]
+    ],
+    "tache": {
+     "debut": 1004,
+     "fin": 1405,
+     "infobulles": 0
+    }
+   },
+   {
+    "T": 1100,
+    "passage": 4,
+    "envoiReel": 1100,
+    "finDuDOM": 172,
+    "load": 173,
+    "cibleTouchee": true,
+    "inp": 312,
+    "evenement": "pointerdown",
+    "attente": 307,
+    "attenteVueParLaPage": 309,
+    "traitement": 2,
+    "rendu": 3,
+    "recuA": 1100,
+    "retardHorodatage": 1,
+    "pendant": [
+     [
+      "127.0.0.1:64591/",
+      "TimerHandler:setTimeout",
+      400
+     ]
+    ],
+    "tache": {
+     "debut": 1001,
+     "fin": 1401,
+     "infobulles": 0
+    }
+   },
+   {
+    "T": 1100,
+    "passage": 5,
+    "envoiReel": 1100,
+    "finDuDOM": 174,
+    "load": 175,
+    "cibleTouchee": true,
+    "inp": 312,
+    "evenement": "pointerdown",
+    "attente": 309,
+    "attenteVueParLaPage": 310,
+    "traitement": 1,
+    "rendu": 2,
+    "recuA": 1100,
+    "retardHorodatage": 1,
+    "pendant": [
+     [
+      "127.0.0.1:64591/",
+      "TimerHandler:setTimeout",
+      400
+     ]
+    ],
+    "tache": {
+     "debut": 1005,
+     "fin": 1406,
+     "infobulles": 0
+    }
+   },
+   {
+    "T": 3000,
+    "passage": 1,
+    "envoiReel": 3000,
+    "finDuDOM": 176,
+    "load": 177,
+    "cibleTouchee": true,
+    "inp": 40,
+    "evenement": "click",
+    "attente": 16,
+    "traitement": 0,
+    "rendu": 24,
+    "recuA": 3001,
+    "retardHorodatage": 2,
+    "pendant": [],
+    "tache": {
+     "debut": 1008,
+     "fin": 1409,
+     "infobulles": 0
+    }
+   },
+   {
+    "T": 3000,
+    "passage": 2,
+    "envoiReel": 3001,
+    "finDuDOM": 181,
+    "load": 183,
+    "cibleTouchee": true,
+    "inp": 40,
+    "evenement": "click",
+    "attente": 17,
+    "traitement": 0,
+    "rendu": 23,
+    "recuA": 3003,
+    "retardHorodatage": 3,
+    "pendant": [],
+    "tache": {
+     "debut": 1001,
+     "fin": 1401,
+     "infobulles": 0
+    }
+   },
+   {
+    "T": 3000,
+    "passage": 3,
+    "envoiReel": 3002,
+    "finDuDOM": 177,
+    "load": 178,
+    "cibleTouchee": true,
+    "inp": 32,
+    "evenement": "click",
+    "attente": 12,
+    "traitement": 0,
+    "rendu": 20,
+    "recuA": 3003,
+    "retardHorodatage": 2,
+    "pendant": [],
+    "tache": {
+     "debut": 1005,
+     "fin": 1406,
+     "infobulles": 0
+    }
+   },
+   {
+    "T": 3000,
+    "passage": 4,
+    "envoiReel": 3001,
+    "finDuDOM": 180,
+    "load": 180,
+    "cibleTouchee": true,
+    "inp": 40,
+    "evenement": "click",
+    "attente": 16,
+    "traitement": 0,
+    "rendu": 24,
+    "recuA": 3001,
+    "retardHorodatage": 2,
+    "pendant": [],
+    "tache": {
+     "debut": 1006,
+     "fin": 1408,
+     "infobulles": 0
+    }
+   },
+   {
+    "T": 3000,
+    "passage": 5,
+    "envoiReel": 3001,
+    "finDuDOM": 179,
+    "load": 180,
+    "cibleTouchee": true,
+    "inp": 48,
+    "evenement": "click",
+    "attente": 27,
+    "traitement": 0,
+    "rendu": 21,
+    "recuA": 3002,
+    "retardHorodatage": 2,
+    "pendant": [],
+    "tache": {
+     "debut": 1007,
+     "fin": 1408,
+     "infobulles": 0
+    }
+   }
+  ],
+  "boucleGesteSynthetise": [
+   {
+    "T": 1100,
+    "passage": 1,
+    "envoiReel": 1102,
+    "finDuDOM": 179,
+    "load": 179,
+    "cibleTouchee": true,
+    "inp": 32,
+    "evenement": "click",
+    "attente": 16,
+    "traitement": 0,
+    "rendu": 16,
+    "recuA": 1499,
+    "retardHorodatage": 398,
+    "pendant": [],
+    "tache": {
+     "debut": 1007,
+     "fin": 1410,
+     "infobulles": 0
+    }
+   },
+   {
+    "T": 1100,
+    "passage": 2,
+    "envoiReel": 1101,
+    "finDuDOM": 181,
+    "load": 183,
+    "cibleTouchee": true,
+    "inp": 32,
+    "evenement": "click",
+    "attente": 14,
+    "traitement": 0,
+    "rendu": 18,
+    "recuA": 1503,
+    "retardHorodatage": 403,
+    "pendant": [],
+    "tache": {
+     "debut": 1009,
+     "fin": 1414,
+     "infobulles": 0
+    }
+   },
+   {
+    "T": 1100,
+    "passage": 3,
+    "envoiReel": 1100,
+    "finDuDOM": 176,
+    "load": 176,
+    "cibleTouchee": true,
+    "inp": 32,
+    "evenement": "click",
+    "attente": 14,
+    "traitement": 0,
+    "rendu": 18,
+    "recuA": 1509,
+    "retardHorodatage": 410,
+    "pendant": [],
+    "tache": {
+     "debut": 1007,
+     "fin": 1407,
+     "infobulles": 0
+    }
+   }
+  ],
+  "defaut": [
+   {
+    "T": 1020,
+    "passage": 1,
+    "envoiReel": 1020,
+    "finDuDOM": 176,
+    "load": 177,
+    "cibleTouchee": true,
+    "inp": 56,
+    "evenement": "pointerdown",
+    "attente": 57,
+    "attenteVueParLaPage": 57,
+    "traitement": 1,
+    "rendu": -2,
+    "recuA": 1020,
+    "retardHorodatage": 1,
+    "pendant": [],
+    "tache": {
+     "debut": 1004,
+     "fin": 1059,
+     "infobulles": 30
+    }
+   },
+   {
+    "T": 1020,
+    "passage": 2,
+    "envoiReel": 1021,
+    "finDuDOM": 183,
+    "load": 184,
+    "cibleTouchee": true,
+    "inp": 48,
+    "evenement": "pointerdown",
+    "attente": 50,
+    "attenteVueParLaPage": 51,
+    "traitement": 1,
+    "rendu": -3,
+    "recuA": 1021,
+    "retardHorodatage": 1,
+    "pendant": [],
+    "tache": {
+     "debut": 1001,
+     "fin": 1057,
+     "infobulles": 30
+    }
+   },
+   {
+    "T": 1020,
+    "passage": 3,
+    "envoiReel": 1021,
+    "finDuDOM": 176,
+    "load": 178,
+    "cibleTouchee": true,
+    "inp": 56,
+    "evenement": "pointerdown",
+    "attente": 52,
+    "attenteVueParLaPage": 53,
+    "traitement": 0,
+    "rendu": 4,
+    "recuA": 1020,
+    "retardHorodatage": 1,
+    "pendant": [],
+    "tache": {
+     "debut": 1007,
+     "fin": 1061,
+     "infobulles": 30
+    }
+   }
+  ],
+  "observateurCoupe": [
+   {
+    "T": 1020,
+    "passage": 1,
+    "envoiReel": 1021,
+    "finDuDOM": 184,
+    "load": 186,
+    "cibleTouchee": true,
+    "inp": 48,
+    "evenement": "pointerdown",
+    "attente": 49,
+    "attenteVueParLaPage": 49,
+    "traitement": 0,
+    "rendu": -1,
+    "recuA": 1020,
+    "retardHorodatage": 1,
+    "pendant": [],
+    "tache": {
+     "debut": 1003,
+     "fin": 1055,
+     "infobulles": 30
+    }
+   },
+   {
+    "T": 1020,
+    "passage": 2,
+    "envoiReel": 1021,
+    "finDuDOM": 174,
+    "load": 176,
+    "cibleTouchee": true,
+    "inp": 48,
+    "evenement": "pointerdown",
+    "attente": 52,
+    "attenteVueParLaPage": 52,
+    "traitement": 0,
+    "rendu": -4,
+    "recuA": 1021,
+    "retardHorodatage": 0,
+    "pendant": [],
+    "tache": {
+     "debut": 1005,
+     "fin": 1060,
+     "infobulles": 30
+    }
+   },
+   {
+    "T": 1020,
+    "passage": 3,
+    "envoiReel": 1021,
+    "finDuDOM": 175,
+    "load": 176,
+    "cibleTouchee": true,
+    "inp": 48,
+    "evenement": "pointerdown",
+    "attente": 43,
+    "attenteVueParLaPage": 43,
+    "traitement": 2,
+    "rendu": 4,
+    "recuA": 1020,
+    "retardHorodatage": 0,
+    "pendant": [],
+    "tache": {
+     "debut": 1005,
+     "fin": 1056,
+     "infobulles": 30
+    }
+   }
+  ],
+  "differe": [
+   {
+    "T": 1020,
+    "passage": 1,
+    "envoiReel": 1021,
+    "finDuDOM": 177,
+    "load": 178,
+    "cibleTouchee": true,
+    "inp": 32,
+    "evenement": "click",
+    "attente": 16,
+    "traitement": 0,
+    "rendu": 16,
+    "recuA": 1023,
+    "retardHorodatage": 4,
+    "pendant": [],
+    "tache": {
+     "debut": 1007,
+     "fin": 1014,
+     "infobulles": 0
+    }
+   },
+   {
+    "T": 1020,
+    "passage": 2,
+    "envoiReel": 1021,
+    "finDuDOM": 180,
+    "load": 180,
+    "cibleTouchee": true,
+    "inp": 40,
+    "evenement": "click",
+    "attente": 20,
+    "traitement": 2,
+    "rendu": 19,
+    "recuA": 1023,
+    "retardHorodatage": 3,
+    "pendant": [],
+    "tache": {
+     "debut": 1008,
+     "fin": 1014,
+     "infobulles": 0
+    }
+   },
+   {
+    "T": 1020,
+    "passage": 3,
+    "envoiReel": 1021,
+    "finDuDOM": 174,
+    "load": 175,
+    "cibleTouchee": true,
+    "inp": 32,
+    "evenement": "click",
+    "attente": 17,
+    "traitement": 2,
+    "rendu": 13,
+    "recuA": 1023,
+    "retardHorodatage": 3,
+    "pendant": [],
+    "tache": {
+     "debut": 1003,
+     "fin": 1009,
+     "infobulles": 0
+    }
+   }
+  ]
+ },
+ "chrome": "Chrome/159.0.8154.113",
+ "survol": {
+  "defaut": {
+   "avant": {
+    "creees": 30,
+    "visibles": 0
+   },
+   "apres": {
+    "creees": 30,
+    "visibles": 1
+   }
+  },
+  "differe": {
+   "avant": {
+    "creees": 0,
+    "visibles": 0
+   },
+   "apres": {
+    "creees": 1,
+    "visibles": 1
+   }
+  }
+ }
+}

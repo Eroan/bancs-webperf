@@ -1,0 +1,534 @@
+{
+ "date": "2026-12-22T20:18:29.105Z",
+ "charge": {
+  "debut": 5.31884765625,
+  "fin": 5.35498046875
+ },
+ "mesures": {
+  "boucle": [
+   {
+    "T": 1100,
+    "passage": 1,
+    "envoiReel": 1102,
+    "finDuDOM": 178,
+    "load": 179,
+    "cibleTouchee": true,
+    "inp": 312,
+    "attente": 312,
+    "attenteVueParLaPage": 312,
+    "traitement": 0,
+    "rendu": 0,
+    "recuA": 1101,
+    "retardHorodatage": 0,
+    "pendant": [
+     [
+      "127.0.0.1:64512/",
+      "TimerHandler:setTimeout",
+      400
+     ]
+    ],
+    "tache": {
+     "debut": 1006,
+     "fin": 1407,
+     "infobulles": 0
+    }
+   },
+   {
+    "T": 1100,
+    "passage": 2,
+    "envoiReel": 1101,
+    "finDuDOM": 176,
+    "load": 177,
+    "cibleTouchee": true,
+    "inp": 312,
+    "attente": 312,
+    "attenteVueParLaPage": 312,
+    "traitement": 0,
+    "rendu": 0,
+    "recuA": 1101,
+    "retardHorodatage": 1,
+    "pendant": [
+     [
+      "127.0.0.1:64512/",
+      "TimerHandler:setTimeout",
+      401
+     ]
+    ],
+    "tache": {
+     "debut": 1005,
+     "fin": 1407,
+     "infobulles": 0
+    }
+   },
+   {
+    "T": 1100,
+    "passage": 3,
+    "envoiReel": 1102,
+    "finDuDOM": 176,
+    "load": 178,
+    "cibleTouchee": true,
+    "inp": 312,
+    "attente": 312,
+    "attenteVueParLaPage": 312,
+    "traitement": 0,
+    "rendu": 0,
+    "recuA": 1101,
+    "retardHorodatage": 1,
+    "pendant": [
+     [
+      "127.0.0.1:64512/",
+      "TimerHandler:setTimeout",
+      402
+     ]
+    ],
+    "tache": {
+     "debut": 1007,
+     "fin": 1408,
+     "infobulles": 0
+    }
+   },
+   {
+    "T": 1100,
+    "passage": 4,
+    "envoiReel": 1101,
+    "finDuDOM": 181,
+    "load": 183,
+    "cibleTouchee": true,
+    "inp": 312,
+    "attente": 307,
+    "attenteVueParLaPage": 307,
+    "traitement": 0,
+    "rendu": 5,
+    "recuA": 1101,
+    "retardHorodatage": 0,
+    "pendant": [
+     [
+      "127.0.0.1:64512/",
+      "TimerHandler:setTimeout",
+      401
+     ]
+    ],
+    "tache": {
+     "debut": 1001,
+     "fin": 1401,
+     "infobulles": 0
+    }
+   },
+   {
+    "T": 1100,
+    "passage": 5,
+    "envoiReel": 1102,
+    "finDuDOM": 173,
+    "load": 174,
+    "cibleTouchee": true,
+    "inp": 304,
+    "attente": 306,
+    "attenteVueParLaPage": 306,
+    "traitement": 0,
+    "rendu": -2,
+    "recuA": 1101,
+    "retardHorodatage": 0,
+    "pendant": [
+     [
+      "127.0.0.1:64512/",
+      "TimerHandler:setTimeout",
+      401
+     ]
+    ],
+    "tache": {
+     "debut": 1002,
+     "fin": 1402,
+     "infobulles": 0
+    }
+   },
+   {
+    "T": 3000,
+    "passage": 1,
+    "envoiReel": 3001,
+    "finDuDOM": 180,
+    "load": 182,
+    "cibleTouchee": true,
+    "inp": 40,
+    "attente": 17,
+    "attenteVueParLaPage": 4,
+    "traitement": 0,
+    "rendu": 23,
+    "recuA": 3001,
+    "retardHorodatage": 1,
+    "pendant": [],
+    "tache": {
+     "debut": 1008,
+     "fin": 1409,
+     "infobulles": 0
+    }
+   },
+   {
+    "T": 3000,
+    "passage": 2,
+    "envoiReel": 3001,
+    "finDuDOM": 173,
+    "load": 173,
+    "cibleTouchee": true,
+    "inp": 48,
+    "attente": 23,
+    "attenteVueParLaPage": 4,
+    "traitement": 0,
+    "rendu": 25,
+    "recuA": 3003,
+    "retardHorodatage": 3,
+    "pendant": [],
+    "tache": {
+     "debut": 1002,
+     "fin": 1403,
+     "infobulles": 0
+    }
+   },
+   {
+    "T": 3000,
+    "passage": 3,
+    "envoiReel": 3000,
+    "finDuDOM": 184,
+    "load": 184,
+    "cibleTouchee": true,
+    "inp": 40,
+    "attente": 16,
+    "attenteVueParLaPage": 5,
+    "traitement": 0,
+    "rendu": 24,
+    "recuA": 3001,
+    "retardHorodatage": 2,
+    "pendant": [],
+    "tache": {
+     "debut": 1002,
+     "fin": 1403,
+     "infobulles": 0
+    }
+   },
+   {
+    "T": 3000,
+    "passage": 4,
+    "envoiReel": 3001,
+    "finDuDOM": 179,
+    "load": 179,
+    "cibleTouchee": true,
+    "inp": 32,
+    "attente": 10,
+    "attenteVueParLaPage": 4,
+    "traitement": 1,
+    "rendu": 21,
+    "recuA": 3001,
+    "retardHorodatage": 1,
+    "pendant": [],
+    "tache": {
+     "debut": 1007,
+     "fin": 1408,
+     "infobulles": 0
+    }
+   },
+   {
+    "T": 3000,
+    "passage": 5,
+    "envoiReel": 3000,
+    "finDuDOM": 176,
+    "load": 176,
+    "cibleTouchee": true,
+    "inp": 40,
+    "attente": 19,
+    "attenteVueParLaPage": 3,
+    "traitement": 0,
+    "rendu": 21,
+    "recuA": 3001,
+    "retardHorodatage": 3,
+    "pendant": [],
+    "tache": {
+     "debut": 1005,
+     "fin": 1405,
+     "infobulles": 0
+    }
+   }
+  ],
+  "boucleGesteSynthetise": [
+   {
+    "T": 1100,
+    "passage": 1,
+    "envoiReel": 1102,
+    "finDuDOM": 181,
+    "load": 182,
+    "cibleTouchee": true,
+    "inp": 32,
+    "attente": 13,
+    "attenteVueParLaPage": -57,
+    "traitement": 1,
+    "rendu": 18,
+    "recuA": 1509,
+    "retardHorodatage": 408,
+    "pendant": [],
+    "tache": {
+     "debut": 1006,
+     "fin": 1410,
+     "infobulles": 0
+    }
+   },
+   {
+    "T": 1100,
+    "passage": 2,
+    "envoiReel": 1102,
+    "finDuDOM": 176,
+    "load": 177,
+    "cibleTouchee": true,
+    "inp": 32,
+    "attente": 12,
+    "attenteVueParLaPage": -58,
+    "traitement": 0,
+    "rendu": 20,
+    "recuA": 1488,
+    "retardHorodatage": 388,
+    "pendant": [],
+    "tache": {
+     "debut": 1006,
+     "fin": 1409,
+     "infobulles": 0
+    }
+   },
+   {
+    "T": 1100,
+    "passage": 3,
+    "envoiReel": 1100,
+    "finDuDOM": 175,
+    "load": 177,
+    "cibleTouchee": true,
+    "inp": 24,
+    "attente": 13,
+    "attenteVueParLaPage": -58,
+    "traitement": 0,
+    "rendu": 11,
+    "recuA": 1520,
+    "retardHorodatage": 421,
+    "pendant": [],
+    "tache": {
+     "debut": 1005,
+     "fin": 1406,
+     "infobulles": 0
+    }
+   }
+  ],
+  "defaut": [
+   {
+    "T": 1020,
+    "passage": 1,
+    "envoiReel": 1022,
+    "finDuDOM": 173,
+    "load": 175,
+    "cibleTouchee": true,
+    "inp": 56,
+    "attente": 53,
+    "attenteVueParLaPage": 54,
+    "traitement": 0,
+    "rendu": 2,
+    "recuA": 1021,
+    "retardHorodatage": 1,
+    "pendant": [],
+    "tache": {
+     "debut": 1003,
+     "fin": 1055,
+     "infobulles": 30
+    }
+   },
+   {
+    "T": 1020,
+    "passage": 2,
+    "envoiReel": 1020,
+    "finDuDOM": 175,
+    "load": 175,
+    "cibleTouchee": true,
+    "inp": 48,
+    "attente": 48,
+    "attenteVueParLaPage": 48,
+    "traitement": 1,
+    "rendu": 0,
+    "recuA": 1020,
+    "retardHorodatage": 1,
+    "pendant": [],
+    "tache": {
+     "debut": 1004,
+     "fin": 1056,
+     "infobulles": 30
+    }
+   },
+   {
+    "T": 1020,
+    "passage": 3,
+    "envoiReel": 1020,
+    "finDuDOM": 178,
+    "load": 178,
+    "cibleTouchee": true,
+    "inp": 48,
+    "attente": 51,
+    "attenteVueParLaPage": 51,
+    "traitement": 0,
+    "rendu": -3,
+    "recuA": 1019,
+    "retardHorodatage": 0,
+    "pendant": [],
+    "tache": {
+     "debut": 1005,
+     "fin": 1057,
+     "infobulles": 30
+    }
+   }
+  ],
+  "observateurCoupe": [
+   {
+    "T": 1020,
+    "passage": 1,
+    "envoiReel": 1021,
+    "finDuDOM": 175,
+    "load": 175,
+    "cibleTouchee": true,
+    "inp": 40,
+    "attente": 42,
+    "attenteVueParLaPage": 42,
+    "traitement": 1,
+    "rendu": -2,
+    "recuA": 1020,
+    "retardHorodatage": 1,
+    "pendant": [],
+    "tache": {
+     "debut": 1004,
+     "fin": 1055,
+     "infobulles": 30
+    }
+   },
+   {
+    "T": 1020,
+    "passage": 2,
+    "envoiReel": 1021,
+    "finDuDOM": 180,
+    "load": 181,
+    "cibleTouchee": true,
+    "inp": 48,
+    "attente": 44,
+    "attenteVueParLaPage": 44,
+    "traitement": 0,
+    "rendu": 4,
+    "recuA": 1021,
+    "retardHorodatage": 1,
+    "pendant": [],
+    "tache": {
+     "debut": 1005,
+     "fin": 1059,
+     "infobulles": 30
+    }
+   },
+   {
+    "T": 1020,
+    "passage": 3,
+    "envoiReel": 1021,
+    "finDuDOM": 183,
+    "load": 184,
+    "cibleTouchee": true,
+    "inp": 40,
+    "attente": 39,
+    "attenteVueParLaPage": 39,
+    "traitement": 0,
+    "rendu": 1,
+    "recuA": 1020,
+    "retardHorodatage": 1,
+    "pendant": [],
+    "tache": {
+     "debut": 1001,
+     "fin": 1052,
+     "infobulles": 30
+    }
+   }
+  ],
+  "differe": [
+   {
+    "T": 1020,
+    "passage": 1,
+    "envoiReel": 1021,
+    "finDuDOM": 176,
+    "load": 177,
+    "cibleTouchee": true,
+    "inp": 32,
+    "attente": 15,
+    "attenteVueParLaPage": 3,
+    "traitement": 2,
+    "rendu": 16,
+    "recuA": 1025,
+    "retardHorodatage": 5,
+    "pendant": [],
+    "tache": {
+     "debut": 1002,
+     "fin": 1007,
+     "infobulles": 0
+    }
+   },
+   {
+    "T": 1020,
+    "passage": 2,
+    "envoiReel": 1021,
+    "finDuDOM": 176,
+    "load": 177,
+    "cibleTouchee": true,
+    "inp": 32,
+    "attente": 20,
+    "attenteVueParLaPage": 2,
+    "traitement": 2,
+    "rendu": 11,
+    "recuA": 1024,
+    "retardHorodatage": 4,
+    "pendant": [],
+    "tache": {
+     "debut": 1006,
+     "fin": 1011,
+     "infobulles": 0
+    }
+   },
+   {
+    "T": 1020,
+    "passage": 3,
+    "envoiReel": 1021,
+    "finDuDOM": 173,
+    "load": 173,
+    "cibleTouchee": true,
+    "inp": 32,
+    "attente": 20,
+    "attenteVueParLaPage": 1,
+    "traitement": 2,
+    "rendu": 10,
+    "recuA": 1024,
+    "retardHorodatage": 4,
+    "pendant": [],
+    "tache": {
+     "debut": 1003,
+     "fin": 1009,
+     "infobulles": 0
+    }
+   }
+  ]
+ },
+ "chrome": "Chrome/159.0.8154.113",
+ "survol": {
+  "defaut": {
+   "avant": {
+    "creees": 30,
+    "visibles": 0
+   },
+   "apres": {
+    "creees": 30,
+    "visibles": 1
+   }
+  },
+  "differe": {
+   "avant": {
+    "creees": 0,
+    "visibles": 0
+   },
+   "apres": {
+    "creees": 1,
+    "visibles": 1
+   }
+  }
+ }
+}

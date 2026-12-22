@@ -1,0 +1,334 @@
+{
+ "date": "2026-12-22T20:13:49.587Z",
+ "versions": {
+  "workerd": "1.20261217.1",
+  "miniflare": "5.20261217.1",
+  "node": "v26.13.0"
+ },
+ "charge": {
+  "debut": [
+   4.80859375,
+   5.37109375,
+   5.6435546875
+  ],
+  "fin": [
+   3.787109375,
+   5.06494140625,
+   5.52197265625
+  ]
+ },
+ "passages": [
+  {
+   "temoinSansIndex": {
+    "nulls": 1000,
+    "index": 0,
+    "cles": 1000,
+    "vides": 1000
+   },
+   "absentesAvecIndex": {
+    "nulls": 1000,
+    "fauxPositifsAttendus": 10,
+    "index": 1,
+    "cles": 11,
+    "vides": 11
+   },
+   "presentesAvecIndex": {
+    "valeursJustes": 1000,
+    "index": 1,
+    "cles": 1000,
+    "vides": 0
+   },
+   "cleAjouteeEtSupprimee": {
+    "avantRetrait": null,
+    "apresRetrait": "v",
+    "sansMiseAJour": null,
+    "apresReecriture": "v",
+    "supprimee": null,
+    "lecturesPourSupprimee": 1
+   },
+   "indexInutilisable": {
+    "absent": {
+     "valeursJustes": 50,
+     "sur": 50,
+     "erreurs": 0,
+     "lecturesIndex": 1
+    },
+    "tronqué": {
+     "valeursJustes": 50,
+     "sur": 50,
+     "erreurs": 0,
+     "lecturesIndex": 1
+    },
+    "autre contenu": {
+     "valeursJustes": 50,
+     "sur": 50,
+     "erreurs": 0,
+     "lecturesIndex": 1
+    },
+    "trop ancien": {
+     "valeursJustes": 50,
+     "sur": 50,
+     "erreurs": 0,
+     "lecturesIndex": 1
+    },
+    "trop ancien, témoin sans limite d’âge": {
+     "valeursJustes": 0,
+     "sur": 50,
+     "erreurs": 0,
+     "lecturesIndex": 1
+    }
+   },
+   "simultaneesIsolatNeuf": {
+    "/index": {
+     "reponses": 50,
+     "erreurs": 0,
+     "exemple": null,
+     "justes": 50,
+     "lecturesIndex": 1
+    },
+    "/partagee": {
+     "reponses": 50,
+     "erreurs": 0,
+     "exemple": null,
+     "justes": 50,
+     "lecturesIndex": 1
+    }
+   },
+   "verificationALaConstruction": {
+    "sourceModifiee": true,
+    "garde": "index incohérent : une clé de la liste est refusée",
+    "accentsTrouves": 4,
+    "surAccents": 4,
+    "listeVide": false
+   },
+   "tailleEtFauxPositifs": {
+    "n": 158000,
+    "filtre 0.01": {
+     "octets": 189325,
+     "presentesTrouvees": 158000,
+     "fauxPositifsPct": 0.998
+    },
+    "filtre 0.001": {
+     "octets": 283978,
+     "presentesTrouvees": 158000,
+     "fauxPositifsPct": 0.111
+    },
+    "jsonOctets": 7228731,
+    "decodageMs": {
+     "filtre": 0,
+     "json": 17.272
+    },
+    "memoireSetOctets": 13986920,
+    "garde": 158000
+   }
+  },
+  {
+   "temoinSansIndex": {
+    "nulls": 1000,
+    "index": 0,
+    "cles": 1000,
+    "vides": 1000
+   },
+   "absentesAvecIndex": {
+    "nulls": 1000,
+    "fauxPositifsAttendus": 10,
+    "index": 1,
+    "cles": 11,
+    "vides": 11
+   },
+   "presentesAvecIndex": {
+    "valeursJustes": 1000,
+    "index": 1,
+    "cles": 1000,
+    "vides": 0
+   },
+   "cleAjouteeEtSupprimee": {
+    "avantRetrait": null,
+    "apresRetrait": "v",
+    "sansMiseAJour": null,
+    "apresReecriture": "v",
+    "supprimee": null,
+    "lecturesPourSupprimee": 1
+   },
+   "indexInutilisable": {
+    "absent": {
+     "valeursJustes": 50,
+     "sur": 50,
+     "erreurs": 0,
+     "lecturesIndex": 1
+    },
+    "tronqué": {
+     "valeursJustes": 50,
+     "sur": 50,
+     "erreurs": 0,
+     "lecturesIndex": 1
+    },
+    "autre contenu": {
+     "valeursJustes": 50,
+     "sur": 50,
+     "erreurs": 0,
+     "lecturesIndex": 1
+    },
+    "trop ancien": {
+     "valeursJustes": 50,
+     "sur": 50,
+     "erreurs": 0,
+     "lecturesIndex": 1
+    },
+    "trop ancien, témoin sans limite d’âge": {
+     "valeursJustes": 0,
+     "sur": 50,
+     "erreurs": 0,
+     "lecturesIndex": 1
+    }
+   },
+   "simultaneesIsolatNeuf": {
+    "/index": {
+     "reponses": 50,
+     "erreurs": 0,
+     "exemple": null,
+     "justes": 50,
+     "lecturesIndex": 1
+    },
+    "/partagee": {
+     "reponses": 50,
+     "erreurs": 0,
+     "exemple": null,
+     "justes": 50,
+     "lecturesIndex": 1
+    }
+   },
+   "verificationALaConstruction": {
+    "sourceModifiee": true,
+    "garde": "index incohérent : une clé de la liste est refusée",
+    "accentsTrouves": 4,
+    "surAccents": 4,
+    "listeVide": false
+   },
+   "tailleEtFauxPositifs": {
+    "n": 158000,
+    "filtre 0.01": {
+     "octets": 189325,
+     "presentesTrouvees": 158000,
+     "fauxPositifsPct": 0.998
+    },
+    "filtre 0.001": {
+     "octets": 283978,
+     "presentesTrouvees": 158000,
+     "fauxPositifsPct": 0.111
+    },
+    "jsonOctets": 7228731,
+    "decodageMs": {
+     "filtre": 0,
+     "json": 14.521
+    },
+    "memoireSetOctets": 14909632,
+    "garde": 158000
+   }
+  },
+  {
+   "temoinSansIndex": {
+    "nulls": 1000,
+    "index": 0,
+    "cles": 1000,
+    "vides": 1000
+   },
+   "absentesAvecIndex": {
+    "nulls": 1000,
+    "fauxPositifsAttendus": 10,
+    "index": 1,
+    "cles": 11,
+    "vides": 11
+   },
+   "presentesAvecIndex": {
+    "valeursJustes": 1000,
+    "index": 1,
+    "cles": 1000,
+    "vides": 0
+   },
+   "cleAjouteeEtSupprimee": {
+    "avantRetrait": null,
+    "apresRetrait": "v",
+    "sansMiseAJour": null,
+    "apresReecriture": "v",
+    "supprimee": null,
+    "lecturesPourSupprimee": 1
+   },
+   "indexInutilisable": {
+    "absent": {
+     "valeursJustes": 50,
+     "sur": 50,
+     "erreurs": 0,
+     "lecturesIndex": 1
+    },
+    "tronqué": {
+     "valeursJustes": 50,
+     "sur": 50,
+     "erreurs": 0,
+     "lecturesIndex": 1
+    },
+    "autre contenu": {
+     "valeursJustes": 50,
+     "sur": 50,
+     "erreurs": 0,
+     "lecturesIndex": 1
+    },
+    "trop ancien": {
+     "valeursJustes": 50,
+     "sur": 50,
+     "erreurs": 0,
+     "lecturesIndex": 1
+    },
+    "trop ancien, témoin sans limite d’âge": {
+     "valeursJustes": 0,
+     "sur": 50,
+     "erreurs": 0,
+     "lecturesIndex": 1
+    }
+   },
+   "simultaneesIsolatNeuf": {
+    "/index": {
+     "reponses": 50,
+     "erreurs": 0,
+     "exemple": null,
+     "justes": 50,
+     "lecturesIndex": 1
+    },
+    "/partagee": {
+     "reponses": 50,
+     "erreurs": 0,
+     "exemple": null,
+     "justes": 50,
+     "lecturesIndex": 1
+    }
+   },
+   "verificationALaConstruction": {
+    "sourceModifiee": true,
+    "garde": "index incohérent : une clé de la liste est refusée",
+    "accentsTrouves": 4,
+    "surAccents": 4,
+    "listeVide": false
+   },
+   "tailleEtFauxPositifs": {
+    "n": 158000,
+    "filtre 0.01": {
+     "octets": 189325,
+     "presentesTrouvees": 158000,
+     "fauxPositifsPct": 0.998
+    },
+    "filtre 0.001": {
+     "octets": 283978,
+     "presentesTrouvees": 158000,
+     "fauxPositifsPct": 0.111
+    },
+    "jsonOctets": 7228731,
+    "decodageMs": {
+     "filtre": 0,
+     "json": 14.409
+    },
+    "memoireSetOctets": 14829088,
+    "garde": 158000
+   }
+  }
+ ]
+}

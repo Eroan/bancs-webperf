@@ -1,0 +1,1 @@
+{ "name": "cloudflare-kv-index-des-cles", "private": true, "type": "module", "dependencies": { "miniflare": "5.20261217.1" } }

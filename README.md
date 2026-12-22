@@ -144,6 +144,8 @@ qui en tire chaque chiffre.
 | [`openrsync-macos-chmod/`](openrsync-macos-chmod/) | Que fait `rsync --chmod` avec l'openrsync livré par macOS, face au rsync de Debian ? |
 | [`prestashop-reglages-ttfb/`](prestashop-reglages-ttfb/) | TTFB d'une boutique PrestaShop 8.2.6 selon un réglage à la fois : OPcache, compilation et cache Smarty, débogage, profileur |
 | [`iframe-focus-et-media-permissions-policy/`](iframe-focus-et-media-permissions-policy/) | `Permissions-Policy` empêche-t-elle une iframe tierce de prendre le focus ou de jouer du son une fois cachée, et que casse-t-elle ? |
+| [`cloudflare-kv-index-des-cles/`](cloudflare-kv-index-des-cles/) | Workers KV : un filtre de Bloom des clés existantes, gardé en mémoire de l'isolat, évite-t-il les lectures de clés absentes ? Lectures comptées, clé neuve, index absent ou tronqué, 50 requêtes simultanées, taille face à une liste JSON (workerd par Miniflare 5) |
+| [`inp-tap-pendant-le-chargement/`](inp-tap-pendant-le-chargement/) | INP d'un tap donné pendant le chargement : `Input.dispatchTouchEvent` contre `Input.synthesizeTapGesture` sur une tâche connue, et coût de démarrage de protip 1.4.21 (défaut, observateur coupé, création à la demande) (Chrome 159) |
 
 ## Principes communs
 
