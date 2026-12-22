@@ -125,6 +125,7 @@ qui en tire chaque chiffre.
 | [`bootstrap-feuille-reduite/`](bootstrap-feuille-reduite/) | Bootstrap 5.3.9 réduit par Sass partiel et par PurgeCSS : poids, classes composées perdues |
 | [`poids-bibliotheques-interface/`](poids-bibliotheques-interface/) | Poids gzip de Select2, SelectWoo, Choices, Tom Select, visionneuses, Lottie, AOS, WOW, GSAP |
 | [`regle-universelle-css/`](regle-universelle-css/) | Coût d'un reset et de `box-sizing` posés sur `*` dans un recalcul de 20 000 éléments, trois moteurs |
+| [`rank-math-redirections-et-journal-404/`](rank-math-redirections-et-journal-404/) | Rank Math 1.0.285 : coût de 0, 500 et 5 000 redirections par page, journal des 404 vidé, cache du sitemap et activation par WP-CLI |
 
 ## Principes communs
 

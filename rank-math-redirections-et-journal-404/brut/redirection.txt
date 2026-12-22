@@ -1,0 +1,5 @@
+$ redirection d'une adresse à paramètre
+500 redirections
+HTTP/1.1 301 Moved Permanently
+X-Redirect-By: Rank Math
+Location: http://localhost/nouvelle-7/?utm_source=x

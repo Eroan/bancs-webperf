@@ -1,0 +1,12 @@
+-- extension activée seulement
+mentions de Rank Math dans le HTML : 0
+404 /sitemap_index.xml
+200 /wp-sitemap.xml
+-- constante posée, règles de réécriture non rafraîchies
+mentions de Rank Math dans le HTML : 3
+404 /sitemap_index.xml
+301 /wp-sitemap.xml
+-- constante posée, puis wp rewrite flush
+mentions de Rank Math dans le HTML : 3
+200 /sitemap_index.xml
+301 /wp-sitemap.xml

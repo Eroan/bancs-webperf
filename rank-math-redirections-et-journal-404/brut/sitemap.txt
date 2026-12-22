@@ -1,0 +1,25 @@
+301 -> http://localhost/sitemap_index.xml /sitemap.xml
+301 -> http://localhost/sitemap_index.xml /wp-sitemap.xml
+$ wp rankmath sitemap generate
+Generated sitemap for index, page 1.
+Generated sitemap for post, page 1.
+Generated sitemap for page, page 1.
+Generated sitemap for category, page 1.
+Success: Generated 4 sitemap cache file(s).
+fichiers en cache : 4
+-- présence dans post-sitemap.xml (1 = présent) ; témoin : hello-world 1 ; 
+après écriture SQL : par-sql 0 ; 
+après wp post create : par-sql 0 ; par-cli 0 ; 
+création par l'API REST : HTTP 201
+après l'API REST : par-sql 0 ; par-cli 0 ; par-rest 0 ; 
+après wp post create avec WP_ADMIN (is_admin() vrai) : par-sql 1 ; par-cli 1 ; par-rest 1 ; par-cli-admin 1 ; 
+après un second wp post create : par-cli-admin 1 ; par-cli-2 0 ; 
+après wp rankmath sitemap generate : par-cli-admin 1 ; par-cli-2 1 ; 
+-- blog_public = 0
+<meta name="robots" content="noindex, nofollow"/>
+User-agent: *
+Disallow: /wp-admin/
+Allow: /wp-admin/admin-ajax.php
+
+Sitemap: http://localhost/sitemap_index.xml
+200 /sitemap_index.xml

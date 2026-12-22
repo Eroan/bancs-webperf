@@ -1,0 +1,9 @@
+limite : 100 ; mode : simple
+1 adresses 404 demandées : 1 lignes au journal
+99 adresses 404 demandées : 99 lignes au journal
+100 adresses 404 demandées : 100 lignes au journal
+101 adresses 404 demandées : 1 lignes au journal
+102 adresses 404 demandées : 2 lignes au journal
+200 adresses 404 demandées : 100 lignes au journal
+201 adresses 404 demandées : 1 lignes au journal
+250 adresses 404 demandées : 50 lignes au journal
