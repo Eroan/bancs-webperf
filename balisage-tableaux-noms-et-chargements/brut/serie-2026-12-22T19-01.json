@@ -98,6 +98,20 @@
      "sansScope": 0,
      "fusionnees": 0,
      "affichage": "table"
+    },
+    {
+     "titre": "(sans titre)",
+     "entetes": 3,
+     "sansScope": 2,
+     "fusionnees": 0,
+     "affichage": "table"
+    },
+    {
+     "titre": "Prix de livraison",
+     "entetes": 3,
+     "sansScope": 2,
+     "fusionnees": 0,
+     "affichage": "table"
     }
    ],
    "axe tableaux": [],
@@ -436,6 +450,20 @@
      "sansScope": 0,
      "fusionnees": 0,
      "affichage": "table"
+    },
+    {
+     "titre": "(sans titre)",
+     "entetes": 3,
+     "sansScope": 2,
+     "fusionnees": 0,
+     "affichage": "table"
+    },
+    {
+     "titre": "Prix de livraison",
+     "entetes": 3,
+     "sansScope": 2,
+     "fusionnees": 0,
+     "affichage": "table"
     }
    ],
    "axe tableaux": []
@@ -533,6 +561,20 @@
      "titre": "(sans titre)",
      "entetes": 0,
      "sansScope": 0,
+     "fusionnees": 0,
+     "affichage": "table"
+    },
+    {
+     "titre": "(sans titre)",
+     "entetes": 3,
+     "sansScope": 2,
+     "fusionnees": 0,
+     "affichage": "table"
+    },
+    {
+     "titre": "Prix de livraison",
+     "entetes": 3,
+     "sansScope": 2,
      "fusionnees": 0,
      "affichage": "table"
     }

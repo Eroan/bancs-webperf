@@ -38,7 +38,7 @@ for n, m in R.items():
     att(f'8 {n}', m['importmap une_carte']['b'] == 'b' and m['importmap deux_cartes']['b'] == ('erreur' if n == 'Firefox' else 'b'))
     d, e = m['datalist sans_script'], m['datalist avec_script']; att(f'9 {n}', all(d.values()) and not e['Nice'] and e['Lyon'] and e['vide'])
     att(f'10 {n}', m['text-box']['applique'] and abs(m['text-box']['rogne'] - m['text-box']['repli']) <= 2)
-    att(f'extrait {n}', [x['entetes'] for x in m['controle tableaux']] == [6, 5, 0] and m['axe tableaux'] == [])
+    att(f'extrait {n}', [x['entetes'] for x in m['controle tableaux']] == [6, 5, 0, 3, 3] and [x['titre'] for x in m['controle tableaux']][1:] == ['Ventes par branche', '(sans titre)', '(sans titre)', 'Prix de livraison'] and m['axe tableaux'] == [])
 att('5 PDF', not C['until-found sans_regle']['dans_le_pdf'] and C['until-found avec_regle']['dans_le_pdf'])
 for c in ('avec', 'sans'): att(f'7 témoin {c}', C[f'viewport {c}_initial_scale 0']['echelle'] == 1)
 att('7', C['viewport avec_initial_scale 1000']['echelle'] == 1 and C['viewport sans_initial_scale 1000']['echelle'] < 1)

@@ -64,7 +64,7 @@ async function page(nav, html, options = {}) { courant = html; journal = []; con
   p = await page(nav, doc('<button class="bouton">Écrire</button><br><button class="repli">Écrire</button>', `<style>button{font:16px Arial;border:0}${lire('bouton.css')}.repli{padding:.6em 1.2em;line-height:1.2}</style>`));
   r['text-box'] = await p.evaluate(() => ({ applique: CSS.supports('text-box: trim-both cap alphabetic'), rogne: Math.round(document.querySelector('.bouton').getBoundingClientRect().height * 10) / 10, repli: Math.round(document.querySelector('.repli').getBoundingClientRect().height * 10) / 10 })); r[':heading'] = await p.evaluate(() => CSS.supports('selector(:heading)')); await p.context().close();
   // extrait de console des tableaux
-  p = await page(nav, doc(lire('tableau-simple.html') + lire('tableau-deux-niveaux.html') + '<table><tr><td>a</td></tr></table><table role="presentation"><tr><td>a</td></tr></table>', LECTEUR));
+  p = await page(nav, doc(lire('tableau-simple.html') + lire('tableau-deux-niveaux.html') + '<table><tr><td>a</td></tr></table>' + lire('wp-bloc-tableau.html') + lire('wp-rendu.html') + '<table role="presentation"><tr><td>a</td></tr></table>', LECTEUR));
   r['controle tableaux'] = await p.evaluate(lire('controle-tableaux.js')); r['axe tableaux'] = await violations(p); await p.context().close();
   // 7. viewport (Chrome et WebKit : isMobile n'existe pas sous Firefox)
   if (nom !== 'Firefox') for (const [cas, vp] of [['avec_initial_scale', VP], ['sans_initial_scale', '<meta name="viewport" content="width=device-width">']]) for (const l of [0, 600, 1000]) {
