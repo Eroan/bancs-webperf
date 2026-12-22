@@ -1,0 +1,11 @@
+{
+  "name": "banc-accordeon-et-menu-mobile-natifs",
+  "version": "1.0.0",
+  "description": "Banc : accordéon en <details name> (exclusivité, ancre, texte cherché, impression, titres, défilement) et menu mobile en nav popover (focus, Échap, inert, largeur), Chrome, Firefox et WebKit",
+  "scripts": { "banc": "bash run.sh" },
+  "license": "MIT",
+  "type": "module",
+  "repository": { "type": "git", "url": "https://github.com/Eroan/bancs-webperf.git", "directory": "accordeon-et-menu-mobile-natifs" },
+  "author": "Eroan Boyer (Agence Web Performance)",
+  "dependencies": { "playwright": "1.65.0" }
+}

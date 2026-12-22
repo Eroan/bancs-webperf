@@ -1,0 +1,104 @@
+{
+ "date": "2026-12-22",
+ "versions": {
+  "critical": "9.1.0",
+  "beasties": "0.5.7",
+  "bootstrap": "5.3.9",
+  "playwright": "1.65.0",
+  "chromium": "159.0.8154.113"
+ },
+ "mesures": {
+  "critical, moteur statique": {
+   "octets": 39104,
+   "gzip": 7313,
+   "ms": 135,
+   "ecarts": {
+    "375": 0,
+    "768": 0,
+    "1280": 0,
+    "1440": 0
+   },
+   "exemples": [],
+   "bas_de_page": [
+    ".table",
+    ".accordion",
+    ".pagination",
+    ".form-select"
+   ]
+  },
+  "critical, moteur de rendu (375 et 1440 px)": {
+   "octets": 19315,
+   "gzip": 4643,
+   "ms": 11881,
+   "ecarts": {
+    "375": 17,
+    "768": 10,
+    "1280": 42,
+    "1440": 30
+   },
+   "exemples": [
+    "375 px SECTION.container py-5",
+    "375 px DIV.alert alert-danger d-none",
+    "375 px DIV.row align-items-center g-5"
+   ],
+   "bas_de_page": [
+    ".table"
+   ]
+  },
+  "Beasties": {
+   "octets": 30387,
+   "gzip": 6068,
+   "ms": 43,
+   "ecarts": {
+    "375": 0,
+    "768": 0,
+    "1280": 0,
+    "1440": 0
+   },
+   "exemples": [],
+   "bas_de_page": [
+    ".table",
+    ".accordion",
+    ".pagination",
+    ".form-select"
+   ]
+  },
+  "témoin : feuille entière": {
+   "octets": 232360,
+   "gzip": 30895,
+   "ms": 0,
+   "ecarts": {
+    "375": 0,
+    "768": 0,
+    "1280": 0,
+    "1440": 0
+   },
+   "exemples": [],
+   "bas_de_page": [
+    ".table",
+    ".accordion",
+    ".pagination",
+    ".form-select"
+   ]
+  },
+  "témoin négatif : règles .container retirées du moteur de rendu": {
+   "octets": 19291,
+   "gzip": 4647,
+   "ms": 8381,
+   "ecarts": {
+    "375": 21,
+    "768": 14,
+    "1280": 52,
+    "1440": 40
+   },
+   "exemples": [
+    "375 px DIV.container",
+    "375 px A.navbar-brand",
+    "375 px BUTTON.navbar-toggler"
+   ],
+   "bas_de_page": [
+    ".table"
+   ]
+  }
+ }
+}

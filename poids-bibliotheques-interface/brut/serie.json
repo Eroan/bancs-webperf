@@ -1,0 +1,236 @@
+{
+ "date": "2026-12-22",
+ "mesures": [
+  {
+   "famille": "Liste déroulante",
+   "nom": "Select2 (jQuery requis)",
+   "version": "4.2.0",
+   "fichiers": {
+    "dist/js/select2.min.js": {
+     "octets": 75657,
+     "gzip": 20638
+    },
+    "dist/css/select2.min.css": {
+     "octets": 16478,
+     "gzip": 2173
+    }
+   }
+  },
+  {
+   "famille": "Liste déroulante",
+   "nom": "SelectWoo 1.0.10 livré par WooCommerce (jQuery requis)",
+   "version": "11.4.1",
+   "fichiers": {
+    "js/selectWoo/selectWoo.full.min.js": {
+     "octets": 77854,
+     "gzip": 21808
+    },
+    "css/select2.css": {
+     "octets": 14789,
+     "gzip": 1910
+    }
+   }
+  },
+  {
+   "famille": "Liste déroulante",
+   "nom": "Choices.js",
+   "version": "11.2.4",
+   "fichiers": {
+    "public/assets/scripts/choices.min.js": {
+     "octets": 77326,
+     "gzip": 20807
+    },
+    "public/assets/styles/choices.min.css": {
+     "octets": 10809,
+     "gzip": 2367
+    }
+   }
+  },
+  {
+   "famille": "Liste déroulante",
+   "nom": "Tom Select (complet)",
+   "version": "2.7.0",
+   "fichiers": {
+    "dist/js/tom-select.complete.min.js": {
+     "octets": 52525,
+     "gzip": 17834
+    },
+    "dist/css/tom-select.min.css": {
+     "octets": 7716,
+     "gzip": 2046
+    }
+   }
+  },
+  {
+   "famille": "Visionneuse",
+   "nom": "Fancybox 6",
+   "version": "6.1.15",
+   "fichiers": {
+    "dist/fancybox/fancybox.umd.js": {
+     "octets": 108525,
+     "gzip": 36799
+    },
+    "dist/fancybox/fancybox.css": {
+     "octets": 32711,
+     "gzip": 6352
+    }
+   }
+  },
+  {
+   "famille": "Visionneuse",
+   "nom": "GLightbox",
+   "version": "3.3.1",
+   "fichiers": {
+    "dist/js/glightbox.min.js": {
+     "octets": 56343,
+     "gzip": 15279
+    },
+    "dist/css/glightbox.min.css": {
+     "octets": 13749,
+     "gzip": 2555
+    }
+   }
+  },
+  {
+   "famille": "Visionneuse",
+   "nom": "PhotoSwipe 5 (amorce)",
+   "version": "5.4.4",
+   "fichiers": {
+    "dist/photoswipe-lightbox.esm.min.js": {
+     "octets": 14338,
+     "gzip": 4468
+    },
+    "dist/photoswipe.css": {
+     "octets": 7423,
+     "gzip": 2358
+    }
+   }
+  },
+  {
+   "famille": "Visionneuse",
+   "nom": "PhotoSwipe 5 (cœur, à l'ouverture)",
+   "version": "5.4.4",
+   "fichiers": {
+    "dist/photoswipe.esm.min.js": {
+     "octets": 54270,
+     "gzip": 16391
+    }
+   }
+  },
+  {
+   "famille": "Visionneuse",
+   "nom": "Magnific Popup (jQuery requis)",
+   "version": "1.2.0",
+   "fichiers": {
+    "dist/jquery.magnific-popup.min.js": {
+     "octets": 20735,
+     "gzip": 7419
+    },
+    "dist/magnific-popup.css": {
+     "octets": 6852,
+     "gzip": 1823
+    }
+   }
+  },
+  {
+   "famille": "Animation Lottie",
+   "nom": "lottie-web complet",
+   "version": "5.13.0",
+   "fichiers": {
+    "build/player/lottie.min.js": {
+     "octets": 305704,
+     "gzip": 76122
+    }
+   }
+  },
+  {
+   "famille": "Animation Lottie",
+   "nom": "lottie-web léger (SVG, sans expressions)",
+   "version": "5.13.0",
+   "fichiers": {
+    "build/player/lottie_light.min.js": {
+     "octets": 168394,
+     "gzip": 46460
+    }
+   }
+  },
+  {
+   "famille": "Animation Lottie",
+   "nom": "dotlottie-web (script et moteur WebAssembly)",
+   "version": "0.84.0",
+   "fichiers": {
+    "dist/index.js": {
+     "octets": 164949,
+     "gzip": 32324
+    },
+    "dist/dotlottie-player.wasm": {
+     "octets": 1225695,
+     "gzip": 491712
+    }
+   }
+  },
+  {
+   "famille": "Animation au défilement",
+   "nom": "AOS",
+   "version": "2.3.4",
+   "fichiers": {
+    "dist/aos.js": {
+     "octets": 14690,
+     "gzip": 4696
+    },
+    "dist/aos.css": {
+     "octets": 26053,
+     "gzip": 2198
+    }
+   }
+  },
+  {
+   "famille": "Animation au défilement",
+   "nom": "WOW.js",
+   "version": "2.1.0",
+   "fichiers": {
+    "dist/wow.min.js": {
+     "octets": 4513,
+     "gzip": 1956
+    }
+   }
+  },
+  {
+   "famille": "Animation au défilement",
+   "nom": "Animate.css",
+   "version": "4.1.1",
+   "fichiers": {
+    "animate.min.css": {
+     "octets": 71750,
+     "gzip": 5075
+    }
+   }
+  },
+  {
+   "famille": "Animation au défilement",
+   "nom": "GSAP et ScrollTrigger",
+   "version": "3.15.1",
+   "fichiers": {
+    "dist/gsap.min.js": {
+     "octets": 73357,
+     "gzip": 28448
+    },
+    "dist/ScrollTrigger.min.js": {
+     "octets": 44683,
+     "gzip": 17991
+    }
+   }
+  },
+  {
+   "famille": "Dépendance",
+   "nom": "jQuery",
+   "version": "3.7.1",
+   "fichiers": {
+    "dist/jquery.min.js": {
+     "octets": 87533,
+     "gzip": 30336
+    }
+   }
+  }
+ ]
+}

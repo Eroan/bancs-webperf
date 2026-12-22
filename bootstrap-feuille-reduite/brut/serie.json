@@ -1,0 +1,61 @@
+{
+ "date": "2026-12-22",
+ "versions": {
+  "bootstrap": "5.3.9",
+  "sass": "1.69.7",
+  "lightningcss": "1.32.0",
+  "purgecss": "9.1.0"
+ },
+ "mesures": {
+  "bootstrap.min.css entier": {
+   "octets": 232360,
+   "gzip": 30895,
+   "classes": {
+    "btn-primary (écrite dans le HTML)": true,
+    "show (posée par script, écrite entière)": true,
+    "alert-success (composée : `alert-${type}`)": true,
+    "carousel (absente de la page)": true
+   }
+  },
+  "Sass partiel (composants de la page)": {
+   "octets": 162627,
+   "gzip": 22800,
+   "classes": {
+    "btn-primary (écrite dans le HTML)": true,
+    "show (posée par script, écrite entière)": true,
+    "alert-success (composée : `alert-${type}`)": true,
+    "carousel (absente de la page)": false
+   }
+  },
+  "PurgeCSS sur la feuille entière": {
+   "octets": 31598,
+   "gzip": 6363,
+   "classes": {
+    "btn-primary (écrite dans le HTML)": true,
+    "show (posée par script, écrite entière)": true,
+    "alert-success (composée : `alert-${type}`)": false,
+    "carousel (absente de la page)": false
+   }
+  },
+  "PurgeCSS sur le Sass partiel": {
+   "octets": 30048,
+   "gzip": 6108,
+   "classes": {
+    "btn-primary (écrite dans le HTML)": true,
+    "show (posée par script, écrite entière)": true,
+    "alert-success (composée : `alert-${type}`)": false,
+    "carousel (absente de la page)": false
+   }
+  },
+  "PurgeCSS sur la feuille entière, liste de sûreté /^alert-/": {
+   "octets": 33208,
+   "gzip": 6576,
+   "classes": {
+    "btn-primary (écrite dans le HTML)": true,
+    "show (posée par script, écrite entière)": true,
+    "alert-success (composée : `alert-${type}`)": true,
+    "carousel (absente de la page)": false
+   }
+  }
+ }
+}

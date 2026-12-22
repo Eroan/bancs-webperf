@@ -1,0 +1,149 @@
+{
+ "date": "2026-12-22",
+ "parametres": {
+  "elements": 20000,
+  "passes": 7,
+  "recalculs": 20
+ },
+ "repos": {
+  "chrome": "machine non au repos : 13:14:35 inactivité 76.15 % (consécutifs : 0)\n13:14:58 inactivité 80.0 % (consécutifs : 0)\n13:15:21 inactivité 65.23 % (consécutifs : 0)\n13:15:44 inactivité 73.12 % (consécutifs : 0)\nABANDON : machine jamais au repos en 60 s",
+  "firefox": "machine non au repos : 13:20:06 inactivité 78.29 % (consécutifs : 0)\n13:20:29 inactivité 78.79 % (consécutifs : 0)\n13:20:52 inactivité 80.26 % (consécutifs : 0)\n13:21:15 inactivité 74.32 % (consécutifs : 0)\nABANDON : machine jamais au repos en 60 s",
+  "webkit": "machine non au repos : 13:21:57 inactivité 75.30 % (consécutifs : 0)\n13:22:20 inactivité 76.86 % (consécutifs : 0)\n13:22:43 inactivité 78.59 % (consécutifs : 0)\n13:23:06 inactivité 82.14 % (consécutifs : 0)\nABANDON : machine jamais au repos en 60 s"
+ },
+ "moteurs": {
+  "chrome": "159.0.8154.113",
+  "firefox": "159.0",
+  "webkit": "27.2"
+ },
+ "medianes": {
+  "chrome": {
+   "aucune règle sur *": [
+    21.5,
+    21.9,
+    22.4,
+    21.1,
+    21.7,
+    21.2,
+    21.5
+   ],
+   "* : margin et padding à 0": [
+    21.6,
+    22.7,
+    22.1,
+    21.6,
+    21.6,
+    21.8,
+    21.9
+   ],
+   "*, *::before, *::after : box-sizing": [
+    21.7,
+    22.7,
+    22.1,
+    21.7,
+    21.7,
+    22.5,
+    21.7
+   ],
+   "les deux": [
+    22.1,
+    22.5,
+    22.5,
+    22.4,
+    21.9,
+    22.2,
+    22.1
+   ],
+   "témoin positif : 200 règles à combinateur ~ et sujet *": [
+    3832.4,
+    3847.6,
+    3840.1
+   ]
+  },
+  "firefox": {
+   "aucune règle sur *": [
+    21,
+    21,
+    20,
+    21,
+    21,
+    21,
+    21
+   ],
+   "* : margin et padding à 0": [
+    20,
+    21,
+    21,
+    21,
+    21,
+    20,
+    20
+   ],
+   "*, *::before, *::after : box-sizing": [
+    20,
+    21,
+    21,
+    20,
+    21,
+    21,
+    21
+   ],
+   "les deux": [
+    21,
+    21,
+    21,
+    21,
+    20,
+    21,
+    21
+   ],
+   "témoin positif : 200 règles à combinateur ~ et sujet *": [
+    25,
+    26,
+    26
+   ]
+  },
+  "webkit": {
+   "aucune règle sur *": [
+    37,
+    36,
+    38,
+    37,
+    38,
+    39,
+    40
+   ],
+   "* : margin et padding à 0": [
+    39,
+    38,
+    38,
+    39,
+    40,
+    40,
+    40
+   ],
+   "*, *::before, *::after : box-sizing": [
+    38,
+    39,
+    38,
+    39,
+    39,
+    38,
+    40
+   ],
+   "les deux": [
+    40,
+    41,
+    40,
+    40,
+    41,
+    41,
+    41
+   ],
+   "témoin positif : 200 règles à combinateur ~ et sujet *": [
+    5033,
+    5032,
+    5361
+   ]
+  }
+ }
+}

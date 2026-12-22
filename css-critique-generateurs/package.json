@@ -1,0 +1,11 @@
+{
+  "name": "banc-css-critique-generateurs",
+  "version": "1.0.0",
+  "description": "Banc : CSS critique produit par critical (statique et rendu) et Beasties sur une même page Bootstrap, poids, durée et écarts de géométrie à quatre largeurs",
+  "scripts": { "banc": "bash run.sh" },
+  "license": "MIT",
+  "type": "module",
+  "repository": { "type": "git", "url": "https://github.com/Eroan/bancs-webperf.git", "directory": "css-critique-generateurs" },
+  "author": "Eroan Boyer (Agence Web Performance)",
+  "dependencies": { "playwright": "1.65.0", "critical": "9.1.0", "beasties": "0.5.7", "bootstrap": "5.3.9" }
+}

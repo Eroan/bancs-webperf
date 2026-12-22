@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="fr"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Accordéon</title>
+<style>
+  body { font: 16px/1.5 sans-serif; margin: 0; }
+  .haut { height: 300px; } .bas { height: 3000px; } .long { height: 900px; }
+  .accordeon summary { padding: .75rem 0; cursor: pointer; }
+  .accordeon summary h3 { display: inline; font-size: 1rem; margin: 0; }
+</style>
+<div class="haut">Haut de page</div>
+<div class="accordeon">
+  <details name="faq" id="q1"><summary><h3>Quels délais de livraison ?</h3></summary><p class="long">Réponse une, mot témoin ornithorynque.</p></details>
+  <details name="faq" id="q2"><summary><h3>Comment retourner un article ?</h3></summary><p id="retour">Réponse deux, mot témoin <a href="#x" id="lien2">wapiti</a>.</p></details>
+  <details name="faq" id="q3"><summary><h3>Quels moyens de paiement ?</h3></summary><p>Réponse trois.</p></details>
+</div>
+<details name="deux" id="d1" open><summary>Un</summary><p>un</p></details>
+<details name="deux" id="d2" open><summary>Deux</summary><p>deux</p></details>
+<h3><button type="button" id="b" aria-expanded="false" aria-controls="p">Panneau en bouton</button></h3>
+<div id="p" hidden="until-found"><p id="dansp">Contenu du panneau, mot témoin quetzal.</p></div>
+<div id="cache" hidden><p id="danscache">Contenu masqué simple, mot témoin tamanoir.</p></div>
+<details id="rb"><summary role="button"><h3>Titre sous role button</h3></summary><p>x</p></details>
+<div class="bas"></div>
+<script>
+  const b = document.getElementById('b'), p = document.getElementById('p');
+  b.addEventListener('click', () => { const ouvrir = p.hidden !== false; p.hidden = ouvrir ? false : 'until-found'; b.setAttribute('aria-expanded', ouvrir); });
+  if (location.search.includes('recalage')) document.querySelectorAll('details[name]').forEach((d) => d.addEventListener('toggle', () => {
+    if (d.open && d.getBoundingClientRect().top < 0) d.scrollIntoView({ block: 'start' });
+  }));
+  window.evts = [];
+  p.addEventListener('beforematch', () => { evts.push('beforematch'); b.setAttribute('aria-expanded', 'true'); });
+</script>
+</html>

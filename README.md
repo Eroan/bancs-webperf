@@ -119,6 +119,12 @@ qui en tire chaque chiffre.
 | [`ubuntu-serveur-neuf-controles/`](ubuntu-serveur-neuf-controles/) | Ubuntu et Debian neufs : ordre des fragments `sshd_config.d`, mises à jour automatiques |
 | [`formulaires-wordpress/`](formulaires-wordpress/) | Contact Form 7, WPForms Lite, Fluent Forms, Ninja Forms, Formidable Forms, Forminator et SureForms : poids par page, jeton périmé, courriel refusé, API ou `admin-ajax.php` bloqués, événement de succès |
 | [`multilingue-wordpress/`](multilingue-wordpress/) | Polylang, TranslatePress et GTranslate face à un témoin : fichiers et requêtes SQL ajoutés, `Set-Cookie`, adresse propre, `lang` et `hreflang` de la seconde langue |
+| [`accordeon-et-menu-mobile-natifs/`](accordeon-et-menu-mobile-natifs/) | Accordéon en `<details name>` (exclusivité, saut de page, ancre, fragment de texte, impression) et menu mobile en `<nav popover>` (focus, Échap, `inert`, largeur), Chrome, Firefox et WebKit |
+| [`sticky-et-empilement/`](sticky-et-empilement/) | `position: sticky` qui ne colle pas et `z-index` sans effet : ancêtres et déclarations en cause, Chrome, Firefox et WebKit |
+| [`css-critique-generateurs/`](css-critique-generateurs/) | CSS critique d'une page Bootstrap par critical (statique, rendu) et Beasties : poids et écarts de géométrie à quatre largeurs |
+| [`bootstrap-feuille-reduite/`](bootstrap-feuille-reduite/) | Bootstrap 5.3.9 réduit par Sass partiel et par PurgeCSS : poids, classes composées perdues |
+| [`poids-bibliotheques-interface/`](poids-bibliotheques-interface/) | Poids gzip de Select2, SelectWoo, Choices, Tom Select, visionneuses, Lottie, AOS, WOW, GSAP |
+| [`regle-universelle-css/`](regle-universelle-css/) | Coût d'un reset et de `box-sizing` posés sur `*` dans un recalcul de 20 000 éléments, trois moteurs |
 
 ## Principes communs
 

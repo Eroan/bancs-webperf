@@ -1,0 +1,11 @@
+{
+  "name": "banc-sticky-et-empilement",
+  "version": "1.0.0",
+  "description": "Banc : position sticky qui ne colle pas (causes et témoins) et z-index sans effet (ce qui crée un contexte d empilement, couche supérieure), Chrome, Firefox et WebKit",
+  "scripts": { "banc": "bash run.sh" },
+  "license": "MIT",
+  "type": "module",
+  "repository": { "type": "git", "url": "https://github.com/Eroan/bancs-webperf.git", "directory": "sticky-et-empilement" },
+  "author": "Eroan Boyer (Agence Web Performance)",
+  "dependencies": { "playwright": "1.65.0" }
+}

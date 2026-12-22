@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="fr"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Menu</title>
+<style>
+  body { font: 16px/1.5 sans-serif; margin: 0; }
+  header { display: flex; align-items: center; justify-content: space-between; padding: .5rem 1rem; transform: translateZ(0); }
+  .menu ul { list-style: none; margin: 0; padding: 0; }
+  .menu a, .menu summary { display: block; padding: .75rem 1rem; }
+  @media (width < 64rem) {
+    .menu[popover] { position: fixed; inset: 0 0 0 auto; width: min(20rem, 100%); height: 100dvh; margin: 0; padding: 0; border: 0; overflow-y: auto; overscroll-behavior: contain; }
+    .menu::backdrop { background: rgb(0 0 0 / .5); }
+    html:has(.menu:popover-open) { overflow: hidden; }
+  }
+  @media (width >= 64rem) {
+    .menu[popover] { display: block; position: static; width: auto; margin: 0; padding: 0; border: 0; overflow: visible; }
+    .menu > ul { display: flex; }
+    .burger, .fermer { display: none; }
+  }
+  main { height: 3000px; }
+</style>
+<header>
+  <a href="/" id="logo">Accueil</a>
+  <button type="button" class="burger" id="burger" popovertarget="menu">Menu</button>
+  <nav class="menu" id="menu" popover aria-label="Principale">
+    <button type="button" class="fermer" id="fermer" popovertarget="menu" popovertargetaction="hide">Fermer</button>
+    <ul>
+      <li><a href="#contenu" id="m1">Boutique</a></li>
+      <li><details name="sous-menu" id="sm"><summary id="sms">Services</summary><ul><li><a href="#a" id="m2">Audit</a></li><li><a href="#b" id="m3">Suivi</a></li></ul></details></li>
+      <li><a href="#c" id="m4">Contact</a></li>
+    </ul>
+  </nav>
+</header>
+<main id="contenu"><p><a href="#x" id="lienpage">Lien de la page</a></p></main>
+<footer><a href="#y" id="lienpied">Pied</a></footer>
+<script>
+  if (!location.search.includes('sans-script')) {
+    const menu = document.getElementById('menu'), large = matchMedia('(width >= 64rem)');
+    const dehors = document.querySelectorAll('main, footer, #logo');
+    menu.addEventListener('toggle', (e) => dehors.forEach((el) => { el.inert = e.newState === 'open'; }));
+    menu.addEventListener('click', (e) => { if (e.target.closest('a')) menu.hidePopover(); });
+    large.addEventListener('change', () => { if (menu.matches(':popover-open')) menu.hidePopover(); });
+  }
+</script>
+</html>

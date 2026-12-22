@@ -1,0 +1,11 @@
+{
+  "name": "banc-regle-universelle-css",
+  "version": "1.0.0",
+  "description": "Banc : coût du sélecteur universel (reset et box-sizing sur *) dans un recalcul de style complet de 20 000 éléments, Chrome, Firefox et WebKit",
+  "scripts": { "banc": "bash run.sh" },
+  "license": "MIT",
+  "type": "module",
+  "repository": { "type": "git", "url": "https://github.com/Eroan/bancs-webperf.git", "directory": "regle-universelle-css" },
+  "author": "Eroan Boyer (Agence Web Performance)",
+  "dependencies": { "playwright": "1.65.0" }
+}

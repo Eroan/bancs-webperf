@@ -1,0 +1,11 @@
+{
+  "name": "banc-bootstrap-feuille-reduite",
+  "version": "1.0.0",
+  "description": "Banc : réduire la feuille de Bootstrap 5.3.9 (Sass partiel, PurgeCSS avec et sans liste de sûreté), poids et classes composées perdues",
+  "scripts": { "banc": "bash run.sh" },
+  "license": "MIT",
+  "type": "module",
+  "repository": { "type": "git", "url": "https://github.com/Eroan/bancs-webperf.git", "directory": "bootstrap-feuille-reduite" },
+  "author": "Eroan Boyer (Agence Web Performance)",
+  "dependencies": { "bootstrap": "5.3.9", "purgecss": "9.1.0", "sass": "1.69.7", "lightningcss": "1.32.0" }
+}
