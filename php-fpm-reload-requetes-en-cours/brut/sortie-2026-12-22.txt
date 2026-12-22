@@ -1,0 +1,19 @@
+### 1. paquet
+PHP 8.4.29 (fpm-fcgi) (built: Dec 17 2026 07:02:15) (NTS)
+82:;process_control_timeout = 0
+Type=notify
+ExecStart=/usr/sbin/php-fpm8.4 --nodaemonize --fpm-config /etc/php/8.4/fpm/php-fpm.conf
+ExecReload=/bin/kill -USR2 $MAINPID
+### 2. defaut du paquet (process_control_timeout = 0)
+avant   : scripts=2 start=1797937491 hits=1 pid=6340
+temoin sans reload : LONGUE TERMINEE
+longue pendant reload : [] en 1.507474459 s
+apres   : scripts=1 start=1797937501 hits=0 pid=6372 (reponse apres 0 s)
+### 3. delai pose (process_control_timeout = 10s)
+avant   : scripts=2 start=1797937503 hits=1 pid=6381
+temoin sans reload : LONGUE TERMINEE
+longue pendant reload : [LONGUE TERMINEE] en 6.009818447 s
+apres   : scripts=1 start=1797937517 hits=0 pid=6413 (reponse apres 5 s)
+### 4. valeurs lues
+[22-Dec-2026 11:05:18] NOTICE: 	process_control_timeout = 10s
+### fin

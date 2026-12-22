@@ -1,0 +1,74 @@
+1.9.6
+
+
+### 1. reconnaître le serveur
+server: LiteSpeed
+SAPI litespeed ; SERVER_SOFTWARE LiteSpeed ; LSWS_EDITION Openlitespeed 1.9.6 ; uri /index.php
+
+### 2. .htaccess posé puis modifié sans redémarrage
+/regle sans .htaccess                                      attendu 404            obtenu 404
+/regle, .htaccess créé, pas de redémarrage              attendu ?              obtenu 200
+/regle, après redémarrage doux                           attendu 200            obtenu 200 cible.txt
+/regle, .htaccess modifié, pas de redémarrage            attendu cible.txt      obtenu cible2.txt
+/regle, 10 s plus tard                                     attendu cible.txt      obtenu cible.txt
+/regle, après redémarrage doux                           attendu cible2.txt     obtenu cible2.txt
+/sous/interdit, .htaccess de sous-dossier ajouté à chaud attendu ?              obtenu 403
+/sous/interdit, après redémarrage                        attendu 403            obtenu 403
+
+### 3. directives autres que mod_rewrite
+RewriteBase + cible relative                               attendu ?              obtenu 200
+RewriteRule [F] sur uploads/x.php                          attendu 403            obtenu 403
+témoin uploads/x.jpg                                      attendu 200            obtenu 200
+Redirect 301 (mod_alias)                                   attendu ?              obtenu 404
+ErrorDocument 404                                          attendu ?              obtenu 404 <!DOCTYPE html><html style="height:100%
+Header set X-Essai (mod_headers)                           attendu ?              obtenu 
+ExpiresByType image/png 1 an                               attendu ?              obtenu cache-control: public, max-age=604800|expires: Tue, 29 Dec 2026 11:55:03 GMT
+FilesMatch .json Require all denied                        attendu ?              obtenu 200
+Files note.txt Deny from all                               attendu ?              obtenu 200
+php_value upload_max_filesize 99M                          attendu ?              obtenu 1024M
+témoin : fichier .htaccess lui-même                      attendu 403 ou 404     obtenu 403
+      4 [45] [PlainConf] [context:/] rewrite [] add rules [rewritefile .htaccess]
+      4 [208] [PlainConf] [context:/] rewrite [] add rules [rewritefile .htaccess]
+      4 [180] [PlainConf] [context:/] rewrite [] add rules [rewritefile .htaccess]
+      4 [151] [PlainConf] [context:/] rewrite [] add rules [rewritefile .htaccess]
+      4 [117] [PlainConf] [context:/] rewrite [] add rules [rewritefile .htaccess]
+      2 [215] Invalid rewrite directive: Require all denied
+      1 [73] RewriteFile [.htaccess] parsed, return -1.
+      1 [73] Rewrite file [/var/www/vhosts/localhost/html/.htaccess] can not open: No such file or directory.
+
+### 4. lsphp et OPcache
+pid 275 ; parent 241 ; scripts 2 ; démarré 1797940503 ; revalidate 2 ; validate 1
+pid 278 ; parent 241 ; scripts 2 ; démarré 1797940503 ; revalidate 2 ; validate 1
+ubuntu        97       1 lsphp
+ubuntu        98      97 lsphp
+root         208       1 openlitespeed (lshttpd - main)
+root         209     208 openlitespeed (lscgid)
+lswrkr       210     208 openlitespeed (lshttpd - #01)
+lswrkr       211     208 openlitespeed (lshttpd - #02)
+lswrkr       212     208 openlitespeed (lshttpd - #03)
+lswrkr       213     208 openlitespeed (lshttpd - #04)
+lswrkr       214     208 openlitespeed (lshttpd - #05)
+lswrkr       215     208 openlitespeed (lshttpd - #06)
+lswrkr       216     208 openlitespeed (lshttpd - #07)
+lswrkr       217     208 openlitespeed (lshttpd - #08)
+nobody       241     209 lsphp
+nobody       242     241 lsphp
+nobody       275     241 lsphp
+nobody       278     241 lsphp
+pid 275 ; parent 241 ; scripts 3 ; démarré 1797940503 ; revalidate 2 ; validate 1
+requête PHP de 6 s, redémarrage doux à 1,5 s : HTTP 200
+pid 242 ; parent 241 ; scripts 3 ; démarré 1797940503 ; revalidate 2 ; validate 1
+-- détacher les PHP : touch de /usr/local/lsws/admin/tmp/.lsphp_restart.txt
+pid 321 ; parent 319 ; scripts 1 ; démarré 1797940514 ; revalidate 2 ; validate 1
+pid 324 ; parent 319 ; scripts 1 ; démarré 1797940514 ; revalidate 2 ; validate 1
+
+### 5. plus de scripts lents que de places
+requête 2 : 200 en 1.006629 s
+requête 4 : 200 en 1.014760 s
+requête 1 : 200 en 1.006652 s
+requête 3 : 200 en 1.017144 s
+2026-12-22 11:55:04.812389 [NOTICE] [299] [config:server:python] 'Process Limit' probably is too low, adjust the limit to: 520.
+2026-12-22 11:55:04.812392 [NOTICE] [299] [config:server:nodejs] 'Process Limit' probably is too low, adjust the limit to: 520.
+2026-12-22 11:55:16.770095 [NOTICE] [342] The maximum number of file descriptor limit is set to 1048576.
+2026-12-22 11:55:16.770220 [NOTICE] [342] [config:server:python] 'Process Limit' probably is too low, adjust the limit to: 520.
+2026-12-22 11:55:16.770223 [NOTICE] [342] [config:server:nodejs] 'Process Limit' probably is too low, adjust the limit to: 520.

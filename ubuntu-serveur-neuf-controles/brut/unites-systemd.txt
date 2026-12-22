@@ -1,0 +1,49 @@
+== Ubuntu 24.04.5 LTS
+-- mysql-server-8.0_8.0.46-0ubuntu0.24.04.6_arm64.deb
+/usr/lib/systemd/system/mysql.service: Restart=on-failure LimitNOFILE=10000
+log_error = /var/log/mysql/error.log|max_binlog_size   = 100M
+-- mariadb-server_1%3a10.11.14-0ubuntu0.24.04.1_arm64.deb
+/usr/lib/systemd/system/mysqld.service: Restart=on-abnormal RestartSec=5s TasksMax=99% LimitNOFILE=32768
+/usr/lib/systemd/system/mysql.service: Restart=on-abnormal RestartSec=5s TasksMax=99% LimitNOFILE=32768
+/usr/lib/systemd/system/mariadb@.service: Restart=on-abnormal RestartSec=5s TasksMax=99% LimitNOFILE=32768
+/usr/lib/systemd/system/mariadb.service: Restart=on-abnormal RestartSec=5s TasksMax=99% LimitNOFILE=32768
+expire_logs_days        = 10
+-- php8.3-fpm_8.3.6-0ubuntu0.24.04.15_arm64.deb
+/usr/lib/systemd/system/php8.3-fpm.service: 
+
+-- nginx-common_1.24.0-2ubuntu7.23_all.deb
+/usr/lib/systemd/system/nginx.service: 
+
+-- nginx_1.24.0-2ubuntu7.23_arm64.deb
+
+-- apache2_2.4.58-1ubuntu8.21_arm64.deb
+/usr/lib/systemd/system/apache2.service: Restart=on-abort
+/usr/lib/systemd/system/apache2@.service: Restart=on-abort
+
+-- redis-server_5%3a7.0.15-1ubuntu0.24.04.6_arm64.deb
+/usr/lib/systemd/system/redis-server.service: Restart=always LimitNOFILE=65535
+/usr/lib/systemd/system/redis-server@.service: Restart=always LimitNOFILE=65535
+
+== Debian GNU/Linux 13 (trixie)
+-- mariadb-server_1%3a11.8.9+ds-0+deb13u1_arm64.deb
+/usr/lib/systemd/system/mysqld.service: Restart=on-abnormal RestartSec=5s TasksMax=99% LimitNOFILE=32768
+/usr/lib/systemd/system/mysql.service: Restart=on-abnormal RestartSec=5s TasksMax=99% LimitNOFILE=32768
+/usr/lib/systemd/system/mariadb@.service: Restart=on-abnormal RestartSec=5s TasksMax=99% LimitNOFILE=32768
+/usr/lib/systemd/system/mariadb.service: Restart=on-abnormal RestartSec=5s TasksMax=99% LimitNOFILE=32768
+expire_logs_days        = 10
+-- php8.4-fpm_8.4.29-1~deb13u1_arm64.deb
+/usr/lib/systemd/system/php8.4-fpm.service: Restart=on-failure
+
+-- nginx-common_1.26.3-3+deb13u12_all.deb
+/usr/lib/systemd/system/nginx.service: 
+
+-- nginx_1.26.3-3+deb13u12_arm64.deb
+
+-- apache2_2.4.72-1~deb13u1_arm64.deb
+/usr/lib/systemd/system/apache2.service: Restart=on-abort
+/usr/lib/systemd/system/apache2@.service: Restart=on-abort
+
+-- redis-server_5%3a8.0.2-3+deb13u3_arm64.deb
+/usr/lib/systemd/system/redis-server.service: Restart=always LimitNOFILE=65535
+/usr/lib/systemd/system/redis-server@.service: Restart=always LimitNOFILE=65535
+

@@ -1,0 +1,10 @@
+Server version: Apache/2.4.69 (Unix)
+AH00558: httpd: Could not reliably determine the server's fully qualified domain name, using 172.17.0.2. Set the 'ServerName' directive globally to suppress this message
+Syntax OK
+AH00558: httpd: Could not reliably determine the server's fully qualified domain name, using 172.17.0.2. Set the 'ServerName' directive globally to suppress this message
+/a.css : HTTP/1.1 200 OK | STATIQUE
+/un-article/ : HTTP/1.1 200 OK | ACCUEIL
+/index.php : HTTP/1.1 200 OK | ACCUEIL
+AH00558: httpd: Could not reliably determine the server's fully qualified domain name, using 172.17.0.2. Set the 'ServerName' directive globally to suppress this message
+temoin AllowOverride All, .htaccess invalide :
+HTTP/1.1 500 Internal Server Error

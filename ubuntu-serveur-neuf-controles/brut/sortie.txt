@@ -1,0 +1,37 @@
+################ Ubuntu 24.04.5 LTS
+### 1. paquet : OpenSSH_9.6p1 Ubuntu-3ubuntu13.20, OpenSSL 3.0.13 30 Jan 2024 ; kbdinteractiveauthentication no|passwordauthentication yes|permitrootlogin without-password
+### 2. fragment 99- après un 50-cloud-init.conf qui dit yes (attendu : yes, première valeur retenue)
+kbdinteractiveauthentication no|passwordauthentication yes|permitrootlogin no
+### 3. le même en 10- (attendu : no)
+kbdinteractiveauthentication no|passwordauthentication no|permitrootlogin no
+### 4. no en fin de sshd_config, yes dans le fragment (attendu : yes)
+kbdinteractiveauthentication no|passwordauthentication yes|permitrootlogin without-password
+### 5. mises à jour automatiques
+APT::Periodic::Update-Package-Lists "1";
+APT::Periodic::Unattended-Upgrade "1";
+Unattended-Upgrade::Allowed-Origins "";
+Unattended-Upgrade::Allowed-Origins:: "${distro_id}:${distro_codename}";
+Unattended-Upgrade::Allowed-Origins:: "${distro_id}:${distro_codename}-security";
+Unattended-Upgrade::Allowed-Origins:: "${distro_id}ESMApps:${distro_codename}-apps-security";
+Unattended-Upgrade::Allowed-Origins:: "${distro_id}ESM:${distro_codename}-infra-security";
+/usr/bin/dpkg --status-fd 9 --no-triggers --configure zlib1g:arm64 
+/usr/bin/dpkg --status-fd 9 --configure --pending 
+sortie de l'essai à blanc : 0
+################ Debian GNU/Linux 13 (trixie)
+### 1. paquet : OpenSSH_10.0p2 Debian-7+deb13u4, OpenSSL 3.5.10 1 Dec 2026 ; kbdinteractiveauthentication no|passwordauthentication yes|permitrootlogin without-password
+### 2. fragment 99- après un 50-cloud-init.conf qui dit yes (attendu : yes, première valeur retenue)
+kbdinteractiveauthentication no|passwordauthentication yes|permitrootlogin no
+### 3. le même en 10- (attendu : no)
+kbdinteractiveauthentication no|passwordauthentication no|permitrootlogin no
+### 4. no en fin de sshd_config, yes dans le fragment (attendu : yes)
+kbdinteractiveauthentication no|passwordauthentication yes|permitrootlogin without-password
+### 5. mises à jour automatiques
+APT::Periodic::Update-Package-Lists "1";
+APT::Periodic::Unattended-Upgrade "1";
+Unattended-Upgrade::Origins-Pattern "";
+Unattended-Upgrade::Origins-Pattern:: "origin=Debian,codename=${distro_codename},label=Debian";
+Unattended-Upgrade::Origins-Pattern:: "origin=Debian,codename=${distro_codename},label=Debian-Security";
+Unattended-Upgrade::Origins-Pattern:: "origin=Debian,codename=${distro_codename}-security,label=Debian-Security";
+/usr/bin/dpkg --status-fd 9 --no-triggers --configure base-files:arm64 
+/usr/bin/dpkg --status-fd 9 --configure --pending 
+sortie de l'essai à blanc : 0

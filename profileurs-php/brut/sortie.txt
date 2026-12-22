@@ -1,0 +1,44 @@
+### 1. paquets Debian 13
+php8.4-excimer 1.2.3-1
+php8.4-xdebug 3.4.5-3
+
+### 2. Excimer
+sans cookie : 200 en 0.307741 s, profils : 0
+cookie faux : 200 en 0.321595 s, profils : 0
+avec cookie : 200 en 0.306419 s, profils : 1
+fonction en haut de pile, part du profil : attend 99 %, calcule 1 %, petite 0 %, {closure:/var/www/excimer.php(8)} 0 %
+
+### 3. Xdebug en profil, sur déclencheur
+[22-Dec-2026 12:03:35] NOTICE: PHP message: PHP Warning:  JIT is incompatible with third party extensions that override zend_execute_ex(). JIT disabled. in Unknown on line 0
+réglages dans le pool (php_admin_value), cookie XDEBUG_TRIGGER : 200 en 0.331425 s, fichiers : 0
+[22-Dec-2026 12:03:37] NOTICE: PHP message: PHP Warning:  JIT is incompatible with third party extensions that override zend_execute_ex(). JIT disabled. in Unknown on line 0
+-- réglages dans mods-available/xdebug.ini
+sans déclencheur : 200 en 0.322505 s, fichiers : 0
+avec cookie XDEBUG_PROFILE : 200 en 0.411006 s, fichiers : 1
+avec cookie XDEBUG_TRIGGER : 200 en 0.403191 s, fichiers : 2
+cookie faux : 200 en 0.319113 s, fichiers : 2
+116 cachegrind.out.1015.gz
+128 cachegrind.out.1016.gz
+
+### 4. SPX compilé
+Installing SPX web UI to: /usr/share/misc/php-spx/assets/web-ui
+spx 0.4.22
+sans cookie : 200 en 0.309183 s, rapports : 0
+avec cookie : 200 en 0.322094 s, rapports : 1
+interface : 200 en 0.000385 s ; <title>SPX Control Panel
+interface, clé fausse : 200 en 0.302816 s ; ok
+ok
+*** SPX Report ***
+Global stats:
+  Called functions    :   200.0K
+  Distinct functions  :        4
+  Wall time           :  321.8ms
+  ZE memory usage     :   47.8KB
+Flat profile:
+ Wall time           | ZE memory usage     |
+ Inc.     | *Exc.    | Inc.     | Exc.     | Called   | Function
+----------+----------+----------+----------+----------+----------
+  306.4ms |  306.4ms |       0B |       0B |        1 | attend
+    8.2ms |    4.1ms |       0B |       0B |        1 | calcule
+    4.1ms |    4.1ms |       0B |       0B |   200.0K | petite
+  314.7ms |   83.9us |      32B |      32B |        1 | /var/www/b/index.php

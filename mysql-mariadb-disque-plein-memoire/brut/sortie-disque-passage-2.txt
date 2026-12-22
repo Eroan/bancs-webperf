@@ -1,0 +1,30 @@
+
+################ mariadb:11.4
+11.4.14-MariaDB-ubu2404-log
+### 1. disque rempli par des insertions de 1 Mo (binlog compris)
+unable to upgrade to tcp, received 409
+insertion n°2 : code  (124 : sans réponse en 12 s)
+lecture : code 
+SHOW BINARY LOGS : code 
+PURGE BINARY LOGS : code 
+The information page at https://mariadb.com/docs/server/reference/product-development/mariadb-fault-finding/how-to-produce-a-full-stack-trace-for-mariadbd
+### 2. 30 Mo libérés à côté de la base (fichier étranger supprimé)
+première insertion acceptée après 100 s : code 
+FLUSH puis PURGE BINARY LOGS : code 
+
+################ mysql:8.4
+8.4.13
+### 1. disque rempli par des insertions de 1 Mo (binlog compris)
+insertion n°4 : code 124 (124 : sans réponse en 12 s)
+tmpfs           620M  620M     0 100% /var/lib/mysql
+184
+lecture : code 0
+SHOW BINARY LOGS : code 124
+PURGE BINARY LOGS : code 124
+2026-12-22T12:06:18.833626Z 15 [ERROR] [MY-000035] [Server] Disk is full writing './binlog.000002' (OS errno 28 - No space left on device). Waiting for someone to free space... Retry in 60 secs. Message reprinted in 600 secs.
+2026-12-22T12:06:38.725939Z 18 [ERROR] [MY-000035] [Server] Disk is full writing './binlog.~rec~' (OS errno 28 - No space left on device). Waiting for someone to free space... Retry in 60 secs. Message reprinted in 600 secs.
+### 2. 30 Mo libérés à côté de la base (fichier étranger supprimé)
+première insertion acceptée après 106 s : code 124
+FLUSH puis PURGE BINARY LOGS : code 124
+tmpfs           620M  620M     0 100% /var/lib/mysql
+

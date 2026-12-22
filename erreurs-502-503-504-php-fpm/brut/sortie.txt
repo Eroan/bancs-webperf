@@ -1,0 +1,245 @@
+nginx version: nginx/1.26.3 ; Server version: Apache/2.4.72 (Debian) ; PHP 8.4.29 (fpm-fcgi) (built: Dec 17 2026 07:02:15) (NTS)
+
+### 1. témoin
+nginx : 200 en 0.001420 s
+Apache : 200 en 0.000943 s
+-- journal nginx
+-- journal Apache
+-- journal PHP-FPM
+[22-Dec-2026 12:02:16] NOTICE: systemd monitor interval set to 10000ms
+
+### 2. script de 5 s, délai du serveur web 3 s
+nginx : 504 en 3.006725 s
+Apache : 504 en 3.010538 s
+-- journal nginx
+2026/12/22 12:02:22 [error] 77#77: *3 upstream timed out (110: Connection timed out) while reading response header from upstream, client: 127.0.0.1, server: , request: "GET /?cas=lent HTTP/1.1", upstream: "fastcgi://unix:/run/php/b.sock", host: "127.0.0.1"
+-- journal Apache
+[Tue Dec 22 12:02:25.053762 2026] [proxy_fcgi:error] [pid 92:tid 96] (70007)The timeout specified has expired: [client 127.0.0.1:43690] AH01075: Error dispatching request to :8080: (polling)
+-- journal PHP-FPM
+[22-Dec-2026 12:02:16] NOTICE: systemd monitor interval set to 10000ms
+
+### 3. worker tué par SIGKILL
+nginx : 502 en 0.001631 s
+Apache : 503 en 0.001085 s
+-- journal nginx
+2026/12/22 12:02:25 [error] 78#78: *5 recv() failed (104: Connection reset by peer) while reading response header from upstream, client: 127.0.0.1, server: , request: "GET /?cas=tue HTTP/1.1", upstream: "fastcgi://unix:/run/php/b.sock:", host: "127.0.0.1"
+-- journal Apache
+[Tue Dec 22 12:02:25.373089 2026] [proxy_fcgi:error] [pid 92:tid 99] [client 127.0.0.1:43700] AH01067: Failed to read FastCGI header
+[Tue Dec 22 12:02:25.373121 2026] [proxy_fcgi:error] [pid 92:tid 99] (104)Connection reset by peer: [client 127.0.0.1:43700] AH01075: Error dispatching request to :8080: 
+-- journal PHP-FPM
+[22-Dec-2026 12:02:16] NOTICE: systemd monitor interval set to 10000ms
+[22-Dec-2026 12:02:25] WARNING: [pool www] child 64 exited on signal 9 (SIGKILL) after 8.809497 seconds from start
+[22-Dec-2026 12:02:25] NOTICE: [pool www] child 170 started
+[22-Dec-2026 12:02:25] WARNING: [pool www] child 65 exited on signal 9 (SIGKILL) after 8.813861 seconds from start
+[22-Dec-2026 12:02:25] NOTICE: [pool www] child 173 started
+
+### 4. 12 Ko d'en-têtes de réponse
+nginx : 502 en 0.000586 s
+Apache : 200 en 0.000726 s
+-- journal nginx
+2026/12/22 12:02:25 [error] 81#81: *7 upstream sent too big header while reading response header from upstream, client: 127.0.0.1, server: , request: "GET /?cas=entetes HTTP/1.1", upstream: "fastcgi://unix:/run/php/b.sock:", host: "127.0.0.1"
+-- journal Apache
+-- journal PHP-FPM
+[22-Dec-2026 12:02:16] NOTICE: systemd monitor interval set to 10000ms
+[22-Dec-2026 12:02:25] WARNING: [pool www] child 64 exited on signal 9 (SIGKILL) after 8.809497 seconds from start
+[22-Dec-2026 12:02:25] NOTICE: [pool www] child 170 started
+[22-Dec-2026 12:02:25] WARNING: [pool www] child 65 exited on signal 9 (SIGKILL) after 8.813861 seconds from start
+[22-Dec-2026 12:02:25] NOTICE: [pool www] child 173 started
+
+### 5. mémoire épuisée
+nginx : 500 en 0.016004 s
+Apache : 500 en 0.016339 s
+-- journal nginx
+2026/12/22 12:02:26 [error] 79#79: *9 FastCGI sent in stderr: "PHP message: PHP Fatal error:  Allowed memory size of 134217728 bytes exhausted (tried to allocate 2097152 bytes) in /var/www/b/index.php on line 7" while reading response header from upstream, client: 127.0.0.1, server: , request: "GET /?cas=memoire HTTP/1.1", upstream: "fastcgi://unix:/run/php/b.sock:", host: "127.0.0.1"
+-- journal Apache
+[Tue Dec 22 12:02:26.043982 2026] [proxy_fcgi:error] [pid 92:tid 102] [client 127.0.0.1:43712] AH01071: Got error 'PHP message: PHP Fatal error:  Allowed memory size of 134217728 bytes exhausted (tried to allocate 2097152 bytes) in /var/www/b/index.php on line 7'
+-- journal PHP-FPM
+[22-Dec-2026 12:02:16] NOTICE: systemd monitor interval set to 10000ms
+[22-Dec-2026 12:02:25] WARNING: [pool www] child 64 exited on signal 9 (SIGKILL) after 8.809497 seconds from start
+[22-Dec-2026 12:02:25] NOTICE: [pool www] child 170 started
+[22-Dec-2026 12:02:25] WARNING: [pool www] child 65 exited on signal 9 (SIGKILL) after 8.813861 seconds from start
+[22-Dec-2026 12:02:25] NOTICE: [pool www] child 173 started
+
+### 6. max_execution_time
+nginx : 500 en 1.006199 s
+Apache : 500 en 1.000873 s
+-- journal nginx
+2026/12/22 12:02:27 [error] 83#83: *11 FastCGI sent in stderr: "PHP message: PHP Fatal error:  Maximum execution time of 1 second exceeded in /var/www/b/index.php on line 8" while reading response header from upstream, client: 127.0.0.1, server: , request: "GET /?cas=cpu HTTP/1.1", upstream: "fastcgi://unix:/run/php/b.sock:", host: "127.0.0.1"
+-- journal Apache
+[Tue Dec 22 12:02:28.371615 2026] [proxy_fcgi:error] [pid 92:tid 104] [client 127.0.0.1:43718] AH01071: Got error 'PHP message: PHP Fatal error:  Maximum execution time of 1 second exceeded in /var/www/b/index.php on line 8'
+-- journal PHP-FPM
+[22-Dec-2026 12:02:16] NOTICE: systemd monitor interval set to 10000ms
+[22-Dec-2026 12:02:25] WARNING: [pool www] child 64 exited on signal 9 (SIGKILL) after 8.809497 seconds from start
+[22-Dec-2026 12:02:25] NOTICE: [pool www] child 170 started
+[22-Dec-2026 12:02:25] WARNING: [pool www] child 65 exited on signal 9 (SIGKILL) after 8.813861 seconds from start
+[22-Dec-2026 12:02:25] NOTICE: [pool www] child 173 started
+
+### 7. request_terminate_timeout = 2s, script de 5 s
+nginx : 502 en 2.655796 s
+Apache : 503 en 2.003352 s
+-- journal nginx
+2026/12/22 12:02:32 [error] 84#84: *13 recv() failed (104: Connection reset by peer) while reading response header from upstream, client: 127.0.0.1, server: , request: "GET /?cas=lent HTTP/1.1", upstream: "fastcgi://unix:/run/php/b.sock:", host: "127.0.0.1"
+-- journal Apache
+[Tue Dec 22 12:02:34.579315 2026] [proxy_fcgi:error] [pid 93:tid 110] [client 127.0.0.1:42986] AH01067: Failed to read FastCGI header
+[Tue Dec 22 12:02:34.579378 2026] [proxy_fcgi:error] [pid 93:tid 110] (104)Connection reset by peer: [client 127.0.0.1:42986] AH01075: Error dispatching request to :8080: 
+-- journal PHP-FPM
+[22-Dec-2026 12:02:29] NOTICE: systemd monitor interval set to 10000ms
+[22-Dec-2026 12:02:32] WARNING: [pool www] child 216, script '/var/www/b/index.php' (request: "GET /index.php?cas=lent") execution timed out (2.654261 sec), terminating
+[22-Dec-2026 12:02:32] WARNING: [pool www] child 216 exited on signal 15 (SIGTERM) after 3.366566 seconds from start
+[22-Dec-2026 12:02:32] NOTICE: [pool www] child 222 started
+[22-Dec-2026 12:02:34] WARNING: [pool www] child 217, script '/var/www/b/index.php' (request: "GET /index.php?cas=lent") execution timed out (2.001631 sec), terminating
+[22-Dec-2026 12:02:34] WARNING: [pool www] child 217 exited on signal 15 (SIGTERM) after 5.376305 seconds from start
+[22-Dec-2026 12:02:34] NOTICE: [pool www] child 224 started
+
+### 8. pm.max_children = 2, 4 requêtes simultanées de 1 s
+nginx n°1 : 200 en 1.006479 s
+nginx n°4 : 200 en 1.015917 s
+nginx n°2 : 200 en 2.022739 s
+nginx n°3 : 200 en 2.025085 s
+-- journal nginx
+-- journal Apache
+-- journal PHP-FPM
+[22-Dec-2026 12:02:35] NOTICE: systemd monitor interval set to 10000ms
+-- même charge en pm = dynamic
+nginx n°1 : 200 en 2.018383 s
+nginx n°2 : 200 en 2.305720 s
+nginx n°6 : 504 en 3.005482 s
+nginx n°5 : 504 en 3.005312 s
+nginx n°3 : 504 en 3.007404 s
+nginx n°4 : 504 en 3.007364 s
+-- journal nginx
+2026/12/22 12:02:42 [error] 76#76: *27 upstream timed out (110: Connection timed out) while reading response header from upstream, client: 127.0.0.1, server: , request: "GET /?cas=lent&s=2 HTTP/1.1", upstream: "fastcgi://unix:/run/php/b.sock", host: "127.0.0.1"
+2026/12/22 12:02:42 [error] 76#76: *29 upstream timed out (110: Connection timed out) while reading response header from upstream, client: 127.0.0.1, server: , request: "GET /?cas=lent&s=2 HTTP/1.1", upstream: "fastcgi://unix:/run/php/b.sock", host: "127.0.0.1"
+2026/12/22 12:02:42 [error] 76#76: *31 upstream timed out (110: Connection timed out) while reading response header from upstream, client: 127.0.0.1, server: , request: "GET /?cas=lent&s=2 HTTP/1.1", upstream: "fastcgi://unix:/run/php/b.sock", host: "127.0.0.1"
+2026/12/22 12:02:42 [error] 76#76: *32 upstream timed out (110: Connection timed out) while reading response header from upstream, client: 127.0.0.1, server: , request: "GET /?cas=lent&s=2 HTTP/1.1", upstream: "fastcgi://unix:/run/php/b.sock", host: "127.0.0.1"
+-- journal Apache
+-- journal PHP-FPM
+[22-Dec-2026 12:02:38] NOTICE: systemd monitor interval set to 10000ms
+[22-Dec-2026 12:02:41] WARNING: [pool www] server reached pm.max_children setting (2), consider raising it
+-- même charge en pm = ondemand
+nginx n°4 : 200 en 2.011943 s
+nginx n°5 : 200 en 2.012397 s
+nginx n°1 : 504 en 3.002001 s
+nginx n°2 : 504 en 3.004435 s
+nginx n°3 : 504 en 2.999812 s
+nginx n°6 : 504 en 3.005984 s
+-- journal nginx
+2026/12/22 12:02:42 [error] 76#76: *27 upstream timed out (110: Connection timed out) while reading response header from upstream, client: 127.0.0.1, server: , request: "GET /?cas=lent&s=2 HTTP/1.1", upstream: "fastcgi://unix:/run/php/b.sock", host: "127.0.0.1"
+2026/12/22 12:02:42 [error] 76#76: *29 upstream timed out (110: Connection timed out) while reading response header from upstream, client: 127.0.0.1, server: , request: "GET /?cas=lent&s=2 HTTP/1.1", upstream: "fastcgi://unix:/run/php/b.sock", host: "127.0.0.1"
+2026/12/22 12:02:42 [error] 76#76: *31 upstream timed out (110: Connection timed out) while reading response header from upstream, client: 127.0.0.1, server: , request: "GET /?cas=lent&s=2 HTTP/1.1", upstream: "fastcgi://unix:/run/php/b.sock", host: "127.0.0.1"
+2026/12/22 12:02:42 [error] 76#76: *32 upstream timed out (110: Connection timed out) while reading response header from upstream, client: 127.0.0.1, server: , request: "GET /?cas=lent&s=2 HTTP/1.1", upstream: "fastcgi://unix:/run/php/b.sock", host: "127.0.0.1"
+2026/12/22 12:02:47 [error] 76#76: *43 upstream timed out (110: Connection timed out) while reading response header from upstream, client: 127.0.0.1, server: , request: "GET /?cas=lent&s=2 HTTP/1.1", upstream: "fastcgi://unix:/run/php/b.sock", host: "127.0.0.1"
+2026/12/22 12:02:47 [error] 76#76: *45 upstream timed out (110: Connection timed out) while reading response header from upstream, client: 127.0.0.1, server: , request: "GET /?cas=lent&s=2 HTTP/1.1", upstream: "fastcgi://unix:/run/php/b.sock", host: "127.0.0.1"
+2026/12/22 12:02:47 [error] 77#77: *36 upstream timed out (110: Connection timed out) while reading response header from upstream, client: 127.0.0.1, server: , request: "GET /?cas=lent&s=2 HTTP/1.1", upstream: "fastcgi://unix:/run/php/b.sock", host: "127.0.0.1"
+2026/12/22 12:02:47 [error] 81#81: *38 upstream timed out (110: Connection timed out) while reading response header from upstream, client: 127.0.0.1, server: , request: "GET /?cas=lent&s=2 HTTP/1.1", upstream: "fastcgi://unix:/run/php/b.sock", host: "127.0.0.1"
+-- journal Apache
+-- journal PHP-FPM
+[22-Dec-2026 12:02:43] NOTICE: systemd monitor interval set to 10000ms
+[22-Dec-2026 12:02:44] WARNING: [pool www] server reached max_children setting (2), consider raising it
+
+### 8 bis. page de statut pendant 5 requêtes de 3 s pour 2 workers, et journal lent
+demandée pendant la charge : process manager: static|listen queue: 0|max listen queue: 0|listen queue len: 0|active processes: 2|total processes: 2|max children reached: 0|slow requests: 4
+au repos : process manager: static|listen queue: 0|max listen queue: 0|listen queue len: 0|active processes: 2|total processes: 2|max children reached: 0|slow requests: 4
+journal lent : 4 entrée(s)
+
+[22-Dec-2026 12:02:50]  [pool www] pid 316
+script_filename = /var/www/b/index.php
+[0x0000ffffb3014100] usleep() /var/www/b/index.php:4
+
+[22-Dec-2026 12:02:50]  [pool www] pid 317
+      1 [22-Dec-2026 12:02:50] NOTICE: about to trace 316
+      1 [22-Dec-2026 12:02:50] NOTICE: about to trace 317
+      1 [22-Dec-2026 12:02:50] NOTICE: finished trace of 316
+
+### 8 ter. mesurer la file : socket Unix et TCP, page de statut dans le pool ou à part (pm.status_listen)
+-- listen = /run/php/b.sock, 6 requêtes de 2 s pour 2 workers, lu à 1 s
+pm.status_listen : listen queue: 0|max listen queue: 0|listen queue len: 0|active processes: 2|total processes: 2|max children reached: 0
+ss : u_str LISTEN 4 4096 /run/php/b.sock 16765263 * 0 
+-- listen = 127.0.0.1:9000, 6 requêtes de 2 s pour 2 workers, lu à 1 s
+pm.status_listen : listen queue: 4|max listen queue: 4|listen queue len: 4096|active processes: 2|total processes: 2|max children reached: 0
+ss : tcp LISTEN 4 4096 127.0.0.1:9000 0.0.0.0:* 
+
+### 9. file pleine : listen.backlog = 1, un worker, 8 requêtes simultanées de 1 s
+nginx n°7 : 502 en 0.000235 s
+nginx n°8 : 502 en 0.000161 s
+nginx n°5 : 502 en 0.000280 s
+nginx n°1 : 502 en 0.000271 s
+nginx n°3 : 502 en 0.000136 s
+nginx n°6 : 200 en 1.006268 s
+nginx n°4 : 200 en 2.017235 s
+nginx n°2 : 504 en 3.011218 s
+-- journal nginx
+2026/12/22 12:03:10 [error] 76#76: *63 connect() to unix:/run/php/b.sock failed (11: Resource temporarily unavailable) while connecting to upstream, client: 127.0.0.1, server: , request: "GET /?cas=lent&s=1 HTTP/1.1", upstream: "fastcgi://unix:/run/php/b.sock:", host: "127.0.0.1"
+2026/12/22 12:03:10 [error] 76#76: *65 connect() to unix:/run/php/b.sock failed (11: Resource temporarily unavailable) while connecting to upstream, client: 127.0.0.1, server: , request: "GET /?cas=lent&s=1 HTTP/1.1", upstream: "fastcgi://unix:/run/php/b.sock:", host: "127.0.0.1"
+2026/12/22 12:03:10 [error] 76#76: *67 connect() to unix:/run/php/b.sock failed (11: Resource temporarily unavailable) while connecting to upstream, client: 127.0.0.1, server: , request: "GET /?cas=lent&s=1 HTTP/1.1", upstream: "fastcgi://unix:/run/php/b.sock:", host: "127.0.0.1"
+2026/12/22 12:03:10 [error] 77#77: *69 connect() to unix:/run/php/b.sock failed (11: Resource temporarily unavailable) while connecting to upstream, client: 127.0.0.1, server: , request: "GET /?cas=lent&s=1 HTTP/1.1", upstream: "fastcgi://unix:/run/php/b.sock:", host: "127.0.0.1"
+2026/12/22 12:03:10 [error] 77#77: *71 connect() to unix:/run/php/b.sock failed (11: Resource temporarily unavailable) while connecting to upstream, client: 127.0.0.1, server: , request: "GET /?cas=lent&s=1 HTTP/1.1", upstream: "fastcgi://unix:/run/php/b.sock:", host: "127.0.0.1"
+2026/12/22 12:03:13 [error] 76#76: *61 upstream timed out (110: Connection timed out) while reading response header from upstream, client: 127.0.0.1, server: , request: "GET /?cas=lent&s=1 HTTP/1.1", upstream: "fastcgi://unix:/run/php/b.sock", host: "127.0.0.1"
+-- journal Apache
+-- journal PHP-FPM
+[22-Dec-2026 12:03:09] NOTICE: systemd monitor interval set to 10000ms
+Apache n°8 : 200 en 1.018228 s
+Apache n°4 : 200 en 2.034613 s
+Apache n°2 : 504 en 3.009762 s
+Apache n°3 : 504 en 4.027835 s
+Apache n°1 : 504 en 5.047991 s
+Apache n°5 : 504 en 6.049442 s
+Apache n°6 : 504 en 7.055024 s
+Apache n°7 : 504 en 8.064235 s
+-- journal nginx
+-- journal Apache
+[Tue Dec 22 12:03:16.852264 2026] [proxy_fcgi:error] [pid 92:tid 109] (70007)The timeout specified has expired: [client 127.0.0.1:52672] AH01075: Error dispatching request to :8080: (polling)
+[Tue Dec 22 12:03:17.870407 2026] [proxy_fcgi:error] [pid 93:tid 117] (70007)The timeout specified has expired: [client 127.0.0.1:52668] AH01075: Error dispatching request to :8080: (polling)
+[Tue Dec 22 12:03:18.890275 2026] [proxy_fcgi:error] [pid 93:tid 119] (70007)The timeout specified has expired: [client 127.0.0.1:52702] AH01075: Error dispatching request to :8080: (polling)
+[Tue Dec 22 12:03:19.892313 2026] [proxy_fcgi:error] [pid 93:tid 121] (70007)The timeout specified has expired: [client 127.0.0.1:52726] AH01075: Error dispatching request to :8080: (polling)
+[Tue Dec 22 12:03:20.897704 2026] [proxy_fcgi:error] [pid 92:tid 111] (70007)The timeout specified has expired: [client 127.0.0.1:52712] AH01075: Error dispatching request to :8080: (polling)
+[Tue Dec 22 12:03:21.907066 2026] [proxy_fcgi:error] [pid 92:tid 112] (70007)The timeout specified has expired: [client 127.0.0.1:52714] AH01075: Error dispatching request to :8080: (polling)
+-- journal PHP-FPM
+[22-Dec-2026 12:03:09] NOTICE: systemd monitor interval set to 10000ms
+
+### 10. socket sans droit pour le serveur web
+nginx : 502 en 0.000451 s
+Apache : 503 en 0.000466 s
+-- journal nginx
+2026/12/22 12:03:23 [crit] 77#77: *73 connect() to unix:/run/php/b.sock failed (13: Permission denied) while connecting to upstream, client: 127.0.0.1, server: , request: "GET /?cas= HTTP/1.1", upstream: "fastcgi://unix:/run/php/b.sock:", host: "127.0.0.1"
+-- journal Apache
+[Tue Dec 22 12:03:23.473996 2026] [proxy:error] [pid 93:tid 131] (13)Permission denied: AH02454: FCGI: attempt to connect to Unix domain socket /run/php/b.sock (localhost:8000) failed
+[Tue Dec 22 12:03:23.474018 2026] [proxy_fcgi:error] [pid 93:tid 131] [client 127.0.0.1:39054] AH01079: failed to make connection to backend: localhost
+-- journal PHP-FPM
+[22-Dec-2026 12:03:22] NOTICE: systemd monitor interval set to 10000ms
+
+### 11. socket absent (PHP-FPM arrêté)
+nginx : 502 en 0.000605 s
+Apache : 503 en 0.000395 s
+-- journal nginx
+2026/12/22 12:03:24 [crit] 77#77: *75 connect() to unix:/run/php/b.sock failed (2: No such file or directory) while connecting to upstream, client: 127.0.0.1, server: , request: "GET /?cas= HTTP/1.1", upstream: "fastcgi://unix:/run/php/b.sock:", host: "127.0.0.1"
+-- journal Apache
+[Tue Dec 22 12:03:24.307563 2026] [proxy:error] [pid 93:tid 138] (2)No such file or directory: AH02454: FCGI: attempt to connect to Unix domain socket /run/php/b.sock (localhost:8000) failed
+[Tue Dec 22 12:03:24.307588 2026] [proxy_fcgi:error] [pid 93:tid 138] [client 127.0.0.1:39070] AH01079: failed to make connection to backend: localhost
+-- journal PHP-FPM
+[22-Dec-2026 12:03:22] NOTICE: systemd monitor interval set to 10000ms
+[22-Dec-2026 12:03:23] NOTICE: Terminating ...
+[22-Dec-2026 12:03:23] NOTICE: exiting, bye-bye!
+
+### 12. port TCP fermé (PHP-FPM arrêté)
+nginx : 502 en 0.000499 s
+Apache : 503 en 0.000410 s
+-- journal nginx
+2026/12/22 12:03:26 [error] 508#508: *1 connect() failed (111: Connection refused) while connecting to upstream, client: 127.0.0.1, server: , request: "GET /?cas= HTTP/1.1", upstream: "fastcgi://127.0.0.1:9000", host: "127.0.0.1"
+-- journal Apache
+[Tue Dec 22 12:03:26.064614 2026] [proxy:error] [pid 524:tid 540] (111)Connection refused: AH00957: FCGI: attempt to connect to 127.0.0.1:9000 (127.0.0.1:9000) failed
+[Tue Dec 22 12:03:26.064650 2026] [proxy_fcgi:error] [pid 524:tid 540] [client 127.0.0.1:39090] AH01079: failed to make connection to backend: 127.0.0.1
+-- journal PHP-FPM
+[22-Dec-2026 12:03:22] NOTICE: systemd monitor interval set to 10000ms
+[22-Dec-2026 12:03:23] NOTICE: Terminating ...
+[22-Dec-2026 12:03:23] NOTICE: exiting, bye-bye!
+2026/12/22 12:03:29 [notice] 677#677: signal process started
+
+### 13. chemin du script absent
+File not found.
+ : 404
+-- journal nginx
+2026/12/22 12:03:29 [error] 679#679: *1 FastCGI sent in stderr: "Primary script unknown" while reading response header from upstream, client: 127.0.0.1, server: , request: "GET /index.php HTTP/1.1", upstream: "fastcgi://unix:/run/php/b.sock:", host: "127.0.0.1"
+-- journal Apache
+-- journal PHP-FPM
+[22-Dec-2026 12:03:26] NOTICE: systemd monitor interval set to 10000ms

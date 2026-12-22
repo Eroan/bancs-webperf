@@ -1,0 +1,84 @@
+1.9.6
+
+
+### 1. reconnaître le serveur
+server: LiteSpeed
+SAPI litespeed ; SERVER_SOFTWARE LiteSpeed ; LSWS_EDITION Openlitespeed 1.9.6 ; uri /index.php
+
+### 2. .htaccess posé puis modifié sans redémarrage
+/regle sans .htaccess                                      attendu 404            obtenu 404
+/regle, .htaccess créé, pas de redémarrage              attendu ?              obtenu 200
+/regle, après redémarrage doux                           attendu 200            obtenu 200 cible.txt
+avant modification, 40 requêtes :  40 cible.txt
+2 s après modification, sans redémarrage :  40 cible.txt
+12 s après :  40 cible.txt
+après redémarrage doux :  40 cible2.txt
+/sous/interdit, .htaccess de sous-dossier ajouté à chaud attendu ?              obtenu 403
+/sous/interdit, après redémarrage                        attendu 403            obtenu 403
+
+### 3. directives autres que mod_rewrite
+RewriteBase + cible relative                               attendu ?              obtenu 200
+RewriteRule [F] sur uploads/x.php                          attendu 403            obtenu 403
+témoin uploads/x.jpg                                      attendu 200            obtenu 200
+Redirect 301 (mod_alias)                                   attendu ?              obtenu 404
+ErrorDocument 404                                          attendu ?              obtenu 404 <!DOCTYPE html><html style="height:100%
+Header set X-Essai (mod_headers)                           attendu ?              obtenu 
+ExpiresByType image/png 1 an                               attendu ?              obtenu cache-control: public, max-age=604800|expires: Tue, 29 Dec 2026 12:04:39 GMT
+FilesMatch .json Require all denied                        attendu ?              obtenu 200
+Files note.txt Deny from all                               attendu ?              obtenu 200
+php_value upload_max_filesize 99M                          attendu ?              obtenu 1024M
+témoin : fichier .htaccess lui-même                      attendu 403 ou 404     obtenu 403
+      4 [45] [PlainConf] [context:/] rewrite [] add rules [rewritefile .htaccess]
+      4 [434] [PlainConf] [context:/] rewrite [] add rules [rewritefile .htaccess]
+      4 [406] [PlainConf] [context:/] rewrite [] add rules [rewritefile .htaccess]
+      4 [321] [PlainConf] [context:/] rewrite [] add rules [rewritefile .htaccess]
+      4 [117] [PlainConf] [context:/] rewrite [] add rules [rewritefile .htaccess]
+      2 [440] Invalid rewrite directive: Require all denied
+      1 [71] RewriteFile [.htaccess] parsed, return -1.
+      1 [71] Rewrite file [/var/www/vhosts/localhost/html/.htaccess] can not open: No such file or directory.
+
+### 4. lsphp et OPcache
+pid 501 ; parent 467 ; scripts 2 ; démarré 1797941079 ; revalidate 2 ; validate 1
+pid 504 ; parent 467 ; scripts 2 ; démarré 1797941079 ; revalidate 2 ; validate 1
+ubuntu        97       1 lsphp
+ubuntu        98      97 lsphp
+root         434       1 openlitespeed (lshttpd - main)
+root         435     434 openlitespeed (lscgid)
+lswrkr       436     434 openlitespeed (lshttpd - #01)
+lswrkr       437     434 openlitespeed (lshttpd - #02)
+lswrkr       438     434 openlitespeed (lshttpd - #03)
+lswrkr       439     434 openlitespeed (lshttpd - #04)
+lswrkr       440     434 openlitespeed (lshttpd - #05)
+lswrkr       441     434 openlitespeed (lshttpd - #06)
+lswrkr       442     434 openlitespeed (lshttpd - #07)
+lswrkr       443     434 openlitespeed (lshttpd - #08)
+nobody       467     435 lsphp
+nobody       468     467 lsphp
+nobody       501     467 lsphp
+nobody       504     467 lsphp
+pid 504 ; parent 467 ; scripts 3 ; démarré 1797941079 ; revalidate 2 ; validate 1
+requête PHP de 6 s, redémarrage doux à 1,5 s : HTTP 200
+pid 504 ; parent 467 ; scripts 3 ; démarré 1797941079 ; revalidate 2 ; validate 1
+-- détacher les PHP : touch de /usr/local/lsws/admin/tmp/.lsphp_restart.txt
+pid 546 ; parent 544 ; scripts 1 ; démarré 1797941091 ; revalidate 2 ; validate 1
+pid 549 ; parent 544 ; scripts 1 ; démarré 1797941091 ; revalidate 2 ; validate 1
+
+### 5. plus de scripts lents que de places
+136:    maxConns                        10 
+137:    env                             PHP_LSAPI_CHILDREN=10
+138:    env                             LSAPI_AVOID_FORK=200M
+146:    backlog                         100 
+147:    instances                       1 
+162:    maxConns                 1 
+163:    env                      LSAPI_MAX_IDLE=60 
+168:    backlog                  50 
+181:    maxConns                 5 
+182:    env                      LSAPI_MAX_IDLE=60 
+136:    maxConns                        2
+137:    env                             PHP_LSAPI_CHILDREN=2
+138:    env                             LSAPI_AVOID_FORK=200M
+162:    maxConns                 2
+requête 2 : 200 en 1.017832 s
+requête 3 : 200 en 1.020715 s
+requête 4 : 200 en 2.015914 s
+requête 1 : 503 en 179.545107 s

@@ -1,0 +1,6 @@
+A deny seul
+B deny puis blocs 404
+C blocs 404 puis deny
+D prefixes ^~ avant
+E prefixes ^~ apres
+F regex imbriquee

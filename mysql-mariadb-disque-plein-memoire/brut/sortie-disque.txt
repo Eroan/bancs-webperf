@@ -1,0 +1,31 @@
+
+################ mariadb:11.4
+11.4.14-MariaDB-ubu2404-log
+### 1. disque rempli par des insertions de 1 Mo (binlog compris)
+insertion n°2 : code OCI runtime exec failed: exec failed: cannot exec in a stopped container (124 : sans réponse en 12 s)
+unable to upgrade to tcp, received 409
+LE SERVEUR S EST ARRÊTÉ : code 133, OOMKilled false
+2026-12-22 12:29:03 9 [ERROR] InnoDB: preallocating 117440512 bytes for file ./b/t.ibd failed with error 28
+2026-12-22 12:29:03 9 [ERROR] InnoDB: preallocating 117440512 bytes for file ./b/t.ibd failed with error 28
+2026-12-22 12:29:03 9 [ERROR] InnoDB: preallocating 117440512 bytes for file ./b/t.ibd failed with error 28
+2026-12-22 12:29:03 9 [ERROR] InnoDB: preallocating 117440512 bytes for file ./b/t.ibd failed with error 28
+2026-12-22 12:29:03 9 [ERROR] InnoDB: preallocating 117440512 bytes for file ./b/t.ibd failed with error 28
+2026-12-22 12:29:03 9 [ERROR] InnoDB: preallocating 117440512 bytes for file ./b/t.ibd failed with error 28
+2026-12-22 12:29:03 9 [ERROR] InnoDB: preallocating 117440512 bytes for file ./b/t.ibd failed with error 28
+2026-12-22 12:29:03 9 [ERROR] InnoDB: preallocating 117440512 bytes for file ./b/t.ibd failed with error 28
+
+################ mysql:8.4
+8.4.13
+### 1. disque rempli par des insertions de 1 Mo (binlog compris)
+insertion n°4 : code 124 (124 : sans réponse en 12 s)
+tmpfs           740M  740M     0 100% /var/lib/mysql
+184
+lecture : code 0
+SHOW BINARY LOGS : code 124
+PURGE BINARY LOGS : code 124
+2026-12-22T12:29:15.452356Z 15 [ERROR] [MY-000035] [Server] Disk is full writing './binlog.000002' (OS errno 28 - No space left on device). Waiting for someone to free space... Retry in 60 secs. Message reprinted in 600 secs.
+2026-12-22T12:29:35.743594Z 18 [ERROR] [MY-000035] [Server] Disk is full writing './binlog.~rec~' (OS errno 28 - No space left on device). Waiting for someone to free space... Retry in 60 secs. Message reprinted in 600 secs.
+### 2. 150 Mo libérés à côté de la base (fichier étranger supprimé)
+première insertion acceptée après 52 s : code 0
+FLUSH puis PURGE BINARY LOGS : code 0
+tmpfs           740M  362M  379M  49% /var/lib/mysql

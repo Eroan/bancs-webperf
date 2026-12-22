@@ -1,0 +1,26 @@
+Server version: Apache/2.4.72 (Debian)
+
+### 1. prefork + mod_php, MaxRequestWorkers 4
+MPM : Server MPM:     prefork ; PHP : apache2handler
+témoin, aucune connexion ouverte : 200 en 0.000383 s
+
+5e visiteur, 4 connexions keep-alive oisives : 200 en 3.976701 s
+5e visiteur (fichier statique), 4 scripts PHP de 2 s en cours : 200 en 1.489109 s
+-- journal
+      1 AH00161: server reached MaxRequestWorkers setting, consider raising the MaxRequestWorkers setting
+
+### 2. event + proxy_fcgi, MaxRequestWorkers 4
+MPM : Server MPM:     event ; PHP : fpm-fcgi
+témoin, aucune connexion ouverte : 200 en 0.000336 s
+BusyWorkers: 1|IdleWorkers: 3|ConnsAsyncKeepAlive: 0|Scoreboard: W___
+5e visiteur, 4 connexions keep-alive oisives : 200 en 0.000355 s
+5e visiteur (fichier statique), 4 scripts PHP de 2 s en cours : 200 en 1.502699 s
+-- journal
+      1 AH00484: server reached MaxRequestWorkers setting, consider raising the MaxRequestWorkers setting
+
+### 3. valeurs du paquet
+mpm_prefork :
+mpm_event :
+mpm_prefork : StartServers 5|MinSpareServers 5|MaxSpareServers 10|MaxRequestWorkers 150|MaxConnectionsPerChild 0
+mpm_event : StartServers 2|MinSpareThreads 25|MaxSpareThreads 75|ThreadLimit 64|ThreadsPerChild 25|MaxRequestWorkers 150|MaxConnectionsPerChild 0
+Timeout 300|KeepAlive On|MaxKeepAliveRequests 100|KeepAliveTimeout 5

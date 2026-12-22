@@ -1,0 +1,49 @@
+nginx: configuration file /etc/nginx/nginx.conf test is successful
+nginx version: nginx/1.30.6
+
+### 1. add_header et l'héritage
+/a/ : X-Frame-Options: SAMEORIGIN
+/b/ : Cache-Control: max-age=60
+/c/ : Cache-Control: max-age=60|X-Frame-Options: SAMEORIGIN
+
+### 2. open_file_cache (valid 5s) et un fichier remplacé par mv
+t = 0 s : ancien
+t = 2 s : ancien
+t = 4 s : nouveau
+t = 6 s : nouveau
+
+### 3. client_max_body_size
+/defaut/ avec 2m : 413
+/envoi/ avec 2m : 200
+/envoi/ avec 4m : 413
+2026/12/22 11:59:43 [error] 29#29: *9 client intended to send too large body: 2097152 bytes, client: 127.0.0.1, server: , request: "POST /defaut/ HTTP/1.1", host: "127.0.0.1"
+2026/12/22 11:59:43 [error] 29#29: *13 client intended to send too large body: 4194304 bytes, client: 127.0.0.1, server: , request: "POST /envoi/ HTTP/1.1", host: "127.0.0.1"
+
+### 4. worker_connections 20 : 30 connexions ouvertes en même temps
+     30 HTTP/1.1 200 OK
+      1 20 worker_connections are not enough, reusing connections
+-- 30 téléchargements en cours (connexions occupées, non réutilisables)
+     13 000 56
+     17 200 0
+     13 20 worker_connections are not enough
+
+### 5. négociation AVIF puis WebP
+complet.jpg   image/avif,image/webp,*/*   -> complet.jpg.avif  [Content-Type: image/avif|Vary: Accept]
+complet.jpg   image/webp,*/*              -> complet.jpg.webp  [Content-Type: image/webp|Vary: Accept]
+complet.jpg   */*                         -> complet.jpg  [Content-Type: image/jpeg|Vary: Accept]
+remplace.jpg  image/avif,image/webp,*/*   -> remplace.avif  [Content-Type: image/avif|Vary: Accept]
+remplace.jpg  image/webp,*/*              -> remplace.webp  [Content-Type: image/webp|Vary: Accept]
+remplace.jpg  */*                         -> remplace.jpg  [Content-Type: image/jpeg|Vary: Accept]
+webpseul.png  image/avif,image/webp,*/*   -> webpseul.png.webp  [Content-Type: image/webp|Vary: Accept]
+webpseul.png  image/webp,*/*              -> webpseul.png.webp  [Content-Type: image/webp|Vary: Accept]
+webpseul.png  */*                         -> webpseul.png  [Content-Type: image/png|Vary: Accept]
+avifseul.jpg  image/avif,image/webp,*/*   -> avifseul.jpg.avif  [Content-Type: image/avif|Vary: Accept]
+avifseul.jpg  image/webp,*/*              -> avifseul.jpg  [Content-Type: image/jpeg|Vary: Accept]
+avifseul.jpg  */*                         -> avifseul.jpg  [Content-Type: image/jpeg|Vary: Accept]
+nu.jpg        image/avif,image/webp,*/*   -> nu.jpg  [Content-Type: image/jpeg|Vary: Accept]
+nu.jpg        image/webp,*/*              -> nu.jpg  [Content-Type: image/jpeg|Vary: Accept]
+nu.jpg        */*                         -> nu.jpg  [Content-Type: image/jpeg|Vary: Accept]
+absent.jpg : 404 ; nu.jpg?v=2 : nu.jpg ; complet.jpg?v=2 en avif : complet.jpg.avif
+-- variante fautive : map à valeur vide, client qui n'accepte que WebP
+complet.jpg
+18:    image/avif                                       avif;

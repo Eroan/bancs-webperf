@@ -1,0 +1,13 @@
+overlay         189G   68G  112G  38% /
+nginx version: nginx/1.30.6
+nginx: the configuration file /etc/nginx/nginx.conf syntax is ok
+nginx: configuration file /etc/nginx/nginx.conf test is successful
+### codes attendus : p.jpg 200 partout (temoin), les autres 403
+A deny seul                  2026/p.jpg=200 wc-logs/a.log=403 backup/b.zip=403 webtoffee_export/c.csv=403 webtoffee_export/d.pdf=403 /wc-logs/a.log=403 %77c-logs/a.log=403 2026/s.php=200
+B deny puis blocs 404        2026/p.jpg=200 wc-logs/a.log=200 backup/b.zip=200 webtoffee_export/c.csv=403 webtoffee_export/d.pdf=403 /wc-logs/a.log=200 %77c-logs/a.log=200 2026/s.php=200
+C blocs 404 puis deny        2026/p.jpg=200 wc-logs/a.log=200 backup/b.zip=200 webtoffee_export/c.csv=403 webtoffee_export/d.pdf=200 /wc-logs/a.log=200 %77c-logs/a.log=200 2026/s.php=200
+D prefixes ^~ avant          2026/p.jpg=200 wc-logs/a.log=403 backup/b.zip=403 webtoffee_export/c.csv=403 webtoffee_export/d.pdf=403 /wc-logs/a.log=403 %77c-logs/a.log=403 2026/s.php=200
+E prefixes ^~ apres          2026/p.jpg=200 wc-logs/a.log=403 backup/b.zip=403 webtoffee_export/c.csv=403 webtoffee_export/d.pdf=403 /wc-logs/a.log=403 %77c-logs/a.log=403 2026/s.php=200
+F regex imbriquee            2026/p.jpg=200 wc-logs/a.log=403 backup/b.zip=403 webtoffee_export/c.csv=403 webtoffee_export/d.pdf=200 /wc-logs/a.log=403 %77c-logs/a.log=403 2026/s.php=403
+### corps de s.php sous B
+<?php secret();

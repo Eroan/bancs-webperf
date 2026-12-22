@@ -1,0 +1,51 @@
+nginx: configuration file /etc/nginx/nginx.conf test is successful
+nginx version: nginx/1.26.3
+
+### 1. ce qui est mis en cache
+/page/ 1er passage                             200 MISS     attendu MISS     exécution 1
+/page/ 2e passage                              200 HIT      attendu HIT      exécution 1
+/page/?utm_source=a&gclid=b                    200 HIT      attendu HIT      exécution 1
+/page/?couleur=bleu&utm_source=a               200 BYPASS   attendu BYPASS   exécution 2
+/page/ cookie wordpress_logged_in              200 BYPASS   attendu BYPASS   exécution 3
+/page/ cookie panier                           200 BYPASS   attendu BYPASS   exécution 4
+/page/ cookie sans rapport                     200 HIT      attendu HIT      exécution 1
+POST /page/                                    200          attendu BYPASS   exécution 5
+/wp-login.php                                  200 BYPASS   attendu BYPASS   exécution 6
+/panier/                                       200 BYPASS   attendu BYPASS   exécution 7
+/cookie/ 1er                                   200 MISS     attendu MISS     exécution 8
+/cookie/ 2e                                    200 MISS     attendu MISS     exécution 9
+/prive/ 1er                                    200 MISS     attendu MISS     exécution 10
+/prive/ 2e                                     200 MISS     attendu MISS     exécution 11
+/perdu/ 1er                                    404 MISS     attendu MISS     exécution 12
+/perdu/ 2e                                     404 MISS     attendu MISS     exécution 13
+
+### 2. HEAD puis GET
+HEAD /tete/                                    200 MISS     attendu MISS     HTTP/1.1 200 OK
+GET /tete/ ensuite                             200 MISS     attendu MISS     exécution 15
+GET /tete/ 2e                                  200 HIT      attendu HIT      exécution 15
+2026/12/22 11:53:39 [notice] 203#203: signal process started
+-- même essai, clé sans $request_method
+HEAD /tete2/                                   200 MISS     attendu MISS     HTTP/1.1 200 OK
+GET /tete2/ ensuite                            200 HIT      attendu HIT      
+2026/12/22 11:53:40 [notice] 236#236: signal process started
+
+### 3. verrou : 5 requêtes simultanées sur une page de 0,5 s absente du cache
+      5 exécution 17
+
+### 4. purge d'une adresse par la clé
+/var/cache/nginx/wordpress/4/dd/35733442cc2e27a2337f50474e21edd4
+KEY: httpGET127.0.0.1/page/
+/page/ après rm                               200 MISS     attendu MISS     exécution 18
+-- purge complète
+5
+/page/ après purge                            200 MISS     attendu MISS     exécution 19
+
+### 5. PHP-FPM arrêté, entrée périmée
+2026/12/22 11:53:41 [notice] 287#287: signal process started
+/stale/                                        200 MISS     attendu MISS     exécution 20
+/panne/                                        200 MISS     attendu MISS     exécution 21
+/panne/ PHP répond 500                        200 STALE    attendu STALE    exécution 21
+/stale/ périmée, PHP en marche               200 STALE    attendu STALE    exécution 20
+/stale/ juste après                           200 HIT      attendu HIT      exécution 23
+/stale/ PHP arrêté                           200 STALE    attendu STALE    exécution 23
+/jamais-vue/ PHP arrêté                      502 MISS     attendu MISS     <html>

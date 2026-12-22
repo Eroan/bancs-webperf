@@ -105,6 +105,18 @@ qui en tire chaque chiffre.
 | [`vite-preload-error/`](vite-preload-error/) | Morceau JavaScript absent après un déploiement (Vite) : message par moteur, événement `vite:preloadError`, second `import()`, boucle de rechargement avec et sans borne |
 | [`lenis-defilement-lisse/`](lenis-defilement-lisse/) | Lenis face au défilement natif : écouteurs non passifs, molette annulée, travail au repos, `position: sticky`, clavier, mouvement réduit |
 | [`drupal-cache-de-page/`](drupal-cache-de-page/) | Cache de page de Drupal 11.5 et 12.0 : en-têtes, page modifiée, durée changée, mode maintenance, écriture directe en base, commandes Drush 13 à 15 exécutées |
+| [`nginx-location-prefixe-et-regex/`](nginx-location-prefixe-et-regex/) | nginx : un `location ^~` sur un dossier annule-t-il un refus écrit en expression régulière, quel que soit l'ordre des blocs ? |
+| [`php-fpm-reload-requetes-en-cours/`](php-fpm-reload-requetes-en-cours/) | Reload de PHP-FPM : sort des requêtes en cours selon `process_control_timeout`, OPcache avant et après |
+| [`apache-htaccess-vers-directory/`](apache-htaccess-vers-directory/) | Apache : bloc WordPress porté du `.htaccess` vers `<Directory>` avec `AllowOverride None` |
+| [`erreurs-502-503-504-php-fpm/`](erreurs-502-503-504-php-fpm/) | Codes et messages de nginx, d'Apache et de PHP-FPM pour chaque panne provoquée (arrêt, droits, file pleine, délai, worker tué, en-têtes trop gros, page de statut) |
+| [`nginx-reglages-de-base/`](nginx-reglages-de-base/) | nginx : héritage de `add_header` et `add_header_inherit`, `open_file_cache`, 413, `worker_connections`, négociation AVIF puis WebP |
+| [`envoi-de-fichier-limites/`](envoi-de-fichier-limites/) | Envoi de fichier : ce que voit le client et ce qu'écrit le journal pour chaque limite dépassée (nginx, Apache, PHP) |
+| [`nginx-fastcgi-cache-wordpress/`](nginx-fastcgi-cache-wordpress/) | Cache de page nginx pour WordPress : exclusions, clé, verrou, page périmée servie en panne, purge par fichier |
+| [`apache-ouvriers-et-keepalive/`](apache-ouvriers-et-keepalive/) | Apache prefork et event : connexions keep-alive et scripts lents face à `MaxRequestWorkers` |
+| [`openlitespeed-htaccess-et-php/`](openlitespeed-htaccess-et-php/) | OpenLiteSpeed : directives `.htaccess` appliquées ou ignorées, relecture, lsphp et OPcache au redémarrage |
+| [`mysql-mariadb-disque-plein-memoire/`](mysql-mariadb-disque-plein-memoire/) | MySQL et MariaDB : disque plein, mémoire insuffisante, fichier InnoDB abîmé |
+| [`profileurs-php/`](profileurs-php/) | Excimer, SPX et Xdebug sur PHP-FPM : installation, déclenchement par cookie, sortie |
+| [`ubuntu-serveur-neuf-controles/`](ubuntu-serveur-neuf-controles/) | Ubuntu et Debian neufs : ordre des fragments `sshd_config.d`, mises à jour automatiques |
 
 ## Principes communs
 

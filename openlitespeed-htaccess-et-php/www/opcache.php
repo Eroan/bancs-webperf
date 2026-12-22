@@ -1,0 +1,1 @@
+<?php $s = opcache_get_status(false); echo 'pid ', getmypid(), ' ; parent ', posix_getppid(), ' ; scripts ', $s['opcache_statistics']['num_cached_scripts'] ?? 'opcache inactif', ' ; démarré ', $s['opcache_statistics']['start_time'] ?? '-', ' ; revalidate ', ini_get('opcache.revalidate_freq'), ' ; validate ', ini_get('opcache.validate_timestamps'), "\n";
