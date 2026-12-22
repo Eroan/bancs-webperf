@@ -1,0 +1,399 @@
+{
+ "date": "2026-12-22",
+ "chromium": "156.0.8078.4",
+ "temoins": [
+  {
+   "vue": "mobile",
+   "script": 200176,
+   "image": 80174,
+   "jsUtilisePct": 50,
+   "hautLazy": 1,
+   "hautImg": 1
+  },
+  {
+   "vue": "bureau",
+   "script": 200176,
+   "image": 80174,
+   "jsUtilisePct": 50,
+   "hautLazy": 1,
+   "hautImg": 1
+  }
+ ],
+ "R": [
+  {
+   "f": "webflow",
+   "u": "https://booth-voice.webflow.io/",
+   "vue": "mobile",
+   "err": null,
+   "code": 200,
+   "octets": {
+    "Document": 8271,
+    "Script": 186795,
+    "Stylesheet": 20073,
+    "Image": 296645,
+    "Font": 31959,
+    "Media": 2380185
+   },
+   "nombre": {
+    "Document": 1,
+    "Script": 6,
+    "Stylesheet": 1,
+    "Image": 8,
+    "Font": 2,
+    "Media": 1
+   },
+   "hotes": [
+    "booth-voice.webflow.io",
+    "cdn.prod.website-files.com",
+    "challenges.cloudflare.com",
+    "d3e54v103j8qbb.cloudfront.net",
+    "validation-worker.createsomething.workers.dev",
+    "webflow-files-prod.global.ssl.fastly.net"
+   ],
+   "jsUtilisePct": 31,
+   "noeuds": 628,
+   "img": 25,
+   "lazy": 25,
+   "hautImg": 0,
+   "hautLazy": 0,
+   "titre": "Booth Audio - Webflow HTML website templ"
+  },
+  {
+   "f": "webflow",
+   "u": "https://booth-voice.webflow.io/",
+   "vue": "bureau",
+   "err": null,
+   "code": 200,
+   "octets": {
+    "Document": 8261,
+    "Script": 186748,
+    "Stylesheet": 20058,
+    "Image": 386000,
+    "Font": 31957,
+    "Media": 2380168
+   },
+   "nombre": {
+    "Document": 1,
+    "Script": 6,
+    "Stylesheet": 1,
+    "Image": 13,
+    "Font": 2,
+    "Media": 1
+   },
+   "hotes": [
+    "booth-voice.webflow.io",
+    "cdn.prod.website-files.com",
+    "challenges.cloudflare.com",
+    "d3e54v103j8qbb.cloudfront.net",
+    "validation-worker.createsomething.workers.dev",
+    "webflow-files-prod.global.ssl.fastly.net"
+   ],
+   "jsUtilisePct": 31,
+   "noeuds": 628,
+   "img": 25,
+   "lazy": 25,
+   "hautImg": 0,
+   "hautLazy": 0,
+   "titre": "Booth Audio - Webflow HTML website templ"
+  },
+  {
+   "f": "webflow",
+   "u": "https://clara-theo.webflow.io/",
+   "vue": "mobile",
+   "err": null,
+   "code": 200,
+   "octets": {
+    "Document": 14315,
+    "Script": 219032,
+    "Stylesheet": 22287,
+    "Image": 174848,
+    "Font": 75147
+   },
+   "nombre": {
+    "Document": 1,
+    "Script": 9,
+    "Stylesheet": 2,
+    "Image": 9,
+    "Font": 3
+   },
+   "hotes": [
+    "",
+    "ajax.googleapis.com",
+    "cdn.prod.website-files.com",
+    "challenges.cloudflare.com",
+    "clara-theo.webflow.io",
+    "d3e54v103j8qbb.cloudfront.net",
+    "fonts.googleapis.com",
+    "fonts.gstatic.com",
+    "validation-worker.createsomething.workers.dev"
+   ],
+   "jsUtilisePct": 34,
+   "noeuds": 708,
+   "img": 29,
+   "lazy": 27,
+   "hautImg": 1,
+   "hautLazy": 1,
+   "titre": "Clara & Theo - Webflow HTML website temp"
+  },
+  {
+   "f": "webflow",
+   "u": "https://clara-theo.webflow.io/",
+   "vue": "bureau",
+   "err": null,
+   "code": 200,
+   "octets": {
+    "Document": 14325,
+    "Script": 219185,
+    "Stylesheet": 22290,
+    "Image": 271423,
+    "Font": 75148
+   },
+   "nombre": {
+    "Document": 1,
+    "Script": 9,
+    "Stylesheet": 2,
+    "Image": 10,
+    "Font": 3
+   },
+   "hotes": [
+    "",
+    "ajax.googleapis.com",
+    "cdn.prod.website-files.com",
+    "challenges.cloudflare.com",
+    "clara-theo.webflow.io",
+    "d3e54v103j8qbb.cloudfront.net",
+    "fonts.googleapis.com",
+    "fonts.gstatic.com",
+    "validation-worker.createsomething.workers.dev"
+   ],
+   "jsUtilisePct": 34,
+   "noeuds": 708,
+   "img": 29,
+   "lazy": 27,
+   "hautImg": 1,
+   "hautLazy": 1,
+   "titre": "Clara & Theo - Webflow HTML website temp"
+  },
+  {
+   "f": "webflow",
+   "u": "https://granitt-template.webflow.io/",
+   "vue": "mobile",
+   "err": null,
+   "code": 200,
+   "octets": {
+    "Document": 18446,
+    "Script": 167377,
+    "Image": 305394,
+    "Stylesheet": 25133,
+    "Font": 78633,
+    "Media": 1268649
+   },
+   "nombre": {
+    "Document": 1,
+    "Script": 7,
+    "Image": 8,
+    "Stylesheet": 1,
+    "Font": 4,
+    "Media": 1
+   },
+   "hotes": [
+    "",
+    "cdn.prod.website-files.com",
+    "challenges.cloudflare.com",
+    "d3e54v103j8qbb.cloudfront.net",
+    "granitt-template.webflow.io",
+    "webflow-files-prod.global.ssl.fastly.net"
+   ],
+   "jsUtilisePct": 39,
+   "noeuds": 697,
+   "img": 16,
+   "lazy": 16,
+   "hautImg": 1,
+   "hautLazy": 1,
+   "titre": "Granitt - Webflow HTML website template"
+  },
+  {
+   "f": "webflow",
+   "u": "https://granitt-template.webflow.io/",
+   "vue": "bureau",
+   "err": null,
+   "code": 200,
+   "octets": {
+    "Document": 18447,
+    "Script": 167088,
+    "Image": 860256,
+    "Stylesheet": 25384,
+    "Font": 78631,
+    "Media": 1268682
+   },
+   "nombre": {
+    "Document": 1,
+    "Script": 7,
+    "Image": 12,
+    "Stylesheet": 1,
+    "Font": 4,
+    "Media": 1
+   },
+   "hotes": [
+    "",
+    "cdn.prod.website-files.com",
+    "challenges.cloudflare.com",
+    "d3e54v103j8qbb.cloudfront.net",
+    "granitt-template.webflow.io",
+    "webflow-files-prod.global.ssl.fastly.net"
+   ],
+   "jsUtilisePct": 39,
+   "noeuds": 697,
+   "img": 16,
+   "lazy": 16,
+   "hautImg": 1,
+   "hautLazy": 1,
+   "titre": "Granitt - Webflow HTML website template"
+  },
+  {
+   "f": "webflow",
+   "u": "https://northbay-template.webflow.io/",
+   "vue": "mobile",
+   "err": null,
+   "code": 200,
+   "octets": {
+    "Document": 10940,
+    "Script": 209374,
+    "Stylesheet": 17757,
+    "Image": 171348,
+    "Font": 87407
+   },
+   "nombre": {
+    "Document": 1,
+    "Script": 9,
+    "Stylesheet": 2,
+    "Image": 8,
+    "Font": 2
+   },
+   "hotes": [
+    "ajax.googleapis.com",
+    "cdn.prod.website-files.com",
+    "challenges.cloudflare.com",
+    "d3e54v103j8qbb.cloudfront.net",
+    "fonts.googleapis.com",
+    "fonts.gstatic.com",
+    "northbay-template.webflow.io"
+   ],
+   "jsUtilisePct": 37,
+   "noeuds": 523,
+   "img": 12,
+   "lazy": 9,
+   "hautImg": 3,
+   "hautLazy": 2,
+   "titre": "Northbay - Webflow HTML website template"
+  },
+  {
+   "f": "webflow",
+   "u": "https://northbay-template.webflow.io/",
+   "vue": "bureau",
+   "err": null,
+   "code": 200,
+   "octets": {
+    "Document": 10941,
+    "Script": 209384,
+    "Stylesheet": 17755,
+    "Image": 458648,
+    "Font": 87407
+   },
+   "nombre": {
+    "Document": 1,
+    "Script": 9,
+    "Stylesheet": 2,
+    "Image": 8,
+    "Font": 2
+   },
+   "hotes": [
+    "ajax.googleapis.com",
+    "cdn.prod.website-files.com",
+    "challenges.cloudflare.com",
+    "d3e54v103j8qbb.cloudfront.net",
+    "fonts.googleapis.com",
+    "fonts.gstatic.com",
+    "northbay-template.webflow.io"
+   ],
+   "jsUtilisePct": 37,
+   "noeuds": 523,
+   "img": 12,
+   "lazy": 9,
+   "hautImg": 3,
+   "hautLazy": 2,
+   "titre": "Northbay - Webflow HTML website template"
+  },
+  {
+   "f": "webflow",
+   "u": "https://cranez.webflow.io/",
+   "vue": "mobile",
+   "err": null,
+   "code": 200,
+   "octets": {
+    "Document": 40764,
+    "Script": 197766,
+    "Stylesheet": 25392,
+    "Image": 330056,
+    "Font": 196461
+   },
+   "nombre": {
+    "Document": 1,
+    "Script": 10,
+    "Stylesheet": 1,
+    "Image": 8,
+    "Font": 4
+   },
+   "hotes": [
+    "",
+    "cdn.prod.website-files.com",
+    "cranez.webflow.io",
+    "d3e54v103j8qbb.cloudfront.net",
+    "validation-worker.createsomething.workers.dev",
+    "webflow-files-prod.global.ssl.fastly.net"
+   ],
+   "jsUtilisePct": 44,
+   "noeuds": 2162,
+   "img": 39,
+   "lazy": 38,
+   "hautImg": 1,
+   "hautLazy": 0,
+   "titre": "Cranez - Webflow HTML website template"
+  },
+  {
+   "f": "webflow",
+   "u": "https://cranez.webflow.io/",
+   "vue": "bureau",
+   "err": null,
+   "code": 200,
+   "octets": {
+    "Document": 40763,
+    "Script": 197459,
+    "Stylesheet": 25344,
+    "Image": 459231,
+    "Font": 194653
+   },
+   "nombre": {
+    "Document": 1,
+    "Script": 10,
+    "Stylesheet": 1,
+    "Image": 9,
+    "Font": 3
+   },
+   "hotes": [
+    "cdn.prod.website-files.com",
+    "cranez.webflow.io",
+    "d3e54v103j8qbb.cloudfront.net",
+    "validation-worker.createsomething.workers.dev",
+    "webflow-files-prod.global.ssl.fastly.net"
+   ],
+   "jsUtilisePct": 46,
+   "noeuds": 2162,
+   "img": 39,
+   "lazy": 38,
+   "hautImg": 1,
+   "hautLazy": 0,
+   "titre": "Cranez - Webflow HTML website template"
+  }
+ ]
+}

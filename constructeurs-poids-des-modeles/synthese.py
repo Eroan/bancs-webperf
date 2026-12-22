@@ -25,12 +25,19 @@ for g in sorted(glob.glob("brut/serie-*.json")):
         if not L:
             continue
         if not entete:
-            o += ["", f"## Dans Chromium {s['chromium']}, premier affichage à froid, sans défilement (jusqu'à 5 s après `load`)", "",
+            o += ["", f"## Dans Chromium {s['chromium']}, premier affichage à froid, sans défilement (jusqu'à 5 s après `load`), {s['date']}", "",
+                  "Témoins exigés, sans quoi la série est refusée : page locale aux octets connus dans chaque vue, puis, pour chaque modèle, code 200 et fichiers servis par le constructeur.", "",
                   "| Constructeur | Vue | Modèles lus | JavaScript transféré, Ko | JavaScript exécuté, % | Images, Ko | Polices, Ko | Total, Ko | Nœuds DOM | Images du premier écran en `lazy` |",
                   "|---|---|---|---|---|---|---|---|---|---|"]
             entete = True
         k = lambda t: plage([r["octets"].get(t, 0) / 1000 for r in L])
         o.append(f"| {L[0]['f']} | {vue} | {len(L)} | {k('Script')} | {plage([r['jsUtilisePct'] or 0 for r in L])} | {k('Image')} | {k('Font')} | "
                  f"{plage([sum(r['octets'].values()) / 1000 for r in L])} | {plage([r['noeuds'] for r in L])} | {sum(r['hautLazy'] for r in L)} sur {sum(r['hautImg'] for r in L)} |")
+lazy = []
+for g in sorted(glob.glob("brut/serie-*.json")):
+    L = [r for r in json.load(open(g))["R"] if r["vue"] == "mobile"]
+    lazy.append(f"{L[0]['f']} {sum(1 for r in L if r['hautLazy'])} sur {len(L)}")
+if lazy:
+    o += ["", "Modèles ayant au moins une image du premier écran en `lazy` (mobile) : " + ", ".join(lazy) + "."]
 open("RESULTATS.md", "w").write("\n".join(o) + "\n")
 print("\n".join(o))

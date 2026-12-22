@@ -1,0 +1,428 @@
+{
+ "date": "2026-12-22",
+ "chromium": "156.0.8078.4",
+ "temoins": [
+  {
+   "vue": "mobile",
+   "script": 200176,
+   "image": 80174,
+   "jsUtilisePct": 50,
+   "hautLazy": 1,
+   "hautImg": 1
+  },
+  {
+   "vue": "bureau",
+   "script": 200176,
+   "image": 80174,
+   "jsUtilisePct": 50,
+   "hautLazy": 1,
+   "hautImg": 1
+  }
+ ],
+ "R": [
+  {
+   "f": "framer",
+   "u": "https://adigun.framer.website/",
+   "vue": "mobile",
+   "err": null,
+   "code": 200,
+   "octets": {
+    "Document": 31664,
+    "Image": 470612,
+    "Font": 172335,
+    "Script": 319536,
+    "Other": 950,
+    "Ping": 432,
+    "Fetch": 592
+   },
+   "nombre": {
+    "Document": 2,
+    "Image": 10,
+    "Font": 6,
+    "Script": 22,
+    "Other": 1,
+    "Ping": 1,
+    "Fetch": 1
+   },
+   "hotes": [
+    "",
+    "adigun.framer.website",
+    "api.framer.com",
+    "app.framerstatic.com",
+    "events.framer.com",
+    "framer.com",
+    "framerusercontent.com"
+   ],
+   "jsUtilisePct": 53,
+   "noeuds": 409,
+   "img": 12,
+   "lazy": 10,
+   "hautImg": 1,
+   "hautLazy": 0,
+   "titre": "Adigun - Premium Agency & Portfolio"
+  },
+  {
+   "f": "framer",
+   "u": "https://adigun.framer.website/",
+   "vue": "bureau",
+   "err": null,
+   "code": 200,
+   "octets": {
+    "Document": 31664,
+    "Image": 1006246,
+    "Script": 319715,
+    "Font": 143252,
+    "Ping": 433,
+    "Fetch": 594
+   },
+   "nombre": {
+    "Document": 2,
+    "Image": 19,
+    "Script": 22,
+    "Font": 5,
+    "Ping": 1,
+    "Fetch": 1
+   },
+   "hotes": [
+    "",
+    "adigun.framer.website",
+    "api.framer.com",
+    "app.framerstatic.com",
+    "events.framer.com",
+    "framer.com",
+    "framerusercontent.com"
+   ],
+   "jsUtilisePct": 54,
+   "noeuds": 415,
+   "img": 12,
+   "lazy": 10,
+   "hautImg": 1,
+   "hautLazy": 0,
+   "titre": "Adigun - Premium Agency & Portfolio"
+  },
+  {
+   "f": "framer",
+   "u": "https://adscale.framer.website/",
+   "vue": "mobile",
+   "err": null,
+   "code": 200,
+   "octets": {
+    "Image": 288575,
+    "Document": 46714,
+    "Font": 143980,
+    "Script": 412490,
+    "Fetch": 1559,
+    "Ping": 430
+   },
+   "nombre": {
+    "Image": 25,
+    "Document": 2,
+    "Font": 4,
+    "Script": 47,
+    "Fetch": 5,
+    "Ping": 1
+   },
+   "hotes": [
+    "",
+    "adscale.framer.website",
+    "api.framer.com",
+    "app.framerstatic.com",
+    "events.framer.com",
+    "fonts.gstatic.com",
+    "framer.com",
+    "framerusercontent.com"
+   ],
+   "jsUtilisePct": 68,
+   "noeuds": 2097,
+   "img": 58,
+   "lazy": 19,
+   "hautImg": 2,
+   "hautLazy": 0,
+   "titre": "AdScale - Premium Marketing Agency Templ"
+  },
+  {
+   "f": "framer",
+   "u": "https://adscale.framer.website/",
+   "vue": "bureau",
+   "err": null,
+   "code": 200,
+   "octets": {
+    "Document": 46713,
+    "Image": 290298,
+    "Script": 417140,
+    "Font": 144615,
+    "Fetch": 4430,
+    "Ping": 432
+   },
+   "nombre": {
+    "Document": 2,
+    "Image": 26,
+    "Script": 47,
+    "Font": 4,
+    "Fetch": 5,
+    "Ping": 1
+   },
+   "hotes": [
+    "",
+    "adscale.framer.website",
+    "api.framer.com",
+    "app.framerstatic.com",
+    "events.framer.com",
+    "fonts.gstatic.com",
+    "framer.com",
+    "framerusercontent.com"
+   ],
+   "jsUtilisePct": 68,
+   "noeuds": 2168,
+   "img": 70,
+   "lazy": 19,
+   "hautImg": 2,
+   "hautLazy": 0,
+   "titre": "AdScale - Premium Marketing Agency Templ"
+  },
+  {
+   "f": "framer",
+   "u": "https://airtemplate.framer.website/",
+   "vue": "mobile",
+   "err": null,
+   "code": 200,
+   "octets": {
+    "Image": 252637,
+    "Document": 68809,
+    "Font": 181929,
+    "Script": 491572,
+    "Ping": 434,
+    "Fetch": 593
+   },
+   "nombre": {
+    "Image": 56,
+    "Document": 2,
+    "Font": 4,
+    "Script": 26,
+    "Ping": 1,
+    "Fetch": 1
+   },
+   "hotes": [
+    "",
+    "airtemplate.framer.website",
+    "api.framer.com",
+    "app.framerstatic.com",
+    "events.framer.com",
+    "fonts.gstatic.com",
+    "framer.com",
+    "framerusercontent.com"
+   ],
+   "jsUtilisePct": 68,
+   "noeuds": 3124,
+   "img": 44,
+   "lazy": 5,
+   "hautImg": 0,
+   "hautLazy": 0,
+   "titre": "Air – AI Agency & Automation Website Tem"
+  },
+  {
+   "f": "framer",
+   "u": "https://airtemplate.framer.website/",
+   "vue": "bureau",
+   "err": null,
+   "code": 200,
+   "octets": {
+    "Image": 252156,
+    "Document": 68806,
+    "Font": 181924,
+    "Script": 491582,
+    "Ping": 432,
+    "Fetch": 593
+   },
+   "nombre": {
+    "Image": 55,
+    "Document": 2,
+    "Font": 4,
+    "Script": 26,
+    "Ping": 1,
+    "Fetch": 1
+   },
+   "hotes": [
+    "",
+    "airtemplate.framer.website",
+    "api.framer.com",
+    "app.framerstatic.com",
+    "events.framer.com",
+    "fonts.gstatic.com",
+    "framer.com",
+    "framerusercontent.com"
+   ],
+   "jsUtilisePct": 68,
+   "noeuds": 3264,
+   "img": 47,
+   "lazy": 5,
+   "hautImg": 0,
+   "hautLazy": 0,
+   "titre": "Air – AI Agency & Automation Website Tem"
+  },
+  {
+   "f": "framer",
+   "u": "https://altitude-consulting.framer.website/",
+   "vue": "mobile",
+   "err": null,
+   "code": 200,
+   "octets": {
+    "Document": 33620,
+    "Font": 290792,
+    "Image": 2423622,
+    "Script": 348836,
+    "Ping": 432,
+    "Fetch": 593
+   },
+   "nombre": {
+    "Document": 2,
+    "Font": 4,
+    "Image": 6,
+    "Script": 26,
+    "Ping": 1,
+    "Fetch": 1
+   },
+   "hotes": [
+    "",
+    "altitude-consulting.framer.website",
+    "api.framer.com",
+    "app.framerstatic.com",
+    "events.framer.com",
+    "fonts.gstatic.com",
+    "framer.com",
+    "framerusercontent.com"
+   ],
+   "jsUtilisePct": 52,
+   "noeuds": 713,
+   "img": 10,
+   "lazy": 9,
+   "hautImg": 1,
+   "hautLazy": 0,
+   "titre": "Altitude — Framer Template for Consultin"
+  },
+  {
+   "f": "framer",
+   "u": "https://altitude-consulting.framer.website/",
+   "vue": "bureau",
+   "err": null,
+   "code": 200,
+   "octets": {
+    "Document": 33618,
+    "Font": 290345,
+    "Script": 348640,
+    "Image": 2992817,
+    "Ping": 434,
+    "Fetch": 592
+   },
+   "nombre": {
+    "Document": 2,
+    "Font": 4,
+    "Script": 26,
+    "Image": 5,
+    "Ping": 1,
+    "Fetch": 1
+   },
+   "hotes": [
+    "",
+    "altitude-consulting.framer.website",
+    "api.framer.com",
+    "app.framerstatic.com",
+    "events.framer.com",
+    "fonts.gstatic.com",
+    "framer.com",
+    "framerusercontent.com"
+   ],
+   "jsUtilisePct": 52,
+   "noeuds": 743,
+   "img": 10,
+   "lazy": 9,
+   "hautImg": 1,
+   "hautLazy": 0,
+   "titre": "Altitude — Framer Template for Consultin"
+  },
+  {
+   "f": "framer",
+   "u": "https://arpeggio.framer.website/",
+   "vue": "mobile",
+   "err": null,
+   "code": 200,
+   "octets": {
+    "Document": 76543,
+    "Image": 1294379,
+    "Font": 236650,
+    "Script": 635362,
+    "Media": 0,
+    "Fetch": 593,
+    "Ping": 433
+   },
+   "nombre": {
+    "Document": 2,
+    "Image": 89,
+    "Font": 8,
+    "Script": 52,
+    "Media": 1,
+    "Fetch": 25,
+    "Ping": 1
+   },
+   "hotes": [
+    "",
+    "api.framer.com",
+    "app.framerstatic.com",
+    "arpeggio.framer.website",
+    "events.framer.com",
+    "fonts.gstatic.com",
+    "framer.com",
+    "framerusercontent.com"
+   ],
+   "jsUtilisePct": 62,
+   "noeuds": 2932,
+   "img": 168,
+   "lazy": 11,
+   "hautImg": 3,
+   "hautLazy": 0,
+   "titre": "Arpeggio Agency & Portfolio Template"
+  },
+  {
+   "f": "framer",
+   "u": "https://arpeggio.framer.website/",
+   "vue": "bureau",
+   "err": null,
+   "code": 200,
+   "octets": {
+    "Image": 1475949,
+    "Font": 238129,
+    "Document": 76543,
+    "Script": 634890,
+    "Media": 28383,
+    "Fetch": 594,
+    "Ping": 414
+   },
+   "nombre": {
+    "Image": 84,
+    "Font": 8,
+    "Document": 2,
+    "Script": 52,
+    "Media": 1,
+    "Fetch": 25,
+    "Ping": 1
+   },
+   "hotes": [
+    "",
+    "api.framer.com",
+    "app.framerstatic.com",
+    "arpeggio.framer.website",
+    "events.framer.com",
+    "fonts.gstatic.com",
+    "framer.com",
+    "framerusercontent.com"
+   ],
+   "jsUtilisePct": 66,
+   "noeuds": 4045,
+   "img": 206,
+   "lazy": 27,
+   "hautImg": 3,
+   "hautLazy": 0,
+   "titre": "Arpeggio Agency & Portfolio Template"
+  }
+ ]
+}
