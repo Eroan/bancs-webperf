@@ -27,4 +27,6 @@ for nom, a, b in (("WP Staging", "2", "4"), ("Duplicator", "3", "5")):
         if l.startswith(("constantes", "options")): o.append("- " + l.strip() + ".")
     o.append("")
 o += ["## Entrées abîmées", ""] + ["- " + l for l in parts["6"][1:] if " : " in l and l != "FIN" and not l.startswith("ÉCART")]
+o += ["", "## Restauration (cœur téléchargé pour WP Staging, `dup-installer/` sorti de la racine pour Duplicator)", ""] + ["- " + l.strip() for l in parts["7"][1:] if " : " in l]
+o += ["", "## Dernier cas", ""] + ["- " + l for l in parts["8"][1:] if l.startswith("ligne")]
 open("RESULTATS.md", "w", encoding="utf-8").write("\n".join(o) + "\n"); print("\n".join(o))

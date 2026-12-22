@@ -42,6 +42,10 @@ for f in "$W"/x/*; do case "$f" in *.wpstg) s=extraire-wpstg.py ;; *) s=extraire
   m=$(python3 -I code/$s "$f" "$W/sortie/a/b" 2>&1); c=$?; echo "$(basename "$f") : code $c ; $(printf '%s' "$m" | grep -v '^entrées\|^DupArchive\|^Traceback\|^  ' | head -1 | cut -c1-110)"; rm -rf "$W/sortie/a"; done
 echo "fichiers écrits hors du dossier : $(find "$W/sortie" -type f 2>/dev/null | wc -l | tr -d ' ')"
 sed 's/{WPSTG_FINAL_PREFIX}/{WPSTG_NOUVEAU}/' "$W"/w/wp-content/uploads/wp-staging/cache/*.sql > "$W/m.sql"; python3 -I code/convertir-sql-wpstg.py "$W/m.sql" "$W/m2.sql" wp_ >/dev/null 2>&1; echo "marqueur SQL inconnu : code $?"
+echo "### 7. restauration jusqu'à une page servie"
+docker cp "$W/w" archwp-web:/tmp/site-w >/dev/null; docker cp "$W/d" archwp-web:/tmp/site-d >/dev/null
+docker cp restaurer.sh archwp-web:/tmp/ >/dev/null; docker exec archwp-web bash /tmp/restaurer.sh
+echo "### 8. dernier cas"
 T=$(ls "$O"/db_dumps/wp_banc-h*); gunzip -c "$T" | LC_ALL=C grep -av '^("5"' | gzip > "$W/t.gz"; mv "$W/t.gz" "$T"; python3 -I code/assembler-sql-duplicator.py "$O" "$W/n.sql" 2>/dev/null; echo "ligne SQL perdue : code $?"
 echo "FIN"
 } > "$R" 2>&1

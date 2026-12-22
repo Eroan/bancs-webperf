@@ -1,0 +1,143 @@
+essai 1, wp-staging:4.25.0, version lue «  » : Plugin 'wp-staging' activated. Success: Installed 1 of 1 plugins. 
+essai 1, duplicator:5.3.1, version lue «  » : Plugin 'duplicator' activated. Success: Installed 1 of 1 plugins. 
+TÉMOIN : WordPress 7.2, WP Staging 4.25.0, Duplicator 5.3.1, 11.4.14-MariaDB-ubu2404
+REMPLI : 15 fichiers, 5 lignes
+### 1. sauvegardes
+backups/archwp-web_20261222-194016_7abe7906d15c9ab92edf5c04f101892a.wpstg
+FIN
+ÉTAT {"status":"complete","name":"20261222_banc","size":"93.22MB","is_full_backup":true,"exclusions":[],"warnings":[],"failure":{"reason":"","fixes":[]}}
+### 2. extraction WP Staging
+entrées 2597 ; écrites 2597 ; octets 45713316 ; erreurs 0
+code 0
+source 7772 ; extraits 2597 ; communs 2596 ; identiques 2596
+DIFFÉRENTS []
+ABSENTS
+   1 .htaccess
+   1 index.php
+   1 license.txt
+   2 preprod/
+   1 readme.html
+   1 robots.txt
+   1 wp-activate.php
+   599 wp-admin/
+   1 wp-blog-header.php
+   1 wp-comments-post.php
+   1 wp-config-docker.php
+   1 wp-config-sample.php
+   1 wp-config.php
+   1 wp-content/duplicator-backups/20261222_banc_84400450a589de9b6152_20261222194017_archive.daf/
+   1 wp-content/duplicator-backups/20261222_banc_84400450a589de9b6152_20261222194017_installer.php.bak/
+   1 wp-content/duplicator-backups/logs/
+   1 wp-content/mu-plugins/wp-staging-optimizer.php/
+   1599 wp-content/plugins/wp-staging/
+   1 wp-content/uploads/archive.gz
+   1 wp-content/uploads/gros-201mo.mp4
+   1 wp-content/uploads/gros-51mo.zip
+   1 wp-content/uploads/reste.tmp
+   20 wp-content/uploads/wp-staging/
+   5 wp-content/wp-staging/sse/
+   1 wp-cron.php
+   2923 wp-includes/
+   1 wp-links-opml.php
+   1 wp-load.php
+   1 wp-login.php
+   1 wp-mail.php
+   1 wp-settings.php
+   1 wp-signup.php
+   1 wp-trackback.php
+   1 xmlrpc.php
+EN PLUS
+   1 wp-content/uploads/wp-staging/
+### 3. extraction Duplicator
+DupArchive 5.0.1 ; fichiers 8450 ; octets 501385464 ; erreurs 0
+code 0
+source 7772 ; extraits 8450 ; communs 7759 ; identiques 7759
+DIFFÉRENTS []
+ABSENTS
+   1 .htaccess
+   1 wp-config.php
+   1 wp-content/duplicator-backups/.htaccess/
+   1 wp-content/duplicator-backups/20261222_banc_84400450a589de9b6152_20261222194017_archive.daf/
+   1 wp-content/duplicator-backups/20261222_banc_84400450a589de9b6152_20261222194017_installer.php.bak/
+   1 wp-content/duplicator-backups/building_lock_4cbd3fd6.txt/
+   1 wp-content/duplicator-backups/imports/
+   1 wp-content/duplicator-backups/index.php/
+   2 wp-content/duplicator-backups/logs/
+   1 wp-content/duplicator-backups/robots.txt/
+   2 wp-content/duplicator-backups/tmp/
+EN PLUS
+   1 20261222_banc_84400450a589de9b6152_20261222194017_installer-backup.php
+   690 dup-installer/
+constantes DB_ vides dans orig_files/source_site_wpconfig : 4 sur 4
+### 4. SQL WP Staging
+tables 16 ; NULL 4 ; binaires 3 ; marqueurs restants 0
+code 0
+import 0
+ABSENTE wpstg0_options
+IDENTIQUE wp_banc source 5 restaurée 5 communes 5
+IDENTIQUE wp_commentmeta source 0 restaurée 0 communes 0
+IDENTIQUE wp_comments source 1 restaurée 1 communes 1
+ÉCART wp_duplicator_activity_logs source 7 restaurée 0 communes 0
+ÉCART wp_duplicator_backups source 1 restaurée 0 communes 0
+ÉCART wp_duplicator_entities source 10 restaurée 9 communes 6
+IDENTIQUE wp_links source 0 restaurée 0 communes 0
+ÉCART wp_options source 189 restaurée 155 communes 153
+IDENTIQUE wp_postmeta source 2 restaurée 2 communes 2
+IDENTIQUE wp_posts source 4 restaurée 4 communes 4
+IDENTIQUE wp_termmeta source 0 restaurée 0 communes 0
+IDENTIQUE wp_terms source 1 restaurée 1 communes 1
+IDENTIQUE wp_term_relationships source 1 restaurée 1 communes 1
+IDENTIQUE wp_term_taxonomy source 1 restaurée 1 communes 1
+IDENTIQUE wp_usermeta source 17 restaurée 17 communes 17
+IDENTIQUE wp_users source 1 restaurée 1 communes 1
+ABSENTE wp_wpstg_transfer_sessions
+tables 18
+options absentes hors transients : wpstg_analytics_event_7abe7906d15c9ab92edf5c04f101892a wpstg_analytics_event_generic_6b2ad2124f9e03.27591094 wpstg_analytics_event_generic_6b2ad212dff073.13539809 wpstg_last_backup_info 
+### 5. SQL Duplicator
+tables 18 ; lignes 236 ; erreurs 0
+code 0
+import 0
+IDENTIQUE wpstg0_options source 1 restaurée 1 communes 1
+IDENTIQUE wp_banc source 5 restaurée 5 communes 5
+IDENTIQUE wp_commentmeta source 0 restaurée 0 communes 0
+IDENTIQUE wp_comments source 1 restaurée 1 communes 1
+ÉCART wp_duplicator_activity_logs source 7 restaurée 4 communes 2
+ÉCART wp_duplicator_backups source 1 restaurée 1 communes 0
+ÉCART wp_duplicator_entities source 10 restaurée 9 communes 8
+IDENTIQUE wp_links source 0 restaurée 0 communes 0
+ÉCART wp_options source 189 restaurée 188 communes 187
+IDENTIQUE wp_postmeta source 2 restaurée 2 communes 2
+IDENTIQUE wp_posts source 4 restaurée 4 communes 4
+IDENTIQUE wp_termmeta source 0 restaurée 0 communes 0
+IDENTIQUE wp_terms source 1 restaurée 1 communes 1
+IDENTIQUE wp_term_relationships source 1 restaurée 1 communes 1
+IDENTIQUE wp_term_taxonomy source 1 restaurée 1 communes 1
+IDENTIQUE wp_usermeta source 17 restaurée 17 communes 17
+IDENTIQUE wp_users source 1 restaurée 1 communes 1
+IDENTIQUE wp_wpstg_transfer_sessions source 0 restaurée 0 communes 0
+tables 18
+### 6. archives abîmées (code 1 attendu)
+chemin-remontant.daf : code 1 ; CHEMIN HORS DOSSIER ../../racine/note123.txt
+chemin-remontant.wpstg : code 1 ; CHEMIN HORS DOSSIER ../../racine/note12.txt
+isEncrypted.wpstg : code 1 ; ÉCHEC : sauvegarde chiffrée ou compressée, non gérée
+isZlibCompressed.wpstg : code 1 ; ÉCHEC : sauvegarde chiffrée ou compressée, non gérée
+octet-change.daf : code 1 ; TAILLE OU CRC wp-content/uploads/binaire-3mo.pdf
+octet-change.wpstg : code 1 ; TAILLE OU CRC wp-content/uploads/2026/été/L’affiche d’août.txt
+prefixe-inconnu.wpstg : code 1 ; PRÉFIXE INCONNU wpstg_z_un-octet.bin
+tronquee.daf : code 1 ; ÉCHEC : fin de fichier inattendue
+tronquee.wpstg : code 1 ; ÉCHEC : métadonnées illisibles en fin d'archive (tronquée, multisite ou autre format)
+fichiers écrits hors du dossier : 0
+marqueur SQL inconnu : code 1
+### 7. restauration jusqu'à une page servie
+w checksums : Success: WordPress installation verifies against checksums.
+w extensions : akismet,inactive duplicator,active hello,inactive 
+w options wpstg : 15 ; tables duplicator : 3
+w accueil : 200 ; fin du document : 1 ; titre : <title>Banc
+d checksums : Success: WordPress installation verifies against checksums.
+d extensions : akismet,inactive duplicator,active hello,inactive wp-staging,active wp-staging-optimizer,must-use 
+d options wpstg : 19 ; tables duplicator : 3
+d accueil : 200 ; fin du document : 1 ; titre : <title>Banc
+### 8. dernier cas
+ÉCART wp_banc : 4 lignes, 5 attendues
+ligne SQL perdue : code 1
+FIN

@@ -33,7 +33,10 @@ sortie = None if lister else os.path.abspath(sys.argv[2])
 with open(source, "rb") as f:
     taille = os.path.getsize(source)
     f.seek(max(0, taille - 8_000_000))
-    meta = json.loads([l for l in f.read().split(b"\n") if l.strip()][-1])["networks"]["1"]["blogs"]["1"]
+    try:
+        meta = json.loads([l for l in f.read().split(b"\n") if l.strip()][-1])["networks"]["1"]["blogs"]["1"]
+    except (ValueError, KeyError, IndexError, TypeError):
+        sys.exit("ÉCHEC : métadonnées illisibles en fin d'archive (tronquée, multisite ou autre format)")
     if meta.get("isEncrypted") or meta.get("isZlibCompressed"):
         sys.exit("ÉCHEC : sauvegarde chiffrée ou compressée, non gérée")
     f.seek(meta["headerStart"])

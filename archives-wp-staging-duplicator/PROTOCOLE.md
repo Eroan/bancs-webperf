@@ -12,10 +12,14 @@ préproduction dans l'option de WP Staging (déclaration simulée : la préprodu
 Mesure : sauvegarde complète par l'interface de chaque extension ; SHA-256 de chaque fichier extrait contre la source ;
 import des deux SQL dans deux bases, lignes de chaque table comparées à la source.
 
+Restauration : les deux sites extraits sont remontés sur les bases importées (`restaurer.sh`), accueil demandé par HTTP.
+
 Attendu : aucun fichier différent, aucune erreur, tables du site identiques. Écarts admis : transients, tables et options
 propres aux deux extensions, écrites pendant la sauvegarde. Archives abîmées (octet changé, fichier tronqué, chemin qui
 remonte, préfixe inconnu, drapeaux chiffré et compressé, marqueur SQL inconnu, ligne SQL perdue) : code 1, rien d'écrit
 hors du dossier.
+
+Restauration : 200 et document complet des deux côtés.
 
 Limites : versions gratuites, site neuf, un seul site (pas de multisite), aucune durée relevée ; archives réellement
 chiffrées ou compressées non essayées (drapeaux simulés).
