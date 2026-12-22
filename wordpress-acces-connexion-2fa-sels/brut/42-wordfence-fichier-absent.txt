@@ -1,0 +1,10 @@
+bloc et fichier en place : 200 82892 octets, 1 </html>
+fichier retiré, +0s : 200 82892 octets, 1 </html>
+fichier retiré, +1s : 200 82892 octets, 1 </html>
+fichier retiré, +2s : 500 0 octets, 0 </html>
+fichier retiré, +3s : 500 0 octets, 0 </html>
+fichier retiré, +4s : 500 0 octets, 0 </html>
+fichier retiré, +5s : 500 0 octets, 0 </html>
+PHP Fatal error:  Failed opening required '/var/www/html/wordfence-waf.php' (include_path='.:/usr/local/lib/php') in Unknown on line 0
+fichier vide recréé : 200 82892 octets, 1 </html>
+bloc puis fichier retirés : 200 82892 octets, 1 </html>

@@ -1,0 +1,69 @@
+ClamAV 1.4.6
+ERROR: Tue Dec 22 11:49:03 2026 -> NotifyClamd: Can't find or parse configuration file /etc/clamav/clamd.conf
+ClamAV 1.4.6/28219/Tue Dec 22 06:27:30 2026
+68 wp-content/uploads/temoin.php
+== clamscan
+/srv/site/wp-content/uploads/temoin.php: Eicar-Test-Signature FOUND
+
+----------- SCAN SUMMARY -----------
+Known viruses: 3628217
+Engine version: 1.4.6
+Scanned directories: 3
+Scanned files: 2
+Infected files: 1
+Data scanned: 0.00 MB
+Data read: 0.00 MB (ratio 0.00:1)
+Time: 4.727 sec (0 m 4 s)
+Start Date: 2026:12:22 11:49:03
+End Date:   2026:12:22 11:49:08
+code 1
+== clamscan --move
+/srv/site2/wp-content/uploads/temoin.php: Eicar-Test-Signature FOUND
+/srv/site2/wp-content/uploads/temoin.php: moved to '/root/quarantaine/temoin.php'
+total 4
+-rw-r--r-- 1 root root 68 Dec 22 11:49 temoin.php
+== maldet
+Note: switching to '88dd694891ac52a11a6e6ac45546545d5b1c813f'.
+
+You are in 'detached HEAD' state. You can look around, make experimental
+changes and commit them, and you can discard any commits you make in this
+state without impacting any branches by switching back to a branch.
+
+If you want to create a new branch to retain commits you create, you may
+do so (now or later) by using -c with the switch command. Example:
+
+  git switch -c <new-branch-name>
+
+Or undo this operation with:
+
+  git switch -
+
+Turn off this advice by setting config variable advice.detachedHead to false
+
+  Exec link:           /usr/local/sbin/maldet
+  Exec link:           /usr/local/sbin/lmd
+  Cron.daily:          /etc/cron.daily/maldet
+  Linux Malware Detect 2.0.1 installation complete
+Linux Malware Detect v2.0.1
+            (C) 2002-2026, R-fx Networks <proj@rfxn.com>
+Linux Malware Detect v2.0.1
+            (C) 2002-2026, R-fx Networks <proj@rfxn.com>
+            (C) 2026, Ryan MacDonald <ryan@rfxn.com>
+This program may be freely redistributed under the terms of the GNU GPL v2
+
+maldet(5058): {scan} compiling 48,799 signatures (hash hex csig yara)...
+maldet(5058): {scan} signatures ready in 0s: 48,799 (42,634 SHA | 2,373 HEX | 86 CSIG | 3,706 YARA(cav) | 0 USER)
+maldet(5058): {scan} building file list for /srv/site, this might take awhile...
+maldet(5058): {scan} setting nice scheduler priorities for all operations: cpunice 19 , ionice 6
+maldet(5058): {scan} scan returned empty file list; check that path exists and contains files in scope of configuration.
+code 0
+email_alert="0"
+autoupdate_signatures="1"
+scan_ignore_root="1"
+quarantine_hits="0"
+quarantine_clean="0"
+maldet-sigup
+maldet_pub
+maldet
+total 4
+-rw-r--r-- 1 www-data root 68 Dec 22 11:49 temoin.php

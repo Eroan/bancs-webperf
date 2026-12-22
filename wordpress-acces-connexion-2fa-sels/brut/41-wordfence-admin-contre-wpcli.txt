@@ -1,0 +1,23 @@
+display_errors du serveur : display_errors = Off
+== 1. désactivation depuis l'administration
+[22-Dec-2026 12:32:46 UTC] Wordfence WAF file read failed: include [/var/www/html/wp-content/wflogs/rules.php]: include(/var/www/html/wp-content/wflogs/rules.php): Failed to open stream: No such file or directory (wfWAFFileReadWarning at /var/www/html/wp-content/plugins/wordfence/vendor/wordfence/wf-waf/src/lib/waf.php:511).
+Success: Activated 1 of 1 plugins.
+  [avant] accueil 200 82892 octets, 1 </html> ; wordfence-waf.php wordfence-waf.php ; bloc .htaccess 3 ; wflogs 8 fichiers ; tables 26 ; options wf_plugin_act_error,wfls_last_role_change,wordfence_case,wordfence_installed,wordfence_ls_version,wordfence_version,wordfenceActivated ; crons wordfence_version_check wordfence_ls_ntp_cron wordfence_daily_cron wordfence_hourly_cron wordfence_email_activity_report 
+  lien trouvé : oui ; réponse 302
+  [après] accueil 200 82892 octets, 1 </html> ; wordfence-waf.php absent ; bloc .htaccess 0 ; wflogs 0 fichiers ; tables 0 ; options wf_plugin_act_error,wfls_last_role_change,wordfence_installed ; crons wordfence_version_check 
+== 2. désactivation en WP-CLI
+[22-Dec-2026 12:35:31 UTC] Wordfence WAF file read failed: include [/var/www/html/wp-content/wflogs/rules.php]: include(/var/www/html/wp-content/wflogs/rules.php): Failed to open stream: No such file or directory (wfWAFFileReadWarning at /var/www/html/wp-content/plugins/wordfence/vendor/wordfence/wf-waf/src/lib/waf.php:511).
+Success: Activated 1 of 1 plugins.
+  [avant] accueil 200 82892 octets, 1 </html> ; wordfence-waf.php wordfence-waf.php ; bloc .htaccess 3 ; wflogs 9 fichiers ; tables 26 ; options wf_plugin_act_error,wfls_last_role_change,wordfence_case,wordfence_installed,wordfence_ls_version,wordfence_version,wordfenceActivated ; crons wordfence_version_check wordfence_ls_ntp_cron wordfence_daily_cron wordfence_hourly_cron wordfence_email_activity_report 
+Success: Deactivated 1 of 1 plugins.
+Success: Deleted 1 of 1 plugins.
+  [après] accueil 200 82892 octets, 1 </html> ; wordfence-waf.php wordfence-waf.php ; bloc .htaccess 3 ; wflogs 0 fichiers ; tables 0 ; options wf_plugin_act_error,wfls_last_role_change,wordfence_installed ; crons wordfence_version_check 
+== 3. le fichier retiré, le bloc resté
+  [panne] accueil 200 82892 octets, 1 </html> ; wordfence-waf.php absent ; bloc .htaccess 3 ; wflogs 0 fichiers ; tables 0 ; options wf_plugin_act_error,wfls_last_role_change,wordfence_installed ; crons wordfence_version_check 
+  [fichier vide recréé] accueil 200 82892 octets, 1 </html> ; wordfence-waf.php wordfence-waf.php ; bloc .htaccess 3 ; wflogs 0 fichiers ; tables 0 ; options wf_plugin_act_error,wfls_last_role_change,wordfence_installed ; crons wordfence_version_check 
+  [bloc puis fichier retirés] accueil 200 82892 octets, 1 </html> ; wordfence-waf.php absent ; bloc .htaccess 0 ; wflogs 0 fichiers ; tables 0 ; options wf_plugin_act_error,wfls_last_role_change,wordfence_installed ; crons wordfence_version_check 
+Success: Deleted 'wf_plugin_act_error' option.
+Success: Deleted 'wfls_last_role_change' option.
+Success: Deleted 'wordfence_installed' option.
+wordfence_version_check
+  [restes retirés] accueil 200 82892 octets, 1 </html> ; wordfence-waf.php absent ; bloc .htaccess 0 ; wflogs 0 fichiers ; tables 0 ; options NULL ; crons wordfence_version_check 

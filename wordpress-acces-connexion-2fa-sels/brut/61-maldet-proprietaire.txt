@@ -1,0 +1,61 @@
+maldet(4992): {sigup} latest signature set already installed
+root:root 43 /srv/site/sain.php
+== root:root, defaut
+maldet(5082): {scan} scan returned empty file list; check that path exists and contains files in scope of configuration.
+code 0
+== www-data:root, defaut
+maldet(5307): {scan} scan returned empty file list; check that path exists and contains files in scope of configuration.
+code 0
+== www-data:www-data, defaut
+maldet(5532): {scan} [clamav] 2 files | elapsed 4s | 0 hits 0 cleaned
+maldet(5532): {scan} [clamav] processing hits | 0 hits 0 cleaned
+maldet(5532): {hit} 1 malware hits recorded [clamav]
+maldet(5532): {scan} scan completed on /srv/site: files 2, malware hits 1, cleaned hits 0, time 5s
+maldet(5532): {scan} quarantine is disabled! set quarantine_hits=1 in conf.maldet or to quarantine results run: maldet -q 261222-1200.5532
+code 2
+== root:root, scan_ignore_root=0
+maldet(5838): {scan} [clamav] 249 files | elapsed 6s | 0 hits 0 cleaned
+maldet(5838): {scan} [clamav] processing hits | 0 hits 0 cleaned
+maldet(5838): {hit} 11 malware hits recorded [clamav]
+maldet(5838): {scan} scan completed on /srv/site: files 249, malware hits 11, cleaned hits 0, time 7s
+maldet(5838): {scan} quarantine is disabled! set quarantine_hits=1 in conf.maldet or to quarantine results run: maldet -q 261222-1200.5838
+code 2
+BY TYPE:     HEX(11)
+
+WARNING: Automatic quarantine is currently disabled, detected threats are still accessible to users!
+To enable, set quarantine_hits=1 and/or to quarantine hits from this scan run:
+/usr/local/sbin/maldet -q 261222-1200.5838
+
+
+
+FILE HIT LIST:
+{HEX}test.test.eicar.1040 : /srv/site/wp-content/uploads/temoin.php
+{HEX}php.inject.generic.565 : /tmp/linux-malware-detect/files/clean/gzbase64.inject.unclassed
+{HEX}php.inject.generic.563 : /tmp/linux-malware-detect/tests/uat/10-clamav-integration.bats
+{HEX}php.inject.generic.563 : /tmp/linux-malware-detect/tests/uat/12-signature-management.bats
+{HEX}test.test.eicar.1040 : /tmp/linux-malware-detect/tests/uat/05-monitor-mode.bats
+{HEX}test.test.eicar.1040 : /tmp/linux-malware-detect/tests/27-elog-event.bats
+{HEX}php.include.remote.526 : /tmp/linux-malware-detect/tests/30-monitor-utils.bats
+{HEX}php.inject.generic.564 : /tmp/linux-malware-detect/tests/samples/infected-base64.php
+{HEX}test.test.eicar.1040 : /tmp/linux-malware-detect/tests/samples/eicar.com
+{HEX}test.test.eicar.1040 : /tmp/linux-malware-detect/tests/helpers/uat-lmd.bash
+{HEX}php.inject.generic.563 : /tmp/linux-malware-detect/tests/38-scan-scoped-sigs.bats
+===============================================
+Linux Malware Detect v2.0.1 < proj@rfxn.com >
+total 4
+-rw-r--r-- 1 root root 68 Dec 22 12:00 temoin.php
+== quarantaine demandee
+maldet(6234): {scan} [clamav] 249 files | elapsed 6s | 0 hits 0 cleaned
+maldet(6234): {scan} [clamav] processing hits | 0 hits 0 cleaned
+maldet(6234): {hit} 11 malware hits recorded [clamav]
+maldet(6234): {quar} 11 files quarantined [clamav]
+maldet(6234): {scan} scan completed on /srv/site: files 249, malware hits 11, cleaned hits 0, time 7s
+code 2
+----------  1 root root   594 Dec 22 12:00 gzbase64.inject.unclassed.1858302
+-rw-r--r--  1 root root   230 Dec 22 12:00 gzbase64.inject.unclassed.1858302.info
+----------  1 root root    98 Dec 22 12:00 infected-base64.php.1884305
+-rw-r--r--  1 root root   225 Dec 22 12:00 infected-base64.php.1884305.info
+----------  1 root root    68 Dec 22 12:00 temoin.php.1543767
+-rw-r--r--  1 root root   205 Dec 22 12:00 temoin.php.1543767.info
+----------  1 root root  6370 Dec 22 12:00 uat-lmd.bash.1884299
+-rw-r--r--  1 root root   220 Dec 22 12:00 uat-lmd.bash.1884299.info

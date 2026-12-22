@@ -1,0 +1,60 @@
+== témoin sans 2FA
+  formulaire edit1 : HTTP302 cookie_session=1 champ=[] erreur=[]
+  XML-RPC edit1 (mot de passe) : <name>blogid</name>
+  XML-RPC edit1 (mot de passe d'application) : <name>blogid</name>
+  REST edit1 (mot de passe d'application) : 200
+== Two Factor 0.17.0
+Success: Activated 1 of 1 plugins.
+class	label
+Two_Factor_Email	Email
+Two_Factor_Totp	Authenticator App
+Two_Factor_Backup_Codes	Recovery Codes
+Success: Provider Two_Factor_Email enabled for user edit1.
+Error: Provider Two_Factor_Totp requires a pre-shared secret and cannot be enabled from the CLI. Set it up via the user profile page.
+user_id	user_login	using_2fa	primary_provider	enabled_providers	backup_codes_remaining
+2	edit1	true	Two_Factor_Email	Two_Factor_Email	0
+  formulaire edit1 : HTTP200 cookie_session=0 champ=[name="provider" name="two-factor-email-code" ] erreur=[]
+  XML-RPC edit1 (mot de passe) : <name>faultString</name>
+  XML-RPC edit1 (mot de passe d'application) : <name>blogid</name>
+  REST edit1 (mot de passe d'application) : 200
+Generated 2 backup codes for edit1. Store these somewhere safe — they will not be shown again:
+  ########
+  ########
+Success: Backup codes generated and stored (existing codes replaced).
+-- imposer aux rôles par filtre
+  formulaire adm2 : HTTP200 cookie_session=0 champ=[name="provider" name="two-factor-email-code" ] erreur=[]
+  formulaire edit2 : HTTP302 cookie_session=1 champ=[] erreur=[]
+user_id	user_login	using_2fa	primary_provider	enabled_providers	backup_codes_remaining
+4	adm2	true	Two_Factor_Email	Two_Factor_Email	0
+-- déblocage
+Success: All 2FA disabled for user edit1 (providers removed: Two_Factor_Email, Two_Factor_Backup_Codes).
+  formulaire edit1 : HTTP302 cookie_session=1 champ=[] erreur=[]
+Success: User edit1 was not rate-limited — no changes made.
+Success: Deactivated 1 of 1 plugins.
+== WP 2FA 4.4.0
+Success: Activated 1 of 1 plugins.
+  lignes de wp plugin list :        0, code 0 ; après effacement du marqueur :        6
+1
+{"enforcement-policy":"do-not-enforce","enforced_roles":[],"grace-period":3,"enable_rest":false}
+2,wp_2fa_enabled_methods,email
+2,wp_2fa_nominated_email_address,edit1@example.test
+2,wp_2fa_enforcement_state,optional
+2,wp_2fa_2fa_status,no_required_has_enabled
+  formulaire edit1 : HTTP200 cookie_session=0 champ=[name="authcode" name="provider" ] erreur=[]
+  XML-RPC edit1 (mot de passe) : <name>faultString</name>
+  XML-RPC edit1 (mot de passe d'application) : <name>blogid</name>
+  REST edit1 (mot de passe d'application) : 200
+-- déblocage
+Success: Deleted custom field.
+Success: Deleted custom field.
+Success: Deleted custom field.
+Success: Deleted custom field.
+Success: Deleted custom field.
+Success: Deleted custom field.
+  formulaire edit1 : HTTP302 cookie_session=1 champ=[] erreur=[]
+-- DISABLE_2FA_LOGIN
+  formulaire edit1 : HTTP200 cookie_session=0 champ=[name="authcode" name="provider" ] erreur=[]
+  formulaire edit1 : HTTP302 cookie_session=1 champ=[] erreur=[]
+  XML-RPC edit1 (mot de passe) : <name>blogid</name>
+Success: Deactivated 1 of 1 plugins.
+== Wordfence 9.2.1 : voir 12-2fa-wordfence.txt

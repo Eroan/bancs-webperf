@@ -1,0 +1,24 @@
+Success: Activated 1 of 1 plugins.
+-- compte sans 2FA, réglage par défaut des mots de passe d'application
+  formulaire adm2 : HTTP302 cookie_session=1 champ=[] erreur=[]
+  XML-RPC adm2 (mot de passe) : <name>blogid</name>
+  XML-RPC adm2 (mot de passe d'application) : <name>faultString</name>
+  REST adm2 (mot de passe d'application) : 401
+-- mots de passe d'application autorisés
+  formulaire adm2 : HTTP302 cookie_session=1 champ=[] erreur=[]
+  XML-RPC adm2 (mot de passe) : <name>blogid</name>
+  XML-RPC adm2 (mot de passe d'application) : <name>blogid</name>
+  REST adm2 (mot de passe d'application) : 200
+-- installation neuve : 2FA globale false
+-- 2FA active sur le compte, mots de passe d'application autorisés
+active: true
+  formulaire adm2 : HTTP200 cookie_session=0 champ=[] erreur=[CODE REQUIRED: Please provide your 2FA code when prompted.]
+  XML-RPC adm2 (mot de passe) : <name>faultString</name>
+  XML-RPC adm2 (mot de passe d'application) : <name>blogid</name>
+  REST adm2 (mot de passe d'application) : 200
+-- réglage remis par défaut
+  REST adm2 (mot de passe d'application) : 401
+-- déblocage
+active: false
+  formulaire adm2 : HTTP302 cookie_session=1 champ=[] erreur=[]
+Success: Deactivated 1 of 1 plugins.

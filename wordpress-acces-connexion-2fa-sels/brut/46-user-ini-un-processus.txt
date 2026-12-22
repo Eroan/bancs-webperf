@@ -1,0 +1,15 @@
+PHP 8.4.29 (cli) (built: Dec 17 2026 14:54:13) (NTS)
+valeur par défaut user_ini.cache_ttl : 300
+user_ini.cache_ttl => 300 => 300
+user_ini.filename => .user.ini => .user.ini
+avant : prepend  
+suppression des deux, +0s : Failed opening required 
+suppression des deux, +5s : Failed opening required 
+suppression des deux, +10s : Failed opening required 
+suppression des deux, +15s : Failed opening required 
+suppression des deux, +20s : Failed opening required 
+suppression des deux, +25s : sans prepend 
+remis : prepend  
+ligne retirée seule, tout de suite : prepend  
+ligne retirée seule, délai passé : sans prepend 
+puis fichier supprimé : sans prepend 

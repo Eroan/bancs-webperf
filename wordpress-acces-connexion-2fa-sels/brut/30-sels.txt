@@ -1,0 +1,28 @@
+avant : adm2 200, edit2 200, jetons adm2 : 1, application 200
+9
+define( 'AUTH_KEY',         getenv_docker('WORDPRESS_AUTH_KEY',         '<valeur>') );
+define( 'SECURE_AUTH_KEY',  getenv_docker('WORDPRESS_SECURE_AUTH_KEY',  '<valeur>') );
+0307a495333b0924817f452b8d616e4e  wp-config.php
+-- shuffle-salts
+Success: Shuffled the salt keys.
+023fe3cb90633e4a2424125998a767b4  wp-config.php
+No syntax errors detected in wp-config.php
+0
+après sels : adm2 200, edit2 200, jetons adm2 : 1, application 200
+reconnexion : 200 200
+-- fermer toutes les sessions
+Success: Destroyed all sessions.
+Success: Destroyed all sessions.
+Success: Destroyed all sessions.
+Success: Destroyed all sessions.
+après fermeture : 302 302 ; jetons restants : 0 ; application 200
+-- mots de passe d'application
+2Success: Deleted all application passwords.
+application 401
+-- changer le mot de passe seul ; session avant 200
+Reset password for adm2.
+Success: Password reset for 1 user.
+session après : 302, jetons : 1
+-- lien de réinitialisation demandé avant le changement de sels
+refusé
+accepté

@@ -1,0 +1,45 @@
+== témoin : 12 essais faux sans rien
+200 200 200 200 200 200 200 200 200 200 200 200 
+== Limit Login Attempts 3.4.13
+Success: Activated 1 of 1 plugins.
+  1: 200  ERROR : Incorrect username or password. 
+  2: 200  ERROR : Incorrect username or password. 
+  3: 200  ERROR : Incorrect username or password. 
+  4: 200  ERROR : Too many failed login attempts. Please try again in 20 minutes. 
+  5: 200  ERROR : Too many failed login attempts. Please try again in 20 minutes. 
+  6: 200  ERROR : Too many failed login attempts. Please try again in 20 minutes. 
+  bon mot de passe pendant le verrouillage : 200  ERROR : Too many failed login attempts. Please try again in 20 minutes. 
+  XML-RPC pendant le verrouillage :  faultCode 403 faultString ERROR: Too many failed login attempts. Please try again in 20 minutes. 
+option_name,option_value
+limit_login_activation_timestamp,1797940610
+limit_login_digest_daily,1
+limit_login_digest_monthly,1
+limit_login_digest_weekly,1
+limit_login_lockouts,"a:1:{s:10:""172.28.0.1"";i:1797941812;}"
+limit_login_lockouts_total,1
+limit_login_logged,"a:1:{s:10:""172.28.0.1"";a:1:{s:5:""edit2"";a:3:{s:7:""counter"";i:1;s:4:""date"";i:1797940612;s:7:""gateway"";s:8:""wp_
+limit_login_notice_enable_notify_timestamp,1795175810
+limit_login_plugin_version,3.4.13
+limit_login_retries,"a:1:{s:10:""172.28.0.1"";i:4;}"
+limit_login_retries_stats,a:1:{i:1797937200;i:4;}
+limit_login_retries_valid,"a:1:{s:10:""172.28.0.1"";i:1798027012;}"
+-- déverrouiller
+Success: Deleted 'limit_login_lockouts' option.
+Success: Deleted 'limit_login_retries' option.
+Success: Deleted 'limit_login_retries_valid' option.
+  après : 302
+Success: Deactivated 1 of 1 plugins.
+== nginx 1.31.11 devant : limit_req sur wp-login.php, xmlrpc refusé, auth HTTP sur l'administration
+2026/12/22 11:56:56 [notice] 38#38: signal process started
+nginx: configuration file /etc/nginx/nginx.conf test is successful
+  12 POST : 200 200 200 200 200 429 429 429 429 429 429 429 
+  5 GET pendant la limite : 200 200 200 200 200 
+  POST 11 s plus tard : 200
+  /xmlrpc.php : 403
+  //xmlrpc.php : 403
+  /XMLRPC.php : 403
+  wp-admin sans identité : 401 ; avec : 302 ; admin-ajax.php sans identité : 400 ; admin-post.php : 200 ; load-styles.php : 401 ; css : 401
+== mot de passe d'application à travers l'auth HTTP
+  REST hors wp-admin : 200
+== fail2ban
+      28

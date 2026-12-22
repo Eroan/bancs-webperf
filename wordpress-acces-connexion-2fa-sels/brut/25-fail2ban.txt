@@ -1,0 +1,23 @@
+Fail2Ban v1.1.0
+Failregex: 18 total
+Lines: 28 lines, 0 ignored, 18 matched, 10 missed
+Status for the jail: wp-connexion
+|- Filter
+|  |- Currently failed:	3
+|  |- Total failed:	18
+|  `- File list:	/var/log/nginx/access.log
+`- Actions
+   |- Currently banned:	3
+   |- Total banned:	3
+   `- Banned IP list:	203.0.113.10 203.0.113.13 203.0.113.14
+	set addr-set-wp-connexion {
+		type ipv4_addr
+		elements = { 203.0.113.10, 203.0.113.13,
+			     203.0.113.14 }
+	}
+
+	chain f2b-chain {
+		type filter hook input priority filter - 1; policy accept;
+		tcp dport { 80, 443 } ip saddr @addr-set-wp-connexion reject with icmp port-unreachable
+1
+   `- Banned IP list:	203.0.113.13 203.0.113.14

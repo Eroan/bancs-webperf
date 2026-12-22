@@ -1,0 +1,8 @@
+[wp-connexion]
+enabled  = true
+port     = http,https
+filter   = wp-connexion
+logpath  = /var/log/nginx/access.log
+maxretry = 5
+findtime = 10m
+bantime  = 1h

@@ -1,0 +1,22 @@
+nginx: configuration file /etc/nginx/nginx.conf test is successful
+== 81 : A. imbriquée, exceptions en égalité (forme publiée)
+  /wp-login.php : sans identité 200 ; avec PHP wp-login 200
+  /wp-admin/index.php : sans identité 401 ; avec PHP wp-admin/index 200
+  /wp-admin/ : sans identité 401 ; avec PHP wp-admin/index 200
+  /wp-admin/admin-ajax.php : sans identité 200 ; avec PHP wp-admin/admin-ajax 200
+  /wp-admin/admin-post.php : sans identité 200 ; avec PHP wp-admin/admin-post 200
+  /wp-admin/css/a.css : sans identité 401 ; avec a{}  200
+== 82 : B. sans location PHP imbriquée
+  /wp-login.php : sans identité 200 ; avec PHP wp-login 200
+  /wp-admin/index.php : sans identité 200 ; avec PHP wp-admin/index 200
+  /wp-admin/ : sans identité 401 ; avec PHP wp-admin/index 200
+  /wp-admin/admin-ajax.php : sans identité 200 ; avec PHP wp-admin/admin-ajax 200
+  /wp-admin/admin-post.php : sans identité 200 ; avec PHP wp-admin/admin-post 200
+  /wp-admin/css/a.css : sans identité 401 ; avec a{}  200
+== 83 : C. exceptions en expression régulière au niveau server
+  /wp-login.php : sans identité 200 ; avec PHP wp-login 200
+  /wp-admin/index.php : sans identité 401 ; avec PHP wp-admin/index 200
+  /wp-admin/ : sans identité 401 ; avec PHP wp-admin/index 200
+  /wp-admin/admin-ajax.php : sans identité 401 ; avec PHP wp-admin/admin-ajax 200
+  /wp-admin/admin-post.php : sans identité 401 ; avec PHP wp-admin/admin-post 200
+  /wp-admin/css/a.css : sans identité 401 ; avec a{}  200

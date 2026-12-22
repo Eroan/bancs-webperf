@@ -1,0 +1,64 @@
+[22-Dec-2026 12:08:01 UTC] Wordfence WAF file read failed: include [/var/www/html/wp-content/wflogs/rules.php]: include(/var/www/html/wp-content/wflogs/rules.php): Failed to open stream: No such file or directory (wfWAFFileReadWarning at /var/www/html/wp-content/plugins/wordfence/vendor/wordfence/wf-waf/src/lib/waf.php:511).
+Success: Activated 1 of 1 plugins.
+-- protection étendue posée par l'extension elle-même
+ok
+# Wordfence WAF
+<IfModule mod_php5.c>
+	php_value auto_prepend_file '/var/www/html/wordfence-waf.php'
+</IfModule>
+<IfModule mod_php7.c>
+	php_value auto_prepend_file '/var/www/html/wordfence-waf.php'
+</IfModule>
+<IfModule mod_php.c>
+	php_value auto_prepend_file '/var/www/html/wordfence-waf.php'
+</IfModule>
+<Files ".user.ini">
+<IfModule mod_authz_core.c>
+	Require all denied
+</IfModule>
+<IfModule !mod_authz_core.c>
+	Order deny,allow
+	Deny from all
+</IfModule>
+</Files>
+
+# END Wordfence WAF
+<?php
+// Before removing this file, please verify the PHP ini setting `auto_prepend_file` does not point to this.
+
+if (file_exists(__DIR__.'/wp-content/plugins/wordfence/waf/bootstrap.php')) {
+	define("WFWAF_LOG_PATH", __DIR__.'/wp-content/wflogs/');
+	include_once __DIR__.'/wp-content/plugins/wordfence/waf/bootstrap.php';
+}  [installé, protection étendue] accueil 200 ; tables wf* : 26 ; options : 7 ; usermeta : 0 ; crons : 5 ; wflogs : 9 ; wordfence-waf.php : wordfence-waf.php ; prepend : 3
+Error: The mysqldump or mariadb-dump binary is not available.
+-- A. dossier de l'extension supprimé à la main
+  [dossier supprimé] accueil 200 ; tables wf* : 26 ; options : 7 ; usermeta : 0 ; crons : 5 ; wflogs : 9 ; wordfence-waf.php : wordfence-waf.php ; prepend : 3
+-- B. puis wordfence-waf.php supprimé
+  [waf supprimé] accueil 200 ; tables wf* : 26 ; options : 7 ; usermeta : 0 ; crons : 5 ; wflogs : 9 ; wordfence-waf.php : non ; prepend : 3
+-- retour
+Error: Import file missing or not readable: /tmp/sv.sql
+  [restauré] accueil 200 ; tables wf* : 26 ; options : 7 ; usermeta : 0 ; crons : 5 ; wflogs : 9 ; wordfence-waf.php : wordfence-waf.php ; prepend : 3
+-- C. désactivation simple
+Success: Deactivated 1 of 1 plugins.
+  [désactivé, réglage par défaut] accueil 200 ; tables wf* : 26 ; options : 6 ; usermeta : 0 ; crons : 1 ; wflogs : 9 ; wordfence-waf.php : wordfence-waf.php ; prepend : 3
+Success: Activated 1 of 1 plugins.
+-- D. suppression des données demandée puis désactivation
+réglé
+Plugin 'wordfence' deactivated.
+Success: Deactivated 1 of 1 plugins.
+  [désactivé avec suppression] accueil 200 ; tables wf* : 0 ; options : 3 ; usermeta : 0 ; crons : 1 ; wflogs : 7 ; wordfence-waf.php : wordfence-waf.php ; prepend : 3
+Success: Deleted 1 of 1 plugins.
+  [extension supprimée] accueil 200 ; tables wf* : 0 ; options : 3 ; usermeta : 0 ; crons : 1 ; wflogs : 7 ; wordfence-waf.php : wordfence-waf.php ; prepend : 3
+wf_plugin_act_error
+wfls_last_role_change
+wordfence_installed
+total 72
+drwxrwxr-x 2 www-data www-data  4096 Dec 22 12:11 .
+drwxr-xr-x 9 www-data www-data  4096 Dec 22 12:11 ..
+-rw-rw-r-- 1 www-data www-data   133 Dec 22 12:11 .htaccess
+-rw-rw---- 1 www-data www-data 40083 Dec 22 12:11 attack-data.php
+-rw-rw---- 1 www-data www-data   618 Dec 22 12:11 config-livewaf.php
+-rw-rw---- 1 www-data www-data   765 Dec 22 12:11 config-synced.php
+-rw-rw---- 1 www-data www-data   661 Dec 22 12:11 config-transient.php
+-rw-rw---- 1 www-data www-data   560 Dec 22 12:11 config.php
+-rw-rw---- 1 www-data www-data    51 Dec 22 12:11 ips.php

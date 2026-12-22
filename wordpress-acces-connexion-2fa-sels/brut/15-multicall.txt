@@ -1,0 +1,3 @@
+bon mot de passe seul : (0, 1)
+9 faux puis le bon   : (10, 0)
+le bon puis 1 faux   : (1, 1)
