@@ -93,6 +93,11 @@ qui en tire chaque chiffre.
 | [`composants-au-clavier/`](composants-au-clavier/) | Composants au clavier dans trois moteurs : carte cliquable, radio stylée, `dialog` sans nom, lien d'évitement, tiroir de menu fermé, contour en couleurs forcées, régions `status` et `alert` |
 | [`audit-accessibilite-defauts-plantes/`](audit-accessibilite-defauts-plantes/) | 26 défauts d'accessibilité plantés : lesquels axe-core, HTML_CodeSniffer (Pa11y) et Lighthouse signalent, lesquels aucun ne voit |
 | [`parcours-achat-accessibilite/`](parcours-achat-accessibilite/) | Parcours d'achat au clavier et sous axe-core sur les thèmes d'origine de WooCommerce (Storefront), Shopify (Dawn) et PrestaShop |
+| [`extensions-seo-donnees-filtres/`](extensions-seo-donnees-filtres/) | Yoast SEO, Rank Math, All in One SEO, SEOPress et The SEO Framework : une valeur écrite par WP-CLI dans la clé lue dans le code change-t-elle la page, et chaque filtre agit-il ? |
+| [`extensions-de-snippets-panne/`](extensions-de-snippets-panne/) | WPCode, Code Snippets et FluentSnippets face à un extrait PHP qui plante : page coupée ou non, code HTTP, coupure automatique, gestes de secours sans administration |
+| [`relais-nginx-ancien-serveur/`](relais-nginx-ancien-serveur/) | Relais nginx d'un ancien serveur vers le nouveau pendant une bascule DNS : rôle de chaque ligne (hôte, SNI, adresse du client), une ligne retirée à la fois |
+| [`analyse-statique-extension-wordpress/`](analyse-statique-extension-wordpress/) | Analyse statique d'une extension WordPress : sept défauts plantés, ce que voient PHPCS, PHPStan et Plugin Check |
+| [`nuxt-regles-de-route/`](nuxt-regles-de-route/) | Règles de route de Nuxt sous un serveur Node (`prerender`, `swr`, `isr`, `ssr: false`, `noScripts`) : en-têtes, page gardée ou non, JavaScript référencé, exemples `NuxtImg` et Nuxt Fonts exécutés |
 
 ## Principes communs
 

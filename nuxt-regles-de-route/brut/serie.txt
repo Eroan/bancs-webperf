@@ -1,0 +1,57 @@
+nuxt 4.7.1 vue 3.5.48 node v26.13.0
+## /ssr
+HTTP/1.1 200 OK
+x-powered-by: Nuxt
+heure rendue : 1re lecture 1797941210202 ; 1 s après différente
+6 s après : différente ; lecture suivante : différente
+HTML 1371 octets ; JavaScript référencé : 4 fichier(s), 211925 octets, 78246 en gzip -6 ; h1 dans le HTML : 1
+## /prerendu
+HTTP/1.1 200 OK
+ETag: "603-EHpgaIhVvq2fZ0WgT0A1r6OVdtk"
+Last-Modified: Tue, 22 Dec 2026 12:06:48 GMT
+heure rendue : 1re lecture 1797941208687 ; 1 s après identique
+6 s après : identique ; lecture suivante : identique
+HTML 1539 octets ; JavaScript référencé : 4 fichier(s), 211935 octets, 78252 en gzip -6 ; h1 dans le HTML : 1
+## /swr
+HTTP/1.1 200 OK
+last-modified: Tue, 22 Dec 2026 12:07:04 GMT
+etag: W/"7mCQHtL0p4"
+cache-control: s-maxage=5, stale-while-revalidate
+x-powered-by: Nuxt
+heure rendue : 1re lecture 1797941224479 ; 1 s après identique
+6 s après : identique ; lecture suivante : différente
+HTML 1426 octets ; JavaScript référencé : 4 fichier(s), 211925 octets, 78247 en gzip -6 ; h1 dans le HTML : 1
+## /isr
+HTTP/1.1 200 OK
+x-powered-by: Nuxt
+heure rendue : 1re lecture 1797941231613 ; 1 s après différente
+6 s après : différente ; lecture suivante : différente
+HTML 1426 octets ; JavaScript référencé : 4 fichier(s), 211925 octets, 78249 en gzip -6 ; h1 dans le HTML : 1
+## /client
+HTTP/1.1 200 OK
+x-powered-by: Nuxt
+heure rendue : 1re lecture absente du HTML ; 1 s après identique
+6 s après : identique ; lecture suivante : identique
+HTML 1150 octets ; JavaScript référencé : 4 fichier(s), 211931 octets, 78251 en gzip -6 ; h1 dans le HTML : 0
+## /sans-script
+HTTP/1.1 200 OK
+x-powered-by: Nuxt
+heure rendue : 1re lecture 1797941245882 ; 1 s après différente
+6 s après : différente ; lecture suivante : différente
+HTML 1234 octets ; JavaScript référencé : 0 fichier(s), 0 octets, 0 en gzip -6 ; h1 dans le HTML : 1
+## /entetes
+HTTP/1.1 200 OK
+cache-control: public, max-age=0, s-maxage=300
+x-powered-by: Nuxt
+heure rendue : 1re lecture 1797941252974 ; 1 s après différente
+6 s après : différente ; lecture suivante : différente
+HTML 1379 octets ; JavaScript référencé : 4 fichier(s), 211933 octets, 78249 en gzip -6 ; h1 dans le HTML : 1
+## fichier /_nuxt/
+HTTP/1.1 200 OK
+cache-control: public, max-age=31536000, immutable
+ETag: "2a90d-8uYRHjVpOqdCLtLG63VQ9Brm57E"
+## /_payload.json
+prerendu : HTTP 200
+swr : HTTP 200
+isr : HTTP 200
+ssr : HTTP 404

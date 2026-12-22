@@ -1,0 +1,80 @@
+TÉMOIN wordpress-seo 29.1 sous WordPress 7.2, PHP 8.6.0
+wordpress-seo temoin-a 200
+wordpress-seo temoin-n 200
+Success: Updated custom field '_yoast_wpseo_meta-robots-noindex'.
+Success: Updated custom field '_yoast_wpseo_title'.
+Success: Updated custom field '_yoast_wpseo_metadesc'.
+Success: Updated custom field '_yoast_wpseo_canonical'.
+wordpress-seo cles-a 200
+wordpress-seo cles-n 200
+wordpress-seo plan 200
+wordpress-seo filtres-c 200
+wordpress-seo filtres-plan 200
+wordpress-seo robots-c 200
+wordpress-seo sans-a 200
+wordpress-seo sans-n 200
+TÉMOIN seo-by-rank-math 1.0.285 sous WordPress 7.2, PHP 8.6.0
+seo-by-rank-math brut-a 200
+Success: Updated 'rank_math_registration_skip' option.
+seo-by-rank-math temoin-a 200
+seo-by-rank-math temoin-n 200
+Success: Updated custom field 'rank_math_robots'.
+Success: Updated custom field 'rank_math_title'.
+Success: Updated custom field 'rank_math_description'.
+Success: Updated custom field 'rank_math_canonical_url'.
+seo-by-rank-math cles-a 200
+seo-by-rank-math cles-n 200
+seo-by-rank-math plan 200
+seo-by-rank-math filtres-c 200
+seo-by-rank-math filtres-plan-cache 200
+seo-by-rank-math filtres-plan 200
+seo-by-rank-math robots-c 200
+seo-by-rank-math sans-a 200
+seo-by-rank-math sans-n 200
+TÉMOIN all-in-one-seo-pack 5.0.7 sous WordPress 7.2, PHP 8.6.0
+all-in-one-seo-pack temoin-a 200
+all-in-one-seo-pack temoin-n 200
+Success: Updated custom field '_aioseo_title'.
+Success: Updated custom field '_aioseo_description'.
+Success: Updated custom field '_aioseo_canonical_url'.
+all-in-one-seo-pack cles-a 200
+all-in-one-seo-pack cles-n 200
+[{"post_id":"4","title":"Titre par table","description":"Description par table","canonical_url":"https://example.org/canonique/","robots_default":"1","robots_noindex":"0"},{"post_id":"5","title":null,"description":null,"canonical_url":null,"robots_default":"0","robots_noindex":"1"}]
+all-in-one-seo-pack table-a 200
+all-in-one-seo-pack table-n 200
+all-in-one-seo-pack plan 200
+all-in-one-seo-pack filtres-c 200
+all-in-one-seo-pack filtres-plan 200
+all-in-one-seo-pack robots-c 200
+all-in-one-seo-pack sans-a 200
+all-in-one-seo-pack sans-n 200
+TÉMOIN wp-seopress 10.5.2 sous WordPress 7.2, PHP 8.6.0
+wp-seopress temoin-a 200
+wp-seopress temoin-n 200
+Success: Updated custom field '_seopress_robots_index'.
+Success: Updated custom field '_seopress_titles_title'.
+Success: Updated custom field '_seopress_titles_desc'.
+Success: Updated custom field '_seopress_robots_canonical'.
+wp-seopress cles-a 200
+wp-seopress cles-n 200
+wp-seopress plan 200
+wp-seopress filtres-c 200
+wp-seopress filtres-plan 200
+wp-seopress robots-c 200
+wp-seopress sans-a 200
+wp-seopress sans-n 200
+TÉMOIN autodescription 5.2.3 sous WordPress 7.2, PHP 8.6.0
+autodescription temoin-a 200
+autodescription temoin-n 200
+Success: Updated custom field '_genesis_noindex'.
+Success: Updated custom field '_genesis_title'.
+Success: Updated custom field '_genesis_description'.
+Success: Updated custom field '_genesis_canonical_uri'.
+autodescription cles-a 200
+autodescription cles-n 200
+autodescription plan 200
+autodescription filtres-c 200
+autodescription filtres-plan 200
+autodescription robots-c 200
+autodescription sans-a 200
+autodescription sans-n 200

@@ -1,0 +1,63 @@
+TÉMOIN insert-headers-and-footers 2.4.3 sous WordPress 7.2, PHP 8.6.0
+| insert-headers-and-footers | avant tout extrait | 200 | oui | non |
+# extrait 7 enregistré
+| insert-headers-and-footers | extrait sain actif | 200 | oui | oui |
+# relevé par WP-CLI :
+#   ID	post_status	post_title
+#   5	draft	Display a message after the 1st paragraph of posts
+#   6	draft	Completely Disable Comments
+#   7	publish	sain
+# extrait 8 enregistré
+| insert-headers-and-footers | extrait qui plante au rendu, 1re visite | 200 | non | non |
+| insert-headers-and-footers | extrait qui plante au rendu, 2e visite | 200 | non | non |
+| insert-headers-and-footers | extrait qui plante au rendu, 3e visite | 200 | non | non |
+| insert-headers-and-footers | page de connexion pendant la panne | 200 | oui | non |
+# état : sain=publish front=publish Display a message after the 1st paragraph of posts=draft Completely Disable Comments=draft 
+| insert-headers-and-footers | paramètre d'adresse, visiteur non connecté | 200 | non | non |
+# Plugin 'insert-headers-and-footers' deactivated.
+# Success: Deactivated 1 of 1 plugins.
+| insert-headers-and-footers | extension désactivée | 200 | oui | non |
+TÉMOIN code-snippets 4.2.0 sous WordPress 7.2, PHP 8.6.0
+| code-snippets | avant tout extrait | 200 | oui | non |
+# extrait 5 enregistré, actif
+| code-snippets | extrait sain actif | 200 | oui | oui |
+# relevé par WP-CLI :
+#   id	active	scope	name
+#   1	0	global	Make upload filenames lowercase
+#   2	0	front-end	Disable admin bar
+#   3	0	global	Allow smilies
+#   4	0	content	Current year
+#   5	1	global	sain
+# extrait 6 enregistré, actif
+| code-snippets | extrait qui plante au rendu, 1re visite | 200 | non | non |
+| code-snippets | extrait qui plante au rendu, 2e visite | 200 | non | non |
+| code-snippets | extrait qui plante au rendu, 3e visite | 200 | non | non |
+| code-snippets | page de connexion pendant la panne | 200 | oui | non |
+# état : Make upload filenames lowercase=inactif Disable admin bar=inactif Allow smilies=inactif Current year=inactif sain=actif front=actif 
+| code-snippets | paramètre d'adresse, visiteur non connecté | 200 | non | non |
+| code-snippets | constante CODE_SNIPPETS_SAFE_MODE | 200 | oui | non |
+| code-snippets | constante retirée | 200 | non | non |
+# Plugin 'code-snippets' deactivated.
+# Success: Deactivated 1 of 1 plugins.
+| code-snippets | extension désactivée | 200 | oui | non |
+TÉMOIN easy-code-manager 10.60 sous WordPress 7.2, PHP 8.6.0
+| easy-code-manager | avant tout extrait | 200 | oui | non |
+# extrait 1-sain.php enregistré
+| easy-code-manager | extrait sain actif | 200 | oui | oui |
+# relevé par WP-CLI :
+#   wp-content/fluent-snippet-storage/1-sain.php
+# extrait 2-front.php enregistré
+| easy-code-manager | extrait qui plante au rendu, 1re visite | 200 | non | non |
+| easy-code-manager | extrait qui plante au rendu, 2e visite | 200 | oui | oui |
+| easy-code-manager | extrait qui plante au rendu, 3e visite | 200 | oui | oui |
+| easy-code-manager | page de connexion pendant la panne | 200 | oui | non |
+# état : publiés : 1-sain.php, 2-front.php ; mis en quarantaine : 2-front.php
+| easy-code-manager | constante FLUENT_SNIPPETS_SAFE_MODE | 200 | oui | non |
+| easy-code-manager | constante retirée | 200 | oui | oui |
+# Plugin 'easy-code-manager' deactivated.
+# Success: Deactivated 1 of 1 plugins.
+| easy-code-manager | extension désactivée | 200 | oui | non |
+# mode autonome activé, quarantaine vidée
+# mu-plugin : fluent-snippets-mu.php
+| easy-code-manager | mode autonome, extension désactivée | 200 | oui | oui |
+| easy-code-manager | mode autonome, extension désactivée, 2e visite | 200 | oui | oui |

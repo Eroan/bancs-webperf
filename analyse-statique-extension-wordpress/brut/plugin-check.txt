@@ -1,0 +1,20 @@
+Plugin Check 2.2.0, WordPress 7.2
+FILE: exemple-banc.php
+line,type,code
+18,ERROR,WordPress.Security.EscapeOutput.OutputNotEscaped
+18,WARNING,WordPress.Security.NonceVerification.Recommended
+18,WARNING,WordPress.Security.ValidatedSanitizedInput.InputNotSanitized
+25,WARNING,WordPress.DB.DirectDatabaseQuery.DirectQuery
+25,WARNING,WordPress.DB.DirectDatabaseQuery.NoCaching
+25,ERROR,PluginCheck.Security.DirectDB.UnescapedDBParameter
+25,ERROR,WordPress.DB.PreparedSQL.NotPrepared
+30,WARNING,WordPress.Security.NonceVerification.Missing
+31,WARNING,WordPress.Security.NonceVerification.Missing
+53,ERROR,WordPress.WP.I18n.TextDomainMismatch
+
+
+FILE: readme.txt
+line,type,code
+0,ERROR,no_plugin_readme
+
+

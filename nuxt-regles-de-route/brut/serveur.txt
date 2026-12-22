@@ -1,0 +1,7 @@
+Listening on http://127.0.0.1:4519
+[VUE_ROUTER_R0004] No match found for location "/ssr/_payload.json"
+├▶ fix: Add a route matching this path or check for typos in the location.
+╰▶ see: https://router.vuejs.org/guide/essentials/dynamic-matching.html#Catch-all-404-Not-found-Route
+[VUE_ROUTER_R0004] No match found for location "/ssr/_payload.json"
+├▶ fix: Add a route matching this path or check for typos in the location.
+╰▶ see: https://router.vuejs.org/guide/essentials/dynamic-matching.html#Catch-all-404-Not-found-Route

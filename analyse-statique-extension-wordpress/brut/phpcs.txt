@@ -1,0 +1,7 @@
+exemple-banc.php:18:18: error - All output should be run through an escaping function (see the Security sections in the WordPress Developer Handbooks), found 'wp_unslash'. (WordPress.Security.EscapeOutput.OutputNotEscaped)
+exemple-banc.php:18:30: warning - Processing form data without nonce verification. (WordPress.Security.NonceVerification.Recommended)
+exemple-banc.php:25:93: error - Use placeholders and $wpdb->prepare(); found $cle (WordPress.DB.PreparedSQL.NotPrepared)
+exemple-banc.php:30:17: error - Processing form data without nonce verification. (WordPress.Security.NonceVerification.Missing)
+exemple-banc.php:31:81: error - Processing form data without nonce verification. (WordPress.Security.NonceVerification.Missing)
+exemple-banc.php:48:12: error - The function bcfloor() is not present in PHP version 8.3 or earlier (PHPCompatibility.FunctionUse.NewFunctions.bcfloorFound)
+exemple-banc.php:53:31: error - Mismatched text domain. Expected 'exemple-banc' but got 'autre-domaine'. (WordPress.WP.I18n.TextDomainMismatch)

@@ -1,0 +1,24 @@
+Analyzing bundle size...
+│
+◇  Building Nuxt with analysis enabled
+│
+[2K[1A[2K[G
+ WARN  The css.devSourcemap option is deprecated. Please use dev.sourcemap.css instead.
+
+
+ WARN  The css.devSourcemap option is deprecated. Please use dev.sourcemap.css instead.
+
+[@nuxt/image] ℹ sharp binaries have been included in your build for darwin-arm64. Make sure you deploy to the same architecture.
+[2K[1A[2K[1A[2K[1A[2K[1A[2K[G
+│
+◆  Build complete
+● Skipped prerendering 2 routes. Pass --prerender to include assets emitted while prerendering.
+│
+◇  Build location ──────────────────────────────────────────────────╮
+│                                                                   │
+│  node_modules/.cache/nuxt/.nuxt/analyze/default                   │
+│                                                                   │
+│  Do not deploy analyze results! Use nuxt build before deploying.  │
+│                                                                   │
+├───────────────────────────────────────────────────────────────────╯
+◆ ✨ Analysis build complete!
