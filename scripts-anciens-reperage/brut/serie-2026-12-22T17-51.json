@@ -1,0 +1,60 @@
+{
+ "moteurs": [
+  {
+   "moteur": "chrome",
+   "version": "159.0.8154.113",
+   "a_trouver": 27,
+   "manques": [],
+   "voisins": 11,
+   "faux_positifs": [],
+   "globales": [
+    "window.ga",
+    "window.html5",
+    "window.FastClick",
+    "window.Modernizr"
+   ],
+   "ga_sans_script": [],
+   "analytics_js": {
+    "demandes": [
+     "GET https://www.google-analytics.com/analytics.js",
+     "POST https://www.google-analytics.com/j/collect"
+    ],
+    "cookies": [
+     "_ga",
+     "_gat",
+     "_gid"
+    ]
+   }
+  },
+  {
+   "moteur": "firefox",
+   "version": "159.0",
+   "a_trouver": 27,
+   "manques": [],
+   "voisins": 11,
+   "faux_positifs": [],
+   "globales": [
+    "window.ga",
+    "window.html5",
+    "window.FastClick",
+    "window.Modernizr"
+   ],
+   "ga_sans_script": []
+  },
+  {
+   "moteur": "webkit",
+   "version": "27.2",
+   "a_trouver": 27,
+   "manques": [],
+   "voisins": 11,
+   "faux_positifs": [],
+   "globales": [
+    "window.ga",
+    "window.html5",
+    "window.FastClick",
+    "window.Modernizr"
+   ],
+   "ga_sans_script": []
+  }
+ ]
+}

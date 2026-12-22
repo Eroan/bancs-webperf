@@ -1,0 +1,11 @@
+{
+  "name": "banc-scripts-anciens-reperage",
+  "version": "1.0.0",
+  "description": "Banc : repérage des scripts anciens et comportement de analytics.js, Chrome, Firefox, WebKit",
+  "type": "module",
+  "license": "MIT",
+  "author": "Eroan Boyer (Agence Web Performance)",
+  "repository": { "type": "git", "url": "https://github.com/Eroan/bancs-webperf.git", "directory": "scripts-anciens-reperage" },
+  "scripts": { "banc": "bash run.sh" },
+  "dependencies": { "axe-core": "4.14.1", "playwright": "1.65.0" }
+}
