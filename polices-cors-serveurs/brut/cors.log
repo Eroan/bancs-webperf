@@ -1,0 +1,122 @@
+== 18474 police.woff2 Origin:https://www.exemple.com
+HTTP/1.1 200 OK|Access-Control-Allow-Origin: https://www.exemple.com|Vary: Origin|Content-Type: font/woff2
+== 18474 police.woff2 Origin:https://pirate.example
+HTTP/1.1 200 OK|Vary: Origin|Content-Type: font/woff2
+== 18474 police.woff2 Origin:-
+HTTP/1.1 200 OK|Vary: Origin|Content-Type: font/woff2
+== 18474 simple/police.woff2 Origin:https://www.exemple.com
+HTTP/1.1 200 OK|Access-Control-Allow-Origin: *|Content-Type: font/woff2
+== 18474 simple/police.woff2 Origin:https://pirate.example
+HTTP/1.1 200 OK|Access-Control-Allow-Origin: *|Content-Type: font/woff2
+== 18474 simple/police.woff2 Origin:-
+HTTP/1.1 200 OK|Access-Control-Allow-Origin: *|Content-Type: font/woff2
+== 18474 page.html Origin:https://www.exemple.com
+HTTP/1.1 200 OK|Content-Type: text/html
+== 18474 page.html Origin:https://pirate.example
+HTTP/1.1 200 OK|Content-Type: text/html
+== 18474 page.html Origin:-
+HTTP/1.1 200 OK|Content-Type: text/html
+304 :
+HTTP/1.1 304 Not Modified
+Access-Control-Allow-Origin: *
+== 18475 police.woff2 Origin:https://www.exemple.com
+HTTP/1.1 200 OK|Content-Type: font/woff2|Access-Control-Allow-Origin: https://www.exemple.com|Vary: Origin
+== 18475 police.woff2 Origin:https://pirate.example
+HTTP/1.1 200 OK|Content-Type: font/woff2|Vary: Origin
+== 18475 police.woff2 Origin:-
+HTTP/1.1 200 OK|Content-Type: font/woff2|Vary: Origin
+== 18475 simple/police.woff2 Origin:https://www.exemple.com
+HTTP/1.1 200 OK|Content-Type: font/woff2|Access-Control-Allow-Origin: *
+== 18475 simple/police.woff2 Origin:https://pirate.example
+HTTP/1.1 200 OK|Content-Type: font/woff2|Access-Control-Allow-Origin: *
+== 18475 simple/police.woff2 Origin:-
+HTTP/1.1 200 OK|Content-Type: font/woff2|Access-Control-Allow-Origin: *
+== 18475 page.html Origin:https://www.exemple.com
+HTTP/1.1 200 OK|Content-Type: text/html|X-Heritage: oui
+== 18475 page.html Origin:https://pirate.example
+HTTP/1.1 200 OK|Content-Type: text/html|X-Heritage: oui
+== 18475 page.html Origin:-
+HTTP/1.1 200 OK|Content-Type: text/html|X-Heritage: oui
+304 :
+HTTP/1.1 304 Not Modified
+Access-Control-Allow-Origin: *
+Server version: Apache/2.4.71 (Unix)
+nginx version: nginx/1.31.9
+allowSymbolLink           1
+enableScript              1
+restrained                1
+setUIDMode                2
+vhRoot 	/var/www/vhosts/$VH_NAME/
+configFile $SERVER_ROOT/conf/vhosts/$VH_NAME/vhconf.conf
+
+virtualHostConfig  {
+  docRoot                 $VH_ROOT/html/
+  enableGzip              1
+
+  errorlog  {
+    useServer             1
+  }
+
+  accesslog $SERVER_ROOT/logs/$VH_NAME.access.log {
+    useServer             0
+    rollingSize           10M
+    keepDays              7
+    compressArchive       1
+  }
+
+  index  {
+    useServer             0
+    indexFiles            index.html, index.php
+    autoIndex             0
+    autoIndexURI          /_autoindex/default.php
+  }
+
+  expires  {
+    enableExpires         1
+  }
+
+  accessControl  {
+    allow                 *
+  }
+
+  context / {
+    location              $DOC_ROOT/
+    allowBrowse           1
+
+    rewrite  {
+RewriteFile .htaccess
+    }
+  }
+
+  rewrite  {
+    enable                1
+    autoLoadHtaccess      1    
+    logLevel              0
+  }
+
+  vhssl  {
+    keyFile               /root/.acme.sh/certs/$VH_NAME_ecc/$VH_NAME.key
+    certFile              /root/.acme.sh/certs/$VH_NAME_ecc/fullchain.cer
+    certChain             1
+  }
+}
+[OK] Send SIGUSR1 to 39
+== OLS htaccess
+HTTP/1.1 200 OK|cache-control: public, max-age=604800|expires: Tue, 29 Dec 2026 11:55:49 GMT|etag: "6ae4-6b2a6121-17667b;;;"|last-modified: Tue, 22 Dec 2026 11:38:09 GMT|content-type: font/woff2|content-length: 27364|accept-ranges: bytes|date: Tue, 22 Dec 2026 11:55:49 GMT|server: LiteSpeed|connection: Keep-Alive|
+  context exp:^.*\.(woff2|woff|ttf|otf)$ {
+    location $DOC_ROOT/$0
+    allowBrowse 1
+    extraHeaders Access-Control-Allow-Origin: *
+  }
+
+  docRoot                 $VH_ROOT/html/
+  enableGzip              1
+
+[OK] Send SIGUSR1 to 107
+== OLS contexte
+HTTP/1.1 200 OK|cache-control: public, max-age=604800|expires: Tue, 29 Dec 2026 11:55:56 GMT|etag: "6ae4-6b2a6121-17667b;;;"|last-modified: Tue, 22 Dec 2026 11:38:09 GMT|content-type: font/woff2|content-length: 27364|accept-ranges: bytes|date: Tue, 22 Dec 2026 11:55:56 GMT|server: LiteSpeed|access-control-allow-origin: *|connection: Keep-Alive|
+2026-12-22 11:55:49.874499 [NOTICE] [107] [AutoRestarter] cleanup children processes and unix sockets belong to process 110 !
+2026-12-22 11:55:50.008152 [NOTICE] [107] [AutoRestarter] child process with pid=110 exited with status=0!
+2026-12-22 11:55:50.008217 [NOTICE] [107] [AutoRestarter] cleanup children processes and unix sockets belong to process 115 !
+2026-12-22 11:55:50.108473 [NOTICE] [107] [AutoRestarter] child process with pid=115 exited with status=0!
+2026-12-22 11:55:50.108557 [NOTICE] [107] Server Stopped!

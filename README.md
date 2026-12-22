@@ -80,6 +80,8 @@ qui en tire chaque chiffre.
 | [`woocommerce-page-produit-galerie-et-stripe/`](woocommerce-page-produit-galerie-et-stripe/) | WooCommerce : pages où l'extension Stripe charge ses scripts, réponses du webhook à une signature refusée, galerie de la fiche produit masquée jusqu'au script et élément LCP retenu |
 | [`wordpress-blocs-maison-et-gabarits-en-base/`](wordpress-blocs-maison-et-gabarits-en-base/) | Blocs WordPress maison (`block.json` avec `render`, PHP seul, clé `acf`), gabarits et styles d'un thème à blocs enregistrés en base, blocs GenerateBlocks 1.x convertis en 2.x : ressources chargées, priorité sur le fichier, rendu avant et après |
 | [`wordpress-themes-poids-de-page/`](wordpress-themes-poids-de-page/) | Une même page sous GeneratePress, Kadence, Astra, Blocksy, Hello Elementor et Twenty Twenty-Five, sans réglage : HTML, CSS, scripts, polices, nombre et profondeur des éléments |
+| [`wordpress-polices-locales/`](wordpress-polices-locales/) | Google Fonts servies par le site sous WordPress 7.2 : bibliothèque de polices native, OMGF et Local Google Fonts, ce que chacun copie et retire, poids des fichiers face à ceux de Google, `wp_preload_resources` |
+| [`polices-cors-serveurs/`](polices-cors-serveurs/) | `Access-Control-Allow-Origin` sur les polices sous Apache, nginx et OpenLiteSpeed : valeur `*`, liste d'origines avec `Vary: Origin`, réponse 304 |
 
 ## Principes communs
 

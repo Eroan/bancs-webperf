@@ -1,0 +1,21 @@
+Success: Deleted post 5.
+== twentytwentyfive
+famille 10 
+face 400 {'fontFamily': 'Inter', 'fontWeight': '400', 'fontStyle': 'normal', 'src': 'http://localhost:18473/wp-content/uploads/fonts/inter-400.woff2'}
+face 700 {'fontFamily': 'Inter', 'fontWeight': '700', 'fontStyle': 'normal', 'src': 'http://localhost:18473/wp-content/uploads/fonts/inter-700.woff2'}
+activation twentytwentyfive 6 ok
+123:@font-face{font-family:Inter;font-style:normal;font-weight:700;font-display:fallback;src:url('http://localhost:18473/wp-content/uploads/fonts/inter-700.woff2') format('woff2');}
+124:@font-face{font-family:Inter;font-style:normal;font-weight:400;font-display:fallback;src:url('http://localhost:18473/wp-content/uploads/fonts/inter-400.woff2') format('woff2');}
+0
+== twentytwentyone
+déjà installée 10
+activation twentytwentyone 8 ok
+55:@font-face{font-family:Inter;font-style:normal;font-weight:700;font-display:fallback;src:url('http://localhost:18473/wp-content/uploads/fonts/inter-700.woff2') format('woff2');}
+56:@font-face{font-family:Inter;font-style:normal;font-weight:400;font-display:fallback;src:url('http://localhost:18473/wp-content/uploads/fonts/inter-400.woff2') format('woff2');}
+0
+total 236
+drwxr-xr-x 2 www-data www-data   4096 Dec 22 11:36 .
+drwxr-xr-x 4 www-data www-data   4096 Dec 22 11:36 ..
+-rw-r--r-- 1 www-data www-data 114340 Dec 22 11:36 inter-400.woff2
+-rw-r--r-- 1 www-data www-data 117724 Dec 22 11:36 inter-700.woff2
+== mise à jour : fichier modifié ? URL avec version ?
