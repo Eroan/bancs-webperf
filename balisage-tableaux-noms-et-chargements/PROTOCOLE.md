@@ -18,3 +18,4 @@ Les fichiers de `pages/` sont les blocs publiés tels quels dans le wiki de l'ag
 9. **`datalist`** : valeur hors liste valide sans script ; invalide avec `datalist.js` ; valeur de la liste et champ vide valides.
 10. **`text-box`** : hauteur du bouton rogné et hauteur du repli à 2 px près.
 11. **`select` personnalisable** : le nom d'une option contient aussi sa description ; valeur du contrôle fermé relevée (Chrome).
+12. **Bloc Tableau de WordPress** (ajouté ensuite, attendu écrit avant son premier passage) : la légende `figcaption` ne nomme pas le tableau ; passée par `pages/wp-titre-tableau.php`, elle devient son nom. `php wordpress.php <dossier wp-includes>` applique le filtre publié avec l'API HTML de WordPress 7.2 et écrit `pages/wp-rendu.html`, que le banc charge. Le balisage d'origine suit la fonction `save` du bloc dans WordPress 7.2 ; aucun site WordPress n'est lancé.

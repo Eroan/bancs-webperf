@@ -19,6 +19,8 @@ def att(nom, vrai):
 C = R['Chrome']
 t = C['tableau simple']; att('1 simple', (t['table'], t['row'], t['columnheader'], t['rowheader'], t['cell']) == (1, 4, 3, 3, 6) and t['nom'].startswith('Délais') and t['axe'] == [])
 t = C['tableau libelles_complets']; att('1 libellés', (t['columnheader'], t['rowheader']) == (3, 2) and t['axe'] == [])
+a, b = C['tableau wordpress_bloc_d_origine'], C['tableau wordpress_bloc_filtre']
+att('12 WordPress', a['table'] == b['table'] == 1 and a['nom'] == '' and b['nom'] == 'Prix de livraison' and b['axe'] == [] and (b['columnheader'], b['rowheader']) == (2, 1))
 att('1 témoin', sum(C['tableau grille_sans_role'][k] for k in ('table', 'row', 'columnheader', 'cell')) == 0)
 for x in ('button', 'a'):
     for e in ('div', 'section'): att(f'3 témoin {x} {e}', C[f'nom {x} > {e}']['nom'] == 'Offre exemple')

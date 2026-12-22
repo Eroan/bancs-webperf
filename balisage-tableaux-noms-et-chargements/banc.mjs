@@ -74,7 +74,7 @@ async function page(nav, html, options = {}) { courant = html; journal = []; con
   if (nom === 'Chrome') {
     // 1 et 2. tableaux
     const g = (roles) => { const a = (x) => roles ? ` role="${x}"` : ''; return `<div style="display:grid;grid-template-columns:1fr 1fr"${a('table')}>${['Mode', 'Prix'].map((t) => `<div${a('columnheader')}>${t}</div>`).join('')}${['Relais', '3,90'].map((t) => `<div${a('cell')}>${t}</div>`).join('')}</div>`; };
-    const T = { simple: lire('tableau-simple.html'), libelles_complets: lire('tableau-deux-niveaux.html'), grille_sans_role: g(0), grille_avec_roles: g(1), table_display_grid: '<style>table{display:grid}</style>' + lire('tableau-simple.html'), table_tout_en_block: '<style>table,caption,thead,tbody,tr,th,td{display:block}</style>' + lire('tableau-simple.html') };
+    const T = { simple: lire('tableau-simple.html'), libelles_complets: lire('tableau-deux-niveaux.html'), wordpress_bloc_d_origine: lire('wp-bloc-tableau.html'), wordpress_bloc_filtre: lire('wp-rendu.html'), grille_sans_role: g(0), grille_avec_roles: g(1), table_display_grid: '<style>table{display:grid}</style>' + lire('tableau-simple.html'), table_tout_en_block: '<style>table,caption,thead,tbody,tr,th,td{display:block}</style>' + lire('tableau-simple.html') };
     for (const [cas, h] of Object.entries(T)) { p = await page(nav, doc(h, LECTEUR)); const a = await arbre(p); r[`tableau ${cas}`] = { ...compte(a, ROLES), nom: a.find((n) => n.role === 'table')?.nom ?? null, axe: await violations(p) }; await p.context().close(); }
     // 3. noms
     for (const ext of ['button', 'a']) for (const e of ['div', 'section', 'figure', 'article', 'aside', 'blockquote', 'nav']) {

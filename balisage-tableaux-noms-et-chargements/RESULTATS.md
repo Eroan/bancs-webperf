@@ -1,6 +1,6 @@
 # Résultats : tableaux, noms accessibles et chargements conditionnels
 
-Série : `serie-2026-12-22T18-55.json` (2026-12-22). axe-core 4.14.1. Chrome 159.0.8154.113, Firefox 159.0, WebKit 27.2 (Firefox et WebKit de Playwright).
+Série : `serie-2026-12-22T18-57.json` (2026-12-22). axe-core 4.14.1. Chrome 159.0.8154.113, Firefox 159.0, WebKit 27.2 (Firefox et WebKit de Playwright).
 
 | Relevé | Chrome | Firefox | WebKit |
 |---|---|---|---|
@@ -29,6 +29,8 @@ Série : `serie-2026-12-22T18-55.json` (2026-12-22). axe-core 4.14.1. Chrome 159
 | viewport sans_initial_scale 1000 | echelle : `0.39`, largeur_vue : `1000`, mise_en_page : `390` | non relevé | echelle : `1`, largeur_vue : `390`, mise_en_page : `390` |
 | tableau simple | table : `1`, row : `4`, columnheader : `3`, rowheader : `3`, cell : `6`, nom : `Délais et prix de livraison en France, décembre 2026`, axe : aucun | non relevé | non relevé |
 | tableau libelles_complets | table : `1`, row : `3`, columnheader : `3`, rowheader : `2`, cell : `7`, nom : `Ventes par branche`, axe : aucun | non relevé | non relevé |
+| tableau wordpress_bloc_d_origine | table : `1`, row : `2`, columnheader : `2`, rowheader : `1`, cell : `1`, nom : vide, axe : aucun | non relevé | non relevé |
+| tableau wordpress_bloc_filtre | table : `1`, row : `2`, columnheader : `2`, rowheader : `1`, cell : `1`, nom : `Prix de livraison`, axe : aucun | non relevé | non relevé |
 | tableau grille_sans_role | table : `0`, row : `0`, columnheader : `0`, rowheader : `0`, cell : `0`, nom : aucun, axe : aucun | non relevé | non relevé |
 | tableau grille_avec_roles | table : `1`, row : `0`, columnheader : `2`, rowheader : `0`, cell : `2`, nom : vide, axe : `aria-required-children` ; `aria-required-parent` | non relevé | non relevé |
 | tableau table_display_grid | table : `1`, row : `4`, columnheader : `3`, rowheader : `3`, cell : `6`, nom : `Délais et prix de livraison en France, décembre 2026`, axe : aucun | non relevé | non relevé |

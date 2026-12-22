@@ -149,6 +149,24 @@
     "nom": "Ventes par branche",
     "axe": []
    },
+   "tableau wordpress_bloc_d_origine": {
+    "table": 1,
+    "row": 2,
+    "columnheader": 2,
+    "rowheader": 1,
+    "cell": 1,
+    "nom": "",
+    "axe": []
+   },
+   "tableau wordpress_bloc_filtre": {
+    "table": 1,
+    "row": 2,
+    "columnheader": 2,
+    "rowheader": 1,
+    "cell": 1,
+    "nom": "Prix de livraison",
+    "axe": []
+   },
    "tableau grille_sans_role": {
     "table": 0,
     "row": 0,
