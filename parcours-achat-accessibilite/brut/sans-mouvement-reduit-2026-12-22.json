@@ -1,0 +1,61 @@
+{
+ "chrome": "159.0.8154.113",
+ "sites": {
+  "shopify-dawn": {
+   "version": "Dawn 15.0.0",
+   "tab": [
+    "a « Skip to content » contour:none+ombre",
+    "a «  » contour:solid+ombre",
+    "summary#HeaderMenu-bags[role=button] « Bags » contour:solid+ombre"
+   ],
+   "produit": [
+    {
+     "regle": "color-contrast",
+     "impact": "serious",
+     "rgaa": "RGAA-3.2.1",
+     "nb": 9,
+     "exemple": "<h2 class=\"image-with-text__heading inline-richtext h1\">\n                    A new kind of bag.\n                  </h2>"
+    }
+   ],
+   "ajout": {
+    "bouton": "button#ProductSubmitButton-template--15968258293849__main « Add to cart » contour:none+ombre",
+    "apres": {
+     "url": "/products/bo-ivy-black",
+     "actif": "div#cart-notification[role=dialog] « Item added to your cart » contour:solid+ombre",
+     "dialogues": [
+      "div#cart-notification role=dialog modal=true nom=Item added to your cart"
+     ],
+     "annonces": [],
+     "tab": [
+      "button « Close » contour:solid+ombre",
+      "a#cart-notification-button « View cart (1) » contour:none+ombre",
+      "button « Check out » contour:none+ombre",
+      "button « Continue shopping » contour:solid+ombre"
+     ],
+     "echap": {
+      "actif": "button#ProductSubmitButton-template--15968258293849__main « Add to cart » contour:none+ombre",
+      "dialogues": []
+     }
+    }
+   },
+   "liste": [
+    {
+     "regle": "color-contrast",
+     "impact": "serious",
+     "rgaa": "RGAA-3.2.1",
+     "nb": 15,
+     "exemple": "<h1 class=\"collection-hero__title\">\n        <span class=\"visually-hidden\">Collection: </span>Products</h1>"
+    }
+   ],
+   "panier": [
+    {
+     "regle": "color-contrast",
+     "impact": "serious",
+     "rgaa": "RGAA-3.2.1",
+     "nb": 8,
+     "exemple": "<h2 class=\"title inline-richtext h2 scroll-trigger animate--slide-in\">\n          You may also like\n        </h2>"
+    }
+   ]
+  }
+ }
+}

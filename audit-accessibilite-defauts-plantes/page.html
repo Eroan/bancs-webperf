@@ -1,0 +1,41 @@
+<!doctype html>
+<html>
+<head><meta charset="utf-8"><title>Page d'essai</title><meta name="viewport" content="width=device-width, initial-scale=1"><style>
+body{margin:0;font:16px/1.5 sans-serif;color:#111;background:#fff}main,header,footer{padding:20px}
+:focus{outline:none}
+#d-contraste{color:#999}
+#d-icone svg{color:#ccc}
+#d-champ-contour{border:1px solid #ddd}
+#d-tiroir{position:fixed;inset:0 0 0 auto;width:280px;transform:translateX(100%)}
+.i{width:120px;height:80px;background:#ddd}
+</style></head>
+<body>
+<header><nav aria-label="Principal"><a href="/1">Accueil</a> <a href="/2">Produits</a></nav></header>
+<main>
+<h1>Boutique</h1>
+<h4 id="d-titres">Sélection</h4>
+<p id="d-faux-titre" style="font-size:28px;font-weight:700">Nos nouveautés</p>
+<img id="d-alt-absent" class="i" src="data:image/gif;base64,R0lGODlhAQABAAAAACw=">
+<img id="d-alt-fichier" class="i" src="data:image/gif;base64,R0lGODlhAQABAAAAACw=" alt="IMG_2041.jpg">
+<img id="d-alt-faux" class="i" src="data:image/gif;base64,R0lGODlhAQABAAAAACw=" alt="Chaussure rouge, en réalité un sac bleu">
+<p id="d-contraste">Livraison offerte dès 50 euros d'achat</p>
+<button id="d-bouton-vide"><svg width="20" height="20" viewBox="0 0 20 20" aria-hidden="true"><path d="M2 2h16v16H2z"/></svg></button>
+<button id="d-icone" aria-label="Favoris"><svg width="20" height="20" viewBox="0 0 20 20" fill="currentColor" aria-hidden="true"><path d="M2 2h16v16H2z"/></svg></button>
+<a id="d-lien-vide" href="/p"><span class="i" style="display:block"></span></a>
+<a id="d-lien-vague" href="/q">Cliquez ici</a>
+<p>Voir <a id="d-lien-couleur" href="/r" style="color:#00408a;text-decoration:none">nos conditions</a> avant de commander.</p>
+<div id="d-div-cliquable" onclick="ajouter()" style="padding:10px;border:1px solid #555;width:200px">Ajouter au panier</div>
+<form><input id="d-champ-sans-nom" type="text"><p>Courriel</p><input id="d-placeholder" type="email" placeholder="vous@exemple.fr">
+<label for="d-erreur">Code postal</label><input id="d-erreur" name="cp"><span style="color:#a00000">Format incorrect</span>
+<label for="d-champ-contour">Ville</label><input id="d-champ-contour"></form>
+<button id="d-tabindex" tabindex="5">Rechercher</button>
+<div id="d-aria-hidden" aria-hidden="true"><a href="/s">Lien caché aux lecteurs d'écran</a></div>
+<div id="d-role-invalide" role="buton">Rôle mal écrit</div>
+<table id="d-tableau"><tr><td>Taille</td><td>Prix</td></tr><tr><td>S</td><td>20</td></tr></table>
+<iframe id="d-iframe" src="about:blank" width="200" height="60"></iframe>
+<p id="d-double">Un</p><p id="d-double">Deux</p>
+</main>
+<nav id="d-tiroir" aria-label="Mobile"><a href="/1">Accueil</a><a href="/2">Produits</a></nav>
+<footer><a href="/m">Mentions légales</a></footer>
+<script>function ajouter(){}</script>
+</body></html>

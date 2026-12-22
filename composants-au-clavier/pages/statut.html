@@ -1,0 +1,12 @@
+<!doctype html><html lang="fr"><head><meta charset="utf-8"><title>Messages de statut</title></head><body><main><h1>Panier</h1>
+<button id="ajout" type="button">Ajouter au panier</button>
+<div id="annonce" role="status" aria-atomic="true"></div><div id="erreur" role="alert"></div><div id="poli" aria-live="polite"></div><output id="sortie"></output><div id="muet" style="display:none" role="status"></div></main>
+<script>
+const zone = document.getElementById('annonce');
+function annoncer(texte) {
+  zone.textContent = '';
+  setTimeout(() => { zone.textContent = texte; }, 100);
+}
+ajout.addEventListener('click', () => annoncer('Tasse ajoutée au panier, 1 article'));
+window.mutations = []; new MutationObserver((l) => mutations.push(...l.map(() => zone.textContent))).observe(zone, { childList: true });
+</script></body></html>

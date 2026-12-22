@@ -1,0 +1,11 @@
+{
+  "name": "banc-parcours-achat-accessibilite",
+  "version": "1.0.0",
+  "description": "Banc : parcours d'achat au clavier et sous axe-core sur les thèmes d'origine de WooCommerce, Shopify et PrestaShop",
+  "type": "module",
+  "license": "MIT",
+  "author": "Eroan Boyer (Agence Web Performance)",
+  "repository": { "type": "git", "url": "https://github.com/Eroan/bancs-webperf.git", "directory": "parcours-achat-accessibilite" },
+  "scripts": { "banc": "bash run.sh" },
+  "dependencies": { "@wp-playground/cli": "3.1.72", "axe-core": "4.14.1", "playwright": "1.65.0" }
+}

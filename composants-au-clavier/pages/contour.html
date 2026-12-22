@@ -1,0 +1,10 @@
+<!doctype html><html lang="fr"><head><meta charset="utf-8"><title>Contour de focus et ordre</title><style>
+body{margin:20px}button{border:1px solid #555;background:#fff;color:#111;padding:10px}
+#sans:focus{outline:none}#ombre:focus-visible{outline:none;box-shadow:0 0 0 3px #06438a}
+#secours:focus-visible{outline:2px solid transparent;box-shadow:0 0 0 3px #06438a}
+#double:focus-visible{outline:2px solid #fff;outline-offset:0;box-shadow:0 0 0 4px #06438a}
+</style></head><body><main><h1>Contours</h1>
+<button id="defaut">Défaut</button> <button id="sans">Sans contour</button> <button id="ombre">Ombre seule</button> <button id="secours">Ombre et contour transparent</button> <button id="double">Double anneau</button>
+<p><button id="o1">Un</button> <button id="o2">Deux</button> <button id="o3" tabindex="3">Trois, tabindex 3</button></p>
+<div id="piege" tabindex="0" role="group" aria-label="Éditeur">Zone qui retient Tab</div><button id="apres">Après</button></main>
+<script>piege.addEventListener('keydown',e=>{if(e.key==='Tab')e.preventDefault()})</script></body></html>

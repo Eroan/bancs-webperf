@@ -1,0 +1,11 @@
+{
+  "name": "banc-composants-au-clavier",
+  "version": "1.0.0",
+  "description": "Banc : composants au clavier (carte cliquable, groupe radio stylé, dialogue, lien d'évitement, tiroir fermé, contour de focus), Chrome, Firefox, WebKit",
+  "type": "module",
+  "license": "MIT",
+  "author": "Eroan Boyer (Agence Web Performance)",
+  "repository": { "type": "git", "url": "https://github.com/Eroan/bancs-webperf.git", "directory": "composants-au-clavier" },
+  "scripts": { "banc": "bash run.sh" },
+  "dependencies": { "axe-core": "4.14.1", "playwright": "1.65.0" }
+}

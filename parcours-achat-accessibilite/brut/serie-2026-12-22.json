@@ -1,0 +1,272 @@
+{
+ "sites": {
+  "shopify-dawn": {
+   "version": "Dawn 15.0.0",
+   "tab": [
+    "a « Skip to content » contour:none+ombre",
+    "a «  » contour:solid+ombre",
+    "summary#HeaderMenu-bags[role=button] « Bags » contour:solid+ombre"
+   ],
+   "produit": [],
+   "ajout": {
+    "bouton": "button#ProductSubmitButton-template--15968258293849__main « Add to cart » contour:none+ombre",
+    "apres": {
+     "url": "/products/bo-ivy-black",
+     "actif": "div#cart-notification[role=dialog] « Item added to your cart » contour:solid+ombre",
+     "dialogues": [
+      "div#cart-notification role=dialog modal=true nom=Item added to your cart"
+     ],
+     "annonces": [],
+     "tab": [
+      "button « Close » contour:solid+ombre",
+      "a#cart-notification-button « View cart (1) » contour:none+ombre",
+      "button « Check out » contour:none+ombre",
+      "button « Continue shopping » contour:solid+ombre"
+     ],
+     "echap": {
+      "actif": "button#ProductSubmitButton-template--15968258293849__main « Add to cart » contour:none+ombre",
+      "dialogues": []
+     }
+    }
+   },
+   "liste": [],
+   "panier": []
+  },
+  "prestashop": {
+   "instance": "….demo.prestashop.com",
+   "accueil": [
+    {
+     "regle": "label-content-name-mismatch",
+     "impact": "serious",
+     "rgaa": "RGAA-6.1.5",
+     "nb": 1,
+     "exemple": "<a href=\"https://instance.demo.prestashop.com/fr/19-customizable-mug.html\" class=\"product-miniature__details btn btn-outline-primary\" aria-label=\"See deta"
+    },
+    {
+     "regle": "link-name",
+     "impact": "serious",
+     "rgaa": "RGAA-6.2.1",
+     "nb": 1,
+     "exemple": "<a class=\"banner d-block text-center\" href=\"https://instance.demo.prestashop.com/fr/\" title=\"\">\n        <img src=\"https://instance.demo.prestashop.c"
+    },
+    {
+     "regle": "region",
+     "impact": "moderate",
+     "rgaa": "RGAA-9.2.1",
+     "nb": 1,
+     "exemple": "<a class=\"visually-hidden-focusable btn btn-primary back-to-top-link\" href=\"#back-to-top\">Retour en haut</a>"
+    }
+   ],
+   "version": "hummingbird",
+   "tab": [
+    "a « Skip to main content » contour:none+ombre",
+    "a « Contactez-nous » contour:auto",
+    "select « Change language » contour:none+ombre"
+   ],
+   "produit": [
+    {
+     "regle": "label-content-name-mismatch",
+     "impact": "serious",
+     "rgaa": "RGAA-6.1.5",
+     "nb": 1,
+     "exemple": "<button class=\"product__add-to-cart-button btn btn-primary\" data-button-action=\"add-to-cart\" type=\"submit\" data-ps-ref=\"add-to-cart\" aria-label=\"Add to cart T-s"
+    },
+    {
+     "regle": "region",
+     "impact": "moderate",
+     "rgaa": "RGAA-9.2.1",
+     "nb": 1,
+     "exemple": "<a class=\"visually-hidden-focusable btn btn-primary back-to-top-link\" href=\"#back-to-top\">Retour en haut</a>"
+    }
+   ],
+   "ajout": {
+    "bouton": "button « Add to cart T-shirt imprimé colibri » contour:none+ombre",
+    "apres": {
+     "url": "/fr/1-1-hummingbird-printed-t-shirt.html",
+     "actif": "div#blockcart-modal[role=dialog] «  Added to your cart T-shirt imprimé colibri has b » contour:none",
+     "dialogues": [
+      "div#blockcart-modal role=dialog modal=true nom=\n          Added to your cart"
+     ],
+     "annonces": [
+      "status : ",
+      "status : T-shirt imprimé colibri has been added to your cart."
+     ],
+     "tab": [
+      "button « Fermer » contour:none+ombre",
+      "button « Continuer mes achats » contour:none+ombre",
+      "a « Commander » contour:none+ombre",
+      "button « Fermer » contour:none+ombre"
+     ],
+     "echap": {
+      "actif": "button « Add to cart T-shirt imprimé colibri » contour:none+ombre",
+      "dialogues": []
+     }
+    }
+   },
+   "panier_titre": "Panier",
+   "panier": [
+    {
+     "regle": "label-content-name-mismatch",
+     "impact": "serious",
+     "rgaa": "RGAA-6.1.5",
+     "nb": 2,
+     "exemple": "<a class=\"header-block__action-btn pe-md-0\" rel=\"nofollow\" href=\"//instance.demo.prestashop.com/fr/panier?action=show\" aria-label=\"Voir le panier (1 produ"
+    },
+    {
+     "regle": "region",
+     "impact": "moderate",
+     "rgaa": "RGAA-9.2.1",
+     "nb": 1,
+     "exemple": "<a class=\"visually-hidden-focusable btn btn-primary back-to-top-link\" href=\"#back-to-top\">Retour en haut</a>"
+    }
+   ]
+  },
+  "woocommerce": {
+   "version": "WordPress 7.2 ; WooCommerce 11.4.1",
+   "tab": [
+    "a « Aller à la navigation » contour:none+ombre",
+    "a « Aller au contenu » contour:none+ombre",
+    "a « My WordPress Website » contour:solid"
+   ],
+   "produit": [
+    {
+     "regle": "color-contrast",
+     "impact": "serious",
+     "rgaa": "RGAA-3.2.1",
+     "nb": 1,
+     "exemple": "<span class=\"count\">0 article</span>"
+    },
+    {
+     "regle": "landmark-unique",
+     "impact": "moderate",
+     "rgaa": "",
+     "nb": 1,
+     "exemple": "<form role=\"search\" method=\"get\" class=\"woocommerce-product-search\" action=\"http://127.0.0.1:9471/\">"
+    },
+    {
+     "regle": "region",
+     "impact": "moderate",
+     "rgaa": "RGAA-9.2.1",
+     "nb": 1,
+     "exemple": "<section class=\"storefront-sticky-add-to-cart\">"
+    }
+   ],
+   "taille": "<table class=\"variations\" cellspacing=\"0\" role=\"presentation\"> <tbody> <tr> <th class=\"label\"><label for=\"taille\">Taille</label></th> <td class=\"value\"> <select id=\"taille\" class=\"\" name=\"attribute_taille\" data-attribute_name=\"attribute_taille\" data-show_option_none=\"yes\"><option value=\"\">Choisir une option</option><option value=\"S\" class=\"attached enabled\">S</option><option value=\"M\" class=\"attached enabled\">M</option></select><a aria-label=\"Effacer les options\" class=\"reset_variations\" href=\"#",
+   "annonce_variante": [
+    "alert : ",
+    "status : ",
+    "alert : "
+   ],
+   "ajout": {
+    "bouton": "button « Ajouter au panier » contour:solid",
+    "apres": {
+     "url": "/product/maillot/",
+     "actif": "div[role=alert] « «Maillot» a été ajouté à votre panier. Voir le pan » contour:auto",
+     "dialogues": [],
+     "annonces": [
+      "alert : «Maillot» a été ajouté à votre panier. Voir le panier",
+      "alert : ",
+      "status : "
+     ],
+     "tab": [
+      "a « Voir le panier » contour:solid",
+      "a[role=button] « Voir la galerie d’images en plein écran » contour:solid",
+      "select#taille « Taille » contour:auto",
+      "a « Effacer les options » contour:solid"
+     ],
+     "echap": {
+      "actif": "a « Effacer les options » contour:solid",
+      "dialogues": []
+     }
+    }
+   },
+   "liste": [
+    {
+     "regle": "color-contrast",
+     "impact": "serious",
+     "rgaa": "RGAA-3.2.1",
+     "nb": 1,
+     "exemple": "<span class=\"count\">1 article</span>"
+    },
+    {
+     "regle": "label-content-name-mismatch",
+     "impact": "serious",
+     "rgaa": "RGAA-6.1.5",
+     "nb": 1,
+     "exemple": "<a href=\"http://127.0.0.1:9471/product/maillot/\" aria-describedby=\"woocommerce_loop_add_to_cart_link_describedby_11\" data-quantity=\"1\" class=\"button product_typ"
+    },
+    {
+     "regle": "landmark-unique",
+     "impact": "moderate",
+     "rgaa": "",
+     "nb": 1,
+     "exemple": "<form role=\"search\" method=\"get\" class=\"woocommerce-product-search\" action=\"http://127.0.0.1:9471/\">"
+    }
+   ],
+   "ajout_liste": {
+    "bouton": "a[role=button] « Ajouter au panier : “Tasse” » contour:solid",
+    "apres": {
+     "url": "/shop/",
+     "actif": "a[role=button] « Ajouter au panier : “Tasse” » contour:solid",
+     "dialogues": [],
+     "annonces": [
+      "status : « Tasse » a été ajouté à votre panier"
+     ],
+     "tab": [
+      "a « Voir le panier » contour:solid",
+      "select « Commande » contour:auto",
+      "input#wp-block-search__input-3 « Rechercher » contour:solid+ombre",
+      "button « Rechercher » contour:solid"
+     ],
+     "echap": {
+      "actif": "button « Rechercher » contour:solid",
+      "dialogues": []
+     }
+    }
+   },
+   "panier_url": "/cart/",
+   "panier": [
+    {
+     "regle": "color-contrast",
+     "impact": "serious",
+     "rgaa": "RGAA-3.2.1",
+     "nb": 1,
+     "exemple": "<span class=\"count\">2 articles</span>"
+    },
+    {
+     "regle": "landmark-unique",
+     "impact": "moderate",
+     "rgaa": "",
+     "nb": 1,
+     "exemple": "<form role=\"search\" method=\"get\" class=\"woocommerce-product-search\" action=\"http://127.0.0.1:9471/\">"
+    }
+   ],
+   "commande_url": "/checkout/",
+   "commande": [
+    {
+     "regle": "color-contrast",
+     "impact": "serious",
+     "rgaa": "RGAA-3.2.1",
+     "nb": 1,
+     "exemple": "<span class=\"count\">2 articles</span>"
+    },
+    {
+     "regle": "landmark-unique",
+     "impact": "moderate",
+     "rgaa": "",
+     "nb": 1,
+     "exemple": "<form role=\"search\" method=\"get\" class=\"woocommerce-product-search\" action=\"http://127.0.0.1:9471/\">"
+    },
+    {
+     "regle": "region",
+     "impact": "moderate",
+     "rgaa": "RGAA-9.2.1",
+     "nb": 1,
+     "exemple": "<p id=\"a11y-speak-intro-text\" class=\"a11y-speak-intro-text\" style=\"position:absolute;margin:-1px;padding:0;height:1px;width:1px;overflow:hidden;clip-path:inset("
+    }
+   ]
+  }
+ },
+ "chrome": "159.0.8154.113",
+ "date": "2026-12-22T12:05"
+}

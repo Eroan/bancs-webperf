@@ -1,0 +1,647 @@
+{
+ "axe": "4.14.1",
+ "moteurs": [
+  {
+   "moteur": "chrome",
+   "version": "159.0.8154.113",
+   "carte": {
+    "p1": {
+     "ancre": "#t1",
+     "boutons": ""
+    },
+    "c1": {
+     "ancre": "",
+     "boutons": "c1"
+    },
+    "p2": {
+     "ancre": "#t2",
+     "boutons": ""
+    },
+    "c2": {
+     "ancre": "#t2",
+     "boutons": ""
+    },
+    "p3": {
+     "ancre": "",
+     "boutons": ""
+    },
+    "milieu_lien_etendu": true,
+    "milieu_role_link": false,
+    "tab": [
+     "lien1",
+     "c1",
+     "lien2",
+     "c2",
+     "s3",
+     "c3",
+     "tout",
+     "c4",
+     "b1"
+    ],
+    "entree": "#t1",
+    "b1": {
+     "actif": "b1",
+     "contour": "solid rgb(255, 255, 255)",
+     "ombre": "none"
+    },
+    "b2": {
+     "actif": "b2",
+     "contour": "solid rgb(6, 67, 138)",
+     "ombre": "none"
+    },
+    "axe": [
+     "label-content-name-mismatch: #tout"
+    ]
+   },
+   "radio": {
+    "tab1": "s",
+    "contour_decor": "solid",
+    "fleche": [
+     "m",
+     true
+    ],
+    "tab2": "ouvre",
+    "d1_axe": [],
+    "d1_nom": [
+     "Votre panier"
+    ],
+    "d1_retour": "ouvre",
+    "d2_axe": [],
+    "d2_nom": [
+     ""
+    ],
+    "d2_retour": "ouvre2"
+   },
+   "evitement": {
+    "simple": {
+     "premier": "ev",
+     "visible": true,
+     "apres_entree": "body",
+     "tab_suivant": "m1",
+     "axe": []
+    },
+    "tabindex": {
+     "premier": "ev",
+     "visible": true,
+     "apres_entree": "contenu",
+     "tab_suivant": "m1",
+     "axe": []
+    },
+    "absente": {
+     "premier": "ev",
+     "visible": true,
+     "apres_entree": "ev",
+     "tab_suivant": "n1",
+     "axe": [
+      "region: #ev",
+      "skip-link: #ev"
+     ]
+    },
+    "cache": {
+     "premier": "n1",
+     "visible": false,
+     "axe": []
+    }
+   },
+   "tiroir": {
+    "transform": {
+     "tab": [
+      "menu",
+      "t1",
+      "t2",
+      "t3",
+      "fin"
+     ],
+     "axe": []
+    },
+    "aria-hidden": {
+     "tab": [
+      "menu",
+      "t1",
+      "t2",
+      "t3",
+      "fin"
+     ],
+     "axe": [
+      "aria-hidden-focus: #tiroir"
+     ]
+    },
+    "visibility": {
+     "tab": [
+      "menu",
+      "fin",
+      "body",
+      "menu",
+      "fin"
+     ],
+     "axe": []
+    },
+    "inert": {
+     "tab": [
+      "menu",
+      "fin",
+      "menu",
+      "fin",
+      "body"
+     ],
+     "axe": []
+    }
+   },
+   "contour": {
+    "defaut": {
+     "actif": "defaut",
+     "contour": "auto rgb(0, 95, 204)",
+     "ombre": "none"
+    },
+    "sans": {
+     "actif": "sans",
+     "contour": "none rgb(17, 17, 17)",
+     "ombre": "none"
+    },
+    "ombre": {
+     "actif": "ombre",
+     "contour": "none rgb(17, 17, 17)",
+     "ombre": "rgb(6, 67, 138) 0px 0px 0px 3px"
+    },
+    "secours": {
+     "actif": "secours",
+     "contour": "solid rgba(0, 0, 0, 0)",
+     "ombre": "rgb(6, 67, 138) 0px 0px 0px 3px"
+    },
+    "double": {
+     "actif": "double",
+     "contour": "solid rgb(255, 255, 255)",
+     "ombre": "rgb(6, 67, 138) 0px 0px 0px 4px"
+    },
+    "axe": [
+     "tabindex: #o3"
+    ],
+    "ordre": [
+     "o3",
+     "defaut",
+     "sans",
+     "ombre",
+     "secours",
+     "double",
+     "o1",
+     "o2",
+     "piege"
+    ],
+    "piege": [
+     "piege",
+     "piege",
+     "piege",
+     "piege"
+    ],
+    "force_ombre": {
+     "actif": "ombre",
+     "contour": "none rgba(5, 0, 73, 0.8)",
+     "ombre": "none"
+    },
+    "force_secours": {
+     "actif": "secours",
+     "contour": "solid rgba(5, 0, 73, 0.8)",
+     "ombre": "none"
+    }
+   },
+   "statut": {
+    "actif": "ajout",
+    "mutations": [
+     "Tasse ajoutée au panier, 1 article",
+     "",
+     "Tasse ajoutée au panier, 1 article"
+    ],
+    "annonce": {
+     "role": "status",
+     "live": "polite",
+     "atomic": true,
+     "relevant": "additions text"
+    },
+    "erreur": {
+     "role": "alert",
+     "live": "assertive",
+     "atomic": true,
+     "relevant": "additions text"
+    },
+    "poli": {
+     "role": "generic",
+     "live": "polite",
+     "atomic": false,
+     "relevant": "additions text"
+    },
+    "sortie": {
+     "role": "status",
+     "live": "polite",
+     "atomic": true,
+     "relevant": "additions text"
+    },
+    "muet": "ignoré"
+   }
+  },
+  {
+   "moteur": "firefox",
+   "version": "159.0",
+   "carte": {
+    "p1": {
+     "ancre": "#t1",
+     "boutons": ""
+    },
+    "c1": {
+     "ancre": "",
+     "boutons": "c1"
+    },
+    "p2": {
+     "ancre": "#t2",
+     "boutons": ""
+    },
+    "c2": {
+     "ancre": "#t2",
+     "boutons": ""
+    },
+    "p3": {
+     "ancre": "",
+     "boutons": ""
+    },
+    "milieu_lien_etendu": true,
+    "milieu_role_link": false,
+    "tab": [
+     "lien1",
+     "c1",
+     "lien2",
+     "c2",
+     "s3",
+     "c3",
+     "tout",
+     "c4",
+     "b1"
+    ],
+    "entree": "#t1",
+    "b1": {
+     "actif": "b1",
+     "contour": "solid rgb(255, 255, 255)",
+     "ombre": "none"
+    },
+    "b2": {
+     "actif": "b2",
+     "contour": "solid rgb(6, 67, 138)",
+     "ombre": "none"
+    },
+    "axe": [
+     "label-content-name-mismatch: #tout"
+    ]
+   },
+   "radio": {
+    "tab1": "s",
+    "contour_decor": "solid",
+    "fleche": [
+     "m",
+     true
+    ],
+    "tab2": "ouvre",
+    "d1_axe": [],
+    "d1_retour": "ouvre",
+    "d2_axe": [],
+    "d2_retour": "ouvre2"
+   },
+   "evitement": {
+    "simple": {
+     "premier": "ev",
+     "visible": true,
+     "apres_entree": "body",
+     "tab_suivant": "m1",
+     "axe": []
+    },
+    "tabindex": {
+     "premier": "ev",
+     "visible": true,
+     "apres_entree": "contenu",
+     "tab_suivant": "m1",
+     "axe": []
+    },
+    "absente": {
+     "premier": "ev",
+     "visible": true,
+     "apres_entree": "ev",
+     "tab_suivant": "n1",
+     "axe": [
+      "region: #ev",
+      "skip-link: #ev"
+     ]
+    },
+    "cache": {
+     "premier": "n1",
+     "visible": false,
+     "axe": []
+    }
+   },
+   "tiroir": {
+    "transform": {
+     "tab": [
+      "menu",
+      "t1",
+      "t2",
+      "t3",
+      "fin"
+     ],
+     "axe": []
+    },
+    "aria-hidden": {
+     "tab": [
+      "menu",
+      "t1",
+      "t2",
+      "t3",
+      "fin"
+     ],
+     "axe": [
+      "aria-hidden-focus: #tiroir"
+     ]
+    },
+    "visibility": {
+     "tab": [
+      "menu",
+      "fin",
+      "body",
+      "menu",
+      "fin"
+     ],
+     "axe": []
+    },
+    "inert": {
+     "tab": [
+      "menu",
+      "fin",
+      "fin",
+      "body",
+      "menu"
+     ],
+     "axe": []
+    }
+   },
+   "contour": {
+    "defaut": {
+     "actif": "defaut",
+     "contour": "auto rgb(17, 17, 17)",
+     "ombre": "none"
+    },
+    "sans": {
+     "actif": "sans",
+     "contour": "none rgb(17, 17, 17)",
+     "ombre": "none"
+    },
+    "ombre": {
+     "actif": "ombre",
+     "contour": "none rgb(17, 17, 17)",
+     "ombre": "rgb(6, 67, 138) 0px 0px 0px 3px"
+    },
+    "secours": {
+     "actif": "secours",
+     "contour": "solid rgba(0, 0, 0, 0)",
+     "ombre": "rgb(6, 67, 138) 0px 0px 0px 3px"
+    },
+    "double": {
+     "actif": "double",
+     "contour": "solid rgb(255, 255, 255)",
+     "ombre": "rgb(6, 67, 138) 0px 0px 0px 4px"
+    },
+    "axe": [
+     "tabindex: #o3"
+    ],
+    "ordre": [
+     "o3",
+     "defaut",
+     "sans",
+     "ombre",
+     "secours",
+     "double",
+     "o1",
+     "o2",
+     "piege"
+    ],
+    "piege": [
+     "piege",
+     "piege",
+     "piege",
+     "piege"
+    ],
+    "force_ombre": {
+     "actif": "ombre",
+     "contour": "none rgb(0, 0, 0)",
+     "ombre": "none"
+    },
+    "force_secours": {
+     "actif": "secours",
+     "contour": "solid rgb(0, 0, 0)",
+     "ombre": "none"
+    }
+   },
+   "statut": {
+    "actif": "ajout",
+    "mutations": [
+     "Tasse ajoutée au panier, 1 article",
+     "",
+     "Tasse ajoutée au panier, 1 article"
+    ]
+   }
+  },
+  {
+   "moteur": "webkit",
+   "version": "27.2",
+   "carte": {
+    "p1": {
+     "ancre": "#t1",
+     "boutons": ""
+    },
+    "c1": {
+     "ancre": "",
+     "boutons": "c1"
+    },
+    "p2": {
+     "ancre": "#t2",
+     "boutons": ""
+    },
+    "c2": {
+     "ancre": "#t2",
+     "boutons": ""
+    },
+    "p3": {
+     "ancre": "",
+     "boutons": ""
+    },
+    "milieu_lien_etendu": false,
+    "milieu_role_link": false,
+    "tab": [
+     "lien1",
+     "c1",
+     "lien2",
+     "c2",
+     "s3",
+     "c3",
+     "tout",
+     "c4",
+     "b1"
+    ],
+    "entree": "#t1",
+    "b1": {
+     "actif": "b1",
+     "contour": "solid rgb(255, 255, 255)",
+     "ombre": "none"
+    },
+    "b2": {
+     "actif": "b2",
+     "contour": "solid rgb(6, 67, 138)",
+     "ombre": "none"
+    },
+    "axe": [
+     "label-content-name-mismatch: #tout"
+    ]
+   },
+   "radio": {
+    "tab1": "s",
+    "contour_decor": "solid",
+    "fleche": [
+     "m",
+     true
+    ],
+    "tab2": "ouvre",
+    "d1_axe": [],
+    "d1_retour": "body",
+    "d2_axe": [],
+    "d2_retour": "button"
+   },
+   "evitement": {
+    "simple": {
+     "premier": "ev",
+     "visible": true,
+     "apres_entree": "body",
+     "tab_suivant": "m1",
+     "axe": []
+    },
+    "tabindex": {
+     "premier": "ev",
+     "visible": true,
+     "apres_entree": "contenu",
+     "tab_suivant": "m1",
+     "axe": []
+    },
+    "absente": {
+     "premier": "ev",
+     "visible": true,
+     "apres_entree": "ev",
+     "tab_suivant": "n1",
+     "axe": [
+      "region: #ev",
+      "skip-link: #ev"
+     ]
+    },
+    "cache": {
+     "premier": "n1",
+     "visible": false,
+     "axe": []
+    },
+    "tab_nu": [
+     "body"
+    ]
+   },
+   "tiroir": {
+    "transform": {
+     "tab": [
+      "menu",
+      "t1",
+      "t2",
+      "t3",
+      "fin"
+     ],
+     "axe": []
+    },
+    "aria-hidden": {
+     "tab": [
+      "menu",
+      "t1",
+      "t2",
+      "t3",
+      "fin"
+     ],
+     "axe": [
+      "aria-hidden-focus: #tiroir"
+     ]
+    },
+    "visibility": {
+     "tab": [
+      "menu",
+      "fin",
+      "body",
+      "menu",
+      "fin"
+     ],
+     "axe": []
+    },
+    "inert": {
+     "tab": [
+      "menu",
+      "fin",
+      "body",
+      "menu",
+      "fin"
+     ],
+     "axe": []
+    }
+   },
+   "contour": {
+    "defaut": {
+     "actif": "defaut",
+     "contour": "auto rgb(17, 17, 17)",
+     "ombre": "none"
+    },
+    "sans": {
+     "actif": "sans",
+     "contour": "none rgb(17, 17, 17)",
+     "ombre": "none"
+    },
+    "ombre": {
+     "actif": "ombre",
+     "contour": "none rgb(17, 17, 17)",
+     "ombre": "rgb(6, 67, 138) 0px 0px 0px 3px"
+    },
+    "secours": {
+     "actif": "secours",
+     "contour": "solid rgba(0, 0, 0, 0)",
+     "ombre": "rgb(6, 67, 138) 0px 0px 0px 3px"
+    },
+    "double": {
+     "actif": "double",
+     "contour": "solid rgb(255, 255, 255)",
+     "ombre": "rgb(6, 67, 138) 0px 0px 0px 4px"
+    },
+    "axe": [
+     "tabindex: #o3"
+    ],
+    "ordre": [
+     "o3",
+     "defaut",
+     "sans",
+     "ombre",
+     "secours",
+     "double",
+     "o1",
+     "o2",
+     "piege"
+    ],
+    "piege": [
+     "piege",
+     "piege",
+     "piege",
+     "piege"
+    ]
+   },
+   "statut": {
+    "actif": "ajout",
+    "mutations": [
+     "Tasse ajoutée au panier, 1 article",
+     "",
+     "Tasse ajoutée au panier, 1 article"
+    ]
+   }
+  }
+ ]
+}

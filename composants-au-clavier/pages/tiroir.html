@@ -1,0 +1,8 @@
+<!doctype html><html lang="fr"><head><meta charset="utf-8"><title>Tiroir de menu fermé</title><style>
+body{margin:0}#tiroir{position:fixed;inset:0 0 0 auto;width:280px;transform:translateX(100%);background:#fff}
+.v-visibility #tiroir{visibility:hidden}
+</style></head><body><main><h1>Page</h1><button id="menu" aria-expanded="false" aria-controls="tiroir">Menu</button></main>
+<nav id="tiroir" aria-label="Menu mobile"><a id="t1" href="/1">Un</a><a id="t2" href="/2">Deux</a><a id="t3" href="/3">Trois</a></nav>
+<footer><a id="fin" href="/fin">Pied de page</a></footer>
+<script>const v=new URLSearchParams(location.search).get('v');document.body.className='v-'+v;
+if(v==='inert')tiroir.inert=true;if(v==='aria-hidden')tiroir.setAttribute('aria-hidden','true')</script></body></html>

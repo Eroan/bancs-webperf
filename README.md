@@ -90,6 +90,9 @@ qui en tire chaque chiffre.
 | [`cmp-poids-sites-fr/`](cmp-poids-sites-fr/) | Ce que charge chaque CMP à la première visite sur des sites réels en `.fr` : requêtes, octets, JavaScript, nœuds ajoutés, mode de pose de la balise |
 | [`poids-scripts-tiers-marketing/`](poids-scripts-tiers-marketing/) | Poids transféré et décodé, durée de cache des scripts publics d'outils de mesure, de publicité, de chat et de carte |
 | [`carte-page-contact/`](carte-page-contact/) | Carte d'une page contact : iframe Google Maps, iframe différée, façade au clic, Leaflet avec OpenStreetMap ; requêtes, octets, cookies, accessibilité de la façade |
+| [`composants-au-clavier/`](composants-au-clavier/) | Composants au clavier dans trois moteurs : carte cliquable, radio stylée, `dialog` sans nom, lien d'évitement, tiroir de menu fermé, contour en couleurs forcées, régions `status` et `alert` |
+| [`audit-accessibilite-defauts-plantes/`](audit-accessibilite-defauts-plantes/) | 26 défauts d'accessibilité plantés : lesquels axe-core, HTML_CodeSniffer (Pa11y) et Lighthouse signalent, lesquels aucun ne voit |
+| [`parcours-achat-accessibilite/`](parcours-achat-accessibilite/) | Parcours d'achat au clavier et sous axe-core sur les thèmes d'origine de WooCommerce (Storefront), Shopify (Dawn) et PrestaShop |
 
 ## Principes communs
 

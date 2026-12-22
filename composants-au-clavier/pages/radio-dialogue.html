@@ -1,0 +1,9 @@
+<!doctype html><html lang="fr"><meta charset="utf-8"><title>Banc 2</title><style>
+.choix{position:relative;display:inline-block;width:60px;height:40px}.choix input{position:absolute;inset:0;width:100%;height:100%;margin:0;opacity:0}
+.decor{display:block;width:100%;height:100%;border:2px solid #555}.choix input:checked+.decor{background:#06438a}.choix input:focus-visible+.decor{outline:3px solid #b00}
+.mort input{display:none}</style><main><h1>Banc</h1><button id="avant">avant</button>
+<fieldset><legend>Taille</legend><label class="choix"><input type="radio" name="t" id="s" checked><span class="decor" aria-hidden="true"></span><span>S</span></label><label class="choix"><input type="radio" name="t" id="m"><span class="decor" aria-hidden="true"></span><span>M</span></label></fieldset>
+<fieldset class="mort"><legend>Couleur</legend><label class="choix"><input type="radio" name="c" id="r" checked><span class="decor" aria-hidden="true"></span><span>Rouge</span></label></fieldset>
+<button id="ouvre">Ouvrir</button><button id="ouvre2">Ouvrir 2</button></main>
+<dialog id="d1" aria-labelledby="titre"><h2 id="titre">Votre panier</h2><button>Fermer</button></dialog><dialog id="d2"><h2>Votre panier</h2><button>Fermer</button></dialog>
+<script>ouvre.onclick=()=>d1.showModal();ouvre2.onclick=()=>d2.showModal()</script></html>

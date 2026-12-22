@@ -1,0 +1,10 @@
+<!doctype html><html lang="fr"><head><meta charset="utf-8"><title>Lien d'évitement</title><style>
+body{margin:0}header{padding:20px}main{display:block;padding:20px;min-height:1600px}main:focus{outline:none}
+.evitement{position:absolute;left:8px;top:8px;transform:translateY(-200%);padding:12px 16px;background:#fff;color:#06438a}
+.evitement:focus{transform:none;outline:2px solid #06438a}
+body.cache .evitement{display:none}body.cache .evitement:focus{display:block}
+</style></head><body><a class="evitement" id="ev" href="#contenu">Aller au contenu</a>
+<header><nav><a id="n1" href="/1">Un</a> <a id="n2" href="/2">Deux</a> <a id="n3" href="/3">Trois</a></nav></header>
+<main id="contenu"><h1>Titre</h1><p><a id="m1" href="/m1">Premier lien du contenu</a></p></main>
+<script>const v=new URLSearchParams(location.search).get('v');
+if(v==='tabindex')contenu.tabIndex=-1;if(v==='absente')contenu.id='autre';if(v==='cache')document.body.className='cache'</script></body></html>

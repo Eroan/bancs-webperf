@@ -1,0 +1,16 @@
+<!doctype html><html lang="fr"><meta charset="utf-8"><title>Banc</title><style>
+body{margin:20px;background:#fff}.carte{position:relative;width:400px;border:1px solid #666;padding:20px;margin:0 0 20px}
+.etendue a.lien::after{content:"";position:absolute;inset:0}
+.etendue button{position:relative;z-index:1}
+#sansz button{position:static}
+#sansrel{position:static}
+.plein{background:#06438a;color:#fff;border:0;padding:12px 20px}
+#b1:focus-visible{outline:2px solid currentColor;outline-offset:2px}
+#b2:focus-visible{outline:2px solid #06438a;outline-offset:2px}
+</style><main><h1>Banc</h1>
+<div class="carte etendue" id="temoin"><h2><a class="lien" href="#t1">Offre Exemple</a></h2><p id="p1">10 % de réduction</p><button type="button" id="c1">Copier EXEMPLE</button></div>
+<div class="carte etendue" id="sansz"><h2><a class="lien" href="#t2">Offre Deux</a></h2><p id="p2">20 % de réduction</p><button type="button" id="c2">Copier DEUX</button></div>
+<div class="carte" id="role"><p id="p3">30 % de réduction</p><span class="act" role="link" tabindex="0" aria-label="Créer un compte, Trois" id="s3">Créer un compte</span> <button type="button" id="c3">Copier TROIS</button></div>
+<div class="carte" id="tout" role="link" tabindex="0" aria-label="Offre : Exemple"><p>Exemple 40 % de réduction</p><button type="button" id="c4">Copier QUATRE</button></div>
+<button class="plein" id="b1">Plein currentColor</button> <button class="plein" id="b2">Plein dédié</button></main>
+<script>window.clics=[];for(const b of document.querySelectorAll('button'))b.addEventListener('click',()=>clics.push(b.id))</script></html>

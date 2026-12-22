@@ -1,0 +1,153 @@
+{
+ "plan": "titre : Page d'essai\nlangue : (absente)\nh1 : 1\nmain visibles : 1\nnav sans nom : 0 sur 2\nh1 Boutique\n      h4 Sélection  <- saut de niveau",
+ "versions": {
+  "chrome": "159.0.8154.113",
+  "axe-core": "4.14.1",
+  "pa11y": "10.0.0",
+  "lighthouse": "13.9.1",
+  "axe-core de Lighthouse": "4.14.1"
+ },
+ "score_lighthouse": 52,
+ "releve": {
+  "axe": {
+   "trouves": {
+    "d-aria-hidden": [
+     "aria-hidden-focus"
+    ],
+    "d-role-invalide": [
+     "aria-roles"
+    ],
+    "d-bouton-vide": [
+     "button-name"
+    ],
+    "d-contraste": [
+     "color-contrast"
+    ],
+    "d-iframe": [
+     "frame-title"
+    ],
+    "d-titres": [
+     "heading-order"
+    ],
+    "d-lang": [
+     "html-has-lang"
+    ],
+    "d-alt-absent": [
+     "image-alt"
+    ],
+    "d-champ-sans-nom": [
+     "label"
+    ],
+    "d-lien-couleur": [
+     "link-in-text-block"
+    ],
+    "d-lien-vide": [
+     "link-name"
+    ],
+    "d-tabindex": [
+     "tabindex"
+    ]
+   },
+   "autres": []
+  },
+  "axe_a_verifier": {
+   "trouves": {},
+   "autres": []
+  },
+  "htmlcs": {
+   "trouves": {
+    "d-lang": [
+     "3.3_1_1.H57.2"
+    ],
+    "d-alt-absent": [
+     "1.1_1_1.H37"
+    ],
+    "d-contraste": [
+     "1.1_4_3.G18.Fail"
+    ],
+    "d-bouton-vide": [
+     "4.4_1_2.H91.Button.Name"
+    ],
+    "d-lien-vide": [
+     "4.4_1_2.H91.A.NoContent"
+    ],
+    "d-champ-sans-nom": [
+     "4.4_1_2.H91.InputText.Name",
+     "1.1_3_1.F68"
+    ],
+    "d-placeholder": [
+     "4.4_1_2.H91.InputEmail.Name"
+    ],
+    "d-iframe": [
+     "2.2_4_1.H64.1"
+    ],
+    "d-double": [
+     "4.4_1_1.F77"
+    ]
+   },
+   "autres": [
+    "3.3_2_2.H32.2 @ html > body > main > form"
+   ]
+  },
+  "htmlcs_avertissement": {
+   "trouves": {
+    "d-titres": [
+     "1.1_3_1_A.G141"
+    ],
+    "d-lien-couleur": [
+     "1.1_4_3_F24.F24.FGColour"
+    ],
+    "d-div-cliquable": [
+     "2.2_1_1.G90"
+    ],
+    "d-tiroir": [
+     "1.1_4_10.C32,C31,C33,C38,SCR34,G206"
+    ]
+   },
+   "autres": [
+    "1.1_4_3_F24.F24.FGColour @ html > body > main > form > span"
+   ]
+  },
+  "lighthouse": {
+   "trouves": {
+    "d-aria-hidden": [
+     "aria-hidden-focus"
+    ],
+    "d-role-invalide": [
+     "aria-roles"
+    ],
+    "d-bouton-vide": [
+     "button-name"
+    ],
+    "d-contraste": [
+     "color-contrast"
+    ],
+    "d-iframe": [
+     "frame-title"
+    ],
+    "d-titres": [
+     "heading-order"
+    ],
+    "d-lang": [
+     "html-has-lang"
+    ],
+    "d-alt-absent": [
+     "image-alt"
+    ],
+    "d-champ-sans-nom": [
+     "label"
+    ],
+    "d-lien-vide": [
+     "link-name"
+    ],
+    "d-lien-couleur": [
+     "link-in-text-block"
+    ],
+    "d-tabindex": [
+     "tabindex"
+    ]
+   },
+   "autres": []
+  }
+ }
+}

@@ -1,0 +1,40 @@
+{
+  "$schema": "https://playground.wordpress.net/blueprint-schema.json",
+  "preferredVersions": {
+    "php": "8.4",
+    "wp": "7.2"
+  },
+  "features": {
+    "networking": true
+  },
+  "steps": [
+    {
+      "step": "installTheme",
+      "themeData": {
+        "resource": "wordpress.org/themes",
+        "slug": "storefront"
+      },
+      "options": {
+        "activate": true
+      }
+    },
+    {
+      "step": "installPlugin",
+      "pluginData": {
+        "resource": "wordpress.org/plugins",
+        "slug": "woocommerce"
+      },
+      "options": {
+        "activate": true
+      }
+    },
+    {
+      "step": "runPHP",
+      "code": "<?php require '/wordpress/wp-load.php'; WC_Install::create_pages(); update_option('woocommerce_coming_soon','no'); update_option('woocommerce_onboarding_profile',['skipped'=>true]); $s=new WC_Product_Simple(); $s->set_name('Tasse'); $s->set_slug('tasse'); $s->set_regular_price('12'); $s->save(); $p=new WC_Product_Variable(); $p->set_name('Maillot'); $p->set_slug('maillot'); $a=new WC_Product_Attribute(); $a->set_name('Taille'); $a->set_options(['S','M']); $a->set_visible(true); $a->set_variation(true); $p->set_attributes([$a]); $p->save(); foreach(['S','M'] as $t){ $v=new WC_Product_Variation(); $v->set_parent_id($p->get_id()); $v->set_attributes(['taille'=>$t]); $v->set_regular_price('25'); $v->save(); } WC_Product_Variable::sync($p->get_id()); update_option('permalink_structure','/%postname%/'); update_option('woocommerce_permalinks',['product_base'=>'product']); flush_rewrite_rules(); "
+    },
+    {
+      "step": "setSiteLanguage",
+      "language": "fr_FR"
+    }
+  ]
+}
