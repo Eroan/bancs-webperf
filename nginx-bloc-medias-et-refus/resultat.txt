@@ -1,0 +1,30 @@
+nginx version: nginx/1.30.6
+nginx: the configuration file /etc/nginx/nginx.conf syntax is ok
+nginx: configuration file /etc/nginx/nginx.conf test is successful
+### 8081
+200 uploads/2026/p.jpg
+404 uploads/2026/absent.gif
+200 uploads/wc-logs/a.log
+200 uploads/backup/b.zip
+200 uploads/2026/s.php
+403 webtoffee_export/c.csv
+403 wpallexport/e.csv
+### 8082
+200 uploads/2026/p.jpg
+404 uploads/2026/absent.gif
+403 uploads/wc-logs/a.log
+403 uploads/backup/b.zip
+403 uploads/2026/s.php
+403 webtoffee_export/c.csv
+403 wpallexport/e.csv
+### 8083
+200 uploads/2026/p.jpg
+404 uploads/2026/absent.gif
+403 uploads/wc-logs/a.log
+403 uploads/backup/b.zip
+200 uploads/2026/s.php
+403 webtoffee_export/c.csv
+403 wpallexport/e.csv
+### journal
+      3 /wp-content/uploads/2026/absent.gif 404
+      1 /wp-content/uploads/2026/s.php 403
