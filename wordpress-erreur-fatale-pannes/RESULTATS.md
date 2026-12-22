@@ -22,7 +22,7 @@ Série : `serie-2026-12-22.json` (2026-12-22). WordPress 7.2 en français, PHP 8
 | theme_dossier_absent | `/` | 200 | 0 | non | (vide) | aucune ligne | 0 |
 | wp_config_syntaxe | `/` | 500 | 0 | non | (vide) | `PHP Parse error:  syntax error, unexpected integer "1", expecting ")" in <racine>/wp-config.php on line 131` | 0 |
 | wp_config_syntaxe | `/wp-login.php` | 500 | 0 | non | (vide) |  |  |
-| htaccess_directive_inconnue | `/` | 500 | 650 | oui | Internal Server Error The server encountered an internal error or misconfiguration and was unable to complete your request. Please | `[core:alert] [pid 108:tid 108] [client 172.26.0.1:57100] <racine>/.htaccess: Invalid command 'DirectiveInconnue', perhaps misspelled or defined by a module not included i` | 0 |
+| htaccess_directive_inconnue | `/` | 500 | 650 | oui | Internal Server Error The server encountered an internal error or misconfiguration and was unable to complete your request. Please | `[core:alert] [pid 115:tid 115] [client 172.26.0.1:59982] <racine>/.htaccess: Invalid command 'DirectiveInconnue', perhaps misspelled or defined by a module not included i` | 0 |
 | htaccess_directive_inconnue | `/wp-includes/images/blank.gif` | 500 | 650 | oui | Internal Server Error The server encountered an internal error or misconfiguration and was unable to complete your request. Please |  |  |
 | fichier_illisible_opcache_chaud | `/` | 200 | 82980 | oui | Aller au contenu Banc Sample Page Banc Sample Page Posts Hello world! décembre 22, 2026 · Uncategorized Welcome to WordPress. This | aucune ligne | 0 |
 | fichier_illisible_opcache_vide | `/` | 500 | 0 | non | (vide) | `PHP Warning:  require_once(<racine>/wp-includes/plugin.php): Failed to open stream: Permission denied in <racine>/wp-settings.php on line 53` | 0 |
@@ -54,6 +54,9 @@ Série : `serie-2026-12-22.json` (2026-12-22). WordPress 7.2 en français, PHP 8
 | `pages/extension-fautive.sh` | sans panne, WordPress se charge |
 | `wp core verify-checksums`, extension en panne | sortie 0 |
 | `wp plugin deactivate panne --skip-plugins --skip-themes` | sortie 0, accueil 200 |
+| `functions.php` du thème actif en erreur, puis `wp theme activate <autre> --skip-plugins --skip-themes` | accueil 500, puis 200 |
+| Dossier du thème actif absent, puis même commande | accueil 200 vide, puis 200 complet |
+| Fichier du cœur supprimé, puis `wp core download --force --skip-content --version=<version> --locale=fr_FR` | accueil 500, puis 200 ; `wp core verify-checksums` : sortie 0 |
 | Dossier de l'extension renommé | accueil 200, option `active_plugins` : `["panne\/panne.php"]` ; dossier remis : accueil 500 |
 | Lien du courriel | 200, formulaire de connexion ; extension nommée dans le courriel : oui |
 | Administration après connexion | 200, extension suspendue : oui |

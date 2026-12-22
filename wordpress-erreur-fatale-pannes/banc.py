@@ -125,6 +125,14 @@ try:
     wp('plugin', 'activate', 'panne', '--skip-plugins'); r['facade_panne'] = lire('/')['code']
     web(f'mv {W}/wp-content/plugins/panne {W}/wp-content/plugins/panne.off'); r['dossier_renomme'] = lire('/')['code']; r['toujours_active'] = wp('option', 'get', 'active_plugins', '--format=json')['texte']
     web(f'mv {W}/wp-content/plugins/panne.off {W}/wp-content/plugins/panne'); r['dossier_remis'] = lire('/')['code']
+    # Thème : fatale dans functions.php, puis dossier absent ; fichier du cœur manquant
+    sain(); T = ('--skip-plugins', '--skip-themes')
+    for nom, casser, reparer in (('theme_casse', f'cp {F}/functions.php /tmp/f.bak; echo "function (" >> {F}/functions.php', f'cat /tmp/f.bak > {F}/functions.php'), ('theme_absent', f'mv {F} /tmp/theme-range', f'mv /tmp/theme-range {F}')):
+        wp('theme', 'activate', 'twentytwentyone', ok=True); web(casser); a = lire('/'); x = wp('theme', 'activate', M['theme'], *T); b = lire('/'); web(reparer)
+        r[nom] = dict(avant=a['code'], avant_fini=a['fini'], sortie=x['sortie'], apres=b['code'], apres_fini=b['fini'])
+    web(f'rm {W}/wp-includes/rest-api.php'); a = lire('/'); x = wp('core', 'download', '--force', '--skip-content', '--version=' + M['wordpress'], '--locale=fr_FR'); b = lire('/')
+    r['coeur_reecrit'] = dict(avant=a['code'], sortie=x['sortie'], apres=b['code'], apres_fini=b['fini'], sommes=wp('core', 'verify-checksums', *T)['sortie'])
+    casse()
     # Mode de récupération : lien du courriel, connexion, administration
     wp('option', 'delete', 'recovery_mode_email_last_sent', '--skip-plugins'); courriels(); lire('/wp-login.php'); m = courriels()
     lien = re.search(r'http\S+rm_token\S+', m[0]['message'])[0]; ck = http.cookiejar.CookieJar(); o = urllib.request.build_opener(urllib.request.HTTPCookieProcessor(ck))

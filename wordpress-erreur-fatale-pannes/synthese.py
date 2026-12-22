@@ -15,6 +15,8 @@ assert c('maintenance')['code'] == 503 and c('maintenance')['retry'] == '600' an
 assert c('sans_gestionnaire')['octets'] == 0 and C['debug_journal_seul']['debug_log'] and not C['debug_log_sans_debug']['debug_log'] and C['debug_journal_hors_racine']['debug_log'] and not C['debug_journal_hors_racine']['debug_log_public']
 assert R['plugin_list']['sortie'] == 1 and R['plugin_list_sans_extensions']['sortie'] == 0 and R['boucle'] == 'sans panne, WordPress se charge'
 assert R['admin']['suspendue'] and R['facade_du_connecte'] == 200 and R['facade_visiteur'] == 500 and R['facade_corrigee'] == 200
+for n in ('theme_casse', 'theme_absent', 'coeur_reecrit'): assert R[n]['sortie'] == 0 and R[n]['apres'] == 200 and R[n]['apres_fini'], n
+assert R['theme_casse']['avant'] == 500 and R['theme_absent']['avant'] == 200 and not R['theme_absent']['avant_fini'] and R['coeur_reecrit']['avant'] == 500 and R['coeur_reecrit']['sommes'] == 0
 def net(t): return t.replace('|', '\\|')
 L = ['# Résultats : pannes WordPress provoquées', '', f"Série : `{os.path.basename(sys.argv[1])}` ({D['date']}). WordPress {V['wordpress']} en français, PHP {V['php']} (mod_php), {V['apache'].split(': ')[1]}, {V['wpcli']}, thème de blocs `{V['theme']}` et thème classique Twenty Twenty-One.", '',
      '`complet` : la page servie contient `</html>`. Journal : première ligne écrite par PHP ou, à défaut, par Apache.', '',
@@ -32,6 +34,9 @@ L += ['', '## Réglages de débogage', '', '| Réglage | Erreur dans `wp-content
       f"| `wp plugin list` | sortie {R['plugin_list']['sortie']} |", f"| `wp plugin list --skip-plugins --skip-themes` | sortie {R['plugin_list_sans_extensions']['sortie']} |",
       f"| `pages/extension-fautive.sh` | {R['boucle']} |", f"| `wp core verify-checksums`, extension en panne | sortie {R['verify_checksums']['sortie']} |",
       f"| `wp plugin deactivate panne --skip-plugins --skip-themes` | sortie {R['desactive']['sortie']}, accueil {R['facade_apres']} |",
+      f"| `functions.php` du thème actif en erreur, puis `wp theme activate <autre> --skip-plugins --skip-themes` | accueil {R['theme_casse']['avant']}, puis {R['theme_casse']['apres']} |",
+      f"| Dossier du thème actif absent, puis même commande | accueil {R['theme_absent']['avant']} vide, puis {R['theme_absent']['apres']} complet |",
+      f"| Fichier du cœur supprimé, puis `wp core download --force --skip-content --version=<version> --locale=fr_FR` | accueil {R['coeur_reecrit']['avant']}, puis {R['coeur_reecrit']['apres']} ; `wp core verify-checksums` : sortie {R['coeur_reecrit']['sommes']} |",
       f"| Dossier de l'extension renommé | accueil {R['dossier_renomme']}, option `active_plugins` : `{R['toujours_active']}` ; dossier remis : accueil {R['dossier_remis']} |",
       f"| Lien du courriel | {R['lien']['code']}, formulaire de connexion ; extension nommée dans le courriel : {'oui' if R['lien']['cause'] else 'non'} |",
       f"| Administration après connexion | {R['admin']['code']}, extension suspendue : {'oui' if R['admin']['suspendue'] else 'non'} |",

@@ -251,8 +251,8 @@
    },
    "journal": [],
    "apache": [
-    "[core:alert] [pid 108:tid 108] [client 172.26.0.1:57100] <racine>/.htaccess: Invalid command 'DirectiveInconnue', perhaps misspelled or defined by a module not included in the server configuration",
-    "[core:alert] [pid 109:tid 109] [client 172.26.0.1:57110] <racine>/.htaccess: Invalid command 'DirectiveInconnue', perhaps misspelled or defined by a module not included in the server configuration"
+    "[core:alert] [pid 115:tid 115] [client 172.26.0.1:59982] <racine>/.htaccess: Invalid command 'DirectiveInconnue', perhaps misspelled or defined by a module not included in the server configuration",
+    "[core:alert] [pid 116:tid 116] [client 172.26.0.1:59990] <racine>/.htaccess: Invalid command 'DirectiveInconnue', perhaps misspelled or defined by a module not included in the server configuration"
    ],
    "courriels": [],
    "retour": true
@@ -267,8 +267,8 @@
    },
    "journal": [],
    "apache": [
-    "[core:alert] [pid 108:tid 108] [client 172.26.0.1:57100] <racine>/.htaccess: Invalid command 'DirectiveInconnue', perhaps misspelled or defined by a module not included in the server configuration",
-    "[core:alert] [pid 109:tid 109] [client 172.26.0.1:57110] <racine>/.htaccess: Invalid command 'DirectiveInconnue', perhaps misspelled or defined by a module not included in the server configuration"
+    "[core:alert] [pid 115:tid 115] [client 172.26.0.1:59982] <racine>/.htaccess: Invalid command 'DirectiveInconnue', perhaps misspelled or defined by a module not included in the server configuration",
+    "[core:alert] [pid 116:tid 116] [client 172.26.0.1:59990] <racine>/.htaccess: Invalid command 'DirectiveInconnue', perhaps misspelled or defined by a module not included in the server configuration"
    ],
    "courriels": [],
    "retour": true
@@ -285,7 +285,10 @@
     "PHP Warning:  require_once(<racine>/wp-includes/plugin.php): Failed to open stream: Permission denied in <racine>/wp-settings.php on line 53",
     "PHP Fatal error:  Uncaught Error: Failed opening required '<racine>/wp-includes/plugin.php' (include_path='.:/usr/local/lib/php') in <racine>/wp-settings.php:53"
    ],
-   "apache": [],
+   "apache": [
+    "[core:alert] [pid 115:tid 115] [client 172.26.0.1:59982] <racine>/.htaccess: Invalid command 'DirectiveInconnue', perhaps misspelled or defined by a module not included in the server configuration",
+    "[core:alert] [pid 116:tid 116] [client 172.26.0.1:59990] <racine>/.htaccess: Invalid command 'DirectiveInconnue', perhaps misspelled or defined by a module not included in the server configuration"
+   ],
    "courriels": [],
    "retour": true
   },
@@ -450,6 +453,27 @@
    "dossier_renomme": 200,
    "toujours_active": "[\"panne\\/panne.php\"]",
    "dossier_remis": 500,
+   "theme_casse": {
+    "avant": 500,
+    "avant_fini": true,
+    "sortie": 0,
+    "apres": 200,
+    "apres_fini": true
+   },
+   "theme_absent": {
+    "avant": 200,
+    "avant_fini": false,
+    "sortie": 0,
+    "apres": 200,
+    "apres_fini": true
+   },
+   "coeur_reecrit": {
+    "avant": 500,
+    "sortie": 0,
+    "apres": 200,
+    "apres_fini": true,
+    "sommes": 0
+   },
    "lien": {
     "code": 200,
     "formulaire": true,
