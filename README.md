@@ -146,6 +146,17 @@ qui en tire chaque chiffre.
 | [`iframe-focus-et-media-permissions-policy/`](iframe-focus-et-media-permissions-policy/) | `Permissions-Policy` empêche-t-elle une iframe tierce de prendre le focus ou de jouer du son une fois cachée, et que casse-t-elle ? |
 | [`cloudflare-kv-index-des-cles/`](cloudflare-kv-index-des-cles/) | Workers KV : un filtre de Bloom des clés existantes, gardé en mémoire de l'isolat, évite-t-il les lectures de clés absentes ? Lectures comptées, clé neuve, index absent ou tronqué, 50 requêtes simultanées, taille face à une liste JSON (workerd par Miniflare 5) |
 | [`inp-tap-pendant-le-chargement/`](inp-tap-pendant-le-chargement/) | INP d'un tap donné pendant le chargement : `Input.dispatchTouchEvent` contre `Input.synthesizeTapGesture` sur une tâche connue, et coût de démarrage de protip 1.4.21 (défaut, observateur coupé, création à la demande) (Chrome 159) |
+| [`wordpress-multisite/`](wordpress-multisite/) | Réseau WordPress 7.2 de 120 sites : tables ajoutées par site, `get_sites()` borné à 100, tâches planifiées, portée de `wp search-replace` et de l'export, droits d'un administrateur de site, `switch_to_blog()` |
+| [`wordpress-recherche-interne/`](wordpress-recherche-interne/) | Recherche interne de WordPress 7.2 : ce qu'elle trouve et rate (accents, pluriel, champ, catégorie, balisage des blocs), durée à 1 000, 5 000 et 20 000 articles, face à Relevanssi 4.28.12 et à la taille de son index |
+| [`modsecurity-crs-wordpress/`](modsecurity-crs-wordpress/) | ModSecurity v3 et OWASP CRS 4.32 devant WordPress 7.2 : actions d'administration refusées, effet du greffon WordPress, exception ciblée, format des méthodes changé en CRS 4.31 |
+| [`test-de-charge-modeles/`](test-de-charge-modeles/) | Test de charge en modèle fermé (ab, k6) et ouvert (k6) face à un blocage de 5 s ; WordPress en cache, avec paramètre aléatoire et en recherche, par paliers |
+| [`disque-plein-serveur-web/`](disque-plein-serveur-web/) | Disque plein : fichier de configuration tronqué, `sed -i`, écriture PHP, fichier supprimé encore ouvert, inodes épuisés, sessions et téléversements |
+| [`deploiement-git-wordpress/`](deploiement-git-wordpress/) | Déployer un WordPress par git : ce qu'effacent `rsync --delete`, `git clean`, `git reset --hard` ; `.gitignore`, mises à jour coupées par `.git` |
+| [`site-attaque-journal/`](site-attaque-journal/) | Trier un journal d'accès pendant une attaque : script de tri sous mawk et gawk, clé de cache avec ou sans chaîne de requête, `limit_req` face à une ou 200 adresses |
+| [`formulaire-en-etapes/`](formulaire-en-etapes/) | Formulaire en plusieurs étapes en amélioration progressive : sans JavaScript, Entrée, retour du navigateur, rechargement, focus, axe-core (Chromium, Firefox, WebKit) |
+| [`charger-plus/`](charger-plus/) | « Charger plus » posé sur une pagination, face au défilement infini : focus, adresse, erreur serveur, double clic, retour arrière, pied de page atteignable |
+| [`carte-svg-cliquable/`](carte-svg-cliquable/) | Carte SVG cliquable : liens, `role="img"`, `onclick`, `<img>`, image map ; arbre d'accessibilité, clavier, axe-core |
+| [`webgl-cout/`](webgl-cout/) | three.js 0.188 : poids d'une scène minimale, limite de contextes, boucle de rendu hors écran, candidat LCP, mémoire sans `dispose()` |
 
 ## Principes communs
 

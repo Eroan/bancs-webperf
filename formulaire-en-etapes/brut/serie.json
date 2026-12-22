@@ -1,0 +1,150 @@
+{
+ "chromium": {
+  "version": "156.0.8078.4",
+  "sansJs_etapes": 3,
+  "depart": [
+   1,
+   "Étape 1 sur 3 : Demande de devis"
+  ],
+  "axe": [
+   [],
+   [],
+   []
+  ],
+  "vide": [
+   "Votre projet",
+   "sujet"
+  ],
+  "entree": [
+   "Étape 2 sur 3 : Demande de devis",
+   "Vos coordonnées",
+   "/page.html"
+  ],
+  "retour": [
+   "Étape 1 sur 3 : Demande de devis",
+   "Refonte",
+   "/page.html"
+  ],
+  "recharge": [
+   "Étape 2 sur 3 : Demande de devis",
+   "A",
+   true,
+   ""
+  ],
+  "recharge3": "Étape 3 sur 3 : Demande de devis",
+  "envoi": {
+   "sujet": "Refonte",
+   "urgent": "oui",
+   "nom": "A",
+   "mail": "a@exemple.test",
+   "dossier": "",
+   "message": "chromium"
+  },
+  "memoire": 0,
+  "naif": [
+   "/naif.html",
+   "BUTTON"
+  ],
+  "sansJs_envoi": {
+   "sujet": "s",
+   "nom": "n",
+   "mail": "m@exemple.test",
+   "dossier": "",
+   "message": "sans-js"
+  }
+ },
+ "webkit": {
+  "version": "27.2",
+  "sansJs_etapes": 3,
+  "depart": [
+   1,
+   "Étape 1 sur 3 : Demande de devis"
+  ],
+  "axe": [
+   [],
+   [],
+   []
+  ],
+  "vide": [
+   "Votre projet",
+   "sujet"
+  ],
+  "entree": [
+   "Étape 2 sur 3 : Demande de devis",
+   "Vos coordonnées",
+   "/page.html"
+  ],
+  "retour": [
+   "Étape 1 sur 3 : Demande de devis",
+   "Refonte",
+   "/page.html"
+  ],
+  "recharge": [
+   "Étape 2 sur 3 : Demande de devis",
+   "A",
+   true,
+   ""
+  ],
+  "recharge3": "Étape 3 sur 3 : Demande de devis",
+  "envoi": {
+   "sujet": "Refonte",
+   "urgent": "oui",
+   "nom": "A",
+   "mail": "a@exemple.test",
+   "dossier": "",
+   "message": "webkit"
+  },
+  "memoire": 0,
+  "naif": [
+   "/naif.html",
+   "BODY"
+  ]
+ },
+ "firefox": {
+  "version": "159.0",
+  "sansJs_etapes": 3,
+  "depart": [
+   1,
+   "Étape 1 sur 3 : Demande de devis"
+  ],
+  "axe": [
+   [],
+   [],
+   []
+  ],
+  "vide": [
+   "Votre projet",
+   "sujet"
+  ],
+  "entree": [
+   "Étape 2 sur 3 : Demande de devis",
+   "Vos coordonnées",
+   "/page.html"
+  ],
+  "retour": [
+   "Étape 1 sur 3 : Demande de devis",
+   "Refonte",
+   "/page.html"
+  ],
+  "recharge": [
+   "Étape 2 sur 3 : Demande de devis",
+   "A",
+   true,
+   ""
+  ],
+  "recharge3": "Étape 3 sur 3 : Demande de devis",
+  "envoi": {
+   "sujet": "Refonte",
+   "urgent": "oui",
+   "nom": "A",
+   "mail": "a@exemple.test",
+   "dossier": "",
+   "message": "firefox"
+  },
+  "memoire": 0,
+  "naif": [
+   "/naif.html",
+   "BUTTON"
+  ]
+ }
+}

@@ -1,0 +1,11 @@
+.carte svg { width: 100%; height: auto; }
+.carte svg a:focus { outline: none; }                       /* remplacé par le trait ci-dessous, qui suit la forme */
+.carte path { fill: #cfe0f5; stroke: #1b3a5c; stroke-width: 1; vector-effect: non-scaling-stroke; }
+.carte svg a:hover path,
+.carte:has(li:nth-child(1) a:is(:hover, :focus-visible)) svg a:nth-of-type(1) path,
+.carte:has(li:nth-child(2) a:is(:hover, :focus-visible)) svg a:nth-of-type(2) path,
+.carte:has(li:nth-child(3) a:is(:hover, :focus-visible)) svg a:nth-of-type(3) path,
+.carte:has(li:nth-child(4) a:is(:hover, :focus-visible)) svg a:nth-of-type(4) path { fill: #5b8fd0; }
+.carte svg a:focus-visible path { stroke: #000; stroke-width: 4; }
+@media (forced-colors: active) { .carte path { fill: Canvas; stroke: LinkText; } .carte svg a:focus-visible path { stroke: Highlight; } }
+.carte li a { display: inline-block; min-height: 24px; }

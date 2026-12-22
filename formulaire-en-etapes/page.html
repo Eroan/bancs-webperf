@@ -1,0 +1,19 @@
+<!doctype html><html lang="fr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width"><title>Demande de devis</title></head><body><main><h1>Demande de devis</h1>
+<form id="devis" data-etapes method="post" action="/envoi">
+  <fieldset data-etape>
+    <legend><h2 tabindex="-1">Votre projet</h2></legend>
+    <p><label for="sujet">Sujet</label> <input id="sujet" name="sujet" required></p>
+    <p><input type="checkbox" id="urgent" name="urgent" value="oui"> <label for="urgent">Projet urgent</label></p>
+  </fieldset>
+  <fieldset data-etape>
+    <legend><h2 tabindex="-1">Vos coordonnées</h2></legend>
+    <p><label for="nom">Nom</label> <input id="nom" name="nom" autocomplete="name" required></p>
+    <p><label for="mail">Adresse e-mail</label> <input id="mail" name="mail" type="email" autocomplete="email" required></p>
+    <p data-sans-memoire><label for="siret">Numéro de dossier</label> <input id="siret" name="dossier" autocomplete="off"></p>
+  </fieldset>
+  <fieldset data-etape>
+    <legend><h2 tabindex="-1">Votre message</h2></legend>
+    <p><label for="message">Message</label> <textarea id="message" name="message" required></textarea></p>
+  </fieldset>
+  <button type="submit">Envoyer la demande</button>
+</form></main><script src="/etapes.js" defer></script></body></html>

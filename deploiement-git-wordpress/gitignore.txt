@@ -1,0 +1,18 @@
+# Tout ignorer, puis rouvrir ce que l'équipe écrit elle-même
+/*
+!/.gitignore
+!/composer.json
+!/composer.lock
+!/wp-content/
+/wp-content/*
+!/wp-content/themes/
+/wp-content/themes/*
+!/wp-content/themes/theme-enfant/
+!/wp-content/plugins/
+/wp-content/plugins/*
+!/wp-content/plugins/extension-maison/
+!/wp-content/mu-plugins/
+/wp-content/mu-plugins/*
+!/wp-content/mu-plugins/maison-*.php
+node_modules/
+.env

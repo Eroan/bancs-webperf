@@ -1,0 +1,74 @@
+{
+ "three": "0.188.0",
+ "poids": {
+  "scene": {
+   "brut": 547347,
+   "gzip": 135641,
+   "brotli": 113004
+  },
+  "scene-tout": {
+   "brut": 761442,
+   "gzip": 193111,
+   "brotli": 158643
+  }
+ },
+ "chromium": "156.0.8078.4",
+ "contextes": {
+  "crees": 17,
+  "perdus": [
+   1
+  ]
+ },
+ "boucle": {
+  "visible": {
+   "nue": 60,
+   "gardee": 59
+  },
+  "hors": {
+   "nue": 60,
+   "gardee": 0
+  },
+  "retour": {
+   "nue": 60,
+   "gardee": 60
+  },
+  "total_gardee": 137
+ },
+ "boucle_reduit": {
+  "visible": {
+   "nue": 60,
+   "gardee": 1
+  },
+  "hors": {
+   "nue": 60,
+   "gardee": 0
+  },
+  "retour": {
+   "nue": 60,
+   "gardee": 0
+  },
+  "total_gardee": 2
+ },
+ "lcp-canvas": [],
+ "lcp-canvas_dessine": true,
+ "lcp-aplat": [],
+ "lcp-aplat_dessine": false,
+ "lcp-image": [
+  "IMG"
+ ],
+ "lcp-image_dessine": true,
+ "memoire": {
+  "avant": {
+   "geometries": 20,
+   "textures": 20
+  },
+  "retires": {
+   "geometries": 20,
+   "textures": 20
+  },
+  "disposes": {
+   "geometries": 0,
+   "textures": 0
+  }
+ }
+}

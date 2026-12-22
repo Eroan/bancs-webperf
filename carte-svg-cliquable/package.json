@@ -1,0 +1,11 @@
+{
+  "name": "banc-carte-svg-cliquable",
+  "version": "1.0.0",
+  "description": "Banc : carte-svg-cliquable (voir PROTOCOLE.md)",
+  "type": "module",
+  "license": "MIT",
+  "author": "Eroan Boyer (Agence Web Performance)",
+  "repository": { "type": "git", "url": "https://github.com/Eroan/bancs-webperf.git", "directory": "carte-svg-cliquable" },
+  "scripts": { "banc": "bash run.sh" },
+  "dependencies": { "axe-core": "4.14.1", "playwright": "1.64.1" }
+}

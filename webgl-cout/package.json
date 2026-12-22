@@ -1,0 +1,11 @@
+{
+  "name": "banc-webgl-cout",
+  "version": "1.0.0",
+  "description": "Banc : webgl-cout (voir PROTOCOLE.md)",
+  "type": "module",
+  "license": "MIT",
+  "author": "Eroan Boyer (Agence Web Performance)",
+  "repository": { "type": "git", "url": "https://github.com/Eroan/bancs-webperf.git", "directory": "webgl-cout" },
+  "scripts": { "banc": "bash run.sh" },
+  "dependencies": { "axe-core": "4.14.1", "playwright": "1.64.1", "three": "0.188.0", "esbuild": "^0.28.0" }
+}

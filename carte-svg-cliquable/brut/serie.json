@@ -1,0 +1,288 @@
+{
+ "chromium": {
+  "version": "156.0.8078.4",
+  "liens": {
+   "liens": [
+    "Nord, 3 agences",
+    "Est, 5 agences",
+    "Sud, 8 agences",
+    "Île, 1 agence"
+   ],
+   "tab": [
+    "Nord, 3 agences",
+    "Est, 5 agences",
+    "Sud, 8 agences",
+    "Île, 1 agence"
+   ],
+   "axe": [],
+   "contour": "4px",
+   "navigateur": [
+    "Nord, 3 agences",
+    "Est, 5 agences",
+    "Sud, 8 agences",
+    "Île, 1 agence"
+   ],
+   "etroit": []
+  },
+  "liens et liste": {
+   "liens": [
+    "Nord, 3 agences",
+    "Est, 5 agences",
+    "Sud, 8 agences",
+    "Île, 1 agence",
+    "Nord 3 agences",
+    "Est 5 agences",
+    "Sud 8 agences",
+    "Île 1 agence"
+   ],
+   "tab": [
+    "Nord, 3 agences",
+    "Est, 5 agences",
+    "Sud, 8 agences",
+    "Île, 1 agence",
+    "Nord 3 agenc",
+    "Est 5 agence",
+    "Sud 8 agence",
+    "Île 1 agence"
+   ],
+   "axe": [],
+   "contour": "4px",
+   "navigateur": [
+    "Nord, 3 agences",
+    "Est, 5 agences",
+    "Sud, 8 agences",
+    "Île, 1 agence",
+    "Nord 3 agences",
+    "Est 5 agences",
+    "Sud 8 agences",
+    "Île 1 agence"
+   ],
+   "etroit": []
+  },
+  "role-img": {
+   "liens": [
+    "Nord, 3 agences",
+    "Est, 5 agences",
+    "Sud, 8 agences",
+    "Île, 1 agence"
+   ],
+   "tab": [
+    "Nord, 3 agences",
+    "Est, 5 agences",
+    "Sud, 8 agences",
+    "Île, 1 agence"
+   ],
+   "axe": [
+    "nested-interactive (1)"
+   ],
+   "contour": "4px",
+   "navigateur": [
+    "Nord, 3 agences",
+    "Est, 5 agences",
+    "Sud, 8 agences",
+    "Île, 1 agence"
+   ]
+  },
+  "onclick": {
+   "liens": [],
+   "tab": [],
+   "axe": [],
+   "contour": null,
+   "navigateur": []
+  },
+  "image": {
+   "liens": [],
+   "tab": [],
+   "axe": [],
+   "contour": null,
+   "navigateur": []
+  },
+  "image-map": {
+   "liens": [],
+   "tab": [
+    "Nord",
+    "Est",
+    "Sud",
+    "Île"
+   ],
+   "axe": [],
+   "contour": null,
+   "clic": "Nord",
+   "navigateur": []
+  }
+ },
+ "firefox": {
+  "version": "159.0",
+  "liens": {
+   "liens": [
+    "Nord, 3 agences",
+    "Est, 5 agences",
+    "Sud, 8 agences",
+    "Île, 1 agence"
+   ],
+   "tab": [
+    "Nord, 3 agences",
+    "Est, 5 agences",
+    "Sud, 8 agences",
+    "Île, 1 agence"
+   ],
+   "axe": [],
+   "contour": "4px",
+   "etroit": []
+  },
+  "liens et liste": {
+   "liens": [
+    "Nord, 3 agences",
+    "Est, 5 agences",
+    "Sud, 8 agences",
+    "Île, 1 agence",
+    "Nord 3 agences",
+    "Est 5 agences",
+    "Sud 8 agences",
+    "Île 1 agence"
+   ],
+   "tab": [
+    "Nord, 3 agences",
+    "Est, 5 agences",
+    "Sud, 8 agences",
+    "Île, 1 agence",
+    "Nord 3 agenc",
+    "Est 5 agence",
+    "Sud 8 agence",
+    "Île 1 agence"
+   ],
+   "axe": [],
+   "contour": "4px",
+   "etroit": []
+  },
+  "role-img": {
+   "liens": [
+    "Nord, 3 agences",
+    "Est, 5 agences",
+    "Sud, 8 agences",
+    "Île, 1 agence"
+   ],
+   "tab": [
+    "Nord, 3 agences",
+    "Est, 5 agences",
+    "Sud, 8 agences",
+    "Île, 1 agence"
+   ],
+   "axe": [
+    "nested-interactive (1)"
+   ],
+   "contour": "4px"
+  },
+  "onclick": {
+   "liens": [],
+   "tab": [],
+   "axe": [],
+   "contour": null
+  },
+  "image": {
+   "liens": [],
+   "tab": [],
+   "axe": [],
+   "contour": null
+  },
+  "image-map": {
+   "liens": [],
+   "tab": [
+    "Nord",
+    "Est",
+    "Sud",
+    "Île"
+   ],
+   "axe": [],
+   "contour": null,
+   "clic": "Carte"
+  }
+ },
+ "webkit": {
+  "version": "27.2",
+  "liens": {
+   "liens": [
+    "Nord, 3 agences",
+    "Est, 5 agences",
+    "Sud, 8 agences",
+    "Île, 1 agence"
+   ],
+   "tab": [
+    "Nord, 3 agences",
+    "Est, 5 agences",
+    "Sud, 8 agences",
+    "Île, 1 agence"
+   ],
+   "axe": [],
+   "contour": "4px",
+   "etroit": []
+  },
+  "liens et liste": {
+   "liens": [
+    "Nord, 3 agences",
+    "Est, 5 agences",
+    "Sud, 8 agences",
+    "Île, 1 agence",
+    "Nord 3 agences",
+    "Est 5 agences",
+    "Sud 8 agences",
+    "Île 1 agence"
+   ],
+   "tab": [
+    "Nord, 3 agences",
+    "Est, 5 agences",
+    "Sud, 8 agences",
+    "Île, 1 agence",
+    "Nord 3 agenc",
+    "Est 5 agence",
+    "Sud 8 agence",
+    "Île 1 agence"
+   ],
+   "axe": [],
+   "contour": "4px",
+   "etroit": []
+  },
+  "role-img": {
+   "liens": [
+    "Nord, 3 agences",
+    "Est, 5 agences",
+    "Sud, 8 agences",
+    "Île, 1 agence"
+   ],
+   "tab": [
+    "Nord, 3 agences",
+    "Est, 5 agences",
+    "Sud, 8 agences",
+    "Île, 1 agence"
+   ],
+   "axe": [
+    "nested-interactive (1)"
+   ],
+   "contour": "4px"
+  },
+  "onclick": {
+   "liens": [],
+   "tab": [],
+   "axe": [],
+   "contour": null
+  },
+  "image": {
+   "liens": [],
+   "tab": [],
+   "axe": [],
+   "contour": null
+  },
+  "image-map": {
+   "liens": [],
+   "tab": [
+    "Nord",
+    "Est",
+    "Sud",
+    "Île"
+   ],
+   "axe": [],
+   "contour": null,
+   "clic": "Nord"
+  }
+ }
+}
