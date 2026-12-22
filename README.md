@@ -82,6 +82,10 @@ qui en tire chaque chiffre.
 | [`wordpress-themes-poids-de-page/`](wordpress-themes-poids-de-page/) | Une même page sous GeneratePress, Kadence, Astra, Blocksy, Hello Elementor et Twenty Twenty-Five, sans réglage : HTML, CSS, scripts, polices, nombre et profondeur des éléments |
 | [`wordpress-polices-locales/`](wordpress-polices-locales/) | Google Fonts servies par le site sous WordPress 7.2 : bibliothèque de polices native, OMGF et Local Google Fonts, ce que chacun copie et retire, poids des fichiers face à ceux de Google, `wp_preload_resources` |
 | [`polices-cors-serveurs/`](polices-cors-serveurs/) | `Access-Control-Allow-Origin` sur les polices sous Apache, nginx et OpenLiteSpeed : valeur `*`, liste d'origines avec `Vary: Origin`, réponse 304 |
+| [`extensions-images-wordpress/`](extensions-images-wordpress/) | Neuf extensions d'images WordPress : ce qu'elles activent sans réglage, format servi par Apache et par un nginx placé devant, restes après suppression (options, tables, fichiers, règles) |
+| [`lecteurs-video-integres/`](lecteurs-video-integres/) | Lecteurs vidéo intégrés (YouTube, Vimeo, Bunny, Mux et autres) : octets, requêtes et cookies avant toute lecture, avec le code d'intégration par défaut |
+| [`encodage-photo-avif-webp/`](encodage-photo-avif-webp/) | Encoder une photo avant import : qualité AVIF et WebP à atteindre pour SSIMULACRA2 70, poids, coût du 4:4:4 sur une photo et sur un visuel à texte coloré |
+| [`icone-de-site-wordpress/`](icone-de-site-wordpress/) | Icône de site WordPress 7.2 : balises imprimées, réponse de `/favicon.ico` sans fichier à la racine, SVG ajouté par filtre et icône demandée par Chrome |
 
 ## Principes communs
 

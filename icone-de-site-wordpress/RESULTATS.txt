@@ -1,0 +1,23 @@
+tailles : medium thumbnail site_icon-270 site_icon-192 site_icon-180 site_icon-64 site_icon-32
+== cœur seul
+<link rel="icon" href="http://localhost:8793/wp-content/uploads/2026/12/icone-32x32.png" sizes="32x32" />
+<link rel="icon" href="http://localhost:8793/wp-content/uploads/2026/12/icone-192x192.png" sizes="192x192" />
+<link rel="apple-touch-icon" href="http://localhost:8793/wp-content/uploads/2026/12/icone-180x180.png" />
+<meta name="msapplication-TileImage" content="http://localhost:8793/wp-content/uploads/2026/12/icone-270x270.png" />
+-- /favicon.ico
+GET
+HTTP/1.1 302 Found
+Location: http://localhost:8793/wp-content/uploads/2026/12/icone-32x32.png
+Content-Type: text/html; charset=UTF-8
+HEAD
+HTTP/1.1 200 OK
+Content-Type: text/html; charset=UTF-8
+Chrome 159.0.8154.113 demandes CDP : http://localhost:8793/wp-content/uploads/2026/12/icone-32x32.png
+== avec le filtre
+<link rel="icon" href="http://localhost:8793/wp-content/uploads/2026/12/icone-32x32.png" sizes="32x32" />
+<link rel="icon" href="http://localhost:8793/wp-content/uploads/2026/12/icone-192x192.png" sizes="192x192" />
+<link rel="apple-touch-icon" href="http://localhost:8793/wp-content/uploads/2026/12/icone-180x180.png" />
+<link rel="icon" href="/icon.svg" type="image/svg+xml" sizes="any">
+Chrome 159.0.8154.113 demandes CDP : http://localhost:8793/icon.svg
+   1 journal Apache : /icon.svg 200
+   1 journal Apache : /wp-content/uploads/2026/12/icone-32x32.png 200

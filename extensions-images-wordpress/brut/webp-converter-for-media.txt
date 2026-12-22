@@ -1,0 +1,85 @@
+== webp-converter-for-media 6.7.5
+Success: Installed 1 of 1 plugins.
+200 200 200 (visite admin)
+-- après activation
+  options : 7
+     recently_activated
+     webpc_is_new_installation
+     webpc_latest_version
+     webpc_notice_pro_version
+     webpc_notice_thanks
+     webpc_stats_first_version
+     webpc_stats_installation_date
+  tables : 0
+  metas : 2
+     usermeta session_tokens
+     usermeta wp_dashboard_quick_press_last_post_id
+  fichiers : 4
+     ./wp-content/.htaccess
+     ./wp-content/upgrade/index.php
+     ./wp-content/uploads-webpc/.htaccess
+     ./wp-content/uploads/.htaccess
+  .htaccess : 0
+-- image importée après activation
+     ./uploads-webpc/uploads/2026/12/apres-1-1024x682.jpg.webp
+     ./uploads-webpc/uploads/2026/12/apres-1-150x150.jpg.webp
+     ./uploads-webpc/uploads/2026/12/apres-1-1536x1024.jpg.webp
+     ./uploads-webpc/uploads/2026/12/apres-1-300x200.jpg.webp
+     ./uploads-webpc/uploads/2026/12/apres-1-768x512.jpg.webp
+     ./uploads-webpc/uploads/2026/12/apres-1.jpg.webp
+     ./uploads/2026/12/apres-1-1024x682.jpg
+     ./uploads/2026/12/apres-1-150x150.jpg
+     ./uploads/2026/12/apres-1-1536x1024.jpg
+     ./uploads/2026/12/apres-1-300x200.jpg
+     ./uploads/2026/12/apres-1-768x512.jpg
+     ./uploads/2026/12/apres-1.jpg
+Saving the weight of your images: 587.28 KB
+Successfully converted files: 12
+Failed or skipped file conversion attempts: 0
+-- servi avant réglage de livraison
+  apache : 200 image/webp, 73106 octets, Vary: Accept 
+  nginx : 200 image/jpeg, 110132 octets, Vary:
+  html /avant/ : picture=0 data-src=0 .webp=0 .avif=0
+    <img fetchpriority="high" decoding="async" src="http://edl-images-video-wp/wp-content/uploads/2026/12/avant-1-1024x682.jpg" alt="" width="1024" height="682" class="alignnone size-large wp-image-5" srcset="http://edl-images-video-wp/wp-content/uploads/2026/12/a
+  html /apres/ : picture=0 data-src=0 .webp=0 .avif=0
+    <img fetchpriority="high" decoding="async" src="http://edl-images-video-wp/wp-content/uploads/2026/12/apres-1-1024x682.jpg" alt="" width="1024" height="682" class="alignnone size-large wp-image-9" srcset="http://edl-images-video-wp/wp-content/uploads/2026/12/a
+     ./uploads-webpc/uploads/2026/12/apres-1-1024x682.jpg.webp
+     ./uploads-webpc/uploads/2026/12/apres-1-150x150.jpg.webp
+     ./uploads-webpc/uploads/2026/12/apres-1-1536x1024.jpg.webp
+     ./uploads-webpc/uploads/2026/12/apres-1-300x200.jpg.webp
+     ./uploads-webpc/uploads/2026/12/apres-1-768x512.jpg.webp
+     ./uploads-webpc/uploads/2026/12/apres-1.jpg.webp
+     ./uploads-webpc/uploads/2026/12/avant-1-1024x682.jpg.webp
+     ./uploads-webpc/uploads/2026/12/avant-1-150x150.jpg.webp
+     ./uploads-webpc/uploads/2026/12/avant-1-1536x1024.jpg.webp
+     ./uploads-webpc/uploads/2026/12/avant-1-300x200.jpg.webp
+     ./uploads-webpc/uploads/2026/12/avant-1-768x512.jpg.webp
+     ./uploads-webpc/uploads/2026/12/avant-1.jpg.webp
+     ./uploads-webpc/uploads/2026/12/avant-2-1024x682.jpg.webp
+     ./uploads-webpc/uploads/2026/12/avant-2-150x150.jpg.webp
+     ./uploads-webpc/uploads/2026/12/avant-2-1536x1024.jpg.webp
+     ./uploads-webpc/uploads/2026/12/avant-2-300x200.jpg.webp
+     ./uploads-webpc/uploads/2026/12/avant-2-768x512.jpg.webp
+     ./uploads-webpc/uploads/2026/12/avant-2.jpg.webp
+--- .htaccess trouvés
+/var/www/html/wp-content/uploads-webpc/.htaccess:13
+/var/www/html/wp-content/.htaccess:46
+/var/www/html/wp-content/uploads/.htaccess:39
+/var/www/html/.htaccess:10
+Plugin 'webp-converter-for-media' deactivated.
+Success: Deactivated 1 of 1 plugins.
+-- .htaccess racine après désactivation : 6 lignes Rewrite
+Uninstalled and deleted 'webp-converter-for-media' plugin.
+Success: Uninstalled 1 of 1 plugins.
+-- reste après suppression
+  options : 0
+  tables : 0
+  metas : 0
+  fichiers : 3
+     ./wp-content/.htaccess
+     ./wp-content/upgrade/index.php
+     ./wp-content/uploads/.htaccess
+  .htaccess : 0
+-- servi après suppression
+  apache : 200 image/jpeg, 110132 octets, Vary:
+  nginx : 200 image/jpeg, 110132 octets, Vary:

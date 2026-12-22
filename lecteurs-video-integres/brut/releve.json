@@ -1,0 +1,1865 @@
+[
+ {
+  "n": 1,
+  "nom": "YouTube",
+  "chrome": "159.0.8154.113",
+  "pw": {
+   "octets": 1310415,
+   "req": 18,
+   "js": 1101159,
+   "video": 0
+  },
+  "gros": [
+   [
+    641521,
+    "script",
+    "https://www.youtube.com/s/player/e03ac44d/player_embed_tcl.vflset/fr_FR/base.js"
+   ],
+   [
+    246029,
+    "script",
+    "https://www.youtube.com/s/_/ytembeds/_/js/k=ytembeds.base.en_US.qdU-h8YKmII.es5.O/ck=ytembeds.base.veW8IhETvP4.L.W.O/am=AAAAAAABAMAB/d=1/exm"
+   ],
+   [
+    188089,
+    "script",
+    "https://www.youtube.com/s/_/ytembeds/_/js/k=ytembeds.base.en_US.qdU-h8YKmII.es5.O/am=AAAAAAABAMAB/d=1/excm=base,root/br=1/rs=AGKMywGBXdrG556"
+   ],
+   [
+    70739,
+    "document",
+    "https://www.youtube.com/embed/M7lc1UVf-VE"
+   ],
+   [
+    61189,
+    "stylesheet",
+    "https://www.youtube.com/s/player/e03ac44d/www-player.css"
+   ],
+   [
+    34815,
+    "image",
+    "https://i.ytimg.com/vi/M7lc1UVf-VE/sddefault.jpg?sqp=-oaymwEmCIAFEOAD8quKqQMa8AEB-AH-CYAC0AWKAgwIABABGF8gXyhfMA8=&rs=AOn4CLDbrEawD16x-A8N-EE"
+   ],
+   [
+    34700,
+    "font",
+    "https://fonts.gstatic.com/s/roboto/v48/KFO7CnqEu92Fr1ME7kSn66aGLdTylUAMa3yUBHMdazQ.woff2"
+   ],
+   [
+    25025,
+    "script",
+    "https://www.google.com/js/th/SrE9lmNHZRUHZAIpC3zluyiNxq2GZclQpTUpAPOey1Y.js"
+   ]
+  ],
+  "cookies": [
+   "VISITOR_INFO1_LIVE (.youtube.com)",
+   "VISITOR_PRIVACY_METADATA (.youtube.com)",
+   "YSC (.youtube.com)",
+   "__Secure-ROLLOUT_TOKEN (.youtube.com)",
+   "__Secure-YNID (.youtube.com)"
+  ],
+  "codes": {
+   "localhost:8791": 200,
+   "www.youtube.com": 200
+  }
+ },
+ {
+  "n": 1,
+  "nom": "YouTube (youtube-nocookie.com)",
+  "chrome": "159.0.8154.113",
+  "pw": {
+   "octets": 1308115,
+   "req": 15,
+   "js": 1100663,
+   "video": 0
+  },
+  "gros": [
+   [
+    641520,
+    "script",
+    "https://www.youtube-nocookie.com/s/player/e03ac44d/player_embed_tcl.vflset/fr_FR/base.js"
+   ],
+   [
+    246029,
+    "script",
+    "https://www.youtube-nocookie.com/s/_/ytembeds/_/js/k=ytembeds.base.en_US.qdU-h8YKmII.es5.O/ck=ytembeds.base.veW8IhETvP4.L.W.O/am=AAAAAAABAMA"
+   ],
+   [
+    188089,
+    "script",
+    "https://www.youtube-nocookie.com/s/_/ytembeds/_/js/k=ytembeds.base.en_US.qdU-h8YKmII.es5.O/am=AAAAAAABAMAB/d=1/excm=base,root/br=1/rs=AGKMyw"
+   ],
+   [
+    69080,
+    "document",
+    "https://www.youtube-nocookie.com/embed/M7lc1UVf-VE"
+   ],
+   [
+    61189,
+    "stylesheet",
+    "https://www.youtube-nocookie.com/s/player/e03ac44d/www-player.css"
+   ],
+   [
+    34815,
+    "image",
+    "https://i.ytimg.com/vi/M7lc1UVf-VE/sddefault.jpg?sqp=-oaymwEmCIAFEOAD8quKqQMa8AEB-AH-CYAC0AWKAgwIABABGF8gXyhfMA8=&rs=AOn4CLDbrEawD16x-A8N-EE"
+   ],
+   [
+    34700,
+    "font",
+    "https://fonts.gstatic.com/s/roboto/v48/KFO7CnqEu92Fr1ME7kSn66aGLdTylUAMa3yUBHMdazQ.woff2"
+   ],
+   [
+    25025,
+    "script",
+    "https://www.google.com/js/th/SrE9lmNHZRUHZAIpC3zluyiNxq2GZclQpTUpAPOey1Y.js"
+   ]
+  ],
+  "cookies": [],
+  "codes": {
+   "localhost:8791": 200,
+   "www.youtube-nocookie.com": 200
+  }
+ },
+ {
+  "n": 1,
+  "nom": "Vimeo",
+  "chrome": "159.0.8154.113",
+  "pw": {
+   "octets": 686322,
+   "req": 22,
+   "js": 628072,
+   "video": 2846
+  },
+  "gros": [
+   [
+    238101,
+    "script",
+    "https://f.vimeocdn.com/p/4.46.168/js/player.fr-FR.module.js"
+   ],
+   [
+    236733,
+    "script",
+    "https://f.vimeocdn.com/p/4.46.168/js/player.module.js"
+   ],
+   [
+    94584,
+    "script",
+    "https://f.vimeocdn.com/p/4.46.168/js/vendor.module.js"
+   ],
+   [
+    24857,
+    "stylesheet",
+    "https://f.vimeocdn.com/p/4.46.168/css/player.css"
+   ],
+   [
+    24750,
+    "script",
+    "https://player.vimeo.com/cdn-cgi/challenge-platform/h/g/scripts/precursor/17ee31ac63b7/main.js?ray=a6def2ab5f2ae221"
+   ],
+   [
+    12984,
+    "document",
+    "https://player.vimeo.com/video/76979871"
+   ],
+   [
+    12439,
+    "script",
+    "https://www.gstatic.com/cast/sdk/libs/sender/1.0/cast_framework.js"
+   ],
+   [
+    11920,
+    "script",
+    "https://www.gstatic.com/eureka/clank/159/cast_sender.js"
+   ]
+  ],
+  "cookies": [
+   "__cf_bm (.vimeo.com)",
+   "__cf_ob (player.vimeo.com)",
+   "cf_clearance (.vimeo.com)",
+   "vuid (.vimeo.com)"
+  ],
+  "codes": {
+   "localhost:8791": 200,
+   "player.vimeo.com": 200
+  }
+ },
+ {
+  "n": 1,
+  "nom": "Vimeo (dnt=1)",
+  "chrome": "159.0.8154.113",
+  "pw": {
+   "octets": 683917,
+   "req": 17,
+   "js": 626957,
+   "video": 2847
+  },
+  "gros": [
+   [
+    238102,
+    "script",
+    "https://f.vimeocdn.com/p/4.46.168/js/player.fr-FR.module.js"
+   ],
+   [
+    236733,
+    "script",
+    "https://f.vimeocdn.com/p/4.46.168/js/player.module.js"
+   ],
+   [
+    94575,
+    "script",
+    "https://f.vimeocdn.com/p/4.46.168/js/vendor.module.js"
+   ],
+   [
+    24858,
+    "stylesheet",
+    "https://f.vimeocdn.com/p/4.46.168/css/player.css"
+   ],
+   [
+    24799,
+    "script",
+    "https://player.vimeo.com/cdn-cgi/challenge-platform/h/g/scripts/precursor/17ee31ac63b7/main.js?ray=a6def2e5b9cff31b"
+   ],
+   [
+    12980,
+    "document",
+    "https://player.vimeo.com/video/76979871?dnt=1"
+   ],
+   [
+    12439,
+    "script",
+    "https://www.gstatic.com/cast/sdk/libs/sender/1.0/cast_framework.js"
+   ],
+   [
+    11921,
+    "script",
+    "https://www.gstatic.com/eureka/clank/159/cast_sender.js"
+   ]
+  ],
+  "cookies": [
+   "__cf_bm (.vimeo.com)",
+   "__cf_ob (player.vimeo.com)",
+   "cf_clearance (.vimeo.com)"
+  ],
+  "codes": {
+   "localhost:8791": 200,
+   "player.vimeo.com": 200
+  }
+ },
+ {
+  "n": 1,
+  "nom": "Dailymotion",
+  "chrome": "159.0.8154.113",
+  "pw": {
+   "octets": 600,
+   "req": 1,
+   "js": 0,
+   "video": 0
+  },
+  "gros": [
+   [
+    600,
+    "document",
+    "https://geo.dailymotion.com/player.html?video=x84sh87"
+   ]
+  ],
+  "cookies": [
+   "ts (.dailymotion.com)",
+   "v1st (.dailymotion.com)"
+  ],
+  "codes": {
+   "localhost:8791": 200,
+   "geo.dailymotion.com": 403
+  }
+ },
+ {
+  "n": 1,
+  "nom": "Cloudflare Stream",
+  "chrome": "159.0.8154.113",
+  "pw": {
+   "octets": 463696,
+   "req": 10,
+   "js": 392846,
+   "video": 0
+  },
+  "gros": [
+   [
+    356716,
+    "script",
+    "https://customer-f33zs165nr7gyfy4.cloudflarestream.com/embed/sdk-iframe-integration.fla9.latest.js"
+   ],
+   [
+    67947,
+    "image",
+    "https://customer-f33zs165nr7gyfy4.cloudflarestream.com/6b9e68b07dfee8cc2d116e4c51d6a957/thumbnails/thumbnail.jpg?height=360"
+   ],
+   [
+    25070,
+    "script",
+    "https://customer-f33zs165nr7gyfy4.cloudflarestream.com/embed/10.8bc27614.chunk.js"
+   ],
+   [
+    11060,
+    "script",
+    "https://customer-f33zs165nr7gyfy4.cloudflarestream.com/embed/925.684065c0.chunk.js"
+   ],
+   [
+    1653,
+    "fetch",
+    "https://customer-f33zs165nr7gyfy4.cloudflarestream.com/6b9e68b07dfee8cc2d116e4c51d6a957/manifest/video.mpd?parentOrigin=http%3A%2F%2Flocalho"
+   ],
+   [
+    748,
+    "document",
+    "https://customer-f33zs165nr7gyfy4.cloudflarestream.com/6b9e68b07dfee8cc2d116e4c51d6a957/iframe"
+   ],
+   [
+    258,
+    "fetch",
+    "https://customer-f33zs165nr7gyfy4.cloudflarestream.com/6b9e68b07dfee8cc2d116e4c51d6a957/metadata/playerEnhancementInfo.json"
+   ],
+   [
+    174,
+    "fetch",
+    "https://customer-f33zs165nr7gyfy4.cloudflarestream.com/6b9e68b07dfee8cc2d116e4c51d6a957/lifecycle"
+   ]
+  ],
+  "cookies": [],
+  "codes": {
+   "localhost:8791": 200,
+   "customer-f33zs165nr7gyfy4.cloudflarestream.com": 200
+  }
+ },
+ {
+  "n": 1,
+  "nom": "Bunny Stream",
+  "chrome": "159.0.8154.113",
+  "pw": {
+   "octets": 4796348,
+   "req": 55,
+   "js": 643695,
+   "video": 3901367
+  },
+  "gros": [
+   [
+    1347740,
+    "xhr",
+    "https://vz-63dcc9a5-af6.b-cdn.net/eb1c4f77-0cda-46be-b47d-1118ad7c2ffe/1920x1080/video1.ts"
+   ],
+   [
+    999125,
+    "xhr",
+    "https://vz-63dcc9a5-af6.b-cdn.net/eb1c4f77-0cda-46be-b47d-1118ad7c2ffe/1920x1080/video0.ts"
+   ],
+   [
+    811803,
+    "xhr",
+    "https://vz-63dcc9a5-af6.b-cdn.net/eb1c4f77-0cda-46be-b47d-1118ad7c2ffe/1920x1080/video2.ts"
+   ],
+   [
+    566346,
+    "xhr",
+    "https://vz-63dcc9a5-af6.b-cdn.net/eb1c4f77-0cda-46be-b47d-1118ad7c2ffe/1920x1080/video3.ts"
+   ],
+   [
+    351917,
+    "script",
+    "https://assets.mediadelivery.net/plyr-vr.js"
+   ],
+   [
+    173712,
+    "xhr",
+    "https://vz-63dcc9a5-af6.b-cdn.net/eb1c4f77-0cda-46be-b47d-1118ad7c2ffe/352x240/video0.ts"
+   ],
+   [
+    171449,
+    "script",
+    "https://assets.mediadelivery.net/hls/1.6.6/hls.min.js"
+   ],
+   [
+    129471,
+    "image",
+    "https://vz-63dcc9a5-af6.b-cdn.net/eb1c4f77-0cda-46be-b47d-1118ad7c2ffe/thumbnail_a5dcb377.jpg"
+   ]
+  ],
+  "cookies": [],
+  "codes": {
+   "localhost:8791": 200,
+   "iframe.mediadelivery.net": 200
+  }
+ },
+ {
+  "n": 1,
+  "nom": "Bunny Stream (preload=false)",
+  "chrome": "159.0.8154.113",
+  "pw": {
+   "octets": 878261,
+   "req": 23,
+   "js": 641717,
+   "video": 888
+  },
+  "gros": [
+   [
+    351917,
+    "script",
+    "https://assets.mediadelivery.net/plyr-vr.js"
+   ],
+   [
+    171440,
+    "script",
+    "https://assets.mediadelivery.net/hls/1.6.6/hls.min.js"
+   ],
+   [
+    129480,
+    "image",
+    "https://vz-63dcc9a5-af6.b-cdn.net/eb1c4f77-0cda-46be-b47d-1118ad7c2ffe/thumbnail_a5dcb377.jpg"
+   ],
+   [
+    50528,
+    "document",
+    "https://iframe.mediadelivery.net/embed/759/eb1c4f77-0cda-46be-b47d-1118ad7c2ffe?autoplay=false&preload=false"
+   ],
+   [
+    41064,
+    "script",
+    "https://assets.mediadelivery.net/plyr/3.7.8.4-bn/plyr.polyfilled.min.js"
+   ],
+   [
+    34445,
+    "script",
+    "https://assets.mediadelivery.net/jquery/jquery-3.7.1.min.js"
+   ],
+   [
+    19652,
+    "font",
+    "https://fonts.bunny.net/rubik/files/rubik-latin-400-normal.woff2"
+   ],
+   [
+    17977,
+    "font",
+    "https://bunnycdn-video-assets.b-cdn.net/fonts/iJWZBXyIfDnIV5PNhY1KTN7Z-Yh-2Y-FV0U1.woff2"
+   ]
+  ],
+  "cookies": [],
+  "codes": {
+   "localhost:8791": 200,
+   "iframe.mediadelivery.net": 200
+  }
+ },
+ {
+  "n": 1,
+  "nom": "Mux Player (preload=none)",
+  "chrome": "159.0.8154.113",
+  "pw": {
+   "octets": 539602,
+   "req": 15,
+   "js": 334658,
+   "video": 3183
+  },
+  "gros": [
+   [
+    192187,
+    "script",
+    "https://player.mux.com/_astro/hls-js.BpsVaf47.js"
+   ],
+   [
+    170158,
+    "image",
+    "https://image.mux.com/DS00Spx1CV902MCtPj5WknGlR102V5HFkDe/storyboard.webp"
+   ],
+   [
+    61553,
+    "script",
+    "https://player.mux.com/_astro/init.BTAKaP2s.js"
+   ],
+   [
+    40195,
+    "script",
+    "https://player.mux.com/_astro/status-indicator-value.D6A0qvE3.js"
+   ],
+   [
+    32801,
+    "script",
+    "https://player.mux.com/_astro/skin.CLStKTUY.js"
+   ],
+   [
+    22145,
+    "image",
+    "https://image.mux.com/DS00Spx1CV902MCtPj5WknGlR102V5HFkDe/thumbnail.webp"
+   ],
+   [
+    6650,
+    "texttrack",
+    "https://image.mux.com/DS00Spx1CV902MCtPj5WknGlR102V5HFkDe/storyboard.vtt?format=webp"
+   ],
+   [
+    5414,
+    "script",
+    "https://player.mux.com/_astro/shared.CnkDlSf7.js"
+   ]
+  ],
+  "cookies": [],
+  "codes": {
+   "localhost:8791": 200,
+   "player.mux.com": 200
+  }
+ },
+ {
+  "n": 1,
+  "nom": "Mux Player",
+  "chrome": "159.0.8154.113",
+  "pw": {
+   "octets": 1998000,
+   "req": 17,
+   "js": 334653,
+   "video": 1461608
+  },
+  "gros": [
+   [
+    1455274,
+    "xhr",
+    "https://chunk-oci-us-ashburn-1-vop1.edgemv.mux.com/v1/chunk/pX1Egf701XGaCOxaAIQLX11N7V101NG93RaBhJHhIXsp1YMZ6yTvIBAdt98025FwR501mo2zrSm5g4Re"
+   ],
+   [
+    192187,
+    "script",
+    "https://player.mux.com/_astro/hls-js.BpsVaf47.js"
+   ],
+   [
+    170158,
+    "image",
+    "https://image.mux.com/DS00Spx1CV902MCtPj5WknGlR102V5HFkDe/storyboard.webp"
+   ],
+   [
+    61553,
+    "script",
+    "https://player.mux.com/_astro/init.BTAKaP2s.js"
+   ],
+   [
+    40134,
+    "script",
+    "https://player.mux.com/_astro/status-indicator-value.D6A0qvE3.js"
+   ],
+   [
+    32801,
+    "script",
+    "https://player.mux.com/_astro/skin.CLStKTUY.js"
+   ],
+   [
+    22145,
+    "image",
+    "https://image.mux.com/DS00Spx1CV902MCtPj5WknGlR102V5HFkDe/thumbnail.webp"
+   ],
+   [
+    6650,
+    "texttrack",
+    "https://image.mux.com/DS00Spx1CV902MCtPj5WknGlR102V5HFkDe/storyboard.vtt?format=webp"
+   ]
+  ],
+  "cookies": [],
+  "codes": {
+   "localhost:8791": 200,
+   "player.mux.com": 200
+  }
+ },
+ {
+  "n": 1,
+  "nom": "Wistia",
+  "chrome": "159.0.8154.113",
+  "pw": {
+   "octets": 639142,
+   "req": 19,
+   "js": 454379,
+   "video": 160520
+  },
+  "gros": [
+   [
+    176816,
+    "script",
+    "https://fast.wistia.net/assets/external/engines/hls_video.js@2845f7a0c90c5eab8658d453bed718181d7626df"
+   ],
+   [
+    156225,
+    "script",
+    "https://fast.wistia.net/assets/external/E-v1.js"
+   ],
+   [
+    154538,
+    "xhr",
+    "https://embed-cloudfront.wistia.com/deliveries/04affb4b7cc3297f85b88bf60757a5c888aec6c6.m3u8/seg-1-v1-a1.ts"
+   ],
+   [
+    25430,
+    "script",
+    "https://browser.sentry-cdn.com/9.6.1/bundle.min.js"
+   ],
+   [
+    23146,
+    "script",
+    "https://fast.wistia.net/assets/external/insideIframe.js"
+   ],
+   [
+    22934,
+    "script",
+    "https://fast.wistia.net/assets/external/insideIframe.js@2845f7a0c90c5eab8658d453bed718181d7626df"
+   ],
+   [
+    19877,
+    "script",
+    "https://fast.wistia.net/assets/external/tag-manager.js@2845f7a0c90c5eab8658d453bed718181d7626df"
+   ],
+   [
+    14626,
+    "image",
+    "https://embed-ssl.wistia.com/deliveries/4ec6635c197ba892b7539207b00c7bdf.webp?image_crop_resized=640x360"
+   ]
+  ],
+  "cookies": [],
+  "codes": {
+   "localhost:8791": 200,
+   "fast.wistia.net": 200
+  }
+ },
+ {
+  "n": 2,
+  "nom": "YouTube",
+  "chrome": "159.0.8154.113",
+  "pw": {
+   "octets": 1309885,
+   "req": 18,
+   "js": 1101159,
+   "video": 0
+  },
+  "gros": [
+   [
+    641521,
+    "script",
+    "https://www.youtube.com/s/player/e03ac44d/player_embed_tcl.vflset/fr_FR/base.js"
+   ],
+   [
+    246029,
+    "script",
+    "https://www.youtube.com/s/_/ytembeds/_/js/k=ytembeds.base.en_US.qdU-h8YKmII.es5.O/ck=ytembeds.base.veW8IhETvP4.L.W.O/am=AAAAAAABAMAB/d=1/exm"
+   ],
+   [
+    188089,
+    "script",
+    "https://www.youtube.com/s/_/ytembeds/_/js/k=ytembeds.base.en_US.qdU-h8YKmII.es5.O/am=AAAAAAABAMAB/d=1/excm=base,root/br=1/rs=AGKMywGBXdrG556"
+   ],
+   [
+    70209,
+    "document",
+    "https://www.youtube.com/embed/M7lc1UVf-VE"
+   ],
+   [
+    61189,
+    "stylesheet",
+    "https://www.youtube.com/s/player/e03ac44d/www-player.css"
+   ],
+   [
+    34815,
+    "image",
+    "https://i.ytimg.com/vi/M7lc1UVf-VE/sddefault.jpg?sqp=-oaymwEmCIAFEOAD8quKqQMa8AEB-AH-CYAC0AWKAgwIABABGF8gXyhfMA8=&rs=AOn4CLDbrEawD16x-A8N-EE"
+   ],
+   [
+    34700,
+    "font",
+    "https://fonts.gstatic.com/s/roboto/v48/KFO7CnqEu92Fr1ME7kSn66aGLdTylUAMa3yUBHMdazQ.woff2"
+   ],
+   [
+    25025,
+    "script",
+    "https://www.google.com/js/th/SrE9lmNHZRUHZAIpC3zluyiNxq2GZclQpTUpAPOey1Y.js"
+   ]
+  ],
+  "cookies": [
+   "VISITOR_INFO1_LIVE (.youtube.com)",
+   "VISITOR_PRIVACY_METADATA (.youtube.com)",
+   "YSC (.youtube.com)",
+   "__Secure-ROLLOUT_TOKEN (.youtube.com)",
+   "__Secure-YNID (.youtube.com)"
+  ],
+  "codes": {
+   "localhost:8791": 200,
+   "www.youtube.com": 200
+  }
+ },
+ {
+  "n": 2,
+  "nom": "YouTube (youtube-nocookie.com)",
+  "chrome": "159.0.8154.113",
+  "pw": {
+   "octets": 1307611,
+   "req": 15,
+   "js": 1100664,
+   "video": 0
+  },
+  "gros": [
+   [
+    641521,
+    "script",
+    "https://www.youtube-nocookie.com/s/player/e03ac44d/player_embed_tcl.vflset/fr_FR/base.js"
+   ],
+   [
+    246029,
+    "script",
+    "https://www.youtube-nocookie.com/s/_/ytembeds/_/js/k=ytembeds.base.en_US.qdU-h8YKmII.es5.O/ck=ytembeds.base.veW8IhETvP4.L.W.O/am=AAAAAAABAMA"
+   ],
+   [
+    188089,
+    "script",
+    "https://www.youtube-nocookie.com/s/_/ytembeds/_/js/k=ytembeds.base.en_US.qdU-h8YKmII.es5.O/am=AAAAAAABAMAB/d=1/excm=base,root/br=1/rs=AGKMyw"
+   ],
+   [
+    68575,
+    "document",
+    "https://www.youtube-nocookie.com/embed/M7lc1UVf-VE"
+   ],
+   [
+    61189,
+    "stylesheet",
+    "https://www.youtube-nocookie.com/s/player/e03ac44d/www-player.css"
+   ],
+   [
+    34815,
+    "image",
+    "https://i.ytimg.com/vi/M7lc1UVf-VE/sddefault.jpg?sqp=-oaymwEmCIAFEOAD8quKqQMa8AEB-AH-CYAC0AWKAgwIABABGF8gXyhfMA8=&rs=AOn4CLDbrEawD16x-A8N-EE"
+   ],
+   [
+    34700,
+    "font",
+    "https://fonts.gstatic.com/s/roboto/v48/KFO7CnqEu92Fr1ME7kSn66aGLdTylUAMa3yUBHMdazQ.woff2"
+   ],
+   [
+    25025,
+    "script",
+    "https://www.google.com/js/th/SrE9lmNHZRUHZAIpC3zluyiNxq2GZclQpTUpAPOey1Y.js"
+   ]
+  ],
+  "cookies": [],
+  "codes": {
+   "localhost:8791": 200,
+   "www.youtube-nocookie.com": 200
+  }
+ },
+ {
+  "n": 2,
+  "nom": "Vimeo",
+  "chrome": "159.0.8154.113",
+  "pw": {
+   "octets": 686622,
+   "req": 22,
+   "js": 628386,
+   "video": 2846
+  },
+  "gros": [
+   [
+    238102,
+    "script",
+    "https://f.vimeocdn.com/p/4.46.168/js/player.fr-FR.module.js"
+   ],
+   [
+    236734,
+    "script",
+    "https://f.vimeocdn.com/p/4.46.168/js/player.module.js"
+   ],
+   [
+    94576,
+    "script",
+    "https://f.vimeocdn.com/p/4.46.168/js/vendor.module.js"
+   ],
+   [
+    25069,
+    "script",
+    "https://player.vimeo.com/cdn-cgi/challenge-platform/h/g/scripts/precursor/17ee31ac63b7/main.js?ray=a6def55d1e5b4e0f"
+   ],
+   [
+    24857,
+    "stylesheet",
+    "https://f.vimeocdn.com/p/4.46.168/css/player.css"
+   ],
+   [
+    12952,
+    "document",
+    "https://player.vimeo.com/video/76979871"
+   ],
+   [
+    12439,
+    "script",
+    "https://www.gstatic.com/cast/sdk/libs/sender/1.0/cast_framework.js"
+   ],
+   [
+    11921,
+    "script",
+    "https://www.gstatic.com/eureka/clank/159/cast_sender.js"
+   ]
+  ],
+  "cookies": [
+   "__cf_bm (.vimeo.com)",
+   "__cf_ob (player.vimeo.com)",
+   "cf_clearance (.vimeo.com)",
+   "vuid (.vimeo.com)"
+  ],
+  "codes": {
+   "localhost:8791": 200,
+   "player.vimeo.com": 200
+  }
+ },
+ {
+  "n": 2,
+  "nom": "Vimeo (dnt=1)",
+  "chrome": "159.0.8154.113",
+  "pw": {
+   "octets": 683424,
+   "req": 17,
+   "js": 626460,
+   "video": 2846
+  },
+  "gros": [
+   [
+    238102,
+    "script",
+    "https://f.vimeocdn.com/p/4.46.168/js/player.fr-FR.module.js"
+   ],
+   [
+    236734,
+    "script",
+    "https://f.vimeocdn.com/p/4.46.168/js/player.module.js"
+   ],
+   [
+    94585,
+    "script",
+    "https://f.vimeocdn.com/p/4.46.168/js/vendor.module.js"
+   ],
+   [
+    24858,
+    "stylesheet",
+    "https://f.vimeocdn.com/p/4.46.168/css/player.css"
+   ],
+   [
+    24291,
+    "script",
+    "https://player.vimeo.com/cdn-cgi/challenge-platform/h/g/scripts/precursor/17ee31ac63b7/main.js?ray=a6def5966b28e1c1"
+   ],
+   [
+    12978,
+    "document",
+    "https://player.vimeo.com/video/76979871?dnt=1"
+   ],
+   [
+    12439,
+    "script",
+    "https://www.gstatic.com/cast/sdk/libs/sender/1.0/cast_framework.js"
+   ],
+   [
+    11920,
+    "script",
+    "https://www.gstatic.com/eureka/clank/159/cast_sender.js"
+   ]
+  ],
+  "cookies": [
+   "__cf_bm (.vimeo.com)",
+   "__cf_ob (player.vimeo.com)",
+   "cf_clearance (.vimeo.com)"
+  ],
+  "codes": {
+   "localhost:8791": 200,
+   "player.vimeo.com": 200
+  }
+ },
+ {
+  "n": 2,
+  "nom": "Dailymotion",
+  "chrome": "159.0.8154.113",
+  "pw": {
+   "octets": 601,
+   "req": 1,
+   "js": 0,
+   "video": 0
+  },
+  "gros": [
+   [
+    601,
+    "document",
+    "https://geo.dailymotion.com/player.html?video=x84sh87"
+   ]
+  ],
+  "cookies": [
+   "ts (.dailymotion.com)",
+   "v1st (.dailymotion.com)"
+  ],
+  "codes": {
+   "localhost:8791": 200,
+   "geo.dailymotion.com": 403
+  }
+ },
+ {
+  "n": 2,
+  "nom": "Cloudflare Stream",
+  "chrome": "159.0.8154.113",
+  "pw": {
+   "octets": 463872,
+   "req": 10,
+   "js": 392976,
+   "video": 0
+  },
+  "gros": [
+   [
+    356880,
+    "script",
+    "https://customer-f33zs165nr7gyfy4.cloudflarestream.com/embed/sdk-iframe-integration.fla9.latest.js"
+   ],
+   [
+    67947,
+    "image",
+    "https://customer-f33zs165nr7gyfy4.cloudflarestream.com/6b9e68b07dfee8cc2d116e4c51d6a957/thumbnails/thumbnail.jpg?height=360"
+   ],
+   [
+    25036,
+    "script",
+    "https://customer-f33zs165nr7gyfy4.cloudflarestream.com/embed/10.8bc27614.chunk.js"
+   ],
+   [
+    11060,
+    "script",
+    "https://customer-f33zs165nr7gyfy4.cloudflarestream.com/embed/925.684065c0.chunk.js"
+   ],
+   [
+    1694,
+    "fetch",
+    "https://customer-f33zs165nr7gyfy4.cloudflarestream.com/6b9e68b07dfee8cc2d116e4c51d6a957/manifest/video.mpd?parentOrigin=http%3A%2F%2Flocalho"
+   ],
+   [
+    748,
+    "document",
+    "https://customer-f33zs165nr7gyfy4.cloudflarestream.com/6b9e68b07dfee8cc2d116e4c51d6a957/iframe"
+   ],
+   [
+    240,
+    "fetch",
+    "https://customer-f33zs165nr7gyfy4.cloudflarestream.com/6b9e68b07dfee8cc2d116e4c51d6a957/metadata/playerEnhancementInfo.json"
+   ],
+   [
+    174,
+    "fetch",
+    "https://customer-f33zs165nr7gyfy4.cloudflarestream.com/6b9e68b07dfee8cc2d116e4c51d6a957/lifecycle"
+   ]
+  ],
+  "cookies": [],
+  "codes": {
+   "localhost:8791": 200,
+   "customer-f33zs165nr7gyfy4.cloudflarestream.com": 200
+  }
+ },
+ {
+  "n": 2,
+  "nom": "Bunny Stream",
+  "chrome": "159.0.8154.113",
+  "pw": {
+   "octets": 4799949,
+   "req": 60,
+   "js": 643685,
+   "video": 3901240
+  },
+  "gros": [
+   [
+    1347677,
+    "xhr",
+    "https://vz-63dcc9a5-af6.b-cdn.net/eb1c4f77-0cda-46be-b47d-1118ad7c2ffe/1920x1080/video1.ts"
+   ],
+   [
+    999124,
+    "xhr",
+    "https://vz-63dcc9a5-af6.b-cdn.net/eb1c4f77-0cda-46be-b47d-1118ad7c2ffe/1920x1080/video0.ts"
+   ],
+   [
+    811776,
+    "xhr",
+    "https://vz-63dcc9a5-af6.b-cdn.net/eb1c4f77-0cda-46be-b47d-1118ad7c2ffe/1920x1080/video2.ts"
+   ],
+   [
+    566310,
+    "xhr",
+    "https://vz-63dcc9a5-af6.b-cdn.net/eb1c4f77-0cda-46be-b47d-1118ad7c2ffe/1920x1080/video3.ts"
+   ],
+   [
+    351917,
+    "script",
+    "https://assets.mediadelivery.net/plyr-vr.js"
+   ],
+   [
+    173712,
+    "xhr",
+    "https://vz-63dcc9a5-af6.b-cdn.net/eb1c4f77-0cda-46be-b47d-1118ad7c2ffe/352x240/video0.ts"
+   ],
+   [
+    171440,
+    "script",
+    "https://assets.mediadelivery.net/hls/1.6.6/hls.min.js"
+   ],
+   [
+    129489,
+    "image",
+    "https://vz-63dcc9a5-af6.b-cdn.net/eb1c4f77-0cda-46be-b47d-1118ad7c2ffe/thumbnail_a5dcb377.jpg"
+   ]
+  ],
+  "cookies": [],
+  "codes": {
+   "localhost:8791": 200,
+   "iframe.mediadelivery.net": 200
+  }
+ },
+ {
+  "n": 2,
+  "nom": "Bunny Stream (preload=false)",
+  "chrome": "159.0.8154.113",
+  "pw": {
+   "octets": 878243,
+   "req": 23,
+   "js": 641709,
+   "video": 888
+  },
+  "gros": [
+   [
+    351917,
+    "script",
+    "https://assets.mediadelivery.net/plyr-vr.js"
+   ],
+   [
+    171431,
+    "script",
+    "https://assets.mediadelivery.net/hls/1.6.6/hls.min.js"
+   ],
+   [
+    129471,
+    "image",
+    "https://vz-63dcc9a5-af6.b-cdn.net/eb1c4f77-0cda-46be-b47d-1118ad7c2ffe/thumbnail_a5dcb377.jpg"
+   ],
+   [
+    50528,
+    "document",
+    "https://iframe.mediadelivery.net/embed/759/eb1c4f77-0cda-46be-b47d-1118ad7c2ffe?autoplay=false&preload=false"
+   ],
+   [
+    41064,
+    "script",
+    "https://assets.mediadelivery.net/plyr/3.7.8.4-bn/plyr.polyfilled.min.js"
+   ],
+   [
+    34445,
+    "script",
+    "https://assets.mediadelivery.net/jquery/jquery-3.7.1.min.js"
+   ],
+   [
+    19651,
+    "font",
+    "https://fonts.bunny.net/rubik/files/rubik-latin-400-normal.woff2"
+   ],
+   [
+    17977,
+    "font",
+    "https://bunnycdn-video-assets.b-cdn.net/fonts/iJWZBXyIfDnIV5PNhY1KTN7Z-Yh-2Y-FV0U1.woff2"
+   ]
+  ],
+  "cookies": [],
+  "codes": {
+   "localhost:8791": 200,
+   "iframe.mediadelivery.net": 200
+  }
+ },
+ {
+  "n": 2,
+  "nom": "Mux Player (preload=none)",
+  "chrome": "159.0.8154.113",
+  "pw": {
+   "octets": 539621,
+   "req": 15,
+   "js": 334655,
+   "video": 3201
+  },
+  "gros": [
+   [
+    192181,
+    "script",
+    "https://player.mux.com/_astro/hls-js.BpsVaf47.js"
+   ],
+   [
+    170167,
+    "image",
+    "https://image.mux.com/DS00Spx1CV902MCtPj5WknGlR102V5HFkDe/storyboard.webp"
+   ],
+   [
+    61559,
+    "script",
+    "https://player.mux.com/_astro/init.BTAKaP2s.js"
+   ],
+   [
+    40134,
+    "script",
+    "https://player.mux.com/_astro/status-indicator-value.D6A0qvE3.js"
+   ],
+   [
+    32801,
+    "script",
+    "https://player.mux.com/_astro/skin.CLStKTUY.js"
+   ],
+   [
+    22145,
+    "image",
+    "https://image.mux.com/DS00Spx1CV902MCtPj5WknGlR102V5HFkDe/thumbnail.webp"
+   ],
+   [
+    6649,
+    "texttrack",
+    "https://image.mux.com/DS00Spx1CV902MCtPj5WknGlR102V5HFkDe/storyboard.vtt?format=webp"
+   ],
+   [
+    5414,
+    "script",
+    "https://player.mux.com/_astro/shared.CnkDlSf7.js"
+   ]
+  ],
+  "cookies": [],
+  "codes": {
+   "localhost:8791": 200,
+   "player.mux.com": 200
+  }
+ },
+ {
+  "n": 2,
+  "nom": "Mux Player",
+  "chrome": "159.0.8154.113",
+  "pw": {
+   "octets": 1998020,
+   "req": 17,
+   "js": 334652,
+   "video": 1461626
+  },
+  "gros": [
+   [
+    1455274,
+    "xhr",
+    "https://chunk-oci-us-ashburn-1-vop1.edgemv.mux.com/v1/chunk/pX1Egf701XGaCOxaAIQLX11N7V101NG93RaBhJHhIXsp1YMZ6yTvIBAdt98025FwR501mo2zrSm5g4Re"
+   ],
+   [
+    192184,
+    "script",
+    "https://player.mux.com/_astro/hls-js.BpsVaf47.js"
+   ],
+   [
+    170161,
+    "image",
+    "https://image.mux.com/DS00Spx1CV902MCtPj5WknGlR102V5HFkDe/storyboard.webp"
+   ],
+   [
+    61632,
+    "script",
+    "https://player.mux.com/_astro/init.BTAKaP2s.js"
+   ],
+   [
+    40134,
+    "script",
+    "https://player.mux.com/_astro/status-indicator-value.D6A0qvE3.js"
+   ],
+   [
+    32798,
+    "script",
+    "https://player.mux.com/_astro/skin.CLStKTUY.js"
+   ],
+   [
+    22145,
+    "image",
+    "https://image.mux.com/DS00Spx1CV902MCtPj5WknGlR102V5HFkDe/thumbnail.webp"
+   ],
+   [
+    6651,
+    "texttrack",
+    "https://image.mux.com/DS00Spx1CV902MCtPj5WknGlR102V5HFkDe/storyboard.vtt?format=webp"
+   ]
+  ],
+  "cookies": [],
+  "codes": {
+   "localhost:8791": 200,
+   "player.mux.com": 200
+  }
+ },
+ {
+  "n": 2,
+  "nom": "Wistia",
+  "chrome": "159.0.8154.113",
+  "pw": {
+   "octets": 639106,
+   "req": 19,
+   "js": 454382,
+   "video": 160491
+  },
+  "gros": [
+   [
+    176817,
+    "script",
+    "https://fast.wistia.net/assets/external/engines/hls_video.js@2845f7a0c90c5eab8658d453bed718181d7626df"
+   ],
+   [
+    156224,
+    "script",
+    "https://fast.wistia.net/assets/external/E-v1.js"
+   ],
+   [
+    154520,
+    "xhr",
+    "https://embed-cloudfront.wistia.com/deliveries/04affb4b7cc3297f85b88bf60757a5c888aec6c6.m3u8/seg-1-v1-a1.ts"
+   ],
+   [
+    25430,
+    "script",
+    "https://browser.sentry-cdn.com/9.6.1/bundle.min.js"
+   ],
+   [
+    23147,
+    "script",
+    "https://fast.wistia.net/assets/external/insideIframe.js"
+   ],
+   [
+    22935,
+    "script",
+    "https://fast.wistia.net/assets/external/insideIframe.js@2845f7a0c90c5eab8658d453bed718181d7626df"
+   ],
+   [
+    19877,
+    "script",
+    "https://fast.wistia.net/assets/external/tag-manager.js@2845f7a0c90c5eab8658d453bed718181d7626df"
+   ],
+   [
+    14617,
+    "image",
+    "https://embed-ssl.wistia.com/deliveries/4ec6635c197ba892b7539207b00c7bdf.webp?image_crop_resized=640x360"
+   ]
+  ],
+  "cookies": [],
+  "codes": {
+   "localhost:8791": 200,
+   "fast.wistia.net": 200
+  }
+ },
+ {
+  "n": 3,
+  "nom": "YouTube",
+  "chrome": "159.0.8154.113",
+  "pw": {
+   "octets": 1309600,
+   "req": 18,
+   "js": 1101159,
+   "video": 0
+  },
+  "gros": [
+   [
+    641521,
+    "script",
+    "https://www.youtube.com/s/player/e03ac44d/player_embed_tcl.vflset/fr_FR/base.js"
+   ],
+   [
+    246029,
+    "script",
+    "https://www.youtube.com/s/_/ytembeds/_/js/k=ytembeds.base.en_US.qdU-h8YKmII.es5.O/ck=ytembeds.base.veW8IhETvP4.L.W.O/am=AAAAAAABAMAB/d=1/exm"
+   ],
+   [
+    188089,
+    "script",
+    "https://www.youtube.com/s/_/ytembeds/_/js/k=ytembeds.base.en_US.qdU-h8YKmII.es5.O/am=AAAAAAABAMAB/d=1/excm=base,root/br=1/rs=AGKMywGBXdrG556"
+   ],
+   [
+    69924,
+    "document",
+    "https://www.youtube.com/embed/M7lc1UVf-VE"
+   ],
+   [
+    61189,
+    "stylesheet",
+    "https://www.youtube.com/s/player/e03ac44d/www-player.css"
+   ],
+   [
+    34815,
+    "image",
+    "https://i.ytimg.com/vi/M7lc1UVf-VE/sddefault.jpg?sqp=-oaymwEmCIAFEOAD8quKqQMa8AEB-AH-CYAC0AWKAgwIABABGF8gXyhfMA8=&rs=AOn4CLDbrEawD16x-A8N-EE"
+   ],
+   [
+    34700,
+    "font",
+    "https://fonts.gstatic.com/s/roboto/v48/KFO7CnqEu92Fr1ME7kSn66aGLdTylUAMa3yUBHMdazQ.woff2"
+   ],
+   [
+    25025,
+    "script",
+    "https://www.google.com/js/th/SrE9lmNHZRUHZAIpC3zluyiNxq2GZclQpTUpAPOey1Y.js"
+   ]
+  ],
+  "cookies": [
+   "VISITOR_INFO1_LIVE (.youtube.com)",
+   "VISITOR_PRIVACY_METADATA (.youtube.com)",
+   "YSC (.youtube.com)",
+   "__Secure-ROLLOUT_TOKEN (.youtube.com)",
+   "__Secure-YNID (.youtube.com)"
+  ],
+  "codes": {
+   "localhost:8791": 200,
+   "www.youtube.com": 200
+  }
+ },
+ {
+  "n": 3,
+  "nom": "YouTube (youtube-nocookie.com)",
+  "chrome": "159.0.8154.113",
+  "pw": {
+   "octets": 1307380,
+   "req": 15,
+   "js": 1100664,
+   "video": 0
+  },
+  "gros": [
+   [
+    641521,
+    "script",
+    "https://www.youtube-nocookie.com/s/player/e03ac44d/player_embed_tcl.vflset/fr_FR/base.js"
+   ],
+   [
+    246029,
+    "script",
+    "https://www.youtube-nocookie.com/s/_/ytembeds/_/js/k=ytembeds.base.en_US.qdU-h8YKmII.es5.O/ck=ytembeds.base.veW8IhETvP4.L.W.O/am=AAAAAAABAMA"
+   ],
+   [
+    188089,
+    "script",
+    "https://www.youtube-nocookie.com/s/_/ytembeds/_/js/k=ytembeds.base.en_US.qdU-h8YKmII.es5.O/am=AAAAAAABAMAB/d=1/excm=base,root/br=1/rs=AGKMyw"
+   ],
+   [
+    68344,
+    "document",
+    "https://www.youtube-nocookie.com/embed/M7lc1UVf-VE"
+   ],
+   [
+    61189,
+    "stylesheet",
+    "https://www.youtube-nocookie.com/s/player/e03ac44d/www-player.css"
+   ],
+   [
+    34815,
+    "image",
+    "https://i.ytimg.com/vi/M7lc1UVf-VE/sddefault.jpg?sqp=-oaymwEmCIAFEOAD8quKqQMa8AEB-AH-CYAC0AWKAgwIABABGF8gXyhfMA8=&rs=AOn4CLDbrEawD16x-A8N-EE"
+   ],
+   [
+    34700,
+    "font",
+    "https://fonts.gstatic.com/s/roboto/v48/KFO7CnqEu92Fr1ME7kSn66aGLdTylUAMa3yUBHMdazQ.woff2"
+   ],
+   [
+    25025,
+    "script",
+    "https://www.google.com/js/th/SrE9lmNHZRUHZAIpC3zluyiNxq2GZclQpTUpAPOey1Y.js"
+   ]
+  ],
+  "cookies": [],
+  "codes": {
+   "localhost:8791": 200,
+   "www.youtube-nocookie.com": 200
+  }
+ },
+ {
+  "n": 3,
+  "nom": "Vimeo",
+  "chrome": "159.0.8154.113",
+  "pw": {
+   "octets": 686470,
+   "req": 22,
+   "js": 628231,
+   "video": 2846
+  },
+  "gros": [
+   [
+    238101,
+    "script",
+    "https://f.vimeocdn.com/p/4.46.168/js/player.fr-FR.module.js"
+   ],
+   [
+    236733,
+    "script",
+    "https://f.vimeocdn.com/p/4.46.168/js/player.module.js"
+   ],
+   [
+    94575,
+    "script",
+    "https://f.vimeocdn.com/p/4.46.168/js/vendor.module.js"
+   ],
+   [
+    24916,
+    "script",
+    "https://player.vimeo.com/cdn-cgi/challenge-platform/h/g/scripts/precursor/17ee31ac63b7/main.js?ray=a6def7c0cb10f0de"
+   ],
+   [
+    24856,
+    "stylesheet",
+    "https://f.vimeocdn.com/p/4.46.168/css/player.css"
+   ],
+   [
+    12970,
+    "document",
+    "https://player.vimeo.com/video/76979871"
+   ],
+   [
+    12439,
+    "script",
+    "https://www.gstatic.com/cast/sdk/libs/sender/1.0/cast_framework.js"
+   ],
+   [
+    11921,
+    "script",
+    "https://www.gstatic.com/eureka/clank/159/cast_sender.js"
+   ]
+  ],
+  "cookies": [
+   "__cf_bm (.vimeo.com)",
+   "__cf_ob (player.vimeo.com)",
+   "cf_clearance (.vimeo.com)",
+   "vuid (.vimeo.com)"
+  ],
+  "codes": {
+   "localhost:8791": 200,
+   "player.vimeo.com": 200
+  }
+ },
+ {
+  "n": 3,
+  "nom": "Vimeo (dnt=1)",
+  "chrome": "159.0.8154.113",
+  "pw": {
+   "octets": 684367,
+   "req": 17,
+   "js": 627313,
+   "video": 2846
+  },
+  "gros": [
+   [
+    237883,
+    "script",
+    "https://f.vimeocdn.com/p/4.46.168/js/player.fr-FR.module.js"
+   ],
+   [
+    236732,
+    "script",
+    "https://f.vimeocdn.com/p/4.46.168/js/player.module.js"
+   ],
+   [
+    94793,
+    "script",
+    "https://f.vimeocdn.com/p/4.46.168/js/vendor.module.js"
+   ],
+   [
+    25156,
+    "script",
+    "https://player.vimeo.com/cdn-cgi/challenge-platform/h/g/scripts/precursor/17ee31ac63b7/main.js?ray=a6def7fb5abb9818"
+   ],
+   [
+    24858,
+    "stylesheet",
+    "https://f.vimeocdn.com/p/4.46.168/css/player.css"
+   ],
+   [
+    13074,
+    "document",
+    "https://player.vimeo.com/video/76979871?dnt=1"
+   ],
+   [
+    12439,
+    "script",
+    "https://www.gstatic.com/cast/sdk/libs/sender/1.0/cast_framework.js"
+   ],
+   [
+    11920,
+    "script",
+    "https://www.gstatic.com/eureka/clank/159/cast_sender.js"
+   ]
+  ],
+  "cookies": [
+   "__cf_bm (.vimeo.com)",
+   "__cf_ob (player.vimeo.com)",
+   "cf_clearance (.vimeo.com)"
+  ],
+  "codes": {
+   "localhost:8791": 200,
+   "player.vimeo.com": 200
+  }
+ },
+ {
+  "n": 3,
+  "nom": "Dailymotion",
+  "chrome": "159.0.8154.113",
+  "pw": {
+   "octets": 601,
+   "req": 1,
+   "js": 0,
+   "video": 0
+  },
+  "gros": [
+   [
+    601,
+    "document",
+    "https://geo.dailymotion.com/player.html?video=x84sh87"
+   ]
+  ],
+  "cookies": [
+   "ts (.dailymotion.com)",
+   "v1st (.dailymotion.com)"
+  ],
+  "codes": {
+   "localhost:8791": 200,
+   "geo.dailymotion.com": 403
+  }
+ },
+ {
+  "n": 3,
+  "nom": "Cloudflare Stream",
+  "chrome": "159.0.8154.113",
+  "pw": {
+   "octets": 463984,
+   "req": 10,
+   "js": 393134,
+   "video": 0
+  },
+  "gros": [
+   [
+    356948,
+    "script",
+    "https://customer-f33zs165nr7gyfy4.cloudflarestream.com/embed/sdk-iframe-integration.fla9.latest.js"
+   ],
+   [
+    67947,
+    "image",
+    "https://customer-f33zs165nr7gyfy4.cloudflarestream.com/6b9e68b07dfee8cc2d116e4c51d6a957/thumbnails/thumbnail.jpg?height=360"
+   ],
+   [
+    25070,
+    "script",
+    "https://customer-f33zs165nr7gyfy4.cloudflarestream.com/embed/10.8bc27614.chunk.js"
+   ],
+   [
+    11116,
+    "script",
+    "https://customer-f33zs165nr7gyfy4.cloudflarestream.com/embed/925.684065c0.chunk.js"
+   ],
+   [
+    1653,
+    "fetch",
+    "https://customer-f33zs165nr7gyfy4.cloudflarestream.com/6b9e68b07dfee8cc2d116e4c51d6a957/manifest/video.mpd?parentOrigin=http%3A%2F%2Flocalho"
+   ],
+   [
+    748,
+    "document",
+    "https://customer-f33zs165nr7gyfy4.cloudflarestream.com/6b9e68b07dfee8cc2d116e4c51d6a957/iframe"
+   ],
+   [
+    258,
+    "fetch",
+    "https://customer-f33zs165nr7gyfy4.cloudflarestream.com/6b9e68b07dfee8cc2d116e4c51d6a957/metadata/playerEnhancementInfo.json"
+   ],
+   [
+    174,
+    "fetch",
+    "https://customer-f33zs165nr7gyfy4.cloudflarestream.com/6b9e68b07dfee8cc2d116e4c51d6a957/lifecycle"
+   ]
+  ],
+  "cookies": [],
+  "codes": {
+   "localhost:8791": 200,
+   "customer-f33zs165nr7gyfy4.cloudflarestream.com": 200
+  }
+ },
+ {
+  "n": 3,
+  "nom": "Bunny Stream",
+  "chrome": "159.0.8154.113",
+  "pw": {
+   "octets": 4796339,
+   "req": 55,
+   "js": 643704,
+   "video": 3901303
+  },
+  "gros": [
+   [
+    1347713,
+    "xhr",
+    "https://vz-63dcc9a5-af6.b-cdn.net/eb1c4f77-0cda-46be-b47d-1118ad7c2ffe/1920x1080/video1.ts"
+   ],
+   [
+    999142,
+    "xhr",
+    "https://vz-63dcc9a5-af6.b-cdn.net/eb1c4f77-0cda-46be-b47d-1118ad7c2ffe/1920x1080/video0.ts"
+   ],
+   [
+    811767,
+    "xhr",
+    "https://vz-63dcc9a5-af6.b-cdn.net/eb1c4f77-0cda-46be-b47d-1118ad7c2ffe/1920x1080/video2.ts"
+   ],
+   [
+    566310,
+    "xhr",
+    "https://vz-63dcc9a5-af6.b-cdn.net/eb1c4f77-0cda-46be-b47d-1118ad7c2ffe/1920x1080/video3.ts"
+   ],
+   [
+    351926,
+    "script",
+    "https://assets.mediadelivery.net/plyr-vr.js"
+   ],
+   [
+    173730,
+    "xhr",
+    "https://vz-63dcc9a5-af6.b-cdn.net/eb1c4f77-0cda-46be-b47d-1118ad7c2ffe/352x240/video0.ts"
+   ],
+   [
+    171449,
+    "script",
+    "https://assets.mediadelivery.net/hls/1.6.6/hls.min.js"
+   ],
+   [
+    129471,
+    "image",
+    "https://vz-63dcc9a5-af6.b-cdn.net/eb1c4f77-0cda-46be-b47d-1118ad7c2ffe/thumbnail_a5dcb377.jpg"
+   ]
+  ],
+  "cookies": [],
+  "codes": {
+   "localhost:8791": 200,
+   "iframe.mediadelivery.net": 200
+  }
+ },
+ {
+  "n": 3,
+  "nom": "Bunny Stream (preload=false)",
+  "chrome": "159.0.8154.113",
+  "pw": {
+   "octets": 878232,
+   "req": 23,
+   "js": 641708,
+   "video": 888
+  },
+  "gros": [
+   [
+    351917,
+    "script",
+    "https://assets.mediadelivery.net/plyr-vr.js"
+   ],
+   [
+    171431,
+    "script",
+    "https://assets.mediadelivery.net/hls/1.6.6/hls.min.js"
+   ],
+   [
+    129471,
+    "image",
+    "https://vz-63dcc9a5-af6.b-cdn.net/eb1c4f77-0cda-46be-b47d-1118ad7c2ffe/thumbnail_a5dcb377.jpg"
+   ],
+   [
+    50528,
+    "document",
+    "https://iframe.mediadelivery.net/embed/759/eb1c4f77-0cda-46be-b47d-1118ad7c2ffe?autoplay=false&preload=false"
+   ],
+   [
+    41064,
+    "script",
+    "https://assets.mediadelivery.net/plyr/3.7.8.4-bn/plyr.polyfilled.min.js"
+   ],
+   [
+    34445,
+    "script",
+    "https://assets.mediadelivery.net/jquery/jquery-3.7.1.min.js"
+   ],
+   [
+    19652,
+    "font",
+    "https://fonts.bunny.net/rubik/files/rubik-latin-400-normal.woff2"
+   ],
+   [
+    17977,
+    "font",
+    "https://bunnycdn-video-assets.b-cdn.net/fonts/iJWZBXyIfDnIV5PNhY1KTN7Z-Yh-2Y-FV0U1.woff2"
+   ]
+  ],
+  "cookies": [],
+  "codes": {
+   "localhost:8791": 200,
+   "iframe.mediadelivery.net": 200
+  }
+ },
+ {
+  "n": 3,
+  "nom": "Mux Player (preload=none)",
+  "chrome": "159.0.8154.113",
+  "pw": {
+   "octets": 539600,
+   "req": 15,
+   "js": 334653,
+   "video": 3196
+  },
+  "gros": [
+   [
+    192184,
+    "script",
+    "https://player.mux.com/_astro/hls-js.BpsVaf47.js"
+   ],
+   [
+    170158,
+    "image",
+    "https://image.mux.com/DS00Spx1CV902MCtPj5WknGlR102V5HFkDe/storyboard.webp"
+   ],
+   [
+    61553,
+    "script",
+    "https://player.mux.com/_astro/init.BTAKaP2s.js"
+   ],
+   [
+    40134,
+    "script",
+    "https://player.mux.com/_astro/status-indicator-value.D6A0qvE3.js"
+   ],
+   [
+    32798,
+    "script",
+    "https://player.mux.com/_astro/skin.CLStKTUY.js"
+   ],
+   [
+    22145,
+    "image",
+    "https://image.mux.com/DS00Spx1CV902MCtPj5WknGlR102V5HFkDe/thumbnail.webp"
+   ],
+   [
+    6649,
+    "texttrack",
+    "https://image.mux.com/DS00Spx1CV902MCtPj5WknGlR102V5HFkDe/storyboard.vtt?format=webp"
+   ],
+   [
+    5493,
+    "script",
+    "https://player.mux.com/_astro/shared.CnkDlSf7.js"
+   ]
+  ],
+  "cookies": [],
+  "codes": {
+   "localhost:8791": 200,
+   "player.mux.com": 200
+  }
+ },
+ {
+  "n": 3,
+  "nom": "Mux Player",
+  "chrome": "159.0.8154.113",
+  "pw": {
+   "octets": 1998014,
+   "req": 17,
+   "js": 334655,
+   "video": 1461617
+  },
+  "gros": [
+   [
+    1455274,
+    "xhr",
+    "https://chunk-oci-us-ashburn-1-vop1.edgemv.mux.com/v1/chunk/pX1Egf701XGaCOxaAIQLX11N7V101NG93RaBhJHhIXsp1YMZ6yTvIBAdt98025FwR501mo2zrSm5g4Re"
+   ],
+   [
+    192181,
+    "script",
+    "https://player.mux.com/_astro/hls-js.BpsVaf47.js"
+   ],
+   [
+    170158,
+    "image",
+    "https://image.mux.com/DS00Spx1CV902MCtPj5WknGlR102V5HFkDe/storyboard.webp"
+   ],
+   [
+    61560,
+    "script",
+    "https://player.mux.com/_astro/init.BTAKaP2s.js"
+   ],
+   [
+    40134,
+    "script",
+    "https://player.mux.com/_astro/status-indicator-value.D6A0qvE3.js"
+   ],
+   [
+    32798,
+    "script",
+    "https://player.mux.com/_astro/skin.CLStKTUY.js"
+   ],
+   [
+    22145,
+    "image",
+    "https://image.mux.com/DS00Spx1CV902MCtPj5WknGlR102V5HFkDe/thumbnail.webp"
+   ],
+   [
+    6650,
+    "texttrack",
+    "https://image.mux.com/DS00Spx1CV902MCtPj5WknGlR102V5HFkDe/storyboard.vtt?format=webp"
+   ]
+  ],
+  "cookies": [],
+  "codes": {
+   "localhost:8791": 200,
+   "player.mux.com": 200
+  }
+ },
+ {
+  "n": 3,
+  "nom": "Wistia",
+  "chrome": "159.0.8154.113",
+  "pw": {
+   "octets": 639101,
+   "req": 19,
+   "js": 454379,
+   "video": 160492
+  },
+  "gros": [
+   [
+    176816,
+    "script",
+    "https://fast.wistia.net/assets/external/engines/hls_video.js@2845f7a0c90c5eab8658d453bed718181d7626df"
+   ],
+   [
+    156414,
+    "script",
+    "https://fast.wistia.net/assets/external/E-v1.js"
+   ],
+   [
+    154521,
+    "xhr",
+    "https://embed-cloudfront.wistia.com/deliveries/04affb4b7cc3297f85b88bf60757a5c888aec6c6.m3u8/seg-1-v1-a1.ts"
+   ],
+   [
+    25430,
+    "script",
+    "https://browser.sentry-cdn.com/9.6.1/bundle.min.js"
+   ],
+   [
+    22957,
+    "script",
+    "https://fast.wistia.net/assets/external/insideIframe.js"
+   ],
+   [
+    22935,
+    "script",
+    "https://fast.wistia.net/assets/external/insideIframe.js@2845f7a0c90c5eab8658d453bed718181d7626df"
+   ],
+   [
+    19877,
+    "script",
+    "https://fast.wistia.net/assets/external/tag-manager.js@2845f7a0c90c5eab8658d453bed718181d7626df"
+   ],
+   [
+    14615,
+    "image",
+    "https://embed-ssl.wistia.com/deliveries/4ec6635c197ba892b7539207b00c7bdf.webp?image_crop_resized=640x360"
+   ]
+  ],
+  "cookies": [],
+  "codes": {
+   "localhost:8791": 200,
+   "fast.wistia.net": 200
+  }
+ }
+]

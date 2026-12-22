@@ -1,0 +1,72 @@
+== shortpixel-image-optimiser 6.6.3
+Success: Installed 1 of 1 plugins.
+200 200 200 (visite admin)
+-- après activation
+  options : 7
+     ShortPixel-notices
+     recently_activated
+     shortqwp_SPIO
+     spio_key
+     spio_quota_data
+     spio_settings
+     wp-short-pixel-activation-date
+  tables : 5
+     wp_shortpixel_aipostmeta
+     wp_shortpixel_folders
+     wp_shortpixel_meta
+     wp_shortpixel_postmeta
+     wp_shortpixel_queue
+  metas : 2
+     usermeta session_tokens
+     usermeta wp_media_library_mode
+  fichiers : 1
+     ./wp-content/upgrade/index.php
+  .htaccess : 5
+     # Any changes to the directives between these markers will be overwritten.
+     # BEGIN ShortPixelWebp
+     # END ShortPixelWebp
+     # The directives (lines) between "BEGIN ShortPixelWebp" and "END ShortPixelWebp" are
+     # dynamically generated, and should only be modified via WordPress filters.
+-- image importée après activation
+     ./uploads/2026/12/apres-1-1024x682.jpg
+     ./uploads/2026/12/apres-1-150x150.jpg
+     ./uploads/2026/12/apres-1-1536x1024.jpg
+     ./uploads/2026/12/apres-1-300x200.jpg
+     ./uploads/2026/12/apres-1-768x512.jpg
+     ./uploads/2026/12/apres-1.jpg
+-- servi avant réglage de livraison
+  apache : 200 image/jpeg, 110132 octets, Vary:
+  nginx : 200 image/jpeg, 110132 octets, Vary:
+  html /avant/ : picture=0 data-src=0 .webp=0 .avif=0
+    <img fetchpriority="high" decoding="async" src="http://edl-images-video-wp/wp-content/uploads/2026/12/avant-1-1024x682.jpg" alt="" width="1024" height="682" class="alignnone size-large wp-image-5" srcset="http://edl-images-video-wp/wp-content/uploads/2026/12/a
+  html /apres/ : picture=0 data-src=0 .webp=0 .avif=0
+    <img fetchpriority="high" decoding="async" src="http://edl-images-video-wp/wp-content/uploads/2026/12/apres-1-1024x682.jpg" alt="" width="1024" height="682" class="alignnone size-large wp-image-8" srcset="http://edl-images-video-wp/wp-content/uploads/2026/12/a
+--- .htaccess trouvés
+15
+Plugin 'shortpixel-image-optimiser' deactivated.
+Success: Deactivated 1 of 1 plugins.
+-- .htaccess racine après désactivation : 6 lignes Rewrite
+Uninstalled and deleted 'shortpixel-image-optimiser' plugin.
+Success: Uninstalled 1 of 1 plugins.
+-- reste après suppression
+  options : 2
+     spio_settings
+     wp-short-pixel-activation-date
+  tables : 4
+     wp_shortpixel_aipostmeta
+     wp_shortpixel_folders
+     wp_shortpixel_meta
+     wp_shortpixel_postmeta
+  metas : 1
+     usermeta wp_media_library_mode
+  fichiers : 1
+     ./wp-content/upgrade/index.php
+  .htaccess : 5
+     # Any changes to the directives between these markers will be overwritten.
+     # BEGIN ShortPixelWebp
+     # END ShortPixelWebp
+     # The directives (lines) between "BEGIN ShortPixelWebp" and "END ShortPixelWebp" are
+     # dynamically generated, and should only be modified via WordPress filters.
+-- servi après suppression
+  apache : 200 image/jpeg, 110132 octets, Vary:
+  nginx : 200 image/jpeg, 110132 octets, Vary:

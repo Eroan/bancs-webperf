@@ -1,0 +1,189 @@
+== ewww-image-optimizer 8.9.4
+Success: Installed 1 of 1 plugins.
+200 200 200 (visite admin)
+-- après activation
+  options : 70
+     ewww_image_optimizer_620_upgrade_needed
+     ewww_image_optimizer_add_missing_dims
+     ewww_image_optimizer_allow_tracking
+     ewww_image_optimizer_async_test_success
+     ewww_image_optimizer_auto
+     ewww_image_optimizer_aux_resume
+     ewww_image_optimizer_avif_quality
+     ewww_image_optimizer_background_optimization
+     ewww_image_optimizer_backup_files
+     ewww_image_optimizer_bulk_resume
+     ewww_image_optimizer_cloud_key
+     ewww_image_optimizer_debug
+     ewww_image_optimizer_disable_client_side_processing
+     ewww_image_optimizer_disable_editor
+  tables : 3
+     wp_ewwwio_images
+     wp_ewwwio_pages
+     wp_ewwwio_queue
+  metas : 2
+     usermeta session_tokens
+     usermeta wp_dashboard_quick_press_last_post_id
+  fichiers : 1
+     ./wp-content/upgrade/index.php
+  .htaccess : 0
+-- image importée après activation
+     ./uploads/2026/12/apres-1-1024x682.jpg
+     ./uploads/2026/12/apres-1-150x150.jpg
+     ./uploads/2026/12/apres-1-1536x1024.jpg
+     ./uploads/2026/12/apres-1-300x200.jpg
+     ./uploads/2026/12/apres-1-768x512.jpg
+     ./uploads/2026/12/apres-1.jpg
+Success: Updated 'ewww_image_optimizer_webp' option.
+Optimized /var/www/html/wp-content/uploads/2026/12/avant-2-1024x682.jpg
+Image could not be converted to WebP.
+Elapsed: 0.00 seconds
+Processing image 10 of 18
+Optimized /var/www/html/wp-content/uploads/2026/12/avant-2-150x150.jpg
+Image could not be converted to WebP.
+Elapsed: 0.00 seconds
+Processing image 11 of 18
+Optimized /var/www/html/wp-content/uploads/2026/12/avant-2-768x512.jpg
+Image could not be converted to WebP.
+Elapsed: 0.00 seconds
+Processing image 12 of 18
+Optimized /var/www/html/wp-content/uploads/2026/12/avant-2-1536x1024.jpg
+Image could not be converted to WebP.
+Elapsed: 0.00 seconds
+Processing image 13 of 18
+Optimized /var/www/html/wp-content/uploads/2026/12/avant-1.jpg
+Image could not be converted to WebP.
+Elapsed: 0.00 seconds
+Processing image 14 of 18
+Optimized /var/www/html/wp-content/uploads/2026/12/avant-1-300x200.jpg
+Image could not be converted to WebP.
+Elapsed: 0.00 seconds
+Processing image 15 of 18
+Optimized /var/www/html/wp-content/uploads/2026/12/avant-1-1024x682.jpg
+Image could not be converted to WebP.
+Elapsed: 0.00 seconds
+Processing image 16 of 18
+Optimized /var/www/html/wp-content/uploads/2026/12/avant-1-150x150.jpg
+Image could not be converted to WebP.
+Elapsed: 0.00 seconds
+Processing image 17 of 18
+Optimized /var/www/html/wp-content/uploads/2026/12/avant-1-768x512.jpg
+Image could not be converted to WebP.
+Elapsed: 0.00 seconds
+Processing image 18 of 18
+Optimized /var/www/html/wp-content/uploads/2026/12/avant-1-1536x1024.jpg
+Image could not be converted to WebP.
+Elapsed: 0.00 seconds
+Success: Finished Optimization!
+-- servi avant réglage de livraison
+  apache : 200 image/jpeg, 110132 octets, Vary:
+  nginx : 200 image/jpeg, 110132 octets, Vary:
+  html /avant/ : picture=0 data-src=0 .webp=0 .avif=0
+    <img fetchpriority="high" decoding="async" src="http://edl-images-video-wp/wp-content/uploads/2026/12/avant-1-1024x682.jpg" alt="" width="1024" height="682" class="alignnone size-large wp-image-5" srcset="http://edl-images-video-wp/wp-content/uploads/2026/12/a
+  html /apres/ : picture=0 data-src=0 .webp=0 .avif=0
+    <img fetchpriority="high" decoding="async" src="http://edl-images-video-wp/wp-content/uploads/2026/12/apres-1-1024x682.jpg" alt="" width="1024" height="682" class="alignnone size-large wp-image-9" srcset="http://edl-images-video-wp/wp-content/uploads/2026/12/a
+règles posées-- servi avec les règles du bouton « Insert Rewrite Rules »
+  apache : 200 image/jpeg, 110132 octets, Vary:
+  nginx : 200 image/jpeg, 110132 octets, Vary:
+Success: Updated 'ewww_image_optimizer_picture_webp' option.
+-- option picture
+  html /avant/ : picture=0 data-src=0 .webp=0 .avif=0
+    <img fetchpriority="high" decoding="async" src="http://edl-images-video-wp/wp-content/uploads/2026/12/avant-1-1024x682.jpg" alt="" width="1024" height="682" class="alignnone size-large wp-image-5" srcset="http://edl-images-video-wp/wp-content/uploads/2026/12/a
+--- .htaccess trouvés
+29
+Plugin 'ewww-image-optimizer' deactivated.
+Success: Deactivated 1 of 1 plugins.
+-- .htaccess racine après désactivation : 12 lignes Rewrite
+Uninstalled and deleted 'ewww-image-optimizer' plugin.
+Success: Uninstalled 1 of 1 plugins.
+-- reste après suppression
+  options : 73
+     ewww_image_optimizer_620_upgrade_needed
+     ewww_image_optimizer_add_missing_dims
+     ewww_image_optimizer_allow_tracking
+     ewww_image_optimizer_async_test_success
+     ewww_image_optimizer_auto
+     ewww_image_optimizer_aux_folders_completed
+     ewww_image_optimizer_aux_resume
+     ewww_image_optimizer_avif_quality
+     ewww_image_optimizer_background_optimization
+     ewww_image_optimizer_backup_files
+     ewww_image_optimizer_bulk_foreground
+     ewww_image_optimizer_bulk_resume
+     ewww_image_optimizer_cloud_key
+     ewww_image_optimizer_debug
+     ewww_image_optimizer_disable_client_side_processing
+     ewww_image_optimizer_disable_editor
+     ewww_image_optimizer_disable_pngout
+     ewww_image_optimizer_disable_svgcleaner
+     ewww_image_optimizer_dismiss_utf8
+     ewww_image_optimizer_exactdn
+     ewww_image_optimizer_exactdn_asset_domains
+     ewww_image_optimizer_exactdn_plan_id
+     ewww_image_optimizer_flag_attachments
+     ewww_image_optimizer_force_gif2webp
+     ewww_image_optimizer_gif_level
+     ewww_image_optimizer_image_detective
+     ewww_image_optimizer_jpg_level
+     ewww_image_optimizer_jpg_only_mode
+     ewww_image_optimizer_jpg_quality
+     ewww_image_optimizer_lazy_load
+     ewww_image_optimizer_ll_all_things
+     ewww_image_optimizer_ll_autoscale
+     ewww_image_optimizer_ll_exclude
+     ewww_image_optimizer_ll_external_bg
+     ewww_image_optimizer_ll_manual_page_settings
+     ewww_image_optimizer_lossy_jpg_quality
+     ewww_image_optimizer_ludicrous_mode
+     ewww_image_optimizer_maxmediaheight
+     ewww_image_optimizer_maxmediawidth
+     ewww_image_optimizer_metadata_remove
+     ewww_image_optimizer_ngg_attachments
+     ewww_image_optimizer_noauto
+     ewww_image_optimizer_optipng_level
+     ewww_image_optimizer_pdf_level
+     ewww_image_optimizer_picture_webp
+     ewww_image_optimizer_png_level
+     ewww_image_optimizer_pngout_level
+     ewww_image_optimizer_relative_migration_status
+     ewww_image_optimizer_resize_existing
+     ewww_image_optimizer_review_time
+     ewww_image_optimizer_scan_args
+     ewww_image_optimizer_sharpen
+     ewww_image_optimizer_svg_level
+     ewww_image_optimizer_test_mode
+     ewww_image_optimizer_use_dcip
+     ewww_image_optimizer_use_lqip
+     ewww_image_optimizer_use_siip
+     ewww_image_optimizer_version
+     ewww_image_optimizer_webp
+     ewww_image_optimizer_webp_conversion_method
+     ewww_image_optimizer_webp_enabled
+     ewww_image_optimizer_webp_for_cdn
+     ewww_image_optimizer_webp_level
+     ewww_image_optimizer_webp_naming_mode
+     ewww_image_optimizer_webp_quality
+     ewww_image_optimizer_webp_rewrite_exclude
+     ewwwio_stop_scheduled_scan
+     exactdn_all_the_things
+     exactdn_exclude
+     exactdn_hidpi
+     exactdn_never_been_active
+     exactdn_prevent_db_queries
+     exactdn_sub_folder
+  tables : 3
+     wp_ewwwio_images
+     wp_ewwwio_pages
+     wp_ewwwio_queue
+  metas : 0
+  fichiers : 1
+     ./wp-content/upgrade/index.php
+  .htaccess : 5
+     # Any changes to the directives between these markers will be overwritten.
+     # BEGIN EWWWIO
+     # END EWWWIO
+     # The directives (lines) between "BEGIN EWWWIO" and "END EWWWIO" are
+     # dynamically generated, and should only be modified via WordPress filters.
+-- servi après suppression
+  apache : 200 image/jpeg, 110132 octets, Vary:
+  nginx : 200 image/jpeg, 110132 octets, Vary:

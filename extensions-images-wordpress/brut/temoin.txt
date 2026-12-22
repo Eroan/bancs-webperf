@@ -1,0 +1,45 @@
+== temoin 0
+200 200 200 (visite admin)
+-- après activation
+  options : 1
+     recently_activated
+  tables : 0
+  metas : 2
+     usermeta session_tokens
+     usermeta wp_dashboard_quick_press_last_post_id
+  fichiers : 0
+  .htaccess : 0
+-- image importée après activation
+     ./uploads/2026/12/apres-1-1024x682.jpg
+     ./uploads/2026/12/apres-1-150x150.jpg
+     ./uploads/2026/12/apres-1-1536x1024.jpg
+     ./uploads/2026/12/apres-1-300x200.jpg
+     ./uploads/2026/12/apres-1-768x512.jpg
+     ./uploads/2026/12/apres-1.jpg
+-- servi avant réglage de livraison
+  apache : 200 image/jpeg, 110132 octets, Vary:
+  nginx : 200 image/jpeg, 110132 octets, Vary:
+  html /avant/ : picture=0 data-src=0 .webp=0 .avif=0
+    <img fetchpriority="high" decoding="async" src="http://edl-images-video-wp/wp-content/uploads/2026/12/avant-1-1024x682.jpg" alt="" width="1024" height="682" class="alignnone size-large wp-image-5" srcset="http://edl-images-video-wp/wp-content/uploads/2026/12/a
+  html /apres/ : picture=0 data-src=0 .webp=0 .avif=0
+    <img fetchpriority="high" decoding="async" src="http://edl-images-video-wp/wp-content/uploads/2026/12/apres-1-1024x682.jpg" alt="" width="1024" height="682" class="alignnone size-large wp-image-9" srcset="http://edl-images-video-wp/wp-content/uploads/2026/12/a
+--- .htaccess trouvés
+10
+-- reste après suppression
+  options : 1
+     recently_activated
+  tables : 0
+  metas : 2
+     usermeta session_tokens
+     usermeta wp_dashboard_quick_press_last_post_id
+  fichiers : 6
+     ./wp-content/uploads/2026/12/apres-1-1024x682.jpg
+     ./wp-content/uploads/2026/12/apres-1-150x150.jpg
+     ./wp-content/uploads/2026/12/apres-1-1536x1024.jpg
+     ./wp-content/uploads/2026/12/apres-1-300x200.jpg
+     ./wp-content/uploads/2026/12/apres-1-768x512.jpg
+     ./wp-content/uploads/2026/12/apres-1.jpg
+  .htaccess : 0
+-- servi après suppression
+  apache : 200 image/jpeg, 110132 octets, Vary:
+  nginx : 200 image/jpeg, 110132 octets, Vary:

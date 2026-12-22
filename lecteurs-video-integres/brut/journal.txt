@@ -1,0 +1,33 @@
+1 YouTube 1310 ko 18 req, js 1101 flux 0 cookies 5 {"localhost:8791":200,"www.youtube.com":200}
+1 YouTube (youtube-nocookie.com) 1308 ko 15 req, js 1101 flux 0 cookies 0 {"localhost:8791":200,"www.youtube-nocookie.com":200}
+1 Vimeo 686 ko 22 req, js 628 flux 3 cookies 4 {"localhost:8791":200,"player.vimeo.com":200}
+1 Vimeo (dnt=1) 684 ko 17 req, js 627 flux 3 cookies 3 {"localhost:8791":200,"player.vimeo.com":200}
+1 Dailymotion 1 ko 1 req, js 0 flux 0 cookies 2 {"localhost:8791":200,"geo.dailymotion.com":403}
+1 Cloudflare Stream 464 ko 10 req, js 393 flux 0 cookies 0 {"localhost:8791":200,"customer-f33zs165nr7gyfy4.cloudflarestream.com":200}
+1 Bunny Stream 4796 ko 55 req, js 644 flux 3901 cookies 0 {"localhost:8791":200,"iframe.mediadelivery.net":200}
+1 Bunny Stream (preload=false) 878 ko 23 req, js 642 flux 1 cookies 0 {"localhost:8791":200,"iframe.mediadelivery.net":200}
+1 Mux Player (preload=none) 540 ko 15 req, js 335 flux 3 cookies 0 {"localhost:8791":200,"player.mux.com":200}
+1 Mux Player 1998 ko 17 req, js 335 flux 1462 cookies 0 {"localhost:8791":200,"player.mux.com":200}
+1 Wistia 639 ko 19 req, js 454 flux 161 cookies 0 {"localhost:8791":200,"fast.wistia.net":200}
+2 YouTube 1310 ko 18 req, js 1101 flux 0 cookies 5 {"localhost:8791":200,"www.youtube.com":200}
+2 YouTube (youtube-nocookie.com) 1308 ko 15 req, js 1101 flux 0 cookies 0 {"localhost:8791":200,"www.youtube-nocookie.com":200}
+2 Vimeo 687 ko 22 req, js 628 flux 3 cookies 4 {"localhost:8791":200,"player.vimeo.com":200}
+2 Vimeo (dnt=1) 683 ko 17 req, js 626 flux 3 cookies 3 {"localhost:8791":200,"player.vimeo.com":200}
+2 Dailymotion 1 ko 1 req, js 0 flux 0 cookies 2 {"localhost:8791":200,"geo.dailymotion.com":403}
+2 Cloudflare Stream 464 ko 10 req, js 393 flux 0 cookies 0 {"localhost:8791":200,"customer-f33zs165nr7gyfy4.cloudflarestream.com":200}
+2 Bunny Stream 4800 ko 60 req, js 644 flux 3901 cookies 0 {"localhost:8791":200,"iframe.mediadelivery.net":200}
+2 Bunny Stream (preload=false) 878 ko 23 req, js 642 flux 1 cookies 0 {"localhost:8791":200,"iframe.mediadelivery.net":200}
+2 Mux Player (preload=none) 540 ko 15 req, js 335 flux 3 cookies 0 {"localhost:8791":200,"player.mux.com":200}
+2 Mux Player 1998 ko 17 req, js 335 flux 1462 cookies 0 {"localhost:8791":200,"player.mux.com":200}
+2 Wistia 639 ko 19 req, js 454 flux 160 cookies 0 {"localhost:8791":200,"fast.wistia.net":200}
+3 YouTube 1310 ko 18 req, js 1101 flux 0 cookies 5 {"localhost:8791":200,"www.youtube.com":200}
+3 YouTube (youtube-nocookie.com) 1307 ko 15 req, js 1101 flux 0 cookies 0 {"localhost:8791":200,"www.youtube-nocookie.com":200}
+3 Vimeo 686 ko 22 req, js 628 flux 3 cookies 4 {"localhost:8791":200,"player.vimeo.com":200}
+3 Vimeo (dnt=1) 684 ko 17 req, js 627 flux 3 cookies 3 {"localhost:8791":200,"player.vimeo.com":200}
+3 Dailymotion 1 ko 1 req, js 0 flux 0 cookies 2 {"localhost:8791":200,"geo.dailymotion.com":403}
+3 Cloudflare Stream 464 ko 10 req, js 393 flux 0 cookies 0 {"localhost:8791":200,"customer-f33zs165nr7gyfy4.cloudflarestream.com":200}
+3 Bunny Stream 4796 ko 55 req, js 644 flux 3901 cookies 0 {"localhost:8791":200,"iframe.mediadelivery.net":200}
+3 Bunny Stream (preload=false) 878 ko 23 req, js 642 flux 1 cookies 0 {"localhost:8791":200,"iframe.mediadelivery.net":200}
+3 Mux Player (preload=none) 540 ko 15 req, js 335 flux 3 cookies 0 {"localhost:8791":200,"player.mux.com":200}
+3 Mux Player 1998 ko 17 req, js 335 flux 1462 cookies 0 {"localhost:8791":200,"player.mux.com":200}
+3 Wistia 639 ko 19 req, js 454 flux 160 cookies 0 {"localhost:8791":200,"fast.wistia.net":200}
