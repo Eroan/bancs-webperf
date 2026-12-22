@@ -1,7 +1,7 @@
 # Protocole : poids JavaScript des pages panier et commande de WooCommerce, en blocs et en codes courts, sous WordPress 7.1.5 et 7.2.0
 
 Écrit le 2026-12-10, avant la série. Banc précédent non publié : 2026-10-17, WooCommerce 11.2.1, WordPress 7.1.3,
-Storefront 4.6.2, Chrome 155 ; repris dans la fiche du wiki `woocommerce-performance-d-une-boutique-mecanismes-et-reglages`
+Storefront 4.6.2, Chrome 155 ; repris dans la fiche du wiki `woocommerce-blocs-panier-commande-ou-codes-courts-poids-javascript`
 (page panier en blocs : 68 scripts, 737 Ko gzip, 2 236 Ko décompressés ; en codes courts : 19 scripts, 88 Ko gzip,
 257 Ko).
 
