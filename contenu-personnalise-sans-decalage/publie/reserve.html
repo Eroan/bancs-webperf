@@ -1,0 +1,10 @@
+<script>
+(function () {
+  try {
+    var liste = JSON.parse(localStorage.getItem('recherches'));
+    if (Array.isArray(liste) && liste.length) document.documentElement.dataset.recents = '';
+  } catch (e) {}
+})();
+</script>
+<style>[data-recents] #recherches-recentes { min-height: 160px; }</style>
+<script src="/recherches-recentes.js" async></script>

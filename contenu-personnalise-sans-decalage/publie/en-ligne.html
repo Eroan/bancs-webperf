@@ -1,0 +1,18 @@
+<section id="recherches-recentes" aria-label="Recherches récentes" hidden></section>
+<script>
+(function (zone) {
+  var liste;
+  try { liste = JSON.parse(localStorage.getItem('recherches')); } catch (e) {}
+  if (!Array.isArray(liste)) return;                        // absent, illisible ou stockage bloqué
+  liste.slice(0, 4).forEach(function (item) {
+    var url;
+    try { url = new URL(item.url, location.origin); } catch (e) { return; }
+    if (url.origin !== location.origin || typeof item.titre !== 'string') return;
+    var lien = document.createElement('a');
+    lien.href = url.href;
+    lien.textContent = item.titre;                          // jamais innerHTML
+    zone.append(lien);
+  });
+  zone.hidden = !zone.children.length;
+})(document.currentScript.previousElementSibling);
+</script>

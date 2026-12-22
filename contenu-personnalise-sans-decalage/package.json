@@ -1,0 +1,19 @@
+{
+  "name": "banc-contenu-personnalise-sans-decalage",
+  "version": "1.0.0",
+  "description": "Banc : insérer au-dessus du premier écran un contenu lu dans localStorage sans décalage (script en ligne, hauteur réservée, blocking=render), Chrome, Firefox, WebKit",
+  "scripts": {
+    "banc": "bash run.sh"
+  },
+  "license": "MIT",
+  "type": "module",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/Eroan/bancs-webperf.git",
+    "directory": "contenu-personnalise-sans-decalage"
+  },
+  "author": "Eroan Boyer (Agence Web Performance)",
+  "dependencies": {
+    "playwright": "1.65.0"
+  }
+}
