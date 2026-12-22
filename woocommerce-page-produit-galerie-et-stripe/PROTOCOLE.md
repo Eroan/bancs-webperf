@@ -22,10 +22,18 @@
   désactivée, boutons aux emplacements par défaut, boutons sans aucun emplacement, sans emplacement et avec les deux
   filtres à `false`. Puis quatre envois au webhook.
 - `affichage.mjs` (essai, ajouté après le premier relevé) : galerie avec et sans son script, un passage par cas, sans mesure de temps.
-- `lcp.mjs` (mesure de temps) : Chrome sans interface, 412 × 823, cache coupé, processeur ×4, réseau 1,6 Mbit/s et 150 ms
-  d'aller-retour, dix passages par variante, variantes à tour de rôle. Variantes : gabarit d'origine ; règle
-  `.woocommerce-product-gallery{opacity:1!important}` en ligne dans le `<head>` ; témoin sans `opacity` dans le gabarit
-  (attribut `style` retiré du HTML servi). Extension Stripe désactivée.
+- `lcp.mjs` (mesure de temps, révisé le 2026-12-22 avant sa première série) : Chrome sans interface, 412 × 823, cache coupé,
+  réseau 1,6 Mbit/s et 150 ms d'aller-retour, processeur bridé au taux donné par `calibrage.mjs` (indice de Lighthouse proche de
+  460), dix passages par variante, à tour de rôle. Quatre variantes : gabarit d'origine ; règle d'opacité en ligne dans le
+  `<head>` ; la même avec les images suivantes cachées ; attribut `style` retiré du HTML. On relève le LCP et, à chaque image
+  affichée par le navigateur, l'instant où l'image principale est chargée puis celui où la galerie est à opacité pleine : l'essai
+  d'affichage a montré que le LCP du gabarit d'origine peut ne pas porter sur l'image. Extension Stripe non activée.
+- Témoin positif, à chaque passage : l'opacité (0 ou 1), le nombre d'images affichées et l'attribut `style`, lus à la première
+  image où la galerie existe, sont ceux de la variante, et le carrousel est en place à la fin. Sinon sortie 4, sans résultat.
+- État au 2026-12-22 : série non aboutie en deux essais. Le premier a été refusé (processeur occupé) ; au second, le témoin a lu
+  la galerie au troisième tour de la variante d'origine, avant que le navigateur ait reçu ses quatre images. `lcp.mjs` attend
+  depuis les quatre images avant de lire le témoin ; cette correction n'a pas été rejouée. L'essai d'un passage fait
+  avant (éléments LCP seulement) est dans `brut/elements-bride-…json`.
 
 ## Attendus
 

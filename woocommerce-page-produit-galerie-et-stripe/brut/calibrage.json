@@ -1,0 +1,106 @@
+{
+ "date": "2026-12-22T13:03:43.871Z",
+ "navigateur": "HeadlessChrome/159.0.8154.59",
+ "cible": 460,
+ "taux": 8,
+ "indice": 473.5,
+ "indice_x1": 4018.5,
+ "res": [
+  {
+   "taux": 1,
+   "indice": 4020.5
+  },
+  {
+   "taux": 4,
+   "indice": 960.5
+  },
+  {
+   "taux": 6,
+   "indice": 619.5
+  },
+  {
+   "taux": 7,
+   "indice": 531.5
+  },
+  {
+   "taux": 8,
+   "indice": 467
+  },
+  {
+   "taux": 9,
+   "indice": 411.5
+  },
+  {
+   "taux": 10,
+   "indice": 380.5
+  },
+  {
+   "taux": 12,
+   "indice": 310
+  },
+  {
+   "taux": 1,
+   "indice": 4018.5
+  },
+  {
+   "taux": 4,
+   "indice": 971.5
+  },
+  {
+   "taux": 6,
+   "indice": 649
+  },
+  {
+   "taux": 7,
+   "indice": 546.5
+  },
+  {
+   "taux": 8,
+   "indice": 473.5
+  },
+  {
+   "taux": 9,
+   "indice": 413
+  },
+  {
+   "taux": 10,
+   "indice": 375
+  },
+  {
+   "taux": 12,
+   "indice": 307
+  },
+  {
+   "taux": 1,
+   "indice": 3997
+  },
+  {
+   "taux": 4,
+   "indice": 964.5
+  },
+  {
+   "taux": 6,
+   "indice": 640
+  },
+  {
+   "taux": 7,
+   "indice": 541.5
+  },
+  {
+   "taux": 8,
+   "indice": 474.5
+  },
+  {
+   "taux": 9,
+   "indice": 420.5
+  },
+  {
+   "taux": 10,
+   "indice": 363
+  },
+  {
+   "taux": 12,
+   "indice": 311.5
+  }
+ ]
+}

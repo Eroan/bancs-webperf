@@ -1,0 +1,43 @@
+{
+ "date": "2026-12-22T13:08:13.443Z",
+ "navigateur": "HeadlessChrome/159.0.8154.59",
+ "taux": 8,
+ "note": "essai fonctionnel, un passage par cas ; temps retirés (processeur occupé)",
+ "cas": [
+  {
+   "variante": "origine",
+   "opacite": "0",
+   "candidats": [
+    "NAV",
+    "banc-0-768x768.jpg"
+   ]
+  },
+  {
+   "variante": "css",
+   "opacite": "1",
+   "candidats": [
+    "NAV",
+    "banc-0-768x768.jpg"
+   ]
+  },
+  {
+   "variante": "css2",
+   "opacite": "1",
+   "candidats": [
+    "BUTTON",
+    "H1",
+    "banc-0-768x768.jpg"
+   ]
+  },
+  {
+   "variante": "sans-opacite",
+   "opacite": "1",
+   "candidats": [
+    "BUTTON",
+    "DIV",
+    "NAV",
+    "banc-0-768x768.jpg"
+   ]
+  }
+ ]
+}

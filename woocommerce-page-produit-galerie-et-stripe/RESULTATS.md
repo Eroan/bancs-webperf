@@ -40,6 +40,17 @@ Série `affichage-2026-12-22T11-59.json`, HeadlessChrome/159.0.8154.59, écran d
 | sans zoom, carrousel ni visionneuse | bloqué | 0 | 4 sur 4 | 667 | non | NAV | 0 |
 | sans zoom, carrousel ni visionneuse | exécuté | 1 | 4 sur 4 | 667 | non | IMG banc-0-768x768.jpg | 0 |
 
+## Élément LCP sous bridage
+
+Série `elements-bride-2026-12-22T13-08.json`, HeadlessChrome/159.0.8154.59, réseau 1,6 Mbit/s et 150 ms, processeur ×8, un passage par cas. Éléments seulement : aucun temps, le processeur était occupé.
+
+| Variante | Opacité à la première image | Candidats successifs | Élément retenu |
+|---|---|---|---|
+| origine | 0 | NAV, banc-0-768x768.jpg | banc-0-768x768.jpg |
+| css | 1 | NAV, banc-0-768x768.jpg | banc-0-768x768.jpg |
+| css2 | 1 | BUTTON, H1, banc-0-768x768.jpg | banc-0-768x768.jpg |
+| sans-opacite | 1 | BUTTON, DIV, NAV, banc-0-768x768.jpg | banc-0-768x768.jpg |
+
 ## LCP
 
-Série non jouée : aucun temps publié.
+Aucun temps publié : premier lancement refusé (processeur occupé), second arrêté par le témoin positif (HTML lu avant la fin de la galerie). Abandonné après deux essais.
