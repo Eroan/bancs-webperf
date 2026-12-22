@@ -1,0 +1,11 @@
+sans mu-plugin, reCAPTCHA /contact/ :  1 contact-form-7/includes/css/styles.css 1 contact-form-7/includes/js/index.js 1 contact-form-7/includes/swv/js/index.js 1 recaptcha/api.js 1 recaptcha/index.js 
+sans mu-plugin, reCAPTCHA /temoin/ :  1 contact-form-7/includes/css/styles.css 1 contact-form-7/includes/js/index.js 1 contact-form-7/includes/swv/js/index.js 1 recaptcha/api.js 1 recaptcha/index.js 
+avec mu-plugin, code court /contact/ :  1 contact-form-7/includes/css/styles.css 1 contact-form-7/includes/js/index.js 1 contact-form-7/includes/swv/js/index.js 1 recaptcha/api.js 1 recaptcha/index.js 
+avec mu-plugin, code court /temoin/ : 
+avec mu-plugin, bloc /contact/ :  1 contact-form-7/includes/css/styles.css 1 contact-form-7/includes/js/index.js 1 contact-form-7/includes/swv/js/index.js 1 recaptcha/api.js 1 recaptcha/index.js 
+avec mu-plugin, bloc /temoin/ : 
+avec mu-plugin, Turnstile /contact/ :  1 contact-form-7/includes/css/styles.css 1 contact-form-7/includes/js/index.js 1 contact-form-7/includes/swv/js/index.js 1 turnstile/v0/api.js 
+avec mu-plugin, Turnstile /temoin/ : 
+sans mu-plugin, Turnstile /contact/ :  1 contact-form-7/includes/css/styles.css 1 contact-form-7/includes/js/index.js 1 contact-form-7/includes/swv/js/index.js 1 turnstile/v0/api.js 
+sans mu-plugin, Turnstile /temoin/ :  1 contact-form-7/includes/css/styles.css 1 contact-form-7/includes/js/index.js 1 contact-form-7/includes/swv/js/index.js 1 turnstile/v0/api.js 
+racine REST de l'extension, visiteur : 200

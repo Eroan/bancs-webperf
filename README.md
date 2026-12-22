@@ -117,6 +117,8 @@ qui en tire chaque chiffre.
 | [`mysql-mariadb-disque-plein-memoire/`](mysql-mariadb-disque-plein-memoire/) | MySQL et MariaDB : disque plein, mémoire insuffisante, fichier InnoDB abîmé |
 | [`profileurs-php/`](profileurs-php/) | Excimer, SPX et Xdebug sur PHP-FPM : installation, déclenchement par cookie, sortie |
 | [`ubuntu-serveur-neuf-controles/`](ubuntu-serveur-neuf-controles/) | Ubuntu et Debian neufs : ordre des fragments `sshd_config.d`, mises à jour automatiques |
+| [`formulaires-wordpress/`](formulaires-wordpress/) | Contact Form 7, WPForms Lite, Fluent Forms, Ninja Forms, Formidable Forms, Forminator et SureForms : poids par page, jeton périmé, courriel refusé, API ou `admin-ajax.php` bloqués, événement de succès |
+| [`multilingue-wordpress/`](multilingue-wordpress/) | Polylang, TranslatePress et GTranslate face à un témoin : fichiers et requêtes SQL ajoutés, `Set-Cookie`, adresse propre, `lang` et `hreflang` de la seconde langue |
 
 ## Principes communs
 

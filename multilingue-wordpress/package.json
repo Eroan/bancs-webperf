@@ -1,0 +1,19 @@
+{
+  "name": "banc-multilingue-wordpress",
+  "version": "1.0.0",
+  "description": "Banc : requêtes SQL, poids, cookies et hreflang des extensions multilingues WordPress gratuites",
+  "scripts": {
+    "banc": "bash run.sh"
+  },
+  "license": "MIT",
+  "type": "module",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/Eroan/bancs-webperf.git",
+    "directory": "multilingue-wordpress"
+  },
+  "author": "Eroan Boyer (Agence Web Performance)",
+  "dependencies": {
+    "playwright": "1.65.0"
+  }
+}

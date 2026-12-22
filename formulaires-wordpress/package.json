@@ -1,0 +1,19 @@
+{
+  "name": "banc-formulaires-wordpress",
+  "version": "1.0.0",
+  "description": "Banc : poids et envois dégradés des extensions de formulaires WordPress gratuites",
+  "scripts": {
+    "banc": "bash run.sh"
+  },
+  "license": "MIT",
+  "type": "module",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/Eroan/bancs-webperf.git",
+    "directory": "formulaires-wordpress"
+  },
+  "author": "Eroan Boyer (Agence Web Performance)",
+  "dependencies": {
+    "playwright": "1.65.0"
+  }
+}
