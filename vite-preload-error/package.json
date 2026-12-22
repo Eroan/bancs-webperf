@@ -1,0 +1,11 @@
+{
+  "name": "banc-vite-preload-error",
+  "version": "1.0.0",
+  "private": true,
+  "license": "MIT",
+  "type": "module",
+  "dependencies": {
+    "playwright": "^1.65.0",
+    "vite": "^8.4.5"
+  }
+}

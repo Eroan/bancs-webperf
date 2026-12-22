@@ -1,0 +1,10 @@
+{
+  "name": "banc-en-tete-sens-defilement",
+  "version": "1.0.0",
+  "private": true,
+  "license": "MIT",
+  "type": "module",
+  "dependencies": {
+    "playwright": "1.65.0"
+  }
+}

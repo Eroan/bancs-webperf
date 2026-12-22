@@ -1,0 +1,9 @@
+import json,re
+from collections import Counter
+R=json.load(open('brut/serie.json')); X=R['mesures']; net=lambda s:re.sub(r'http://[\d.:]+/assets/[\w.-]+','<URL>',str(s))
+c=lambda l:" ; ".join(f"`{k}` {n}/{len(l)}" for k,n in Counter(l).items())
+o=["# Résultats : morceau absent après un déploiement (Vite)","",f"Série du {R['date'][:10]}, Vite {R['vite']}, {R['passages']} passages par cas ; "+", ".join(f"{k} {v}" for k,v in R['moteurs'].items())+".",""]
+for m in R['moteurs']:
+  L=lambda k:[x for x in X if x['m']==m and x['cas']==k]
+  o+=[f"## {m}","",f"- JavaScript du morceau en 404 : {c([net(x['resultat']) for x in L('js')])}",f"- événement `vite:preloadError` reçu : {sum(len(x['evenements'])==1 for x in L('js'))}/{len(L('js'))}, charge utile {c([net(x['evenements'][0]) if x['evenements'] else 'aucune' for x in L('js')])}",f"- second `import()` dans la même page, fichier rétabli : {c([net(x['reprise']) for x in L('js')])}",f"- CSS du morceau en 404 : {c([net(x['resultat']) for x in L('css')])}, événement reçu {sum(len(x['evenements'])>0 for x in L('css'))}/{len(L('css'))}",f"- écriture chaînée `import().then(ok, ko)`, JavaScript en 404 : {c([net(x['resultat']) for x in L('chaine-js')])}, événement reçu {sum(len(x['evenements'])>0 for x in L('chaine-js'))}/{len(L('chaine-js'))} ; CSS en 404 : {c([net(x['resultat']) for x in L('chaine-css')])}, événement reçu {sum(len(x['evenements'])>0 for x in L('chaine-css'))}/{len(L('chaine-css'))}",f"- `preventDefault()` seul : l'import rend {c([net(x['resultat']) for x in L('annule')])}",f"- rechargement sans borne, morceau importé au démarrage : pages demandées en 3 s, {min(x['pages'] for x in L('naif'))} au moins, {max(x['pages'] for x in L('naif'))} au plus",f"- rechargement borné (`extrait.js`) : pages demandées {c([x['pages'] for x in L('borne')])}, puis {c([net(x['resultat']) for x in L('borne')])}",""]
+open('RESULTATS.md','w').write("\n".join(o)); print("\n".join(o))

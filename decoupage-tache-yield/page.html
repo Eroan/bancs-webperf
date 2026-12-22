@@ -1,0 +1,19 @@
+<!doctype html><html lang="fr"><meta charset="utf-8"><title>banc-decoupage-tache-yield</title>
+<button id="go" style="width:300px;height:120px">clic</button>
+<script src="/extrait.js"></script>
+<script>
+const travail = (ms) => { const f = performance.now() + ms; while (performance.now() < f); };
+const TACHES = Array.from({ length: 300 }, (_, i) => i), DUREE = 2;
+const viaMinuteur = () => new Promise((r) => setTimeout(r, 0));
+window.__clics = []; window.__longues = [];
+addEventListener('click', (e) => __clics.push(performance.now() - e.timeStamp), true);
+try { new PerformanceObserver((l) => l.getEntries().forEach((e) => __longues.push(Math.round(e.duration)))).observe({ type: 'longtask' }); } catch {}
+const VARIANTES = {
+  bloquant: async () => { for (const t of TACHES) travail(DUREE); },
+  'chaque-yield': async () => { for (const t of TACHES) { travail(DUREE); await yieldToMain(); } },
+  'chaque-minuteur': async () => { for (const t of TACHES) { travail(DUREE); await viaMinuteur(); } },
+  'budget-50': () => parMorceaux(TACHES, () => travail(DUREE), 50),
+  'budget-16': () => parMorceaux(TACHES, () => travail(DUREE), 16),
+};
+window.lancer = (v) => { setTimeout(async () => { window.__fini = null; const t = performance.now(); await VARIANTES[v](); window.__fini = performance.now() - t; }, 0); };
+</script></html>

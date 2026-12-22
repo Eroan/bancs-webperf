@@ -1,0 +1,11 @@
+{
+  "name": "banc-lenis-defilement-lisse",
+  "version": "1.0.0",
+  "private": true,
+  "license": "MIT",
+  "type": "module",
+  "dependencies": {
+    "lenis": "^1.3.32",
+    "playwright": "^1.65.0"
+  }
+}

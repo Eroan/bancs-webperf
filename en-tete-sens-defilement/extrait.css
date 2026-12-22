@@ -1,0 +1,6 @@
+.entete { position: sticky; top: 0; translate: none; }
+.entete.est-masque:not(:has(:focus-visible)) { translate: 0 -100%; }
+@media (prefers-reduced-motion: no-preference) {
+  .entete { transition: translate .25s ease-out; }
+}
+.entete:has(:focus-visible) { transition: none; }   /* sinon le navigateur défile vers l'en-tête encore hors écran */

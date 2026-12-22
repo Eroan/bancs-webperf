@@ -98,6 +98,12 @@ qui en tire chaque chiffre.
 | [`relais-nginx-ancien-serveur/`](relais-nginx-ancien-serveur/) | Relais nginx d'un ancien serveur vers le nouveau pendant une bascule DNS : rôle de chaque ligne (hôte, SNI, adresse du client), une ligne retirée à la fois |
 | [`analyse-statique-extension-wordpress/`](analyse-statique-extension-wordpress/) | Analyse statique d'une extension WordPress : sept défauts plantés, ce que voient PHPCS, PHPStan et Plugin Check |
 | [`nuxt-regles-de-route/`](nuxt-regles-de-route/) | Règles de route de Nuxt sous un serveur Node (`prerender`, `swr`, `isr`, `ssr: false`, `noScripts`) : en-têtes, page gardée ou non, JavaScript référencé, exemples `NuxtImg` et Nuxt Fonts exécutés |
+| [`bundle-imports-cibles/`](bundle-imports-cibles/) | Poids d'un bundle Vite et webpack selon la façon d'importer Lodash, le découpage au clic et la cible de navigateurs donnée à Babel |
+| [`fuite-noeuds-detaches/`](fuite-noeuds-detaches/) | Fenêtre retirée du document : nœuds gardés en mémoire selon ce qui la cite encore (écouteur sur `window`, `setInterval`), libération par `AbortController` |
+| [`decoupage-tache-yield/`](decoupage-tache-yield/) | Découper une tâche longue avec `scheduler.yield()` ou `setTimeout`, après chaque élément ou par budget de 50 ou 16 ms : attente d'un clic et allongement du traitement, trois moteurs |
+| [`en-tete-sens-defilement/`](en-tete-sens-defilement/) | En-tête collant masqué à la descente et rendu à la remontée : décalage, tiroir en `position: fixed`, focus clavier sur un lien masqué, mouvement réduit |
+| [`vite-preload-error/`](vite-preload-error/) | Morceau JavaScript absent après un déploiement (Vite) : message par moteur, événement `vite:preloadError`, second `import()`, boucle de rechargement avec et sans borne |
+| [`lenis-defilement-lisse/`](lenis-defilement-lisse/) | Lenis face au défilement natif : écouteurs non passifs, molette annulée, travail au repos, `position: sticky`, clavier, mouvement réduit |
 
 ## Principes communs
 
