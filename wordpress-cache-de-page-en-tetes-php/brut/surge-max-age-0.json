@@ -1,0 +1,132 @@
+{
+ "article": [
+  {
+   "statut": 200,
+   "x-banc-php": [
+    "present"
+   ],
+   "cache-control": [
+    "max-age=0, no-transform"
+   ],
+   "genere": "1797944877.489409",
+   "marqueurs": [],
+   "content-type": [
+    "text/html; charset=UTF-8"
+   ],
+   "location": null,
+   "autres": {
+    "x-cache": [
+     "bypass"
+    ]
+   }
+  },
+  {
+   "statut": 200,
+   "x-banc-php": [
+    "present"
+   ],
+   "cache-control": [
+    "max-age=0, no-transform"
+   ],
+   "genere": "1797944878.530713",
+   "marqueurs": [],
+   "content-type": [
+    "text/html; charset=UTF-8"
+   ],
+   "location": null,
+   "autres": {
+    "x-cache": [
+     "bypass"
+    ]
+   }
+  },
+  {
+   "statut": 200,
+   "x-banc-php": [
+    "present"
+   ],
+   "cache-control": [
+    "max-age=0, no-transform"
+   ],
+   "genere": "1797944879.570889",
+   "marqueurs": [],
+   "content-type": [
+    "text/html; charset=UTF-8"
+   ],
+   "location": null,
+   "autres": {
+    "x-cache": [
+     "bypass"
+    ]
+   }
+  }
+ ],
+ "redirection": {
+  "statut": 302,
+  "x-banc-php": [
+   "present"
+  ],
+  "cache-control": [
+   "max-age=0, no-transform"
+  ],
+  "genere": null,
+  "marqueurs": [],
+  "content-type": [
+   "text/html; charset=UTF-8"
+  ],
+  "location": [
+   "http://banc.test/redirige/"
+  ],
+  "autres": {
+   "x-cache": [
+    "bypass"
+   ]
+  }
+ },
+ "plan": {
+  "premier_x-banc-php": [
+   "present"
+  ],
+  "second": {
+   "statut": 200,
+   "x-banc-php": [
+    "present"
+   ],
+   "cache-control": [
+    "max-age=0, no-transform"
+   ],
+   "genere": null,
+   "marqueurs": [],
+   "content-type": [
+    "application/xml; charset=UTF-8"
+   ],
+   "location": null,
+   "autres": {
+    "x-cache": [
+     "bypass"
+    ]
+   }
+  }
+ },
+ "accept_etoile_servi_par_le_cache": false,
+ "connecte": {
+  "statut": 200,
+  "x-banc-php": [
+   "present"
+  ],
+  "cache-control": [
+   "max-age=0, no-transform"
+  ],
+  "genere": "1797944883.809715",
+  "marqueurs": [],
+  "content-type": [
+   "text/html; charset=UTF-8"
+  ],
+  "location": null,
+  "autres": {
+   "x-cache": [
+    "bypass"
+   ]
+  }
+ }
+}

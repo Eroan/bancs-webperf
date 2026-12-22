@@ -1,0 +1,11 @@
+{
+  "name": "banc-cls-hadrecentinput-emulation-mobile",
+  "version": "1.0.0",
+  "description": "Banc : décalages de mise en page marqués hadRecentInput sans aucun geste sous émulation mobile de Chrome",
+  "scripts": { "banc": "bash run.sh" },
+  "license": "MIT",
+  "type": "module",
+  "repository": { "type": "git", "url": "https://github.com/Eroan/bancs-webperf.git", "directory": "cls-hadrecentinput-emulation-mobile" },
+  "author": "Eroan Boyer (Agence Web Performance)",
+  "dependencies": { "playwright": "1.65.0" }
+}

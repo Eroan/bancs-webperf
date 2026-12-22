@@ -1,0 +1,456 @@
+{
+ "nonce": true,
+ "statut_envoi": 200,
+ "facile_avant": [
+  {
+   "nom": "wp_cache_easy_on",
+   "valeur": "1",
+   "type": "radio",
+   "coché": false
+  },
+  {
+   "nom": "wp_cache_easy_on",
+   "valeur": "0",
+   "type": "radio",
+   "coché": true
+  }
+ ],
+ "facile_apres": [
+  {
+   "nom": "wp_cache_easy_on",
+   "valeur": "1",
+   "type": "radio",
+   "coché": true
+  },
+  {
+   "nom": "wp_cache_easy_on",
+   "valeur": "0",
+   "type": "radio",
+   "coché": false
+  }
+ ],
+ "reglages_avant": [
+  {
+   "nom": "wp_cache_enabled",
+   "valeur": "1",
+   "type": "checkbox",
+   "coché": false
+  },
+  {
+   "nom": "wp_cache_mod_rewrite",
+   "valeur": "0",
+   "type": "radio",
+   "coché": true
+  },
+  {
+   "nom": "wp_cache_mod_rewrite",
+   "valeur": "1",
+   "type": "radio",
+   "coché": false
+  },
+  {
+   "nom": "wp_cache_not_logged_in",
+   "valeur": "0",
+   "type": "radio",
+   "coché": true
+  },
+  {
+   "nom": "wp_cache_not_logged_in",
+   "valeur": "1",
+   "type": "radio",
+   "coché": false
+  },
+  {
+   "nom": "wp_cache_not_logged_in",
+   "valeur": "2",
+   "type": "radio",
+   "coché": false
+  },
+  {
+   "nom": "wp_cache_no_cache_for_get",
+   "valeur": "1",
+   "type": "checkbox",
+   "coché": false
+  },
+  {
+   "nom": "cache_compression",
+   "valeur": "1",
+   "type": "checkbox",
+   "coché": false
+  },
+  {
+   "nom": "cache_rebuild_files",
+   "valeur": "1",
+   "type": "checkbox",
+   "coché": true
+  },
+  {
+   "nom": "wpsc_save_headers",
+   "valeur": "1",
+   "type": "checkbox",
+   "coché": false
+  },
+  {
+   "nom": "wp_supercache_304",
+   "valeur": "1",
+   "type": "checkbox",
+   "coché": false
+  },
+  {
+   "nom": "wp_cache_make_known_anon",
+   "valeur": "1",
+   "type": "checkbox",
+   "coché": false
+  },
+  {
+   "nom": "wp_cache_mfunc_enabled",
+   "valeur": "1",
+   "type": "checkbox",
+   "coché": false
+  },
+  {
+   "nom": "wp_cache_mobile_enabled",
+   "valeur": "1",
+   "type": "checkbox",
+   "coché": false
+  },
+  {
+   "nom": "wp_cache_disable_utf8",
+   "valeur": "1",
+   "type": "checkbox",
+   "coché": false
+  },
+  {
+   "nom": "wp_cache_clear_on_post_edit",
+   "valeur": "1",
+   "type": "checkbox",
+   "coché": false
+  },
+  {
+   "nom": "wp_cache_front_page_checks",
+   "valeur": "1",
+   "type": "checkbox",
+   "coché": false
+  },
+  {
+   "nom": "wp_cache_refresh_single_only",
+   "valeur": "1",
+   "type": "checkbox",
+   "coché": false
+  },
+  {
+   "nom": "wp_supercache_cache_list",
+   "valeur": "1",
+   "type": "checkbox",
+   "coché": false
+  },
+  {
+   "nom": "wp_cache_mutex_disabled",
+   "valeur": "0",
+   "type": "checkbox",
+   "coché": false
+  },
+  {
+   "nom": "wp_super_cache_late_init",
+   "valeur": "1",
+   "type": "checkbox",
+   "coché": false
+  },
+  {
+   "nom": "cache_schedule_type",
+   "valeur": "interval",
+   "type": "radio",
+   "coché": true
+  },
+  {
+   "nom": "cache_schedule_type",
+   "valeur": "time",
+   "type": "radio",
+   "coché": false
+  },
+  {
+   "nom": "cache_gc_email_me",
+   "valeur": null,
+   "type": "checkbox",
+   "coché": false
+  },
+  {
+   "nom": "wp_cache_pages[single]",
+   "valeur": "1",
+   "type": "checkbox",
+   "coché": false
+  },
+  {
+   "nom": "wp_cache_pages[pages]",
+   "valeur": "1",
+   "type": "checkbox",
+   "coché": false
+  },
+  {
+   "nom": "wp_cache_pages[frontpage]",
+   "valeur": "1",
+   "type": "checkbox",
+   "coché": false
+  },
+  {
+   "nom": "wp_cache_pages[home]",
+   "valeur": "1",
+   "type": "checkbox",
+   "coché": false
+  },
+  {
+   "nom": "wp_cache_pages[archives]",
+   "valeur": "1",
+   "type": "checkbox",
+   "coché": false
+  },
+  {
+   "nom": "wp_cache_pages[tag]",
+   "valeur": "1",
+   "type": "checkbox",
+   "coché": false
+  },
+  {
+   "nom": "wp_cache_pages[category]",
+   "valeur": "1",
+   "type": "checkbox",
+   "coché": false
+  },
+  {
+   "nom": "wp_cache_pages[feed]",
+   "valeur": "1",
+   "type": "checkbox",
+   "coché": false
+  },
+  {
+   "nom": "wp_cache_pages[search]",
+   "valeur": "1",
+   "type": "checkbox",
+   "coché": false
+  },
+  {
+   "nom": "wp_cache_pages[author]",
+   "valeur": "1",
+   "type": "checkbox",
+   "coché": false
+  },
+  {
+   "nom": "wpsc_ignore_tracking_parameters",
+   "valeur": "1",
+   "type": "checkbox",
+   "coché": false
+  }
+ ],
+ "reglages_apres": [
+  {
+   "nom": "wp_cache_enabled",
+   "valeur": "1",
+   "type": "checkbox",
+   "coché": true
+  },
+  {
+   "nom": "wp_cache_mod_rewrite",
+   "valeur": "0",
+   "type": "radio",
+   "coché": true
+  },
+  {
+   "nom": "wp_cache_mod_rewrite",
+   "valeur": "1",
+   "type": "radio",
+   "coché": false
+  },
+  {
+   "nom": "wp_cache_not_logged_in",
+   "valeur": "0",
+   "type": "radio",
+   "coché": false
+  },
+  {
+   "nom": "wp_cache_not_logged_in",
+   "valeur": "1",
+   "type": "radio",
+   "coché": false
+  },
+  {
+   "nom": "wp_cache_not_logged_in",
+   "valeur": "2",
+   "type": "radio",
+   "coché": true
+  },
+  {
+   "nom": "wp_cache_no_cache_for_get",
+   "valeur": "1",
+   "type": "checkbox",
+   "coché": false
+  },
+  {
+   "nom": "cache_compression",
+   "valeur": "1",
+   "type": "checkbox",
+   "coché": false
+  },
+  {
+   "nom": "cache_rebuild_files",
+   "valeur": "1",
+   "type": "checkbox",
+   "coché": true
+  },
+  {
+   "nom": "wpsc_save_headers",
+   "valeur": "1",
+   "type": "checkbox",
+   "coché": false
+  },
+  {
+   "nom": "wp_supercache_304",
+   "valeur": "1",
+   "type": "checkbox",
+   "coché": false
+  },
+  {
+   "nom": "wp_cache_make_known_anon",
+   "valeur": "1",
+   "type": "checkbox",
+   "coché": false
+  },
+  {
+   "nom": "wp_cache_mfunc_enabled",
+   "valeur": "1",
+   "type": "checkbox",
+   "coché": false
+  },
+  {
+   "nom": "wp_cache_mobile_enabled",
+   "valeur": "1",
+   "type": "checkbox",
+   "coché": false
+  },
+  {
+   "nom": "wp_cache_disable_utf8",
+   "valeur": "1",
+   "type": "checkbox",
+   "coché": false
+  },
+  {
+   "nom": "wp_cache_clear_on_post_edit",
+   "valeur": "1",
+   "type": "checkbox",
+   "coché": false
+  },
+  {
+   "nom": "wp_cache_front_page_checks",
+   "valeur": "1",
+   "type": "checkbox",
+   "coché": false
+  },
+  {
+   "nom": "wp_cache_refresh_single_only",
+   "valeur": "1",
+   "type": "checkbox",
+   "coché": false
+  },
+  {
+   "nom": "wp_supercache_cache_list",
+   "valeur": "1",
+   "type": "checkbox",
+   "coché": false
+  },
+  {
+   "nom": "wp_cache_mutex_disabled",
+   "valeur": "0",
+   "type": "checkbox",
+   "coché": false
+  },
+  {
+   "nom": "wp_super_cache_late_init",
+   "valeur": "1",
+   "type": "checkbox",
+   "coché": false
+  },
+  {
+   "nom": "cache_schedule_type",
+   "valeur": "interval",
+   "type": "radio",
+   "coché": true
+  },
+  {
+   "nom": "cache_schedule_type",
+   "valeur": "time",
+   "type": "radio",
+   "coché": false
+  },
+  {
+   "nom": "cache_gc_email_me",
+   "valeur": null,
+   "type": "checkbox",
+   "coché": false
+  },
+  {
+   "nom": "wp_cache_pages[single]",
+   "valeur": "1",
+   "type": "checkbox",
+   "coché": false
+  },
+  {
+   "nom": "wp_cache_pages[pages]",
+   "valeur": "1",
+   "type": "checkbox",
+   "coché": false
+  },
+  {
+   "nom": "wp_cache_pages[frontpage]",
+   "valeur": "1",
+   "type": "checkbox",
+   "coché": false
+  },
+  {
+   "nom": "wp_cache_pages[home]",
+   "valeur": "1",
+   "type": "checkbox",
+   "coché": false
+  },
+  {
+   "nom": "wp_cache_pages[archives]",
+   "valeur": "1",
+   "type": "checkbox",
+   "coché": false
+  },
+  {
+   "nom": "wp_cache_pages[tag]",
+   "valeur": "1",
+   "type": "checkbox",
+   "coché": false
+  },
+  {
+   "nom": "wp_cache_pages[category]",
+   "valeur": "1",
+   "type": "checkbox",
+   "coché": false
+  },
+  {
+   "nom": "wp_cache_pages[feed]",
+   "valeur": "1",
+   "type": "checkbox",
+   "coché": false
+  },
+  {
+   "nom": "wp_cache_pages[search]",
+   "valeur": "1",
+   "type": "checkbox",
+   "coché": false
+  },
+  {
+   "nom": "wp_cache_pages[author]",
+   "valeur": "1",
+   "type": "checkbox",
+   "coché": false
+  },
+  {
+   "nom": "wpsc_ignore_tracking_parameters",
+   "valeur": "1",
+   "type": "checkbox",
+   "coché": false
+  }
+ ]
+}

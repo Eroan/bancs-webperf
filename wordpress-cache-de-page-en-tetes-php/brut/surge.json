@@ -1,0 +1,132 @@
+{
+ "article": [
+  {
+   "statut": 200,
+   "x-banc-php": [
+    "present"
+   ],
+   "cache-control": [
+    "no-transform"
+   ],
+   "genere": "1797944870.971662",
+   "marqueurs": [],
+   "content-type": [
+    "text/html; charset=UTF-8"
+   ],
+   "location": null,
+   "autres": {
+    "x-cache": [
+     "miss"
+    ]
+   }
+  },
+  {
+   "statut": 200,
+   "x-banc-php": [
+    "present"
+   ],
+   "cache-control": [
+    "no-transform"
+   ],
+   "genere": "1797944870.971662",
+   "marqueurs": [],
+   "content-type": [
+    "text/html; charset=UTF-8"
+   ],
+   "location": null,
+   "autres": {
+    "x-cache": [
+     "hit"
+    ]
+   }
+  },
+  {
+   "statut": 200,
+   "x-banc-php": [
+    "present"
+   ],
+   "cache-control": [
+    "no-transform"
+   ],
+   "genere": "1797944870.971662",
+   "marqueurs": [],
+   "content-type": [
+    "text/html; charset=UTF-8"
+   ],
+   "location": null,
+   "autres": {
+    "x-cache": [
+     "hit"
+    ]
+   }
+  }
+ ],
+ "redirection": {
+  "statut": 302,
+  "x-banc-php": [
+   "present"
+  ],
+  "cache-control": [
+   "no-transform"
+  ],
+  "genere": null,
+  "marqueurs": [],
+  "content-type": [
+   "text/html; charset=UTF-8"
+  ],
+  "location": [
+   "http://banc.test/redirige/"
+  ],
+  "autres": {
+   "x-cache": [
+    "miss"
+   ]
+  }
+ },
+ "plan": {
+  "premier_x-banc-php": [
+   "present"
+  ],
+  "second": {
+   "statut": 200,
+   "x-banc-php": [
+    "present"
+   ],
+   "cache-control": [
+    "no-transform"
+   ],
+   "genere": null,
+   "marqueurs": [],
+   "content-type": [
+    "application/xml; charset=UTF-8"
+   ],
+   "location": null,
+   "autres": {
+    "x-cache": [
+     "hit"
+    ]
+   }
+  }
+ },
+ "accept_etoile_servi_par_le_cache": true,
+ "connecte": {
+  "statut": 200,
+  "x-banc-php": [
+   "present"
+  ],
+  "cache-control": [
+   "no-transform"
+  ],
+  "genere": "1797944877.396127",
+  "marqueurs": [],
+  "content-type": [
+   "text/html; charset=UTF-8"
+  ],
+  "location": null,
+  "autres": {
+   "x-cache": [
+    "miss"
+   ]
+  }
+ }
+}

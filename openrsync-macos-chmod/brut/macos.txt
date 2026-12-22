@@ -1,0 +1,13 @@
+openrsync: protocol version 29
+-rt|aucun|0|600|700|
+-rt|D755,F644|1|absent|absent|rsync: --chmod=D755,F644: invalid argument
+-rt|755|1|absent|absent|rsync: --chmod=755: invalid argument
+-rt|Du=rwx,Dgo=rx,Fu=rw,Fgo=r|0|600|700|
+-rt|u=rwX,go=rX|0|600|700|
+-rt|go+r|0|600|700|
+-a|aucun|0|600|700|
+-a|D755,F644|1|absent|absent|rsync: --chmod=D755,F644: invalid argument
+-a|755|1|absent|absent|rsync: --chmod=755: invalid argument
+-a|Du=rwx,Dgo=rx,Fu=rw,Fgo=r|0|600|700|
+-a|u=rwX,go=rX|0|600|700|
+-a|go+r|0|600|700|

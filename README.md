@@ -127,6 +127,12 @@ qui en tire chaque chiffre.
 | [`regle-universelle-css/`](regle-universelle-css/) | Coût d'un reset et de `box-sizing` posés sur `*` dans un recalcul de 20 000 éléments, trois moteurs |
 | [`rank-math-redirections-et-journal-404/`](rank-math-redirections-et-journal-404/) | Rank Math 1.0.285 : coût de 0, 500 et 5 000 redirections par page, journal des 404 vidé, cache du sitemap et activation par WP-CLI |
 | [`wordpress-acces-connexion-2fa-sels/`](wordpress-acces-connexion-2fa-sels/) | Accès à un site WordPress : second facteur et ses contournements, `system.multicall`, limitation des essais, fail2ban, rotation des sels, retrait de Wordfence, code d'extension, scanners |
+| [`cls-hadrecentinput-emulation-mobile/`](cls-hadrecentinput-emulation-mobile/) | Pourquoi un décalage provoqué sans aucun geste sort-il avec `hadRecentInput` sous émulation mobile ? |
+| [`wordpress-cache-de-page-en-tetes-php/`](wordpress-cache-de-page-en-tetes-php/) | Que deviennent les en-têtes et les redirections posés en PHP quand un cache de page WordPress répond ? |
+| [`sql-delai-par-requete-mysql-mariadb/`](sql-delai-par-requete-mysql-mariadb/) | Quelle écriture borne la durée d'une requête sous MySQL et sous MariaDB, et laquelle est ignorée sans erreur ? |
+| [`opcache-file-update-protection/`](opcache-file-update-protection/) | Un fichier PHP tout juste écrit entre-t-il dans OPcache, et que rend une sonde quand les fonctions d'état sont interdites ? |
+| [`hono-cache-middleware-et-next/`](hono-cache-middleware-et-next/) | Un middleware de cache Hono qui appelle `next()` après un succès interroge-t-il encore l'origine ? |
+| [`openrsync-macos-chmod/`](openrsync-macos-chmod/) | Que fait `rsync --chmod` avec l'openrsync livré par macOS, face au rsync de Debian ? |
 
 ## Principes communs
 

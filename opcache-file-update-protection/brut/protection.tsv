@@ -1,0 +1,6 @@
+2	fichier de moins de 2 s, après 5 requêtes	{"en_cache":false,"lectures_servies":0,"protection":"2"}
+2	même fichier, 3 s plus tard, après 5 autres requêtes	{"en_cache":true,"lectures_servies":4,"protection":"2"}
+2	fichier neuf à date de modification ancienne (rsync -t, archive), après 5 requêtes	{"en_cache":true,"lectures_servies":4,"protection":"2"}
+0	fichier de moins de 2 s, après 5 requêtes	{"en_cache":true,"lectures_servies":4,"protection":"0"}
+0	même fichier, 3 s plus tard, après 5 autres requêtes	{"en_cache":true,"lectures_servies":9,"protection":"0"}
+0	fichier neuf à date de modification ancienne (rsync -t, archive), après 5 requêtes	{"en_cache":true,"lectures_servies":4,"protection":"0"}

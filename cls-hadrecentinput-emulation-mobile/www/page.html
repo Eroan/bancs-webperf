@@ -1,0 +1,12 @@
+<!doctype html><html lang="fr"><head><meta charset="utf-8"><title>Banc</title>
+<script>
+const q=new URLSearchParams(location.search);
+document.write('<meta name="viewport" content="width=device-width, initial-scale=1'+(q.get('min')?', minimum-scale=1':'')+'">');
+window.R={fcp:0,shifts:[]};
+new PerformanceObserver(l=>{for(const e of l.getEntries())R.shifts.push({t:e.startTime,v:e.value,h:e.hadRecentInput})}).observe({type:'layout-shift',buffered:true});
+const decaler=()=>{const d=document.createElement('div');d.style.cssText='height:300px;background:#cde';document.getElementById('haut').append(d)};
+new PerformanceObserver(l=>{for(const e of l.getEntries())if(e.name==='first-contentful-paint'&&!R.fcp){R.fcp=e.startTime;
+ const delai=+q.get('d'),base=q.get('deborde')?2000:0;
+ if(base)setTimeout(()=>{const x=document.createElement('div');x.style.cssText='position:absolute;top:0;left:0;height:1px;width:200vw;background:red';document.body.append(x);R.w=[innerWidth,visualViewport.scale]},base-(performance.now()-R.fcp));
+ setTimeout(decaler,base+delai-(performance.now()-R.fcp));}}).observe({type:'paint',buffered:true});
+</script></head><body style="margin:0"><div id="haut"></div><p style="height:400px;background:#eee;margin:0">Contenu qui se décale</p></body></html>

@@ -1,0 +1,112 @@
+{
+ "article": [
+  {
+   "statut": 200,
+   "x-banc-php": [
+    "present"
+   ],
+   "cache-control": [
+    "no-transform"
+   ],
+   "genere": "1797944857.495561",
+   "marqueurs": [],
+   "content-type": [
+    "text/html; charset=UTF-8"
+   ],
+   "location": null,
+   "autres": {}
+  },
+  {
+   "statut": 200,
+   "x-banc-php": null,
+   "cache-control": null,
+   "genere": "1797944857.495561",
+   "marqueurs": [
+    "<!-- Cache Enabler by KeyCDN @ Tue, 22 Dec 2026 13:07:37 GMT (http-index.html) -->"
+   ],
+   "content-type": [
+    "text/html; charset=UTF-8"
+   ],
+   "location": null,
+   "autres": {
+    "x-cache-handler": [
+     "cache-enabler-engine"
+    ]
+   }
+  },
+  {
+   "statut": 200,
+   "x-banc-php": null,
+   "cache-control": null,
+   "genere": "1797944857.495561",
+   "marqueurs": [
+    "<!-- Cache Enabler by KeyCDN @ Tue, 22 Dec 2026 13:07:37 GMT (http-index.html) -->"
+   ],
+   "content-type": [
+    "text/html; charset=UTF-8"
+   ],
+   "location": null,
+   "autres": {
+    "x-cache-handler": [
+     "cache-enabler-engine"
+    ]
+   }
+  }
+ ],
+ "redirection": {
+  "statut": 200,
+  "x-banc-php": null,
+  "cache-control": null,
+  "genere": "1797944857.495561",
+  "marqueurs": [
+   "<!-- Cache Enabler by KeyCDN @ Tue, 22 Dec 2026 13:07:37 GMT (http-index.html) -->"
+  ],
+  "content-type": [
+   "text/html; charset=UTF-8"
+  ],
+  "location": null,
+  "autres": {
+   "x-cache-handler": [
+    "cache-enabler-engine"
+   ]
+  }
+ },
+ "plan": {
+  "premier_x-banc-php": [
+   "present"
+  ],
+  "second": {
+   "statut": 200,
+   "x-banc-php": [
+    "present"
+   ],
+   "cache-control": [
+    "no-transform"
+   ],
+   "genere": null,
+   "marqueurs": [],
+   "content-type": [
+    "application/xml; charset=UTF-8"
+   ],
+   "location": null,
+   "autres": {}
+  }
+ },
+ "accept_etoile_servi_par_le_cache": false,
+ "connecte": {
+  "statut": 200,
+  "x-banc-php": [
+   "present"
+  ],
+  "cache-control": [
+   "no-transform"
+  ],
+  "genere": "1797944863.834226",
+  "marqueurs": [],
+  "content-type": [
+   "text/html; charset=UTF-8"
+  ],
+  "location": null,
+  "autres": {}
+ }
+}

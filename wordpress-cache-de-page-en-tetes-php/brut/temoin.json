@@ -1,0 +1,108 @@
+{
+ "article": [
+  {
+   "statut": 200,
+   "x-banc-php": [
+    "present"
+   ],
+   "cache-control": [
+    "no-transform"
+   ],
+   "genere": "1797944847.844001",
+   "marqueurs": [],
+   "content-type": [
+    "text/html; charset=UTF-8"
+   ],
+   "location": null,
+   "autres": {}
+  },
+  {
+   "statut": 200,
+   "x-banc-php": [
+    "present"
+   ],
+   "cache-control": [
+    "no-transform"
+   ],
+   "genere": "1797944848.892070",
+   "marqueurs": [],
+   "content-type": [
+    "text/html; charset=UTF-8"
+   ],
+   "location": null,
+   "autres": {}
+  },
+  {
+   "statut": 200,
+   "x-banc-php": [
+    "present"
+   ],
+   "cache-control": [
+    "no-transform"
+   ],
+   "genere": "1797944849.928985",
+   "marqueurs": [],
+   "content-type": [
+    "text/html; charset=UTF-8"
+   ],
+   "location": null,
+   "autres": {}
+  }
+ ],
+ "redirection": {
+  "statut": 302,
+  "x-banc-php": [
+   "present"
+  ],
+  "cache-control": [
+   "no-transform"
+  ],
+  "genere": null,
+  "marqueurs": [],
+  "content-type": [
+   "text/html; charset=UTF-8"
+  ],
+  "location": [
+   "http://banc.test/redirige/"
+  ],
+  "autres": {}
+ },
+ "plan": {
+  "premier_x-banc-php": [
+   "present"
+  ],
+  "second": {
+   "statut": 200,
+   "x-banc-php": [
+    "present"
+   ],
+   "cache-control": [
+    "no-transform"
+   ],
+   "genere": null,
+   "marqueurs": [],
+   "content-type": [
+    "application/xml; charset=UTF-8"
+   ],
+   "location": null,
+   "autres": {}
+  }
+ },
+ "accept_etoile_servi_par_le_cache": false,
+ "connecte": {
+  "statut": 200,
+  "x-banc-php": [
+   "present"
+  ],
+  "cache-control": [
+   "no-transform"
+  ],
+  "genere": "1797944854.219673",
+  "marqueurs": [],
+  "content-type": [
+   "text/html; charset=UTF-8"
+  ],
+  "location": null,
+  "autres": {}
+ }
+}

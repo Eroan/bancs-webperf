@@ -1,0 +1,6 @@
+16:$cache_enabled = true;
+17:$super_cache_enabled = true;
+18:$cache_max_time = 1800;
+80:$wp_cache_not_logged_in = 2;
+88:$wp_cache_mod_rewrite = 0;
+105:$wpsc_save_headers = 0;

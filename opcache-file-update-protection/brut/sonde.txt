@@ -1,0 +1,16 @@
+### ordinaire
+opcache.enable             : 1
+mémoire utilisée           : 8.6 Mo
+scripts / hits / misses    : 1 / 1 / 1
+
+### fonctions d'état interdites
+opcache.enable             : 1
+extension chargée          : oui
+disable_functions          : opcache_get_status, opcache_get_configuration
+mémoire / fichiers réglés  : 128 / 10000
+cette sonde est en cache   : oui (OPcache tourne)
+
+### OPcache éteint
+opcache.enable             : 0
+OPcache ne tourne pas dans ce PHP
+

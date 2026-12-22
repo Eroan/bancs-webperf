@@ -1,0 +1,22 @@
+{
+ "sans path": {
+  "link": 1,
+  "en_ligne": 0,
+  "filtres": "src:1 tag:1"
+ },
+ "avec path": {
+  "link": 0,
+  "en_ligne": 1,
+  "filtres": "src:0 tag:0"
+ },
+ "sans path, filtre qui la retire": {
+  "link": 0,
+  "en_ligne": 0,
+  "filtres": "src:1 tag:0"
+ },
+ "avec path, filtre qui la retire": {
+  "link": 0,
+  "en_ligne": 1,
+  "filtres": "src:0 tag:0"
+ }
+}

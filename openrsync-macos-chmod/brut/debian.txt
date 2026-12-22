@@ -1,0 +1,13 @@
+rsync  version 3.5.0  protocol version 32
+-rt|aucun|0|600|700|
+-rt|D755,F644|0|644|755|
+-rt|755|0|755|755|
+-rt|Du=rwx,Dgo=rx,Fu=rw,Fgo=r|0|644|755|
+-rt|u=rwX,go=rX|0|644|755|
+-rt|go+r|0|644|744|
+-a|aucun|0|600|700|
+-a|D755,F644|0|644|755|
+-a|755|0|755|755|
+-a|Du=rwx,Dgo=rx,Fu=rw,Fgo=r|0|644|755|
+-a|u=rwX,go=rX|0|644|755|
+-a|go+r|0|644|744|
