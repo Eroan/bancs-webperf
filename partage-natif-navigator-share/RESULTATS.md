@@ -2,7 +2,7 @@
 
 Série : `serie-2026-12-22T17-48.json`. axe-core 4.14.1. chrome 159.0.8154.113, firefox 159.0, webkit 27.2.
 
-`natif`, `copier`, `champ` : le bouton ou le champ est visible. `selection` : texte sélectionné dans le champ.
+`natif`, `copier`, `champ` : le bouton ou le champ est visible. `selection` : texte sélectionné dans le champ. `sans_geste` : `share()` appelé au chargement ; `geste_perime` : 8 secondes après le clic.
 
 | Relevé | chrome | firefox | webkit |
 |---|---|---|---|

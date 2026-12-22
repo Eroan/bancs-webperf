@@ -9,7 +9,7 @@ def f(v):
     if isinstance(v, dict): return ', '.join(f'{k} {f(x)}' for k, x in v.items())
     return f'`{v}`' if v != '' else 'vide'
 L = ['# Résultats : bouton de partage natif, copie et repli', '', f"Série : `{os.path.basename(sys.argv[1])}`. axe-core 4.14.1. " + ', '.join(f"{m['moteur']} {m['version']}" for m in M) + '.', '',
-     '`natif`, `copier`, `champ` : le bouton ou le champ est visible. `selection` : texte sélectionné dans le champ.', '',
+     '`natif`, `copier`, `champ` : le bouton ou le champ est visible. `selection` : texte sélectionné dans le champ. `sans_geste` : `share()` appelé au chargement ; `geste_perime` : 8 secondes après le clic.', '',
      '| Relevé | ' + ' | '.join(m['moteur'] for m in M) + ' |', '|---' * (len(M) + 1) + '|']
 for k in [k for k in M[0] if k not in ('moteur', 'version')]:
     L.append(f'| {k} | ' + ' | '.join(f(m[k]).replace('|', '\\|') for m in M) + ' |')
