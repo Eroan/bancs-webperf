@@ -1,0 +1,16 @@
+### drupal:12.0.1-php8.5-apache et drush 15.0.0-rc1
+./composer.json has been updated
+Running composer update drush/drush
+Loading composer repositories with package information
+Updating dependencies
+Your requirements could not be resolved to an installable set of packages.
+
+  Problem 1
+    - Root composer.json requires drush/drush 15.0.0-rc1 -> satisfiable by drush/drush[15.0.0-rc1].
+    - chi-teck/drupal-code-generator[3.6.0, ..., 3.6.1] require symfony/console ^6.3 -> found symfony/console[v6.3.0, ..., v6.4.51] but the package is fixed to v8.2.2 (lock file version) by a partial update and that version does not match. Make sure you list it as an argument for the update command.
+    - chi-teck/drupal-code-generator[4.0.0, ..., 4.2.0] require symfony/console ^7.1 -> found symfony/console[v7.1.0, ..., v7.4.27] but the package is fixed to v8.2.2 (lock file version) by a partial update and that version does not match. Make sure you list it as an argument for the update command.
+    - drush/drush 15.0.0-rc1 requires chi-teck/drupal-code-generator ^3.6 || ^4@dev -> satisfiable by chi-teck/drupal-code-generator[3.6.0, 3.6.1, 4.0.0, 4.1.0, 4.2.0].
+
+Use the option --with-all-dependencies (-W) to allow upgrades, downgrades and removals for packages currently locked to specific versions.
+
+Installation failed, reverting ./composer.json and ./composer.lock to their original content.

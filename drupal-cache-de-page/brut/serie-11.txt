@@ -1,0 +1,293 @@
+### versions
+drupal-version: 11.5.1
+drush-version: 13.8.1.0
+php-version: 8.4.29
+
+### réglages de sortie d'usine
+_core:
+  default_config_hash: wGvJj14l_owd0ghDskKv-kXAVLZpga6dnGsPwBgxYBs
+cache:
+  page:
+    max_age: 0
+css:
+  preprocess: true
+  compress: true
+fast_404:
+  enabled: true
+  paths: '/\.(?:txt|png|gif|jpe?g|css|js|ico|swf|flv|cgi|bat|pl|dll|exe|asp)$/i'
+  exclude_paths: '/\/(?:styles|imagecache)\//'
+  html: '<!DOCTYPE html><html><head><title>404 Not Found</title></head><body><h1>Not Found</h1><p>The requested URL "@path" was not found on this server.</p></body></html>'
+js:
+  preprocess: true
+  compress: true
+
+modules actifs parmi ceux du cache :
+automated_cron
+big_pipe
+dynamic_page_cache
+page_cache
+nœud créé : 1
+### T0 : page anonyme, réglages d'usine (nœud 1)
+ [success] Cache rebuild complete.
+1re lecture
+HTTP/1.1 200 OK
+Cache-Control: must-revalidate, no-cache, private
+X-Drupal-Dynamic-Cache: MISS
+Expires: Sun, 19 Nov 1978 05:00:00 GMT
+X-Generator: Drupal 11 (https://www.drupal.org)
+X-Drupal-Cache: MISS
+Vary: Accept-Encoding
+2e lecture
+HTTP/1.1 200 OK
+Cache-Control: must-revalidate, no-cache, private
+X-Drupal-Dynamic-Cache: MISS
+Expires: Sun, 19 Nov 1978 05:00:00 GMT
+X-Generator: Drupal 11 (https://www.drupal.org)
+X-Drupal-Cache: HIT
+Vary: Accept-Encoding
+autre URL (?utm_source=a)
+X-Drupal-Cache: MISS
+### T1 : durée navigateur et proxy à 900 s
+valeur en base : 
+page déjà en cache :
+HTTP/1.1 200 OK
+Cache-Control: must-revalidate, no-cache, private
+X-Drupal-Dynamic-Cache: MISS
+Expires: Sun, 19 Nov 1978 05:00:00 GMT
+X-Generator: Drupal 11 (https://www.drupal.org)
+X-Drupal-Cache: HIT
+Vary: Accept-Encoding
+après cache:rebuild :
+HTTP/1.1 200 OK
+Cache-Control: max-age=900, public
+X-Drupal-Dynamic-Cache: MISS
+Expires: Sun, 19 Nov 1978 05:00:00 GMT
+Last-Modified: Tue, 22 Dec 2026 12:06:16 GMT
+ETag: "1797941176"
+Vary: Cookie,Accept-Encoding
+X-Generator: Drupal 11 (https://www.drupal.org)
+X-Drupal-Cache: HIT
+If-None-Match :
+HTTP/1.1 200 OK
+### T2 : TTFB médian de 21 lectures (s)
+Page Cache HIT :
+0.008597
+ [success] Successfully uninstalled: page_cache
+X-Drupal-Dynamic-Cache: HIT
+Dynamic Page Cache seul :
+0.019992
+ [success] Successfully uninstalled: big_pipe, dynamic_page_cache
+ni l'un ni l'autre (cache de rendu gardé) :
+0.023556
+ [success] Module big_pipe has been installed.
+### T3 : nœud modifié par l'API des entités
+liste /node : HTTP 404, titre d'origine 0
+avant :
+X-Drupal-Cache: HIT
+X-Drupal-Cache: HIT
+après :
+X-Drupal-Cache: MISS
+lignes avec le nouveau titre : page 2, liste 0
+écriture directe en base :
+nouveau titre : 0
+ [success] Invalidated tag(s): node:1.
+après cache:tags node:1 : 0
+ [success] Cache rebuild complete.
+après cache:rebuild : 2
+### T4 : utilisateur connecté
+HTTP/1.1 200 OK
+Cache-Control: must-revalidate, no-cache, private
+X-Drupal-Dynamic-Cache: HIT
+Expires: Sun, 19 Nov 1978 05:00:00 GMT
+X-Generator: Drupal 11 (https://www.drupal.org)
+X-Drupal-Cache: UNCACHEABLE (request policy)
+Vary: Accept-Encoding
+TTFB connecté :
+0.020915
+### T5 : agrégation
+activée :
+css : 5 fichier(s), 185094 octets, 39582 en gzip -6
+js : 9 fichier(s), 100455 octets, 35482 en gzip -6
+/core/themes/default_admin/css/components/dropbutton-noscript.css?tqg4ak
+HTTP/1.1 200 OK
+Last-Modified: Wed, 16 Dec 2026 09:12:38 GMT
+ETag: "1ac-662bcad1d0d80-gzip"
+Cache-Control: max-age=31536000
+Expires: Wed, 22 Dec 2027 12:06:22 GMT
+Vary: Accept-Encoding
+Content-Encoding: gzip
+
+
+désactivée :
+css : 73 fichier(s), 255764 octets, 79688 en gzip -6
+js : 14 fichier(s), 136564 octets, 47099 en gzip -6
+### T6 : cache vidé
+1re lecture après cache:rebuild : 0.100397 s
+2e lecture après cache:rebuild : 0.011879 s
+1re lecture après cache:rebuild : 0.107070 s
+2e lecture après cache:rebuild : 0.013185 s
+1re lecture après cache:rebuild : 0.099851 s
+2e lecture après cache:rebuild : 0.012227 s
+### T7 : commandes Drush
+$ drush updatedb:status
+ [success] No database updates required.
+$ drush updatedb --no-cache-clear
+ [success] No pending updates.
+$ drush config:status
+ --------------------------------------- ------------ 
+  Name                                    State       
+ --------------------------------------- ------------ 
+  announcements_feed.settings             Only in DB  
+  automated_cron.settings                 Only in DB  
+  block.block.default_admin_breadcrumbs   Only in DB  
+  block.block.default_admin_content       Only in DB  
+  block.block.default_admin_help          Only in DB  
+  block.block.default_admin_local_actio   Only in DB  
+  ns                                                  
+  block.block.default_admin_login         Only in DB  
+  block.block.default_admin_messages      Only in DB  
+$ drush core:cron
+$ drush watchdog:show --count=3
+ ---- -------------- ------ ---------- --------------------------------------- 
+  ID   Date           Type   Severity   Message                                
+ ---- -------------- ------ ---------- --------------------------------------- 
+  65   22/Dec 12:06   cron   Info       Cron run completed.                    
+  64   22/Dec 12:06   cron   Info       Execution of update_cron() took 70ms.  
+  63   22/Dec 12:06   cron   Info       Starting execution of update_cron(),   
+                                        execution of system_cron() took        
+                                        4.47ms.                                
+ ---- -------------- ------ ---------- --------------------------------------- 
+$ drush core:requirements --severity=1 --fields=title,severity,value
+ ------------------ ---------- ------------- 
+  Title              Severity   Summary      
+ ------------------ ---------- ------------- 
+  HTML5 validation   Warning    Enabled      
+                                             
+  Trusted Host       Error      Not enabled  
+  Settings                                   
+ ------------------ ---------- ------------- 
+$ drush pm:list --status=enabled --type=theme --format=list
+default_admin
+$ drush maint:status
+$ drush maint:set 1
+maintenance active, page déjà en cache : HTTP/1.1 200 OK
+maintenance active, page hors cache : HTTP/1.1 503 Service Unavailable
+après cache:rebuild : HTTP/1.1 503 Service Unavailable
+maintenance levée, sans vidage : HTTP/1.1 200 OK
+ [success] Database dump saved to /tmp/s.sql.gz
+-rw-r--r-- 1 www-data www-data 425914 Dec 22 12:06 /tmp/s.sql.gz
+$ composer audit
+Found 5 security vulnerability advisories affecting 2 packages:
++-------------------+----------------------------------------------------------------------------------+
+| Package           | guzzlehttp/guzzle                                                                |
+| Severity          | high                                                                             |
+| Advisory ID       | PKSA-m2sm-vwsc-j9wy                                                              |
+$ composer outdated drupal/*
+Legend:
+! patch or minor release available - update recommended
+~ major release available - update possible
+
+Direct dependencies required in composer.json:
+drupal/core-composer-scaffold 11.5.1 ~ 12.0.1 A flexible Composer project sc...
+Transitive dependencies not required in composer.json:
+Everything up to date
+### T8 : commandes publiées dans la fiche
+$ vendor/bin/drush --uri=http://<hote> core:status
+Drupal version   : 11.5.1                                                    
+Site URI         : http://<hote>                                    
+DB driver        : mysql                                                     
+DB hostname      : edl-cms-frameworks-drupal-11-db                           
+DB port          : 3306                                                      
+DB username      : root                                                      
+code de sortie : 0
+$ vendor/bin/drush --uri=http://<hote> core:requirements --severity=1
+ ------------------ ---------- ------------- 
+  Title              Severity   Summary      
+ ------------------ ---------- ------------- 
+  HTML5 validation   Warning    Enabled      
+  Trusted Host       Error      Not enabled  
+  Settings                                   
+code de sortie : 0
+$ vendor/bin/drush --uri=http://<hote> pm:list --status=enabled
+ ------------- --------------------------------------- --------- --------- 
+  Package       Name                                    Status    Version  
+ ------------- --------------------------------------- --------- --------- 
+  Core          Announcements (announcements_feed)      Enabled   11.5.1   
+  Core          Automated Cron (automated_cron)         Enabled   11.5.1   
+  Core          BigPipe (big_pipe)                      Enabled   11.5.1   
+code de sortie : 0
+$ vendor/bin/drush --uri=http://<hote> cache:tags node:1
+ [success] Invalidated tag(s): node:1.
+code de sortie : 0
+$ vendor/bin/drush --uri=http://<hote> cache:rebuild
+ [success] Cache rebuild complete.
+code de sortie : 0
+$ vendor/bin/drush --uri=http://<hote> config:status
+ --------------------------------------- ------------ 
+  Name                                    State       
+ --------------------------------------- ------------ 
+  announcements_feed.settings             Only in DB  
+  automated_cron.settings                 Only in DB  
+  block.block.default_admin_breadcrumbs   Only in DB  
+code de sortie : 0
+$ vendor/bin/drush --uri=http://<hote> watchdog:show --severity-min=Error
+ [notice] No log messages available.
+code de sortie : 0
+$ vendor/bin/drush --uri=http://<hote> sql:dump --result-file=/tmp/base.sql
+ [success] Database dump saved to /tmp/base.sql
+code de sortie : 0
+$ vendor/bin/drush --uri=http://<hote> -y config:export
+ [notice] Differences of the active config to the export directory:
++------------+------------------------------------------------------+-----------+
+| Collection | Config                                               | Operation |
++------------+------------------------------------------------------+-----------+
+|            | block_content.type.basic                             | Create    |
+|            | core.date_format.fallback                            | Create    |
+code de sortie : 0
+$ vendor/bin/drush --uri=http://<hote> config:status
+ [notice] No differences between DB and sync directory.
+code de sortie : 0
+$ vendor/bin/drush --uri=http://<hote> -y deploy
+ [notice] Database updates start.
+>  [success] No pending updates.
+ [success] Config import start.
+>  [notice] There are no changes to import.
+ [success] Cache rebuild start.
+>  [success] Cache rebuild complete.
+code de sortie : 0
+$ vendor/bin/drush --uri=http://<hote> maint:set 1
+code de sortie : 0
+$ vendor/bin/drush --uri=http://<hote> maint:set 0
+code de sortie : 0
+$ composer update drupal/core-*
+Generating autoload files
+50 packages you are using are looking for funding.
+Use the `composer fund` command to find out more!
+No security vulnerability advisories found.
+code de sortie : 0
+$ vendor/bin/drush --uri=http://<hote> -y updatedb
+ [success] No pending updates.
+code de sortie : 0
+$ vendor/bin/drush --uri=http://<hote> cache:rebuild
+ [success] Cache rebuild complete.
+code de sortie : 0
+page après mise à jour :
+HTTP/1.1 200 OK
+### T9 : image d'un article
+format par défaut : <img loading="lazy" src="/sites/default/files/essai.jpg" width="800" height="600" alt="essai" />
+réglé sur Eager : <img loading="eager" src="/sites/default/files/essai.jpg" width="800" height="600" alt="essai" />
+### robots.txt et .htaccess
+35
+39:# Requires mod_expires to be enabled.
+40:<IfModule mod_expires.c>
+42:  ExpiresActive On
+45:  ExpiresDefault "access plus 1 year"
+50:    # headers set by mod_expires if they want another caching behavior. This may
+53:    ExpiresActive Off
+154:    # Serve brotli compressed CSS files if they exist and the client accepts brotli.
+164:    # Serve brotli compressed JS files if they exist and the client accepts brotli.
+175:    RewriteRule \.css\.gz$ - [T=text/css,E=no-gzip:1,E=no-brotli:1]
+176:    RewriteRule \.js\.gz$ - [T=text/javascript,E=no-gzip:1,E=no-brotli:1]
+177:    RewriteRule \.css\.br$ - [T=text/css,E=no-gzip:1,E=no-brotli:1]
+178:    RewriteRule \.js\.br$ - [T=text/javascript,E=no-gzip:1,E=no-brotli:1]
+access_compat.load alias.conf alias.load auth_basic.load authn_core.load authn_file.load authz_core.load authz_host.load authz_user.load autoindex.conf autoindex.load deflate.conf deflate.load dir.conf dir.load env.load expires.load filter.load mime.conf mime.load mpm_prefork.conf mpm_prefork.load negotiation.conf negotiation.load php.load reqtimeout.conf reqtimeout.load rewrite.load setenvif.conf setenvif.load status.conf status.load 

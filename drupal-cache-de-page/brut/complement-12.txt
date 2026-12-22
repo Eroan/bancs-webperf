@@ -1,0 +1,45 @@
+### composer require drush/drush:15.0.0-rc1 -W --dry-run
+Running composer update drush/drush --with-all-dependencies
+  Problem 1
+    - Root composer.json requires drush/drush 15.0.0-rc1 -> satisfiable by drush/drush[15.0.0-rc1].
+    - chi-teck/drupal-code-generator[3.6.0, ..., 3.6.1] require symfony/console ^6.3 -> found symfony/console[v6.3.0, ..., v6.4.51] but these were not loaded, likely beca
+    - chi-teck/drupal-code-generator[4.0.0, ..., 4.2.0] require symfony/console ^7.1 -> found symfony/console[v7.1.0, ..., v7.4.27] but these were not loaded, likely beca
+    - drush/drush 15.0.0-rc1 requires chi-teck/drupal-code-generator ^3.6 || ^4@dev -> satisfiable by chi-teck/drupal-code-generator[3.6.0, 3.6.1, 4.0.0, 4.1.0, 4.2.0].
+code de sortie : 2
+### composer require drush/drush:15.0.0-rc1 chi-teck/drupal-code-generator:4.x-dev
+code de sortie : 0
+### vendor/bin/drush core:status
+Instead of calling drush, call dr. See https://weitzman.github.io/blog/drush-15
+code de sortie : 1
+### module JSON:API actif ou non, sans pm:list
+_core:
+  default_config_hash: 4GIX5Esnc_umpXUBj4IIocRX7Mt5fPhm4AgXfE3E56E
+module:
+  announcements_feed: 0
+-- site neuf
+config:get core.extension : code 0, lignes avec json : []
+php:eval moduleExists : [inactif]
+GET /jsonapi : HTTP 404
+ex:install jsonapi -y : The following module will be installed:
+ * JSON:API (jsonapi)
+The following additional module will be installed as a dependency:
+-- après ex:install jsonapi
+config:get core.extension : code 0, lignes avec json : [  jsonapi: 0]
+php:eval moduleExists : [actif]
+GET /jsonapi : HTTP 200
+ex:uninstall jsonapi -y : The following module will be uninstalled:
+ * JSON:API (jsonapi)
+ [OK] Successfully uninstalled 1 module.                                        
+-- après ex:uninstall jsonapi
+config:get core.extension : code 0, lignes avec json : []
+php:eval moduleExists : [inactif]
+GET /jsonapi : HTTP 404
+### durée à 900 s puis étiquette http_response
+avant : Cache-Control: must-revalidate, no-cache, private
+réglage changé : Cache-Control: must-revalidate, no-cache, private
+après cache:tags http_response : Cache-Control: max-age=900, public
+### composer install --no-dev
+  * Support:
+    * docs: https://www.drupal.org/docs/user_guide/en/index.html
+    * chat: https://www.drupal.org/node/314178
+code de sortie : 0

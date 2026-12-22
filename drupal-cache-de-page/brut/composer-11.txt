@@ -1,0 +1,26 @@
+### drupal:11.5.1-php8.4-apache et drush ^13.8
+  - Installing psy/psysh (v0.12.24): Extracting archive
+  - Installing league/container (4.2.5): Extracting archive
+  - Installing laravel/prompts (v0.3.29): Extracting archive
+  - Installing dflydev/dot-access-data (v3.0.3): Extracting archive
+  - Installing grasmash/yaml-cli (3.2.1): Extracting archive
+  - Installing grasmash/expander (3.0.1): Extracting archive
+  - Installing consolidation/config (3.2.2): Extracting archive
+  - Installing consolidation/site-alias (4.1.3): Extracting archive
+  - Installing consolidation/site-process (6.1.0): Extracting archive
+  - Installing symfony/polyfill-php81 (v1.38.1): Extracting archive
+  - Installing phootwork/lang (v3.2.3): Extracting archive
+  - Installing phootwork/collection (v3.2.3): Extracting archive
+  - Installing phpowermove/docblock (v4.0): Extracting archive
+  - Installing consolidation/output-formatters (4.7.2): Extracting archive
+  - Installing consolidation/annotated-command (4.10.6): Extracting archive
+  - Installing consolidation/robo (5.1.1): Extracting archive
+  - Installing consolidation/filter-via-dot-access-data (2.0.3): Extracting archive
+  - Installing chi-teck/drupal-code-generator (4.2.0): Extracting archive
+  - Installing drush/drush (13.8.1): Extracting archive
+7 package suggestions were added by new dependencies, use `composer suggest` to see details.
+Generating autoload files
+50 packages you are using are looking for funding.
+Use the `composer fund` command to find out more!
+Found 5 security vulnerability advisories affecting 2 packages.
+Run "composer audit" for a full list of advisories.

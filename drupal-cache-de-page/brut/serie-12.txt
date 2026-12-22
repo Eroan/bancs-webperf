@@ -1,0 +1,144 @@
+### versions
+Username: admin
+Password: <mdp>
+entrée vendor/bin/drush : présente
+chi-teck/drupal-code-generator     4.x-dev ee02eb9 Drupal code generat
+drupal/core                        12.0.1          Drupal is an open s
+drush/drush                        15.0.0-rc1      Drush is a command 
+PHP 8.5.14 (cli) (built: Dec 19 2026 02:24:07) (NTS)
+commandes disponibles :
+browse completion deploy generate-theme help install list quick-start server updatedb cache:clear cache:get cache:rebuild cache:set cache:tags cache:warm config:delete config:export config:get config:import config:set config:status content:export core:route deploy:hook deploy:hook-status deploy:mark-complete entity:delete entity:save ex:install ex:uninstall image:derive image:flush maint:disable maint:enable maint:status mk:docs php:eval php:script queue:delete queue:list queue:run recipe:apply recipe:info role:create role:delete role:list role:perm:add role:perm:remove sql:cli sql:connect sql:drop sql:dump sql:query sql:sanitize state:delete state:get state:set system:cron system:status updatedb:status user:block user:cancel user:create user:information user:login user:password user:role:add user:role:remove user:unblock watchdog:delete watchdog:list watchdog:show watchdog:show-one watchdog:tail why:config why:module 
+nœud créé : 1
+### réglages de sortie d'usine
+_core:
+  default_config_hash: wGvJj14l_owd0ghDskKv-kXAVLZpga6dnGsPwBgxYBs
+cache:
+  page:
+    max_age: 0
+css:
+  preprocess: true
+  compress: true
+fast_404:
+  enabled: true
+  paths: '/\.(?:txt|png|gif|jpe?g|css|js|ico|swf|flv|cgi|bat|pl|dll|exe|asp)$/i'
+  exclude_paths: '/\/(?:styles|imagecache)\//'
+  html: '<!DOCTYPE html><html><head><title>404 Not Found</title></head><body><h1>Not Found</h1><p>The requested URL "@path" was not found on this server.</p></body></html>'
+js:
+  preprocess: true
+  compress: true
+### T0 : page anonyme, réglages d'usine
+1re lecture
+HTTP/1.1 200 OK
+Cache-Control: must-revalidate, no-cache, private
+X-Drupal-Dynamic-Cache: MISS
+Expires: Sun, 19 Nov 1978 05:00:00 GMT
+X-Generator: Drupal 12 (https://www.drupal.org)
+X-Drupal-Cache: MISS
+Vary: Accept-Encoding
+2e lecture
+HTTP/1.1 200 OK
+Cache-Control: must-revalidate, no-cache, private
+X-Drupal-Dynamic-Cache: MISS
+Expires: Sun, 19 Nov 1978 05:00:00 GMT
+X-Generator: Drupal 12 (https://www.drupal.org)
+X-Drupal-Cache: HIT
+Vary: Accept-Encoding
+autre URL (?utm_source=a) : X-Drupal-Cache: MISS
+### T1 : durée navigateur et proxy à 900 s
+$ dr config:set system.performance cache.page.max_age 900
+code de sortie : 0
+page déjà en cache :
+Cache-Control: must-revalidate, no-cache, private
+après cache:rebuild :
+HTTP/1.1 200 OK
+Cache-Control: max-age=900, public
+X-Drupal-Dynamic-Cache: MISS
+Expires: Sun, 19 Nov 1978 05:00:00 GMT
+Last-Modified: Tue, 22 Dec 2026 12:06:42 GMT
+ETag: "1797941202"
+Vary: Cookie,Accept-Encoding
+X-Generator: Drupal 12 (https://www.drupal.org)
+X-Drupal-Cache: HIT
+### T3 : nœud modifié par l'API des entités
+après : X-Drupal-Cache: MISS ; lignes avec le nouveau titre : 2
+### T8 : commandes publiées dans la fiche
+$ dr system:status
+ ---------------- ---------------------- 
+  Drupal version   : 12.0.1              
+  Site URL         : http://localhost/   
+  PHP binary       : /usr/local/bin/php  
+  PHP version      : 8.5.14              
+  PHP OS           : Linux               
+code de sortie : 0
+$ dr cache:tags node:1
+ [OK] Invalidated tag(s): node:1.                                               
+code de sortie : 0
+$ dr cache:rebuild
+ [OK] All caches have been rebuilt.                                             
+code de sortie : 0
+$ dr config:status
++------------------------------------------------------+------------+
+| Name                                                 | State      |
++------------------------------------------------------+------------+
+| announcements_feed.settings                          | Only in DB |
+| automated_cron.settings                              | Only in DB |
+| block.block.default_admin_breadcrumbs                | Only in DB |
+code de sortie : 0
+$ dr watchdog:show --severity-min=Error
+ ! [NOTE] No log messages available.                                            
+code de sortie : 0
+$ dr sql:dump --result-file=/tmp/base.sql
+/tmp/base.sql
+ [OK] Database dump saved to /tmp/base.sql                                      
+code de sortie : 0
+2258739
+$ dr updatedb
+ [OK] No database updates required.                                             
+code de sortie : 0
+$ dr config:export -y
+ ------------ ------------------------------------------------------ ----------- 
+  Collection   Config                                                 Operation  
+ ------------ ------------------------------------------------------ ----------- 
+               block_content.type.basic                               Create     
+               core.date_format.fallback                              Create     
+               core.date_format.html_date                             Create     
+code de sortie : 0
+$ dr config:status
+ ! [NOTE] No differences between DB and sync directory.                         
+code de sortie : 0
+$ dr deploy
+updatedb
+--------
+ [OK] No database updates required.                                             
+config:import
+-------------
+ [OK] There are no changes to import.                                           
+code de sortie : 0
+$ dr maint:status
+0
+code de sortie : 0
+$ dr core:requirements --severity=1
+  Command "core:requirements" is not defined.  
+  Did you mean one of these?                   
+      core:cron                                
+      core:route                               
+code de sortie : 1
+$ dr pm:list --status=enabled
+  Command "pm:list" is not defined.  
+  Did you mean one of these?         
+      pm:enable                      
+      pm:install                     
+      pm:uninstall                   
+      pmu                            
+code de sortie : 1
+### maintenance
+$ dr maint:enable
+code de sortie : 0
+page déjà en cache : HTTP/1.1 200 OK
+page hors cache : HTTP/1.1 503 Service Unavailable
+après cache:rebuild : HTTP/1.1 503 Service Unavailable
+$ dr maint:disable
+code de sortie : 0
+maintenance levée, sans vidage : HTTP/1.1 200 OK
+### T9 : image d'un article
+format par défaut : <img loading="lazy" src="/sites/default/files/essai.jpg" width="800" height="600" alt="essai" />

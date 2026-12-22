@@ -104,6 +104,7 @@ qui en tire chaque chiffre.
 | [`en-tete-sens-defilement/`](en-tete-sens-defilement/) | En-tête collant masqué à la descente et rendu à la remontée : décalage, tiroir en `position: fixed`, focus clavier sur un lien masqué, mouvement réduit |
 | [`vite-preload-error/`](vite-preload-error/) | Morceau JavaScript absent après un déploiement (Vite) : message par moteur, événement `vite:preloadError`, second `import()`, boucle de rechargement avec et sans borne |
 | [`lenis-defilement-lisse/`](lenis-defilement-lisse/) | Lenis face au défilement natif : écouteurs non passifs, molette annulée, travail au repos, `position: sticky`, clavier, mouvement réduit |
+| [`drupal-cache-de-page/`](drupal-cache-de-page/) | Cache de page de Drupal 11.5 et 12.0 : en-têtes, page modifiée, durée changée, mode maintenance, écriture directe en base, commandes Drush 13 à 15 exécutées |
 
 ## Principes communs
 
