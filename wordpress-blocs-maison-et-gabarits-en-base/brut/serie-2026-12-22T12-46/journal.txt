@@ -1,0 +1,42 @@
+WordPress 7.2
+name,version,status
+blocs-banc,1.0,active
+generateblocks,2.5.2,active
+secure-custom-fields,6.9.12.1,active
+blocs-v1-grille 4
+sans-bloc 5
+avec-blocs 6
+blocs-v1 7
+BLOCS|generatepress|avec-blocs|rendu dynamique oui, php-seul oui, acf oui|style oui, viewStyle oui, viewScript oui, style acf oui
+BLOCS|generatepress|sans-bloc|rendu dynamique non, php-seul non, acf non|style non, viewStyle non, viewScript non, style acf non
+BLOCS|twentytwentyfive|avec-blocs|rendu dynamique oui, php-seul oui, acf oui|style oui, viewStyle oui, viewScript oui, style acf oui
+BLOCS|twentytwentyfive|sans-bloc|rendu dynamique non, php-seul non, acf non|style non, viewStyle non, viewScript non, style acf non
+EDITEUR|gb_use_v1_blocks absente|{"banc/dynamique":{"connu":false},"banc/php-seul":{"connu":true,"inserable":true},"acf/carte":{"connu":true,"inserable":true},"generateblocks/container":{"connu":true,"inserable":false},"generateblocks/element":{"connu":true,"inserable":true}}
+V1|option gb_use_v1_blocks : absente
+V1|rendu oui, conteneur oui, CSS du conteneur oui, CSS du titre oui
+EDITEUR|gb_use_v1_blocks = 1|{"banc/dynamique":{"connu":false},"banc/php-seul":{"connu":true,"inserable":true},"acf/carte":{"connu":true,"inserable":true},"generateblocks/container":{"connu":true,"inserable":true},"generateblocks/element":{"connu":true,"inserable":false}}
+CONVERSION|contenus portant un bloc 1.x avant : page publish 2;;
+CONVERSION|blocs-v1|refusés au moins une fois : [] ; reste en 1.x : rien ; blocs 2.x : 2 ; blocs invalides 0 ; enregistré true
+CONVERSION|blocs-v1|valeurs présentes avant : abcdef 123456  ; après : abcdef 123456 
+CONVERSION|blocs-v1-grille|refusés au moins une fois : [generateblocks/container dddd4444, generateblocks/container eeee5555, generateblocks/container aabb7777] ; reste en 1.x : generateblocks/container aabb7777 ; blocs 2.x : 6 ; blocs invalides 0 ; enregistré true
+CONVERSION|blocs-v1-grille|valeurs présentes avant : 31px 11px 33px 21px 0a0b0c 0d0e0f fafbfc  ; après : 31px 11px 33px 21px 0a0b0c 0d0e0f fafbfc 
+CONVERSION|géométrie à 1280, 900 et 375 px, avant puis après : 1280 px [GRILLE un x 80 y 326 l 432 taille 33px, GRILLE deux x 542 y 326 l 278 taille 33px, BOUTONV1 x 80 y 388 l 89 taille 17px] ; 900 px [GRILLE un x 40 y 326 l 306 taille 33px, GRILLE deux x 376 y 326 l 194 taille 33px, BOUTONV1 x 40 y 388 l 89 taille 17px] ; 375 px [GRILLE un x 30 y 296 l 315 taille 21px, GRILLE deux x 30 y 373 l 315 taille 21px, BOUTONV1 x 30 y 420 l 89 taille 17px] ; 1280 px [GRILLE un x 80 y 326 l 426 taille 33px, GRILLE deux x 536 y 326 l 284 taille 33px, BOUTONV1 x 80 y 388 l 89 taille 17px] ; 900 px [GRILLE un x 40 y 326 l 250 taille 33px, GRILLE deux x 320 y 326 l 250 taille 33px, BOUTONV1 x 40 y 388 l 89 taille 17px] ; 375 px [GRILLE un x 30 y 296 l 315 taille 21px, GRILLE deux x 30 y 373 l 315 taille 21px, BOUTONV1 x 30 y 420 l 89 taille 17px]
+CONVERSION|contenus portant un bloc 1.x après : page publish 1;;
+DESACTIVATION|Secure Custom Fields|dynamique oui, acf non, donnée visible non, témoin oui
+DESACTIVATION|blocs-banc|dynamique non, php-seul non, témoin oui
+DESACTIVATION|GenerateBlocks|titre v1 oui, conteneur v1 non
+GABARIT|installation neuve|thème twentytwentyfive | gabarit page : source theme, fichier du thème true | wp_template 0, wp_template_part 0, wp_global_styles 2|GABARITBASE non, GABARITFICHIER non
+GABARIT|PUT 200 source custom wp_id 16
+GABARIT|modifié par l'API|thème twentytwentyfive | gabarit page : source custom, fichier du thème true | wp_template 1, wp_template_part 0, wp_global_styles 2|GABARITBASE oui, GABARITFICHIER non
+GABARIT|fichier du thème modifié ensuite|thème twentytwentyfive | gabarit page : source custom, fichier du thème true | wp_template 1, wp_template_part 0, wp_global_styles 2|GABARITBASE oui, GABARITFICHIER non
+GABARIT|thème GeneratePress actif|thème generatepress | gabarit page : source custom, fichier du thème false | wp_template 1, wp_template_part 0, wp_global_styles 2|GABARITBASE non, GABARITFICHIER non
+GABARIT|retour à Twenty Twenty-Five|thème twentytwentyfive | gabarit page : source custom, fichier du thème true | wp_template 1, wp_template_part 0, wp_global_styles 2|GABARITBASE oui, GABARITFICHIER non
+GABARIT|DELETE 200 DELETE sur un gabarit de fichier : 400 rest_invalid_template 
+GABARIT|après suppression|thème twentytwentyfive | gabarit page : source theme, fichier du thème true | wp_template 0, wp_template_part 0, wp_global_styles 2|GABARITBASE non, GABARITFICHIER oui
+GABARIT|inséré oui, source sans terme : theme source avec terme : custom 
+STYLES|avant : fedcba non
+STYLES|POST 200 wp-global-styles-twentytwentyfive {"styles":{"color":{"background":"#fedcba"}},"settings":[],"isGlobalStylesUserThemeJSON":true,"version":3}
+STYLES|après : fedcba oui
+STYLES|wp post list : post_name,post_status wp-global-styles-generatepress,publish wp-global-styles-twentytwentyfive,publish 
+STYLES|publication supprimée : fedcba non
+EXPORT|239 fichiers, theme.json oui, templates/page.html oui

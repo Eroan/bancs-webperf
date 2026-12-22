@@ -1,0 +1,11 @@
+{
+  "name": "banc-wordpress-themes-poids-de-page",
+  "version": "1.0.0",
+  "description": "Banc : poids et balisage d'une même page sous six thèmes WordPress, sans extension",
+  "scripts": { "banc": "bash run.sh" },
+  "license": "MIT",
+  "type": "module",
+  "repository": { "type": "git", "url": "https://github.com/Eroan/bancs-webperf.git", "directory": "wordpress-themes-poids-de-page" },
+  "author": "Eroan Boyer (Agence Web Performance)",
+  "dependencies": { "playwright": "1.65.0" }
+}

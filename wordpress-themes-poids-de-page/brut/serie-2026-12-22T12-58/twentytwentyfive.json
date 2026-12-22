@@ -1,0 +1,258 @@
+[
+ {
+  "theme": "twentytwentyfive",
+  "chemin": "page-du-banc",
+  "passage": 1,
+  "code": 200,
+  "elements": 147,
+  "corps": 108,
+  "profondeur": 19,
+  "styleEnLigne": 58304,
+  "scriptEnLigne": 3962,
+  "jquery": false,
+  "temoin": true,
+  "menu": 5,
+  "requetes": [
+   {
+    "type": "document",
+    "chemin": "/page-du-banc/",
+    "hote": "site",
+    "code": 200,
+    "brut": 77062,
+    "gz": 13278
+   },
+   {
+    "type": "script",
+    "chemin": "/wp-includes/js/dist/script-modules/block-library/navigation/view.min.js",
+    "hote": "site",
+    "code": 200,
+    "brut": 3053,
+    "gz": 1136
+   },
+   {
+    "type": "script",
+    "chemin": "/wp-includes/js/dist/script-modules/interactivity/index.min.js",
+    "hote": "site",
+    "code": 200,
+    "brut": 46447,
+    "gz": 17360
+   },
+   {
+    "type": "script",
+    "chemin": "http://127.0.0.1:<port>/76440d5c-ca8d-4f09-9f5e-d40d1a875297",
+    "hote": "",
+    "code": 200,
+    "brut": 0,
+    "gz": 20
+   },
+   {
+    "type": "font",
+    "chemin": "/wp-content/themes/twentytwentyfive/assets/fonts/manrope/Manrope-VariableFont_wght.woff2",
+    "hote": "site",
+    "code": 200,
+    "brut": 53600,
+    "gz": 53584
+   }
+  ]
+ },
+ {
+  "theme": "twentytwentyfive",
+  "chemin": "page-du-banc",
+  "passage": 2,
+  "code": 200,
+  "elements": 147,
+  "corps": 108,
+  "profondeur": 19,
+  "styleEnLigne": 58304,
+  "scriptEnLigne": 3962,
+  "jquery": false,
+  "temoin": true,
+  "menu": 5,
+  "requetes": [
+   {
+    "type": "document",
+    "chemin": "/page-du-banc/",
+    "hote": "site",
+    "code": 200,
+    "brut": 77062,
+    "gz": 13278
+   },
+   {
+    "type": "script",
+    "chemin": "/wp-includes/js/dist/script-modules/block-library/navigation/view.min.js",
+    "hote": "site",
+    "code": 200,
+    "brut": 3053,
+    "gz": 1136
+   },
+   {
+    "type": "script",
+    "chemin": "/wp-includes/js/dist/script-modules/interactivity/index.min.js",
+    "hote": "site",
+    "code": 200,
+    "brut": 46447,
+    "gz": 17360
+   },
+   {
+    "type": "font",
+    "chemin": "/wp-content/themes/twentytwentyfive/assets/fonts/manrope/Manrope-VariableFont_wght.woff2",
+    "hote": "site",
+    "code": 200,
+    "brut": 53600,
+    "gz": 53584
+   },
+   {
+    "type": "script",
+    "chemin": "http://127.0.0.1:<port>/eb56937f-1e10-4fc5-8c94-cbff1962ccdf",
+    "hote": "",
+    "code": 200,
+    "brut": 0,
+    "gz": 20
+   }
+  ]
+ },
+ {
+  "theme": "twentytwentyfive",
+  "chemin": "article-du-banc",
+  "passage": 1,
+  "code": 200,
+  "elements": 219,
+  "corps": 172,
+  "profondeur": 19,
+  "styleEnLigne": 46093,
+  "scriptEnLigne": 3962,
+  "jquery": false,
+  "temoin": true,
+  "menu": 5,
+  "requetes": [
+   {
+    "type": "document",
+    "chemin": "/article-du-banc/",
+    "hote": "site",
+    "code": 200,
+    "brut": 71865,
+    "gz": 13678
+   },
+   {
+    "type": "stylesheet",
+    "chemin": "/wp-includes/blocks/navigation/style.min.css",
+    "hote": "site",
+    "code": 200,
+    "brut": 21486,
+    "gz": 2636
+   },
+   {
+    "type": "script",
+    "chemin": "/wp-includes/js/comment-reply.min.js",
+    "hote": "site",
+    "code": 200,
+    "brut": 2950,
+    "gz": 1350
+   },
+   {
+    "type": "script",
+    "chemin": "/wp-includes/js/dist/script-modules/block-library/navigation/view.min.js",
+    "hote": "site",
+    "code": 200,
+    "brut": 3053,
+    "gz": 1136
+   },
+   {
+    "type": "script",
+    "chemin": "/wp-includes/js/dist/script-modules/interactivity/index.min.js",
+    "hote": "site",
+    "code": 200,
+    "brut": 46447,
+    "gz": 17360
+   },
+   {
+    "type": "font",
+    "chemin": "/wp-content/themes/twentytwentyfive/assets/fonts/manrope/Manrope-VariableFont_wght.woff2",
+    "hote": "site",
+    "code": 200,
+    "brut": 53600,
+    "gz": 53584
+   },
+   {
+    "type": "script",
+    "chemin": "http://127.0.0.1:<port>/36ce42f0-bc1d-4144-8c6d-84cc6a5306a5",
+    "hote": "",
+    "code": 200,
+    "brut": 0,
+    "gz": 20
+   }
+  ]
+ },
+ {
+  "theme": "twentytwentyfive",
+  "chemin": "article-du-banc",
+  "passage": 2,
+  "code": 200,
+  "elements": 219,
+  "corps": 172,
+  "profondeur": 19,
+  "styleEnLigne": 46093,
+  "scriptEnLigne": 3962,
+  "jquery": false,
+  "temoin": true,
+  "menu": 5,
+  "requetes": [
+   {
+    "type": "document",
+    "chemin": "/article-du-banc/",
+    "hote": "site",
+    "code": 200,
+    "brut": 71865,
+    "gz": 13678
+   },
+   {
+    "type": "stylesheet",
+    "chemin": "/wp-includes/blocks/navigation/style.min.css",
+    "hote": "site",
+    "code": 200,
+    "brut": 21486,
+    "gz": 2636
+   },
+   {
+    "type": "script",
+    "chemin": "/wp-includes/js/comment-reply.min.js",
+    "hote": "site",
+    "code": 200,
+    "brut": 2950,
+    "gz": 1350
+   },
+   {
+    "type": "script",
+    "chemin": "/wp-includes/js/dist/script-modules/block-library/navigation/view.min.js",
+    "hote": "site",
+    "code": 200,
+    "brut": 3053,
+    "gz": 1136
+   },
+   {
+    "type": "script",
+    "chemin": "/wp-includes/js/dist/script-modules/interactivity/index.min.js",
+    "hote": "site",
+    "code": 200,
+    "brut": 46447,
+    "gz": 17360
+   },
+   {
+    "type": "font",
+    "chemin": "/wp-content/themes/twentytwentyfive/assets/fonts/manrope/Manrope-VariableFont_wght.woff2",
+    "hote": "site",
+    "code": 200,
+    "brut": 53600,
+    "gz": 53584
+   },
+   {
+    "type": "script",
+    "chemin": "http://127.0.0.1:<port>/879d888c-bd87-447e-b681-f35da2ed7234",
+    "hote": "",
+    "code": 200,
+    "brut": 0,
+    "gz": 20
+   }
+  ]
+ }
+]

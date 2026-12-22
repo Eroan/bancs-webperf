@@ -1,0 +1,11 @@
+{
+  "name": "banc-wordpress-blocs-maison-et-gabarits-en-base",
+  "version": "1.0.0",
+  "description": "Banc : blocs maison (block.json, PHP seul, ACF), gabarits et styles globaux en base, blocs GenerateBlocks 1.x",
+  "scripts": { "banc": "bash run.sh" },
+  "license": "MIT",
+  "type": "module",
+  "repository": { "type": "git", "url": "https://github.com/Eroan/bancs-webperf.git", "directory": "wordpress-blocs-maison-et-gabarits-en-base" },
+  "author": "Eroan Boyer (Agence Web Performance)",
+  "dependencies": { "playwright": "1.65.0" }
+}

@@ -1,0 +1,9 @@
+<!-- wp:paragraph -->
+<p>Témoin</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:generateblocks/element {"uniqueId":"42cdc889","tagName":"div","styles":{"backgroundColor":"#abcdef"},"css":".gb-element-42cdc889{background-color:#abcdef}","htmlAttributes":[],"metadata":[]} -->
+<div class="gb-element-42cdc889"><!-- wp:generateblocks/text {"uniqueId":"87a05ad0","tagName":"h2","styles":{"color":"#123456"},"css":".gb-text-87a05ad0{color:#123456}","htmlAttributes":[],"metadata":[]} -->
+<h2 class="gb-text gb-text-87a05ad0">TITREV1</h2>
+<!-- /wp:generateblocks/text --></div>
+<!-- /wp:generateblocks/element -->

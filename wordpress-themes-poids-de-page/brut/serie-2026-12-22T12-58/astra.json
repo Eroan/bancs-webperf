@@ -1,0 +1,210 @@
+[
+ {
+  "theme": "astra",
+  "chemin": "page-du-banc",
+  "passage": 1,
+  "code": 200,
+  "elements": 149,
+  "corps": 119,
+  "profondeur": 23,
+  "styleEnLigne": 91592,
+  "scriptEnLigne": 4791,
+  "jquery": false,
+  "temoin": true,
+  "menu": 9,
+  "requetes": [
+   {
+    "type": "document",
+    "chemin": "/page-du-banc/",
+    "hote": "site",
+    "code": 200,
+    "brut": 112072,
+    "gz": 19804
+   },
+   {
+    "type": "stylesheet",
+    "chemin": "/wp-content/themes/astra/assets/css/minified/main.min.css",
+    "hote": "site",
+    "code": 200,
+    "brut": 44935,
+    "gz": 8715
+   },
+   {
+    "type": "script",
+    "chemin": "/wp-content/themes/astra/assets/js/minified/frontend.min.js",
+    "hote": "site",
+    "code": 200,
+    "brut": 27432,
+    "gz": 6342
+   },
+   {
+    "type": "script",
+    "chemin": "http://127.0.0.1:<port>/de056987-2393-46b5-8595-308480445b06",
+    "hote": "",
+    "code": 200,
+    "brut": 0,
+    "gz": 20
+   }
+  ]
+ },
+ {
+  "theme": "astra",
+  "chemin": "page-du-banc",
+  "passage": 2,
+  "code": 200,
+  "elements": 149,
+  "corps": 119,
+  "profondeur": 23,
+  "styleEnLigne": 91592,
+  "scriptEnLigne": 4791,
+  "jquery": false,
+  "temoin": true,
+  "menu": 9,
+  "requetes": [
+   {
+    "type": "document",
+    "chemin": "/page-du-banc/",
+    "hote": "site",
+    "code": 200,
+    "brut": 112072,
+    "gz": 19804
+   },
+   {
+    "type": "stylesheet",
+    "chemin": "/wp-content/themes/astra/assets/css/minified/main.min.css",
+    "hote": "site",
+    "code": 200,
+    "brut": 44935,
+    "gz": 8715
+   },
+   {
+    "type": "script",
+    "chemin": "/wp-content/themes/astra/assets/js/minified/frontend.min.js",
+    "hote": "site",
+    "code": 200,
+    "brut": 27432,
+    "gz": 6342
+   },
+   {
+    "type": "script",
+    "chemin": "http://127.0.0.1:<port>/f12dc342-4da6-4912-b065-29ee9f1f4a1f",
+    "hote": "",
+    "code": 200,
+    "brut": 0,
+    "gz": 20
+   }
+  ]
+ },
+ {
+  "theme": "astra",
+  "chemin": "article-du-banc",
+  "passage": 1,
+  "code": 200,
+  "elements": 201,
+  "corps": 169,
+  "profondeur": 23,
+  "styleEnLigne": 100791,
+  "scriptEnLigne": 4791,
+  "jquery": false,
+  "temoin": true,
+  "menu": 9,
+  "requetes": [
+   {
+    "type": "document",
+    "chemin": "/article-du-banc/",
+    "hote": "site",
+    "code": 200,
+    "brut": 125628,
+    "gz": 22842
+   },
+   {
+    "type": "stylesheet",
+    "chemin": "/wp-content/themes/astra/assets/css/minified/main.min.css",
+    "hote": "site",
+    "code": 200,
+    "brut": 44935,
+    "gz": 8715
+   },
+   {
+    "type": "script",
+    "chemin": "/wp-includes/js/comment-reply.min.js",
+    "hote": "site",
+    "code": 200,
+    "brut": 2950,
+    "gz": 1350
+   },
+   {
+    "type": "script",
+    "chemin": "/wp-content/themes/astra/assets/js/minified/frontend.min.js",
+    "hote": "site",
+    "code": 200,
+    "brut": 27432,
+    "gz": 6342
+   },
+   {
+    "type": "script",
+    "chemin": "http://127.0.0.1:<port>/f33f0b0d-a3c6-49b3-af2c-e12192c4b5d9",
+    "hote": "",
+    "code": 200,
+    "brut": 0,
+    "gz": 20
+   }
+  ]
+ },
+ {
+  "theme": "astra",
+  "chemin": "article-du-banc",
+  "passage": 2,
+  "code": 200,
+  "elements": 201,
+  "corps": 169,
+  "profondeur": 23,
+  "styleEnLigne": 100791,
+  "scriptEnLigne": 4791,
+  "jquery": false,
+  "temoin": true,
+  "menu": 9,
+  "requetes": [
+   {
+    "type": "document",
+    "chemin": "/article-du-banc/",
+    "hote": "site",
+    "code": 200,
+    "brut": 125628,
+    "gz": 22842
+   },
+   {
+    "type": "stylesheet",
+    "chemin": "/wp-content/themes/astra/assets/css/minified/main.min.css",
+    "hote": "site",
+    "code": 200,
+    "brut": 44935,
+    "gz": 8715
+   },
+   {
+    "type": "script",
+    "chemin": "/wp-includes/js/comment-reply.min.js",
+    "hote": "site",
+    "code": 200,
+    "brut": 2950,
+    "gz": 1350
+   },
+   {
+    "type": "script",
+    "chemin": "/wp-content/themes/astra/assets/js/minified/frontend.min.js",
+    "hote": "site",
+    "code": 200,
+    "brut": 27432,
+    "gz": 6342
+   },
+   {
+    "type": "script",
+    "chemin": "http://127.0.0.1:<port>/47175ea7-2a5a-481a-ac6c-d448f4a8f176",
+    "hote": "",
+    "code": 200,
+    "brut": 0,
+    "gz": 20
+   }
+  ]
+ }
+]

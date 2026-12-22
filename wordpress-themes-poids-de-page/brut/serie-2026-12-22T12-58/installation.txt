@@ -1,0 +1,15 @@
+7.2
+Tue Dec 22 12:59:00 CET 2026
+generatepress,3.6.1
+location,description primary,"Primary Menu" 
+0kadence,1.6.0.2
+location,description primary,Primary secondary,Secondary mobile,Mobile footer,Footer 
+0astra,4.14.5
+location,description primary,"Primary Menu" secondary_menu,"Secondary Menu" mobile_menu,"Off-Canvas Menu" loggedin_account_menu,"Logged In Account Menu" footer_menu,"Footer Menu" 
+0blocksy,2.1.66
+location,description footer,"Footer Menu" menu_1,"Header Menu 1" menu_2,"Header Menu 2" menu_mobile,"Mobile Menu" 
+0hello-elementor,3.5.2
+location,description menu-1,Header menu-2,Footer 
+0twentytwentyfive,1.6
+location,description 
+0

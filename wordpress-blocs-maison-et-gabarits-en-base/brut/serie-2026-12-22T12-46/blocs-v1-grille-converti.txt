@@ -1,0 +1,27 @@
+<!-- wp:paragraph -->
+<p>Témoin</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:generateblocks/element {"uniqueId":"a8b9d752","tagName":"div","styles":{"display":"grid","gridTemplateColumns":"3fr 2fr","columnGap":"30px","rowGap":"20px","@media (max-width:1024px)":{"gridTemplateColumns":"repeat(2, minmax(0, 1fr))","columnGap":"","rowGap":""},"@media (max-width:767px)":{"gridTemplateColumns":"1fr","columnGap":"","rowGap":""}},"css":".gb-element-a8b9d752{column-gap:30px;display:grid;grid-template-columns:3fr 2fr;row-gap:20px}@media (max-width:1024px){.gb-element-a8b9d752{grid-template-columns:repeat(2,minmax(0,1fr))}}@media (max-width:767px){.gb-element-a8b9d752{grid-template-columns:1fr}}","htmlAttributes":[],"metadata":[]} -->
+<div class="gb-element-a8b9d752"><!-- wp:generateblocks/element {"uniqueId":"d8383bb8","tagName":"div","styles":{"@media (max-width:767px)":{"paddingTop":"11px"},"paddingTop":"31px"},"css":".gb-element-d8383bb8{padding-top:31px}@media (max-width:767px){.gb-element-d8383bb8{padding-top:11px}}","htmlAttributes":[],"metadata":[]} -->
+<div class="gb-element-d8383bb8"><!-- wp:generateblocks/text {"uniqueId":"9582a1c1","tagName":"h3","styles":{"@media (max-width:767px)":{"fontSize":"21px"},"fontSize":"33px"},"css":".gb-text-9582a1c1{font-size:33px}@media (max-width:767px){.gb-text-9582a1c1{font-size:21px}}","htmlAttributes":[],"metadata":[]} -->
+<h3 class="gb-text gb-text-9582a1c1">GRILLE un</h3>
+<!-- /wp:generateblocks/text --></div>
+<!-- /wp:generateblocks/element -->
+
+<!-- wp:generateblocks/element {"uniqueId":"3978d25c","tagName":"div","styles":{"@media (max-width:767px)":{"paddingTop":"11px"},"paddingTop":"31px"},"css":".gb-element-3978d25c{padding-top:31px}@media (max-width:767px){.gb-element-3978d25c{padding-top:11px}}","htmlAttributes":[],"metadata":[]} -->
+<div class="gb-element-3978d25c"><!-- wp:generateblocks/text {"uniqueId":"e86e712c","tagName":"h3","styles":{"@media (max-width:767px)":{"fontSize":"21px"},"fontSize":"33px"},"css":".gb-text-e86e712c{font-size:33px}@media (max-width:767px){.gb-text-e86e712c{font-size:21px}}","htmlAttributes":[],"metadata":[]} -->
+<h3 class="gb-text gb-text-e86e712c">GRILLE deux</h3>
+<!-- /wp:generateblocks/text --></div>
+<!-- /wp:generateblocks/element --></div>
+<!-- /wp:generateblocks/element -->
+
+<!-- wp:generateblocks/text {"uniqueId":"f33ff003","tagName":"a","styles":{"\u0026:is(:hover, :focus)":{"backgroundColor":"#0d0e0f"},"backgroundColor":"#0a0b0c","color":"#ffffff","textDecoration":"none"},"css":".gb-text-f33ff003{background-color:#0a0b0c;color:#ffffff;text-decoration:none}.gb-text-f33ff003:is(:hover,:focus){background-color:#0d0e0f}","htmlAttributes":{"href":"https://example.com/"},"metadata":[]} -->
+<a class="gb-text gb-text-f33ff003" href="https://example.com/">BOUTONV1</a>
+<!-- /wp:generateblocks/text -->
+
+<!-- wp:generateblocks/container {"uniqueId":"aabb7777","backgroundColor":"#fafbfc","isDynamic":true,"blockVersion":4,"useInnerContainer":true} -->
+<!-- wp:paragraph -->
+<p>INTERIEUR</p>
+<!-- /wp:paragraph -->
+<!-- /wp:generateblocks/container -->

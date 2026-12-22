@@ -1,0 +1,242 @@
+[
+ {
+  "theme": "hello-elementor",
+  "chemin": "page-du-banc",
+  "passage": 1,
+  "code": 200,
+  "elements": 72,
+  "corps": 41,
+  "profondeur": 9,
+  "styleEnLigne": 25124,
+  "scriptEnLigne": 3808,
+  "jquery": false,
+  "temoin": true,
+  "menu": 6,
+  "requetes": [
+   {
+    "type": "document",
+    "chemin": "/page-du-banc/",
+    "hote": "site",
+    "code": 200,
+    "brut": 34357,
+    "gz": 7812
+   },
+   {
+    "type": "stylesheet",
+    "chemin": "/wp-content/themes/hello-elementor/assets/css/reset.css",
+    "hote": "site",
+    "code": 200,
+    "brut": 5875,
+    "gz": 1894
+   },
+   {
+    "type": "stylesheet",
+    "chemin": "/wp-content/themes/hello-elementor/assets/css/header-footer.css",
+    "hote": "site",
+    "code": 200,
+    "brut": 7534,
+    "gz": 1501
+   },
+   {
+    "type": "stylesheet",
+    "chemin": "/wp-content/themes/hello-elementor/assets/css/theme.css",
+    "hote": "site",
+    "code": 200,
+    "brut": 5827,
+    "gz": 1398
+   },
+   {
+    "type": "script",
+    "chemin": "http://127.0.0.1:<port>/50673466-3855-4b9d-80aa-384a365bb346",
+    "hote": "",
+    "code": 200,
+    "brut": 0,
+    "gz": 20
+   }
+  ]
+ },
+ {
+  "theme": "hello-elementor",
+  "chemin": "page-du-banc",
+  "passage": 2,
+  "code": 200,
+  "elements": 72,
+  "corps": 41,
+  "profondeur": 9,
+  "styleEnLigne": 25124,
+  "scriptEnLigne": 3808,
+  "jquery": false,
+  "temoin": true,
+  "menu": 6,
+  "requetes": [
+   {
+    "type": "document",
+    "chemin": "/page-du-banc/",
+    "hote": "site",
+    "code": 200,
+    "brut": 34357,
+    "gz": 7812
+   },
+   {
+    "type": "stylesheet",
+    "chemin": "/wp-content/themes/hello-elementor/assets/css/reset.css",
+    "hote": "site",
+    "code": 200,
+    "brut": 5875,
+    "gz": 1894
+   },
+   {
+    "type": "stylesheet",
+    "chemin": "/wp-content/themes/hello-elementor/assets/css/header-footer.css",
+    "hote": "site",
+    "code": 200,
+    "brut": 7534,
+    "gz": 1501
+   },
+   {
+    "type": "stylesheet",
+    "chemin": "/wp-content/themes/hello-elementor/assets/css/theme.css",
+    "hote": "site",
+    "code": 200,
+    "brut": 5827,
+    "gz": 1398
+   },
+   {
+    "type": "script",
+    "chemin": "http://127.0.0.1:<port>/29ec0496-85b5-40a1-b2ff-d85a9a745329",
+    "hote": "",
+    "code": 200,
+    "brut": 0,
+    "gz": 20
+   }
+  ]
+ },
+ {
+  "theme": "hello-elementor",
+  "chemin": "article-du-banc",
+  "passage": 1,
+  "code": 200,
+  "elements": 106,
+  "corps": 74,
+  "profondeur": 9,
+  "styleEnLigne": 25124,
+  "scriptEnLigne": 3808,
+  "jquery": false,
+  "temoin": true,
+  "menu": 6,
+  "requetes": [
+   {
+    "type": "document",
+    "chemin": "/article-du-banc/",
+    "hote": "site",
+    "code": 200,
+    "brut": 36776,
+    "gz": 8542
+   },
+   {
+    "type": "stylesheet",
+    "chemin": "/wp-content/themes/hello-elementor/assets/css/reset.css",
+    "hote": "site",
+    "code": 200,
+    "brut": 5875,
+    "gz": 1894
+   },
+   {
+    "type": "stylesheet",
+    "chemin": "/wp-content/themes/hello-elementor/assets/css/header-footer.css",
+    "hote": "site",
+    "code": 200,
+    "brut": 7534,
+    "gz": 1501
+   },
+   {
+    "type": "stylesheet",
+    "chemin": "/wp-content/themes/hello-elementor/assets/css/theme.css",
+    "hote": "site",
+    "code": 200,
+    "brut": 5827,
+    "gz": 1398
+   },
+   {
+    "type": "script",
+    "chemin": "/wp-includes/js/comment-reply.min.js",
+    "hote": "site",
+    "code": 200,
+    "brut": 2950,
+    "gz": 1350
+   },
+   {
+    "type": "script",
+    "chemin": "http://127.0.0.1:<port>/5a505192-3f8d-4ac9-8f5e-7108bc912650",
+    "hote": "",
+    "code": 200,
+    "brut": 0,
+    "gz": 20
+   }
+  ]
+ },
+ {
+  "theme": "hello-elementor",
+  "chemin": "article-du-banc",
+  "passage": 2,
+  "code": 200,
+  "elements": 106,
+  "corps": 74,
+  "profondeur": 9,
+  "styleEnLigne": 25124,
+  "scriptEnLigne": 3808,
+  "jquery": false,
+  "temoin": true,
+  "menu": 6,
+  "requetes": [
+   {
+    "type": "document",
+    "chemin": "/article-du-banc/",
+    "hote": "site",
+    "code": 200,
+    "brut": 36776,
+    "gz": 8542
+   },
+   {
+    "type": "stylesheet",
+    "chemin": "/wp-content/themes/hello-elementor/assets/css/reset.css",
+    "hote": "site",
+    "code": 200,
+    "brut": 5875,
+    "gz": 1894
+   },
+   {
+    "type": "stylesheet",
+    "chemin": "/wp-content/themes/hello-elementor/assets/css/header-footer.css",
+    "hote": "site",
+    "code": 200,
+    "brut": 7534,
+    "gz": 1501
+   },
+   {
+    "type": "stylesheet",
+    "chemin": "/wp-content/themes/hello-elementor/assets/css/theme.css",
+    "hote": "site",
+    "code": 200,
+    "brut": 5827,
+    "gz": 1398
+   },
+   {
+    "type": "script",
+    "chemin": "/wp-includes/js/comment-reply.min.js",
+    "hote": "site",
+    "code": 200,
+    "brut": 2950,
+    "gz": 1350
+   },
+   {
+    "type": "script",
+    "chemin": "http://127.0.0.1:<port>/59b140e7-affd-40f7-b4d7-c0ebcd5a4584",
+    "hote": "",
+    "code": 200,
+    "brut": 0,
+    "gz": 20
+   }
+  ]
+ }
+]

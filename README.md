@@ -78,6 +78,8 @@ qui en tire chaque chiffre.
 | [`smarty-fonctions-php-gabarits/`](smarty-fonctions-php-gabarits/) | Fonctions PHP appelées dans un gabarit Smarty 4 : avis levés avec et sans enregistrement de la fonction |
 | [`prestashop-update-assistant/`](prestashop-update-assistant/) | Mise à jour d'une boutique PrestaShop 8.2.6 vers 8.2.9 puis 9.2.2 par Update Assistant 7.6.7 : sort des gabarits et modules retouchés, restauration |
 | [`woocommerce-page-produit-galerie-et-stripe/`](woocommerce-page-produit-galerie-et-stripe/) | WooCommerce : pages où l'extension Stripe charge ses scripts, réponses du webhook à une signature refusée, galerie de la fiche produit masquée jusqu'au script et élément LCP retenu |
+| [`wordpress-blocs-maison-et-gabarits-en-base/`](wordpress-blocs-maison-et-gabarits-en-base/) | Blocs WordPress maison (`block.json` avec `render`, PHP seul, clé `acf`), gabarits et styles d'un thème à blocs enregistrés en base, blocs GenerateBlocks 1.x convertis en 2.x : ressources chargées, priorité sur le fichier, rendu avant et après |
+| [`wordpress-themes-poids-de-page/`](wordpress-themes-poids-de-page/) | Une même page sous GeneratePress, Kadence, Astra, Blocksy, Hello Elementor et Twenty Twenty-Five, sans réglage : HTML, CSS, scripts, polices, nombre et profondeur des éléments |
 
 ## Principes communs
 

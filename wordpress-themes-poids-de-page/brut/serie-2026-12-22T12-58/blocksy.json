@@ -1,0 +1,258 @@
+[
+ {
+  "theme": "blocksy",
+  "chemin": "page-du-banc",
+  "passage": 1,
+  "code": 200,
+  "elements": 151,
+  "corps": 120,
+  "profondeur": 16,
+  "styleEnLigne": 47724,
+  "scriptEnLigne": 2112,
+  "jquery": false,
+  "temoin": true,
+  "menu": 5,
+  "requetes": [
+   {
+    "type": "document",
+    "chemin": "/page-du-banc/",
+    "hote": "site",
+    "code": 200,
+    "brut": 62803,
+    "gz": 12451
+   },
+   {
+    "type": "stylesheet",
+    "chemin": "/wp-content/themes/blocksy/static/bundle/page-title.min.css",
+    "hote": "site",
+    "code": 200,
+    "brut": 1254,
+    "gz": 517
+   },
+   {
+    "type": "stylesheet",
+    "chemin": "/wp-content/themes/blocksy/static/bundle/main.min.css",
+    "hote": "site",
+    "code": 200,
+    "brut": 94000,
+    "gz": 17635
+   },
+   {
+    "type": "script",
+    "chemin": "/wp-content/themes/blocksy/static/bundle/main.js",
+    "hote": "site",
+    "code": 200,
+    "brut": 31868,
+    "gz": 10368
+   },
+   {
+    "type": "script",
+    "chemin": "/wp-content/themes/blocksy/static/bundle/907.1ddadcf80aca9cb11200.js",
+    "hote": "site",
+    "code": 200,
+    "brut": 6481,
+    "gz": 2089
+   }
+  ]
+ },
+ {
+  "theme": "blocksy",
+  "chemin": "page-du-banc",
+  "passage": 2,
+  "code": 200,
+  "elements": 151,
+  "corps": 120,
+  "profondeur": 16,
+  "styleEnLigne": 47724,
+  "scriptEnLigne": 2112,
+  "jquery": false,
+  "temoin": true,
+  "menu": 5,
+  "requetes": [
+   {
+    "type": "document",
+    "chemin": "/page-du-banc/",
+    "hote": "site",
+    "code": 200,
+    "brut": 62803,
+    "gz": 12452
+   },
+   {
+    "type": "stylesheet",
+    "chemin": "/wp-content/themes/blocksy/static/bundle/page-title.min.css",
+    "hote": "site",
+    "code": 200,
+    "brut": 1254,
+    "gz": 517
+   },
+   {
+    "type": "stylesheet",
+    "chemin": "/wp-content/themes/blocksy/static/bundle/main.min.css",
+    "hote": "site",
+    "code": 200,
+    "brut": 94000,
+    "gz": 17635
+   },
+   {
+    "type": "script",
+    "chemin": "/wp-content/themes/blocksy/static/bundle/main.js",
+    "hote": "site",
+    "code": 200,
+    "brut": 31868,
+    "gz": 10368
+   },
+   {
+    "type": "script",
+    "chemin": "/wp-content/themes/blocksy/static/bundle/907.1ddadcf80aca9cb11200.js",
+    "hote": "site",
+    "code": 200,
+    "brut": 6481,
+    "gz": 2089
+   }
+  ]
+ },
+ {
+  "theme": "blocksy",
+  "chemin": "article-du-banc",
+  "passage": 1,
+  "code": 200,
+  "elements": 192,
+  "corps": 159,
+  "profondeur": 16,
+  "styleEnLigne": 47724,
+  "scriptEnLigne": 2112,
+  "jquery": false,
+  "temoin": true,
+  "menu": 5,
+  "requetes": [
+   {
+    "type": "document",
+    "chemin": "/article-du-banc/",
+    "hote": "site",
+    "code": 200,
+    "brut": 65824,
+    "gz": 13311
+   },
+   {
+    "type": "stylesheet",
+    "chemin": "/wp-content/themes/blocksy/static/bundle/page-title.min.css",
+    "hote": "site",
+    "code": 200,
+    "brut": 1254,
+    "gz": 517
+   },
+   {
+    "type": "stylesheet",
+    "chemin": "/wp-content/themes/blocksy/static/bundle/comments.min.css",
+    "hote": "site",
+    "code": 200,
+    "brut": 4779,
+    "gz": 1268
+   },
+   {
+    "type": "script",
+    "chemin": "/wp-includes/js/comment-reply.min.js",
+    "hote": "site",
+    "code": 200,
+    "brut": 2950,
+    "gz": 1350
+   },
+   {
+    "type": "stylesheet",
+    "chemin": "/wp-content/themes/blocksy/static/bundle/main.min.css",
+    "hote": "site",
+    "code": 200,
+    "brut": 94000,
+    "gz": 17635
+   },
+   {
+    "type": "script",
+    "chemin": "/wp-content/themes/blocksy/static/bundle/main.js",
+    "hote": "site",
+    "code": 200,
+    "brut": 31868,
+    "gz": 10368
+   },
+   {
+    "type": "script",
+    "chemin": "/wp-content/themes/blocksy/static/bundle/907.1ddadcf80aca9cb11200.js",
+    "hote": "site",
+    "code": 200,
+    "brut": 6481,
+    "gz": 2089
+   }
+  ]
+ },
+ {
+  "theme": "blocksy",
+  "chemin": "article-du-banc",
+  "passage": 2,
+  "code": 200,
+  "elements": 192,
+  "corps": 159,
+  "profondeur": 16,
+  "styleEnLigne": 47724,
+  "scriptEnLigne": 2112,
+  "jquery": false,
+  "temoin": true,
+  "menu": 5,
+  "requetes": [
+   {
+    "type": "document",
+    "chemin": "/article-du-banc/",
+    "hote": "site",
+    "code": 200,
+    "brut": 65824,
+    "gz": 13312
+   },
+   {
+    "type": "stylesheet",
+    "chemin": "/wp-content/themes/blocksy/static/bundle/page-title.min.css",
+    "hote": "site",
+    "code": 200,
+    "brut": 1254,
+    "gz": 517
+   },
+   {
+    "type": "stylesheet",
+    "chemin": "/wp-content/themes/blocksy/static/bundle/comments.min.css",
+    "hote": "site",
+    "code": 200,
+    "brut": 4779,
+    "gz": 1268
+   },
+   {
+    "type": "script",
+    "chemin": "/wp-includes/js/comment-reply.min.js",
+    "hote": "site",
+    "code": 200,
+    "brut": 2950,
+    "gz": 1350
+   },
+   {
+    "type": "stylesheet",
+    "chemin": "/wp-content/themes/blocksy/static/bundle/main.min.css",
+    "hote": "site",
+    "code": 200,
+    "brut": 94000,
+    "gz": 17635
+   },
+   {
+    "type": "script",
+    "chemin": "/wp-content/themes/blocksy/static/bundle/main.js",
+    "hote": "site",
+    "code": 200,
+    "brut": 31868,
+    "gz": 10368
+   },
+   {
+    "type": "script",
+    "chemin": "/wp-content/themes/blocksy/static/bundle/907.1ddadcf80aca9cb11200.js",
+    "hote": "site",
+    "code": 200,
+    "brut": 6481,
+    "gz": 2089
+   }
+  ]
+ }
+]

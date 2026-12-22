@@ -1,0 +1,27 @@
+$ wp_is_block_theme
+bool(true)
+$ liste
+ID	post_type	post_name
+19	wp_template	page
+13	wp_global_styles	wp-global-styles-generatepress
+$ gabarits
+custom twentytwentyfive//page fichier
+theme twentytwentyfive//page-no-title fichier
+theme twentytwentyfive//search fichier
+theme twentytwentyfive//home fichier
+theme twentytwentyfive//single fichier
+theme twentytwentyfive//index fichier
+theme twentytwentyfive//404 fichier
+theme twentytwentyfive//archive fichier
+$ export
+archive créée
+$ décompte
+Array
+(
+    [generateblocks/element] => 4
+    [generateblocks/text] => 4
+    [generateblocks/container] => 1
+    [banc/dynamique] => 1
+    [banc/php-seul] => 1
+    [acf/carte] => 1
+)
