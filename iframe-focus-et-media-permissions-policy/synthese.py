@@ -21,8 +21,11 @@ def focus(k, m):
     if 'showModal' in k:
         r += ', boîte ouverte' if v['boite_ouverte'] else ', boîte fermée'
         if not v['boite_ouverte']: ecarts.append(f'{k} / {m} : boîte fermée')
+    if 'console_nomme_le_widget' in v:
+        r += ", console : adresse du widget" if v['console_nomme_le_widget'] else ', console muette'
+        if not v['console_nomme_le_widget']: ecarts.append(f'{k} / {m} : console muette')
     return r
-PAUSE = {"display: none sur l'iframe", 'display: none sur le conteneur', 'visibility: hidden', 'largeur 0', 'hauteur 0', 'dialog fermé', 'Web Audio', 'en-tête (self), autre site'}
+PAUSE = {"display: none sur l'iframe", 'display: none sur le conteneur', 'visibility: hidden', 'panneau glissé hors écran, visibility: hidden sur le conteneur', 'largeur 0', 'hauteur 0', 'dialog fermé', 'Web Audio', 'en-tête (self), autre site'}
 LIBRE = {'content-visibility: hidden', 'details fermé', 'vidéo sans son'}
 def media(k, m):
     v = un('media', k, m); joue = v['lit_une_fois_cache']

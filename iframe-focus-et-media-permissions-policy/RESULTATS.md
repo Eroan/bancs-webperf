@@ -1,6 +1,6 @@
 # Résultats : focus et son d'une iframe tierce
 
-Série : `serie-2026-12-22T20-00.json` (2026-12-22), 3 passages par cas, verdicts identiques d'un passage à l'autre. Chrome 159.0.8154.113, Firefox 159.0, WebKit 27.2 (Firefox et WebKit de Playwright 1.65.0).
+Série : `serie-2026-12-22T20-03.json` (2026-12-22), 3 passages par cas, verdicts identiques d'un passage à l'autre. Chrome 159.0.8154.113, Firefox 159.0, WebKit 27.2 (Firefox et WebKit de Playwright 1.65.0).
 
 ## Où arrive le texte tapé après la tentative du widget
 
@@ -17,6 +17,7 @@ Série : `serie-2026-12-22T20-00.json` (2026-12-22), 3 passages par cas, verdict
 | showModal(), sans règle | champ du widget, boîte ouverte | champ du widget, boîte ouverte | champ du widget, boîte ouverte |
 | showModal(), allow 'none' | champ de la page, boîte ouverte | champ du widget, boîte ouverte | champ du widget, boîte ouverte |
 | allow posé après le chargement | champ du widget | champ du widget | champ du widget |
+| extrait qui-prend-le-focus.js, sans règle | champ du widget, console : adresse du widget | champ du widget, console : adresse du widget | champ du widget, console : adresse du widget |
 | clic dans le widget puis déplacement | champ du widget | champ du widget | champ du widget |
 | tabulation vers le widget | champ du widget | champ du widget | aucun champ |
 | bouton de la page, sans iframe.focus() | aucun champ | champ du widget | champ du widget |
@@ -36,6 +37,8 @@ Série : `serie-2026-12-22T20-00.json` (2026-12-22), 3 passages par cas, verdict
 | visibility: hidden | arrêté ; `play()` : `NotAllowedError` ; reste en pause une fois réaffiché, repart au clic ; script actif | continue | continue |
 | largeur 0 | arrêté ; `play()` : `NotAllowedError` ; reste en pause une fois réaffiché, repart au clic ; script actif | continue | continue |
 | hauteur 0 | arrêté ; `play()` : `NotAllowedError` ; reste en pause une fois réaffiché, repart au clic ; script actif | continue | continue |
+| panneau glissé hors écran, visibility: hidden sur le conteneur | arrêté ; `play()` : `NotAllowedError` ; reste en pause une fois réaffiché, repart au clic ; script actif | continue | continue |
+| panneau glissé hors écran seul | continue | continue | continue |
 | opacity: 0 | continue | continue | continue |
 | left: -9999px | continue | continue | continue |
 | hors de l'écran par défilement | continue | continue | continue |
@@ -65,7 +68,6 @@ Série : `serie-2026-12-22T20-00.json` (2026-12-22), 3 passages par cas, verdict
 
 ## Compteur du widget immobile pendant 700 ms, lecture en cours
 
+- panneau glissé hors écran seul, webkit : 1 passage(s) sur 3
 - left: -9999px, webkit : 1 passage(s) sur 3
-- hors de l'écran par défilement, webkit : 2 passage(s) sur 3
-- content-visibility: hidden, webkit : 1 passage(s) sur 3
-- details fermé, webkit : 1 passage(s) sur 3
+- details fermé, webkit : 2 passage(s) sur 3

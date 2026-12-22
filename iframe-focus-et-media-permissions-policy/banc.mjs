@@ -81,6 +81,9 @@ const FOCUS = {
 const lancerFocus = (p, c) => frappe(p, c);
 
 const FOCUS_SPECIAL = {
+  'extrait qui-prend-le-focus.js, sans règle': { corps: () => cadre({}), jouer: async p => {
+    const lignes = []; p.on('console', m => lignes.push(m.text())); await p.evaluate(lire('qui-prend-le-focus.js'));
+    const v = await frappe(p, {}); return { ...v, console_nomme_le_widget: lignes.some(l => l.includes(base.tiers)) }; } },
   'clic dans le widget puis déplacement': { corps: () => cadre({ allow: NONE, q: '?clic=deplacer' }), jouer: async p => {
     await p.click('#p'); await p.keyboard.type('abc'); const b = await p.locator('iframe').boundingBox(); await p.mouse.click(b.x + 25, b.y + 18);
     await pause(7000); await p.keyboard.type('def'); await pause(150); const e = await p.evaluate(() => etat()); return { page: await p.inputValue('#p'), widget: e.w2 }; } },
@@ -109,6 +112,8 @@ const MEDIA = {
   'visibility: hidden': { allow: NONE, ...style('iframe', 'visibility:hidden') },
   'largeur 0': { allow: NONE, ...style('iframe', 'width:0;border:0') },
   'hauteur 0': { allow: NONE, ...style('iframe', 'height:0;border:0') },
+  'panneau glissé hors écran, visibility: hidden sur le conteneur': { allow: NONE, ...style('#c', 'transform:translateX(200%);visibility:hidden') },
+  'panneau glissé hors écran seul': { allow: NONE, ...style('#c', 'transform:translateX(200%)') },
   'opacity: 0': { allow: NONE, ...style('iframe', 'opacity:0') },
   'left: -9999px': { allow: NONE, ...style('iframe', 'position:absolute;left:-9999px') },
   "hors de l'écran par défilement": { allow: NONE, cacher: `document.body.style.height = '9000px'; scrollTo(0, 5000)`, montrer: 'scrollTo(0, 0)' },

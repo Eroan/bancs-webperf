@@ -34,6 +34,8 @@ Son. Le visiteur lance la lecture par un clic dans le widget, la page cache l'if
 17. **Vidéo sans son** (`muted`) : relevé, sans attendu.
 18. **En-tête `(self)`**, widget d'un autre site sans `allow` : pause. Même origine : la lecture continue.
 19. **Extrait `controle.js`** (ajouté avant la série) : « permis » sans règle, « bloqué » avec `allow` à `'none'` ou l'en-tête `(self)`, y compris ajouté à la valeur d'en-tête de l'agence.
+20. **Extrait `qui-prend-le-focus.js`** (ajouté avant la seconde série) : la console donne l'adresse du widget, trois moteurs.
+21. **Panneau glissé hors écran par `transform`** (ajouté avant la seconde série) : seul, la lecture continue ; avec `visibility: hidden` sur le conteneur, pause sous Chrome.
 
 ## Lecture des écarts, après la série
 
