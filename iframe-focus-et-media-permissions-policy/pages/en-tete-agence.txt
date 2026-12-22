@@ -1,0 +1,1 @@
+Permissions-Policy: camera=(), microphone=(), gyroscope=(), accelerometer=(), magnetometer=(), bluetooth=(), serial=(), hid=(), usb=(), xr-spatial-tracking=(), idle-detection=(), midi=()

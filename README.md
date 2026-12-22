@@ -142,6 +142,7 @@ qui en tire chaque chiffre.
 | [`hono-cache-middleware-et-next/`](hono-cache-middleware-et-next/) | Un middleware de cache Hono qui appelle `next()` après un succès interroge-t-il encore l'origine ? |
 | [`openrsync-macos-chmod/`](openrsync-macos-chmod/) | Que fait `rsync --chmod` avec l'openrsync livré par macOS, face au rsync de Debian ? |
 | [`prestashop-reglages-ttfb/`](prestashop-reglages-ttfb/) | TTFB d'une boutique PrestaShop 8.2.6 selon un réglage à la fois : OPcache, compilation et cache Smarty, débogage, profileur |
+| [`iframe-focus-et-media-permissions-policy/`](iframe-focus-et-media-permissions-policy/) | `Permissions-Policy` empêche-t-elle une iframe tierce de prendre le focus ou de jouer du son une fois cachée, et que casse-t-elle ? |
 
 ## Principes communs
 

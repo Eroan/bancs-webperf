@@ -1,0 +1,10 @@
+<button type="button" id="ouvrir-chat">Ouvrir le chat</button>
+<iframe id="chat" src="https://widget.exemple.com/" title="Chat"
+  allow="focus-without-user-activation 'none'"></iframe>
+<script>
+  document.querySelector('#ouvrir-chat').addEventListener('click', () => {
+    const cadre = document.querySelector('#chat');
+    cadre.focus(); // sans cette ligne, le chat ne peut pas placer le curseur dans son champ
+    cadre.contentWindow.postMessage({ type: 'ouvrir' }, new URL(cadre.src).origin);
+  });
+</script>

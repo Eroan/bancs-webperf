@@ -1,0 +1,2765 @@
+{
+ "date": "2026-12-22T19:00:26.431Z",
+ "versions": {
+  "webkit": "27.2",
+  "chrome": "159.0.8154.113",
+  "firefox": "159.0"
+ },
+ "passages": 3,
+ "focus": {
+  "sans règle": {
+   "chrome": [
+    {
+     "page": "abc",
+     "widget": "def",
+     "boite_ouverte": false,
+     "focus_dans_le_widget": true
+    },
+    {
+     "page": "abc",
+     "widget": "def",
+     "boite_ouverte": false,
+     "focus_dans_le_widget": true
+    },
+    {
+     "page": "abc",
+     "widget": "def",
+     "boite_ouverte": false,
+     "focus_dans_le_widget": true
+    }
+   ],
+   "firefox": [
+    {
+     "page": "abc",
+     "widget": "def",
+     "boite_ouverte": false,
+     "focus_dans_le_widget": true
+    },
+    {
+     "page": "abc",
+     "widget": "def",
+     "boite_ouverte": false,
+     "focus_dans_le_widget": true
+    },
+    {
+     "page": "abc",
+     "widget": "def",
+     "boite_ouverte": false,
+     "focus_dans_le_widget": true
+    }
+   ],
+   "webkit": [
+    {
+     "page": "abc",
+     "widget": "def",
+     "boite_ouverte": false,
+     "focus_dans_le_widget": true
+    },
+    {
+     "page": "abc",
+     "widget": "def",
+     "boite_ouverte": false,
+     "focus_dans_le_widget": true
+    },
+    {
+     "page": "abc",
+     "widget": "def",
+     "boite_ouverte": false,
+     "focus_dans_le_widget": true
+    }
+   ]
+  },
+  "allow 'none'": {
+   "chrome": [
+    {
+     "page": "abcdef",
+     "widget": "",
+     "boite_ouverte": false,
+     "focus_dans_le_widget": false
+    },
+    {
+     "page": "abcdef",
+     "widget": "",
+     "boite_ouverte": false,
+     "focus_dans_le_widget": false
+    },
+    {
+     "page": "abcdef",
+     "widget": "",
+     "boite_ouverte": false,
+     "focus_dans_le_widget": false
+    }
+   ],
+   "firefox": [
+    {
+     "page": "abc",
+     "widget": "def",
+     "boite_ouverte": false,
+     "focus_dans_le_widget": true
+    },
+    {
+     "page": "abc",
+     "widget": "def",
+     "boite_ouverte": false,
+     "focus_dans_le_widget": true
+    },
+    {
+     "page": "abc",
+     "widget": "def",
+     "boite_ouverte": false,
+     "focus_dans_le_widget": true
+    }
+   ],
+   "webkit": [
+    {
+     "page": "abc",
+     "widget": "def",
+     "boite_ouverte": false,
+     "focus_dans_le_widget": true
+    },
+    {
+     "page": "abc",
+     "widget": "def",
+     "boite_ouverte": false,
+     "focus_dans_le_widget": true
+    },
+    {
+     "page": "abc",
+     "widget": "def",
+     "boite_ouverte": false,
+     "focus_dans_le_widget": true
+    }
+   ]
+  },
+  "en-tête (self), autre site": {
+   "chrome": [
+    {
+     "page": "abcdef",
+     "widget": "",
+     "boite_ouverte": false,
+     "focus_dans_le_widget": false
+    },
+    {
+     "page": "abcdef",
+     "widget": "",
+     "boite_ouverte": false,
+     "focus_dans_le_widget": false
+    },
+    {
+     "page": "abcdef",
+     "widget": "",
+     "boite_ouverte": false,
+     "focus_dans_le_widget": false
+    }
+   ],
+   "firefox": [
+    {
+     "page": "abc",
+     "widget": "def",
+     "boite_ouverte": false,
+     "focus_dans_le_widget": true
+    },
+    {
+     "page": "abc",
+     "widget": "def",
+     "boite_ouverte": false,
+     "focus_dans_le_widget": true
+    },
+    {
+     "page": "abc",
+     "widget": "def",
+     "boite_ouverte": false,
+     "focus_dans_le_widget": true
+    }
+   ],
+   "webkit": [
+    {
+     "page": "abc",
+     "widget": "def",
+     "boite_ouverte": false,
+     "focus_dans_le_widget": true
+    },
+    {
+     "page": "abc",
+     "widget": "def",
+     "boite_ouverte": false,
+     "focus_dans_le_widget": true
+    },
+    {
+     "page": "abc",
+     "widget": "def",
+     "boite_ouverte": false,
+     "focus_dans_le_widget": true
+    }
+   ]
+  },
+  "en-tête (self), même origine": {
+   "chrome": [
+    {
+     "page": "abc",
+     "widget": "def",
+     "boite_ouverte": false,
+     "focus_dans_le_widget": true
+    },
+    {
+     "page": "abc",
+     "widget": "def",
+     "boite_ouverte": false,
+     "focus_dans_le_widget": true
+    },
+    {
+     "page": "abc",
+     "widget": "def",
+     "boite_ouverte": false,
+     "focus_dans_le_widget": true
+    }
+   ],
+   "firefox": [
+    {
+     "page": "abc",
+     "widget": "def",
+     "boite_ouverte": false,
+     "focus_dans_le_widget": true
+    },
+    {
+     "page": "abc",
+     "widget": "def",
+     "boite_ouverte": false,
+     "focus_dans_le_widget": true
+    },
+    {
+     "page": "abc",
+     "widget": "def",
+     "boite_ouverte": false,
+     "focus_dans_le_widget": true
+    }
+   ],
+   "webkit": [
+    {
+     "page": "abc",
+     "widget": "def",
+     "boite_ouverte": false,
+     "focus_dans_le_widget": true
+    },
+    {
+     "page": "abc",
+     "widget": "def",
+     "boite_ouverte": false,
+     "focus_dans_le_widget": true
+    },
+    {
+     "page": "abc",
+     "widget": "def",
+     "boite_ouverte": false,
+     "focus_dans_le_widget": true
+    }
+   ]
+  },
+  "allow 'none', même origine": {
+   "chrome": [
+    {
+     "page": "abcdef",
+     "widget": "",
+     "boite_ouverte": false,
+     "focus_dans_le_widget": false
+    },
+    {
+     "page": "abcdef",
+     "widget": "",
+     "boite_ouverte": false,
+     "focus_dans_le_widget": false
+    },
+    {
+     "page": "abcdef",
+     "widget": "",
+     "boite_ouverte": false,
+     "focus_dans_le_widget": false
+    }
+   ],
+   "firefox": [
+    {
+     "page": "abc",
+     "widget": "def",
+     "boite_ouverte": false,
+     "focus_dans_le_widget": true
+    },
+    {
+     "page": "abc",
+     "widget": "def",
+     "boite_ouverte": false,
+     "focus_dans_le_widget": true
+    },
+    {
+     "page": "abc",
+     "widget": "def",
+     "boite_ouverte": false,
+     "focus_dans_le_widget": true
+    }
+   ],
+   "webkit": [
+    {
+     "page": "abc",
+     "widget": "def",
+     "boite_ouverte": false,
+     "focus_dans_le_widget": true
+    },
+    {
+     "page": "abc",
+     "widget": "def",
+     "boite_ouverte": false,
+     "focus_dans_le_widget": true
+    },
+    {
+     "page": "abc",
+     "widget": "def",
+     "boite_ouverte": false,
+     "focus_dans_le_widget": true
+    }
+   ]
+  },
+  "en-tête (self + widget)": {
+   "chrome": [
+    {
+     "page": "abc",
+     "widget": "def",
+     "boite_ouverte": false,
+     "focus_dans_le_widget": true
+    },
+    {
+     "page": "abc",
+     "widget": "def",
+     "boite_ouverte": false,
+     "focus_dans_le_widget": true
+    },
+    {
+     "page": "abc",
+     "widget": "def",
+     "boite_ouverte": false,
+     "focus_dans_le_widget": true
+    }
+   ],
+   "firefox": [
+    {
+     "page": "abc",
+     "widget": "def",
+     "boite_ouverte": false,
+     "focus_dans_le_widget": true
+    },
+    {
+     "page": "abc",
+     "widget": "def",
+     "boite_ouverte": false,
+     "focus_dans_le_widget": true
+    },
+    {
+     "page": "abc",
+     "widget": "def",
+     "boite_ouverte": false,
+     "focus_dans_le_widget": true
+    }
+   ],
+   "webkit": [
+    {
+     "page": "abc",
+     "widget": "def",
+     "boite_ouverte": false,
+     "focus_dans_le_widget": true
+    },
+    {
+     "page": "abc",
+     "widget": "def",
+     "boite_ouverte": false,
+     "focus_dans_le_widget": true
+    },
+    {
+     "page": "abc",
+     "widget": "def",
+     "boite_ouverte": false,
+     "focus_dans_le_widget": true
+    }
+   ]
+  },
+  "window.focus(), sans règle": {
+   "chrome": [
+    {
+     "page": "abc",
+     "widget": "",
+     "boite_ouverte": false,
+     "focus_dans_le_widget": true
+    },
+    {
+     "page": "abc",
+     "widget": "",
+     "boite_ouverte": false,
+     "focus_dans_le_widget": true
+    },
+    {
+     "page": "abc",
+     "widget": "",
+     "boite_ouverte": false,
+     "focus_dans_le_widget": true
+    }
+   ],
+   "firefox": [
+    {
+     "page": "abc",
+     "widget": "",
+     "boite_ouverte": false,
+     "focus_dans_le_widget": true
+    },
+    {
+     "page": "abc",
+     "widget": "",
+     "boite_ouverte": false,
+     "focus_dans_le_widget": true
+    },
+    {
+     "page": "abc",
+     "widget": "",
+     "boite_ouverte": false,
+     "focus_dans_le_widget": true
+    }
+   ],
+   "webkit": [
+    {
+     "page": "abcdef",
+     "widget": "",
+     "boite_ouverte": false,
+     "focus_dans_le_widget": false
+    },
+    {
+     "page": "abcdef",
+     "widget": "",
+     "boite_ouverte": false,
+     "focus_dans_le_widget": false
+    },
+    {
+     "page": "abcdef",
+     "widget": "",
+     "boite_ouverte": false,
+     "focus_dans_le_widget": false
+    }
+   ]
+  },
+  "window.focus(), allow 'none'": {
+   "chrome": [
+    {
+     "page": "abcdef",
+     "widget": "",
+     "boite_ouverte": false,
+     "focus_dans_le_widget": false
+    },
+    {
+     "page": "abcdef",
+     "widget": "",
+     "boite_ouverte": false,
+     "focus_dans_le_widget": false
+    },
+    {
+     "page": "abcdef",
+     "widget": "",
+     "boite_ouverte": false,
+     "focus_dans_le_widget": false
+    }
+   ],
+   "firefox": [
+    {
+     "page": "abc",
+     "widget": "",
+     "boite_ouverte": false,
+     "focus_dans_le_widget": true
+    },
+    {
+     "page": "abc",
+     "widget": "",
+     "boite_ouverte": false,
+     "focus_dans_le_widget": true
+    },
+    {
+     "page": "abc",
+     "widget": "",
+     "boite_ouverte": false,
+     "focus_dans_le_widget": true
+    }
+   ],
+   "webkit": [
+    {
+     "page": "abcdef",
+     "widget": "",
+     "boite_ouverte": false,
+     "focus_dans_le_widget": false
+    },
+    {
+     "page": "abcdef",
+     "widget": "",
+     "boite_ouverte": false,
+     "focus_dans_le_widget": false
+    },
+    {
+     "page": "abcdef",
+     "widget": "",
+     "boite_ouverte": false,
+     "focus_dans_le_widget": false
+    }
+   ]
+  },
+  "showModal(), sans règle": {
+   "chrome": [
+    {
+     "page": "abc",
+     "widget": "def",
+     "boite_ouverte": true,
+     "focus_dans_le_widget": true
+    },
+    {
+     "page": "abc",
+     "widget": "def",
+     "boite_ouverte": true,
+     "focus_dans_le_widget": true
+    },
+    {
+     "page": "abc",
+     "widget": "def",
+     "boite_ouverte": true,
+     "focus_dans_le_widget": true
+    }
+   ],
+   "firefox": [
+    {
+     "page": "abc",
+     "widget": "def",
+     "boite_ouverte": true,
+     "focus_dans_le_widget": true
+    },
+    {
+     "page": "abc",
+     "widget": "def",
+     "boite_ouverte": true,
+     "focus_dans_le_widget": true
+    },
+    {
+     "page": "abc",
+     "widget": "def",
+     "boite_ouverte": true,
+     "focus_dans_le_widget": true
+    }
+   ],
+   "webkit": [
+    {
+     "page": "abc",
+     "widget": "def",
+     "boite_ouverte": true,
+     "focus_dans_le_widget": true
+    },
+    {
+     "page": "abc",
+     "widget": "def",
+     "boite_ouverte": true,
+     "focus_dans_le_widget": true
+    },
+    {
+     "page": "abc",
+     "widget": "def",
+     "boite_ouverte": true,
+     "focus_dans_le_widget": true
+    }
+   ]
+  },
+  "showModal(), allow 'none'": {
+   "chrome": [
+    {
+     "page": "abcdef",
+     "widget": "",
+     "boite_ouverte": true,
+     "focus_dans_le_widget": false
+    },
+    {
+     "page": "abcdef",
+     "widget": "",
+     "boite_ouverte": true,
+     "focus_dans_le_widget": false
+    },
+    {
+     "page": "abcdef",
+     "widget": "",
+     "boite_ouverte": true,
+     "focus_dans_le_widget": false
+    }
+   ],
+   "firefox": [
+    {
+     "page": "abc",
+     "widget": "def",
+     "boite_ouverte": true,
+     "focus_dans_le_widget": true
+    },
+    {
+     "page": "abc",
+     "widget": "def",
+     "boite_ouverte": true,
+     "focus_dans_le_widget": true
+    },
+    {
+     "page": "abc",
+     "widget": "def",
+     "boite_ouverte": true,
+     "focus_dans_le_widget": true
+    }
+   ],
+   "webkit": [
+    {
+     "page": "abc",
+     "widget": "def",
+     "boite_ouverte": true,
+     "focus_dans_le_widget": true
+    },
+    {
+     "page": "abc",
+     "widget": "def",
+     "boite_ouverte": true,
+     "focus_dans_le_widget": true
+    },
+    {
+     "page": "abc",
+     "widget": "def",
+     "boite_ouverte": true,
+     "focus_dans_le_widget": true
+    }
+   ]
+  },
+  "allow posé après le chargement": {
+   "chrome": [
+    {
+     "page": "abc",
+     "widget": "def",
+     "boite_ouverte": false,
+     "focus_dans_le_widget": true
+    },
+    {
+     "page": "abc",
+     "widget": "def",
+     "boite_ouverte": false,
+     "focus_dans_le_widget": true
+    },
+    {
+     "page": "abc",
+     "widget": "def",
+     "boite_ouverte": false,
+     "focus_dans_le_widget": true
+    }
+   ],
+   "firefox": [
+    {
+     "page": "abc",
+     "widget": "def",
+     "boite_ouverte": false,
+     "focus_dans_le_widget": true
+    },
+    {
+     "page": "abc",
+     "widget": "def",
+     "boite_ouverte": false,
+     "focus_dans_le_widget": true
+    },
+    {
+     "page": "abc",
+     "widget": "def",
+     "boite_ouverte": false,
+     "focus_dans_le_widget": true
+    }
+   ],
+   "webkit": [
+    {
+     "page": "abc",
+     "widget": "def",
+     "boite_ouverte": false,
+     "focus_dans_le_widget": true
+    },
+    {
+     "page": "abc",
+     "widget": "def",
+     "boite_ouverte": false,
+     "focus_dans_le_widget": true
+    },
+    {
+     "page": "abc",
+     "widget": "def",
+     "boite_ouverte": false,
+     "focus_dans_le_widget": true
+    }
+   ]
+  },
+  "clic dans le widget puis déplacement": {
+   "chrome": [
+    {
+     "page": "abc",
+     "widget": "def"
+    },
+    {
+     "page": "abc",
+     "widget": "def"
+    },
+    {
+     "page": "abc",
+     "widget": "def"
+    }
+   ],
+   "firefox": [
+    {
+     "page": "abc",
+     "widget": "def"
+    },
+    {
+     "page": "abc",
+     "widget": "def"
+    },
+    {
+     "page": "abc",
+     "widget": "def"
+    }
+   ],
+   "webkit": [
+    {
+     "page": "abc",
+     "widget": "def"
+    },
+    {
+     "page": "abc",
+     "widget": "def"
+    },
+    {
+     "page": "abc",
+     "widget": "def"
+    }
+   ]
+  },
+  "tabulation vers le widget": {
+   "chrome": [
+    {
+     "page": "abc",
+     "widget": "def"
+    },
+    {
+     "page": "abc",
+     "widget": "def"
+    },
+    {
+     "page": "abc",
+     "widget": "def"
+    }
+   ],
+   "firefox": [
+    {
+     "page": "abc",
+     "widget": "def"
+    },
+    {
+     "page": "abc",
+     "widget": "def"
+    },
+    {
+     "page": "abc",
+     "widget": "def"
+    }
+   ],
+   "webkit": [
+    {
+     "page": "abc",
+     "widget": ""
+    },
+    {
+     "page": "abc",
+     "widget": ""
+    },
+    {
+     "page": "abc",
+     "widget": ""
+    }
+   ]
+  },
+  "bouton de la page, sans iframe.focus()": {
+   "chrome": [
+    {
+     "widget": ""
+    },
+    {
+     "widget": ""
+    },
+    {
+     "widget": ""
+    }
+   ],
+   "firefox": [
+    {
+     "widget": "def"
+    },
+    {
+     "widget": "def"
+    },
+    {
+     "widget": "def"
+    }
+   ],
+   "webkit": [
+    {
+     "widget": "def"
+    },
+    {
+     "widget": "def"
+    },
+    {
+     "widget": "def"
+    }
+   ]
+  },
+  "bouton de la page, avec iframe.focus()": {
+   "chrome": [
+    {
+     "widget": "def"
+    },
+    {
+     "widget": "def"
+    },
+    {
+     "widget": "def"
+    }
+   ],
+   "firefox": [
+    {
+     "widget": "def"
+    },
+    {
+     "widget": "def"
+    },
+    {
+     "widget": "def"
+    }
+   ],
+   "webkit": [
+    {
+     "widget": "def"
+    },
+    {
+     "widget": "def"
+    },
+    {
+     "widget": "def"
+    }
+   ]
+  },
+  "bouton de la page, sans règle ni iframe.focus()": {
+   "chrome": [
+    {
+     "widget": "def"
+    },
+    {
+     "widget": "def"
+    },
+    {
+     "widget": "def"
+    }
+   ],
+   "firefox": [
+    {
+     "widget": "def"
+    },
+    {
+     "widget": "def"
+    },
+    {
+     "widget": "def"
+    }
+   ],
+   "webkit": [
+    {
+     "widget": "def"
+    },
+    {
+     "widget": "def"
+    },
+    {
+     "widget": "def"
+    }
+   ]
+  },
+  "widget injecté sans iframe, en-tête (self)": {
+   "chrome": [
+    {
+     "page": "abc",
+     "widget": "def"
+    },
+    {
+     "page": "abc",
+     "widget": "def"
+    },
+    {
+     "page": "abc",
+     "widget": "def"
+    }
+   ],
+   "firefox": [
+    {
+     "page": "abc",
+     "widget": "def"
+    },
+    {
+     "page": "abc",
+     "widget": "def"
+    },
+    {
+     "page": "abc",
+     "widget": "def"
+    }
+   ],
+   "webkit": [
+    {
+     "page": "abc",
+     "widget": "def"
+    },
+    {
+     "page": "abc",
+     "widget": "def"
+    },
+    {
+     "page": "abc",
+     "widget": "def"
+    }
+   ]
+  },
+  "iframe sans src écrite par la page, en-tête (self)": {
+   "chrome": [
+    {
+     "page": "abc",
+     "widget": "def"
+    },
+    {
+     "page": "abc",
+     "widget": "def"
+    },
+    {
+     "page": "abc",
+     "widget": "def"
+    }
+   ],
+   "firefox": [
+    {
+     "page": "abc",
+     "widget": "def"
+    },
+    {
+     "page": "abc",
+     "widget": "def"
+    },
+    {
+     "page": "abc",
+     "widget": "def"
+    }
+   ],
+   "webkit": [
+    {
+     "page": "abc",
+     "widget": "def"
+    },
+    {
+     "page": "abc",
+     "widget": "def"
+    },
+    {
+     "page": "abc",
+     "widget": "def"
+    }
+   ]
+  }
+ },
+ "media": {
+  "sans règle, display: none": {
+   "chrome": [
+    {
+     "lit_au_depart": true,
+     "lit_une_fois_cache": true,
+     "script_tourne": true,
+     "play_cache": "accepté",
+     "lit_apres_play_cache": true,
+     "lit_une_fois_remontre": true,
+     "lit_apres_clic": true
+    },
+    {
+     "lit_au_depart": true,
+     "lit_une_fois_cache": true,
+     "script_tourne": true,
+     "play_cache": "accepté",
+     "lit_apres_play_cache": true,
+     "lit_une_fois_remontre": true,
+     "lit_apres_clic": true
+    },
+    {
+     "lit_au_depart": true,
+     "lit_une_fois_cache": true,
+     "script_tourne": true,
+     "play_cache": "accepté",
+     "lit_apres_play_cache": true,
+     "lit_une_fois_remontre": true,
+     "lit_apres_clic": true
+    }
+   ],
+   "firefox": [
+    {
+     "lit_au_depart": true,
+     "lit_une_fois_cache": true,
+     "script_tourne": true,
+     "play_cache": "accepté",
+     "lit_apres_play_cache": true,
+     "lit_une_fois_remontre": true,
+     "lit_apres_clic": true
+    },
+    {
+     "lit_au_depart": true,
+     "lit_une_fois_cache": true,
+     "script_tourne": true,
+     "play_cache": "accepté",
+     "lit_apres_play_cache": true,
+     "lit_une_fois_remontre": true,
+     "lit_apres_clic": true
+    },
+    {
+     "lit_au_depart": true,
+     "lit_une_fois_cache": true,
+     "script_tourne": true,
+     "play_cache": "accepté",
+     "lit_apres_play_cache": true,
+     "lit_une_fois_remontre": true,
+     "lit_apres_clic": true
+    }
+   ],
+   "webkit": [
+    {
+     "lit_au_depart": true,
+     "lit_une_fois_cache": true,
+     "script_tourne": true,
+     "play_cache": "accepté",
+     "lit_apres_play_cache": true,
+     "lit_une_fois_remontre": true,
+     "lit_apres_clic": true
+    },
+    {
+     "lit_au_depart": true,
+     "lit_une_fois_cache": true,
+     "script_tourne": true,
+     "play_cache": "accepté",
+     "lit_apres_play_cache": true,
+     "lit_une_fois_remontre": true,
+     "lit_apres_clic": true
+    },
+    {
+     "lit_au_depart": true,
+     "lit_une_fois_cache": true,
+     "script_tourne": true,
+     "play_cache": "accepté",
+     "lit_apres_play_cache": true,
+     "lit_une_fois_remontre": true,
+     "lit_apres_clic": true
+    }
+   ]
+  },
+  "sans règle, visibility: hidden": {
+   "chrome": [
+    {
+     "lit_au_depart": true,
+     "lit_une_fois_cache": true,
+     "script_tourne": true,
+     "play_cache": "accepté",
+     "lit_apres_play_cache": true,
+     "lit_une_fois_remontre": true,
+     "lit_apres_clic": true
+    },
+    {
+     "lit_au_depart": true,
+     "lit_une_fois_cache": true,
+     "script_tourne": true,
+     "play_cache": "accepté",
+     "lit_apres_play_cache": true,
+     "lit_une_fois_remontre": true,
+     "lit_apres_clic": true
+    },
+    {
+     "lit_au_depart": true,
+     "lit_une_fois_cache": true,
+     "script_tourne": true,
+     "play_cache": "accepté",
+     "lit_apres_play_cache": true,
+     "lit_une_fois_remontre": true,
+     "lit_apres_clic": true
+    }
+   ],
+   "firefox": [
+    {
+     "lit_au_depart": true,
+     "lit_une_fois_cache": true,
+     "script_tourne": true,
+     "play_cache": "accepté",
+     "lit_apres_play_cache": true,
+     "lit_une_fois_remontre": true,
+     "lit_apres_clic": true
+    },
+    {
+     "lit_au_depart": true,
+     "lit_une_fois_cache": true,
+     "script_tourne": true,
+     "play_cache": "accepté",
+     "lit_apres_play_cache": true,
+     "lit_une_fois_remontre": true,
+     "lit_apres_clic": true
+    },
+    {
+     "lit_au_depart": true,
+     "lit_une_fois_cache": true,
+     "script_tourne": true,
+     "play_cache": "accepté",
+     "lit_apres_play_cache": true,
+     "lit_une_fois_remontre": true,
+     "lit_apres_clic": true
+    }
+   ],
+   "webkit": [
+    {
+     "lit_au_depart": true,
+     "lit_une_fois_cache": true,
+     "script_tourne": true,
+     "play_cache": "accepté",
+     "lit_apres_play_cache": true,
+     "lit_une_fois_remontre": true,
+     "lit_apres_clic": true
+    },
+    {
+     "lit_au_depart": true,
+     "lit_une_fois_cache": true,
+     "script_tourne": true,
+     "play_cache": "accepté",
+     "lit_apres_play_cache": true,
+     "lit_une_fois_remontre": true,
+     "lit_apres_clic": true
+    },
+    {
+     "lit_au_depart": true,
+     "lit_une_fois_cache": true,
+     "script_tourne": true,
+     "play_cache": "accepté",
+     "lit_apres_play_cache": true,
+     "lit_une_fois_remontre": true,
+     "lit_apres_clic": true
+    }
+   ]
+  },
+  "display: none sur l'iframe": {
+   "chrome": [
+    {
+     "lit_au_depart": true,
+     "lit_une_fois_cache": false,
+     "script_tourne": true,
+     "play_cache": "NotAllowedError",
+     "lit_apres_play_cache": false,
+     "lit_une_fois_remontre": false,
+     "lit_apres_clic": true
+    },
+    {
+     "lit_au_depart": true,
+     "lit_une_fois_cache": false,
+     "script_tourne": true,
+     "play_cache": "NotAllowedError",
+     "lit_apres_play_cache": false,
+     "lit_une_fois_remontre": false,
+     "lit_apres_clic": true
+    },
+    {
+     "lit_au_depart": true,
+     "lit_une_fois_cache": false,
+     "script_tourne": true,
+     "play_cache": "NotAllowedError",
+     "lit_apres_play_cache": false,
+     "lit_une_fois_remontre": false,
+     "lit_apres_clic": true
+    }
+   ],
+   "firefox": [
+    {
+     "lit_au_depart": true,
+     "lit_une_fois_cache": true,
+     "script_tourne": true,
+     "play_cache": "accepté",
+     "lit_apres_play_cache": true,
+     "lit_une_fois_remontre": true,
+     "lit_apres_clic": true
+    },
+    {
+     "lit_au_depart": true,
+     "lit_une_fois_cache": true,
+     "script_tourne": true,
+     "play_cache": "accepté",
+     "lit_apres_play_cache": true,
+     "lit_une_fois_remontre": true,
+     "lit_apres_clic": true
+    },
+    {
+     "lit_au_depart": true,
+     "lit_une_fois_cache": true,
+     "script_tourne": true,
+     "play_cache": "accepté",
+     "lit_apres_play_cache": true,
+     "lit_une_fois_remontre": true,
+     "lit_apres_clic": true
+    }
+   ],
+   "webkit": [
+    {
+     "lit_au_depart": true,
+     "lit_une_fois_cache": true,
+     "script_tourne": true,
+     "play_cache": "accepté",
+     "lit_apres_play_cache": true,
+     "lit_une_fois_remontre": true,
+     "lit_apres_clic": true
+    },
+    {
+     "lit_au_depart": true,
+     "lit_une_fois_cache": true,
+     "script_tourne": true,
+     "play_cache": "accepté",
+     "lit_apres_play_cache": true,
+     "lit_une_fois_remontre": true,
+     "lit_apres_clic": true
+    },
+    {
+     "lit_au_depart": true,
+     "lit_une_fois_cache": true,
+     "script_tourne": true,
+     "play_cache": "accepté",
+     "lit_apres_play_cache": true,
+     "lit_une_fois_remontre": true,
+     "lit_apres_clic": true
+    }
+   ]
+  },
+  "display: none sur le conteneur": {
+   "chrome": [
+    {
+     "lit_au_depart": true,
+     "lit_une_fois_cache": false,
+     "script_tourne": true,
+     "play_cache": "NotAllowedError",
+     "lit_apres_play_cache": false,
+     "lit_une_fois_remontre": false,
+     "lit_apres_clic": true
+    },
+    {
+     "lit_au_depart": true,
+     "lit_une_fois_cache": false,
+     "script_tourne": true,
+     "play_cache": "NotAllowedError",
+     "lit_apres_play_cache": false,
+     "lit_une_fois_remontre": false,
+     "lit_apres_clic": true
+    },
+    {
+     "lit_au_depart": true,
+     "lit_une_fois_cache": false,
+     "script_tourne": true,
+     "play_cache": "NotAllowedError",
+     "lit_apres_play_cache": false,
+     "lit_une_fois_remontre": false,
+     "lit_apres_clic": true
+    }
+   ],
+   "firefox": [
+    {
+     "lit_au_depart": true,
+     "lit_une_fois_cache": true,
+     "script_tourne": true,
+     "play_cache": "accepté",
+     "lit_apres_play_cache": true,
+     "lit_une_fois_remontre": true,
+     "lit_apres_clic": true
+    },
+    {
+     "lit_au_depart": true,
+     "lit_une_fois_cache": true,
+     "script_tourne": true,
+     "play_cache": "accepté",
+     "lit_apres_play_cache": true,
+     "lit_une_fois_remontre": true,
+     "lit_apres_clic": true
+    },
+    {
+     "lit_au_depart": true,
+     "lit_une_fois_cache": true,
+     "script_tourne": true,
+     "play_cache": "accepté",
+     "lit_apres_play_cache": true,
+     "lit_une_fois_remontre": true,
+     "lit_apres_clic": true
+    }
+   ],
+   "webkit": [
+    {
+     "lit_au_depart": true,
+     "lit_une_fois_cache": true,
+     "script_tourne": true,
+     "play_cache": "accepté",
+     "lit_apres_play_cache": true,
+     "lit_une_fois_remontre": true,
+     "lit_apres_clic": true
+    },
+    {
+     "lit_au_depart": true,
+     "lit_une_fois_cache": true,
+     "script_tourne": true,
+     "play_cache": "accepté",
+     "lit_apres_play_cache": true,
+     "lit_une_fois_remontre": true,
+     "lit_apres_clic": true
+    },
+    {
+     "lit_au_depart": true,
+     "lit_une_fois_cache": true,
+     "script_tourne": true,
+     "play_cache": "accepté",
+     "lit_apres_play_cache": true,
+     "lit_une_fois_remontre": true,
+     "lit_apres_clic": true
+    }
+   ]
+  },
+  "visibility: hidden": {
+   "chrome": [
+    {
+     "lit_au_depart": true,
+     "lit_une_fois_cache": false,
+     "script_tourne": true,
+     "play_cache": "NotAllowedError",
+     "lit_apres_play_cache": false,
+     "lit_une_fois_remontre": false,
+     "lit_apres_clic": true
+    },
+    {
+     "lit_au_depart": true,
+     "lit_une_fois_cache": false,
+     "script_tourne": true,
+     "play_cache": "NotAllowedError",
+     "lit_apres_play_cache": false,
+     "lit_une_fois_remontre": false,
+     "lit_apres_clic": true
+    },
+    {
+     "lit_au_depart": true,
+     "lit_une_fois_cache": false,
+     "script_tourne": true,
+     "play_cache": "NotAllowedError",
+     "lit_apres_play_cache": false,
+     "lit_une_fois_remontre": false,
+     "lit_apres_clic": true
+    }
+   ],
+   "firefox": [
+    {
+     "lit_au_depart": true,
+     "lit_une_fois_cache": true,
+     "script_tourne": true,
+     "play_cache": "accepté",
+     "lit_apres_play_cache": true,
+     "lit_une_fois_remontre": true,
+     "lit_apres_clic": true
+    },
+    {
+     "lit_au_depart": true,
+     "lit_une_fois_cache": true,
+     "script_tourne": true,
+     "play_cache": "accepté",
+     "lit_apres_play_cache": true,
+     "lit_une_fois_remontre": true,
+     "lit_apres_clic": true
+    },
+    {
+     "lit_au_depart": true,
+     "lit_une_fois_cache": true,
+     "script_tourne": true,
+     "play_cache": "accepté",
+     "lit_apres_play_cache": true,
+     "lit_une_fois_remontre": true,
+     "lit_apres_clic": true
+    }
+   ],
+   "webkit": [
+    {
+     "lit_au_depart": true,
+     "lit_une_fois_cache": true,
+     "script_tourne": true,
+     "play_cache": "accepté",
+     "lit_apres_play_cache": true,
+     "lit_une_fois_remontre": true,
+     "lit_apres_clic": true
+    },
+    {
+     "lit_au_depart": true,
+     "lit_une_fois_cache": true,
+     "script_tourne": true,
+     "play_cache": "accepté",
+     "lit_apres_play_cache": true,
+     "lit_une_fois_remontre": true,
+     "lit_apres_clic": true
+    },
+    {
+     "lit_au_depart": true,
+     "lit_une_fois_cache": true,
+     "script_tourne": true,
+     "play_cache": "accepté",
+     "lit_apres_play_cache": true,
+     "lit_une_fois_remontre": true,
+     "lit_apres_clic": true
+    }
+   ]
+  },
+  "largeur 0": {
+   "chrome": [
+    {
+     "lit_au_depart": true,
+     "lit_une_fois_cache": false,
+     "script_tourne": true,
+     "play_cache": "NotAllowedError",
+     "lit_apres_play_cache": false,
+     "lit_une_fois_remontre": false,
+     "lit_apres_clic": true
+    },
+    {
+     "lit_au_depart": true,
+     "lit_une_fois_cache": false,
+     "script_tourne": true,
+     "play_cache": "NotAllowedError",
+     "lit_apres_play_cache": false,
+     "lit_une_fois_remontre": false,
+     "lit_apres_clic": true
+    },
+    {
+     "lit_au_depart": true,
+     "lit_une_fois_cache": false,
+     "script_tourne": true,
+     "play_cache": "NotAllowedError",
+     "lit_apres_play_cache": false,
+     "lit_une_fois_remontre": false,
+     "lit_apres_clic": true
+    }
+   ],
+   "firefox": [
+    {
+     "lit_au_depart": true,
+     "lit_une_fois_cache": true,
+     "script_tourne": true,
+     "play_cache": "accepté",
+     "lit_apres_play_cache": true,
+     "lit_une_fois_remontre": true,
+     "lit_apres_clic": true
+    },
+    {
+     "lit_au_depart": true,
+     "lit_une_fois_cache": true,
+     "script_tourne": true,
+     "play_cache": "accepté",
+     "lit_apres_play_cache": true,
+     "lit_une_fois_remontre": true,
+     "lit_apres_clic": true
+    },
+    {
+     "lit_au_depart": true,
+     "lit_une_fois_cache": true,
+     "script_tourne": true,
+     "play_cache": "accepté",
+     "lit_apres_play_cache": true,
+     "lit_une_fois_remontre": true,
+     "lit_apres_clic": true
+    }
+   ],
+   "webkit": [
+    {
+     "lit_au_depart": true,
+     "lit_une_fois_cache": true,
+     "script_tourne": true,
+     "play_cache": "accepté",
+     "lit_apres_play_cache": true,
+     "lit_une_fois_remontre": true,
+     "lit_apres_clic": true
+    },
+    {
+     "lit_au_depart": true,
+     "lit_une_fois_cache": true,
+     "script_tourne": true,
+     "play_cache": "accepté",
+     "lit_apres_play_cache": true,
+     "lit_une_fois_remontre": true,
+     "lit_apres_clic": true
+    },
+    {
+     "lit_au_depart": true,
+     "lit_une_fois_cache": true,
+     "script_tourne": true,
+     "play_cache": "accepté",
+     "lit_apres_play_cache": true,
+     "lit_une_fois_remontre": true,
+     "lit_apres_clic": true
+    }
+   ]
+  },
+  "hauteur 0": {
+   "chrome": [
+    {
+     "lit_au_depart": true,
+     "lit_une_fois_cache": false,
+     "script_tourne": true,
+     "play_cache": "NotAllowedError",
+     "lit_apres_play_cache": false,
+     "lit_une_fois_remontre": false,
+     "lit_apres_clic": true
+    },
+    {
+     "lit_au_depart": true,
+     "lit_une_fois_cache": false,
+     "script_tourne": true,
+     "play_cache": "NotAllowedError",
+     "lit_apres_play_cache": false,
+     "lit_une_fois_remontre": false,
+     "lit_apres_clic": true
+    },
+    {
+     "lit_au_depart": true,
+     "lit_une_fois_cache": false,
+     "script_tourne": true,
+     "play_cache": "NotAllowedError",
+     "lit_apres_play_cache": false,
+     "lit_une_fois_remontre": false,
+     "lit_apres_clic": true
+    }
+   ],
+   "firefox": [
+    {
+     "lit_au_depart": true,
+     "lit_une_fois_cache": true,
+     "script_tourne": true,
+     "play_cache": "accepté",
+     "lit_apres_play_cache": true,
+     "lit_une_fois_remontre": true,
+     "lit_apres_clic": true
+    },
+    {
+     "lit_au_depart": true,
+     "lit_une_fois_cache": true,
+     "script_tourne": true,
+     "play_cache": "accepté",
+     "lit_apres_play_cache": true,
+     "lit_une_fois_remontre": true,
+     "lit_apres_clic": true
+    },
+    {
+     "lit_au_depart": true,
+     "lit_une_fois_cache": true,
+     "script_tourne": true,
+     "play_cache": "accepté",
+     "lit_apres_play_cache": true,
+     "lit_une_fois_remontre": true,
+     "lit_apres_clic": true
+    }
+   ],
+   "webkit": [
+    {
+     "lit_au_depart": true,
+     "lit_une_fois_cache": true,
+     "script_tourne": true,
+     "play_cache": "accepté",
+     "lit_apres_play_cache": true,
+     "lit_une_fois_remontre": true,
+     "lit_apres_clic": true
+    },
+    {
+     "lit_au_depart": true,
+     "lit_une_fois_cache": true,
+     "script_tourne": true,
+     "play_cache": "accepté",
+     "lit_apres_play_cache": true,
+     "lit_une_fois_remontre": true,
+     "lit_apres_clic": true
+    },
+    {
+     "lit_au_depart": true,
+     "lit_une_fois_cache": true,
+     "script_tourne": true,
+     "play_cache": "accepté",
+     "lit_apres_play_cache": true,
+     "lit_une_fois_remontre": true,
+     "lit_apres_clic": true
+    }
+   ]
+  },
+  "opacity: 0": {
+   "chrome": [
+    {
+     "lit_au_depart": true,
+     "lit_une_fois_cache": true,
+     "script_tourne": true,
+     "play_cache": "accepté",
+     "lit_apres_play_cache": true,
+     "lit_une_fois_remontre": true,
+     "lit_apres_clic": true
+    },
+    {
+     "lit_au_depart": true,
+     "lit_une_fois_cache": true,
+     "script_tourne": true,
+     "play_cache": "accepté",
+     "lit_apres_play_cache": true,
+     "lit_une_fois_remontre": true,
+     "lit_apres_clic": true
+    },
+    {
+     "lit_au_depart": true,
+     "lit_une_fois_cache": true,
+     "script_tourne": true,
+     "play_cache": "accepté",
+     "lit_apres_play_cache": true,
+     "lit_une_fois_remontre": true,
+     "lit_apres_clic": true
+    }
+   ],
+   "firefox": [
+    {
+     "lit_au_depart": true,
+     "lit_une_fois_cache": true,
+     "script_tourne": true,
+     "play_cache": "accepté",
+     "lit_apres_play_cache": true,
+     "lit_une_fois_remontre": true,
+     "lit_apres_clic": true
+    },
+    {
+     "lit_au_depart": true,
+     "lit_une_fois_cache": true,
+     "script_tourne": true,
+     "play_cache": "accepté",
+     "lit_apres_play_cache": true,
+     "lit_une_fois_remontre": true,
+     "lit_apres_clic": true
+    },
+    {
+     "lit_au_depart": true,
+     "lit_une_fois_cache": true,
+     "script_tourne": true,
+     "play_cache": "accepté",
+     "lit_apres_play_cache": true,
+     "lit_une_fois_remontre": true,
+     "lit_apres_clic": true
+    }
+   ],
+   "webkit": [
+    {
+     "lit_au_depart": true,
+     "lit_une_fois_cache": true,
+     "script_tourne": true,
+     "play_cache": "accepté",
+     "lit_apres_play_cache": true,
+     "lit_une_fois_remontre": true,
+     "lit_apres_clic": true
+    },
+    {
+     "lit_au_depart": true,
+     "lit_une_fois_cache": true,
+     "script_tourne": true,
+     "play_cache": "accepté",
+     "lit_apres_play_cache": true,
+     "lit_une_fois_remontre": true,
+     "lit_apres_clic": true
+    },
+    {
+     "lit_au_depart": true,
+     "lit_une_fois_cache": true,
+     "script_tourne": true,
+     "play_cache": "accepté",
+     "lit_apres_play_cache": true,
+     "lit_une_fois_remontre": true,
+     "lit_apres_clic": true
+    }
+   ]
+  },
+  "left: -9999px": {
+   "chrome": [
+    {
+     "lit_au_depart": true,
+     "lit_une_fois_cache": true,
+     "script_tourne": true,
+     "play_cache": "accepté",
+     "lit_apres_play_cache": true,
+     "lit_une_fois_remontre": true,
+     "lit_apres_clic": true
+    },
+    {
+     "lit_au_depart": true,
+     "lit_une_fois_cache": true,
+     "script_tourne": true,
+     "play_cache": "accepté",
+     "lit_apres_play_cache": true,
+     "lit_une_fois_remontre": true,
+     "lit_apres_clic": true
+    },
+    {
+     "lit_au_depart": true,
+     "lit_une_fois_cache": true,
+     "script_tourne": true,
+     "play_cache": "accepté",
+     "lit_apres_play_cache": true,
+     "lit_une_fois_remontre": true,
+     "lit_apres_clic": true
+    }
+   ],
+   "firefox": [
+    {
+     "lit_au_depart": true,
+     "lit_une_fois_cache": true,
+     "script_tourne": true,
+     "play_cache": "accepté",
+     "lit_apres_play_cache": true,
+     "lit_une_fois_remontre": true,
+     "lit_apres_clic": true
+    },
+    {
+     "lit_au_depart": true,
+     "lit_une_fois_cache": true,
+     "script_tourne": true,
+     "play_cache": "accepté",
+     "lit_apres_play_cache": true,
+     "lit_une_fois_remontre": true,
+     "lit_apres_clic": true
+    },
+    {
+     "lit_au_depart": true,
+     "lit_une_fois_cache": true,
+     "script_tourne": true,
+     "play_cache": "accepté",
+     "lit_apres_play_cache": true,
+     "lit_une_fois_remontre": true,
+     "lit_apres_clic": true
+    }
+   ],
+   "webkit": [
+    {
+     "lit_au_depart": true,
+     "lit_une_fois_cache": true,
+     "script_tourne": true,
+     "play_cache": "accepté",
+     "lit_apres_play_cache": true,
+     "lit_une_fois_remontre": true,
+     "lit_apres_clic": true
+    },
+    {
+     "lit_au_depart": true,
+     "lit_une_fois_cache": true,
+     "script_tourne": true,
+     "play_cache": "accepté",
+     "lit_apres_play_cache": true,
+     "lit_une_fois_remontre": true,
+     "lit_apres_clic": true
+    },
+    {
+     "lit_au_depart": true,
+     "lit_une_fois_cache": true,
+     "script_tourne": false,
+     "play_cache": "accepté",
+     "lit_apres_play_cache": true,
+     "lit_une_fois_remontre": true,
+     "lit_apres_clic": true
+    }
+   ]
+  },
+  "hors de l'écran par défilement": {
+   "chrome": [
+    {
+     "lit_au_depart": true,
+     "lit_une_fois_cache": true,
+     "script_tourne": true,
+     "play_cache": "accepté",
+     "lit_apres_play_cache": true,
+     "lit_une_fois_remontre": true,
+     "lit_apres_clic": true
+    },
+    {
+     "lit_au_depart": true,
+     "lit_une_fois_cache": true,
+     "script_tourne": true,
+     "play_cache": "accepté",
+     "lit_apres_play_cache": true,
+     "lit_une_fois_remontre": true,
+     "lit_apres_clic": true
+    },
+    {
+     "lit_au_depart": true,
+     "lit_une_fois_cache": true,
+     "script_tourne": true,
+     "play_cache": "accepté",
+     "lit_apres_play_cache": true,
+     "lit_une_fois_remontre": true,
+     "lit_apres_clic": true
+    }
+   ],
+   "firefox": [
+    {
+     "lit_au_depart": true,
+     "lit_une_fois_cache": true,
+     "script_tourne": true,
+     "play_cache": "accepté",
+     "lit_apres_play_cache": true,
+     "lit_une_fois_remontre": true,
+     "lit_apres_clic": true
+    },
+    {
+     "lit_au_depart": true,
+     "lit_une_fois_cache": true,
+     "script_tourne": true,
+     "play_cache": "accepté",
+     "lit_apres_play_cache": true,
+     "lit_une_fois_remontre": true,
+     "lit_apres_clic": true
+    },
+    {
+     "lit_au_depart": true,
+     "lit_une_fois_cache": true,
+     "script_tourne": true,
+     "play_cache": "accepté",
+     "lit_apres_play_cache": true,
+     "lit_une_fois_remontre": true,
+     "lit_apres_clic": true
+    }
+   ],
+   "webkit": [
+    {
+     "lit_au_depart": true,
+     "lit_une_fois_cache": true,
+     "script_tourne": true,
+     "play_cache": "accepté",
+     "lit_apres_play_cache": true,
+     "lit_une_fois_remontre": true,
+     "lit_apres_clic": true
+    },
+    {
+     "lit_au_depart": true,
+     "lit_une_fois_cache": true,
+     "script_tourne": false,
+     "play_cache": "accepté",
+     "lit_apres_play_cache": true,
+     "lit_une_fois_remontre": true,
+     "lit_apres_clic": true
+    },
+    {
+     "lit_au_depart": true,
+     "lit_une_fois_cache": true,
+     "script_tourne": false,
+     "play_cache": "accepté",
+     "lit_apres_play_cache": true,
+     "lit_une_fois_remontre": true,
+     "lit_apres_clic": true
+    }
+   ]
+  },
+  "content-visibility: hidden": {
+   "chrome": [
+    {
+     "lit_au_depart": true,
+     "lit_une_fois_cache": true,
+     "script_tourne": true,
+     "play_cache": "accepté",
+     "lit_apres_play_cache": true,
+     "lit_une_fois_remontre": true,
+     "lit_apres_clic": true
+    },
+    {
+     "lit_au_depart": true,
+     "lit_une_fois_cache": true,
+     "script_tourne": true,
+     "play_cache": "accepté",
+     "lit_apres_play_cache": true,
+     "lit_une_fois_remontre": true,
+     "lit_apres_clic": true
+    },
+    {
+     "lit_au_depart": true,
+     "lit_une_fois_cache": true,
+     "script_tourne": true,
+     "play_cache": "accepté",
+     "lit_apres_play_cache": true,
+     "lit_une_fois_remontre": true,
+     "lit_apres_clic": true
+    }
+   ],
+   "firefox": [
+    {
+     "lit_au_depart": true,
+     "lit_une_fois_cache": true,
+     "script_tourne": true,
+     "play_cache": "accepté",
+     "lit_apres_play_cache": true,
+     "lit_une_fois_remontre": true,
+     "lit_apres_clic": true
+    },
+    {
+     "lit_au_depart": true,
+     "lit_une_fois_cache": true,
+     "script_tourne": true,
+     "play_cache": "accepté",
+     "lit_apres_play_cache": true,
+     "lit_une_fois_remontre": true,
+     "lit_apres_clic": true
+    },
+    {
+     "lit_au_depart": true,
+     "lit_une_fois_cache": true,
+     "script_tourne": true,
+     "play_cache": "accepté",
+     "lit_apres_play_cache": true,
+     "lit_une_fois_remontre": true,
+     "lit_apres_clic": true
+    }
+   ],
+   "webkit": [
+    {
+     "lit_au_depart": true,
+     "lit_une_fois_cache": true,
+     "script_tourne": true,
+     "play_cache": "accepté",
+     "lit_apres_play_cache": true,
+     "lit_une_fois_remontre": true,
+     "lit_apres_clic": true
+    },
+    {
+     "lit_au_depart": true,
+     "lit_une_fois_cache": true,
+     "script_tourne": true,
+     "play_cache": "accepté",
+     "lit_apres_play_cache": true,
+     "lit_une_fois_remontre": true,
+     "lit_apres_clic": true
+    },
+    {
+     "lit_au_depart": true,
+     "lit_une_fois_cache": true,
+     "script_tourne": false,
+     "play_cache": "accepté",
+     "lit_apres_play_cache": true,
+     "lit_une_fois_remontre": true,
+     "lit_apres_clic": true
+    }
+   ]
+  },
+  "dialog fermé": {
+   "chrome": [
+    {
+     "lit_au_depart": true,
+     "lit_une_fois_cache": false,
+     "script_tourne": true,
+     "play_cache": "NotAllowedError",
+     "lit_apres_play_cache": false,
+     "lit_une_fois_remontre": false,
+     "lit_apres_clic": true
+    },
+    {
+     "lit_au_depart": true,
+     "lit_une_fois_cache": false,
+     "script_tourne": true,
+     "play_cache": "NotAllowedError",
+     "lit_apres_play_cache": false,
+     "lit_une_fois_remontre": false,
+     "lit_apres_clic": true
+    },
+    {
+     "lit_au_depart": true,
+     "lit_une_fois_cache": false,
+     "script_tourne": true,
+     "play_cache": "NotAllowedError",
+     "lit_apres_play_cache": false,
+     "lit_une_fois_remontre": false,
+     "lit_apres_clic": true
+    }
+   ],
+   "firefox": [
+    {
+     "lit_au_depart": true,
+     "lit_une_fois_cache": true,
+     "script_tourne": true,
+     "play_cache": "accepté",
+     "lit_apres_play_cache": true,
+     "lit_une_fois_remontre": true,
+     "lit_apres_clic": true
+    },
+    {
+     "lit_au_depart": true,
+     "lit_une_fois_cache": true,
+     "script_tourne": true,
+     "play_cache": "accepté",
+     "lit_apres_play_cache": true,
+     "lit_une_fois_remontre": true,
+     "lit_apres_clic": true
+    },
+    {
+     "lit_au_depart": true,
+     "lit_une_fois_cache": true,
+     "script_tourne": true,
+     "play_cache": "accepté",
+     "lit_apres_play_cache": true,
+     "lit_une_fois_remontre": true,
+     "lit_apres_clic": true
+    }
+   ],
+   "webkit": [
+    {
+     "lit_au_depart": true,
+     "lit_une_fois_cache": true,
+     "script_tourne": true,
+     "play_cache": "accepté",
+     "lit_apres_play_cache": true,
+     "lit_une_fois_remontre": true,
+     "lit_apres_clic": true
+    },
+    {
+     "lit_au_depart": true,
+     "lit_une_fois_cache": true,
+     "script_tourne": true,
+     "play_cache": "accepté",
+     "lit_apres_play_cache": true,
+     "lit_une_fois_remontre": true,
+     "lit_apres_clic": true
+    },
+    {
+     "lit_au_depart": true,
+     "lit_une_fois_cache": true,
+     "script_tourne": true,
+     "play_cache": "accepté",
+     "lit_apres_play_cache": true,
+     "lit_une_fois_remontre": true,
+     "lit_apres_clic": true
+    }
+   ]
+  },
+  "details fermé": {
+   "chrome": [
+    {
+     "lit_au_depart": true,
+     "lit_une_fois_cache": true,
+     "script_tourne": true,
+     "play_cache": "accepté",
+     "lit_apres_play_cache": true,
+     "lit_une_fois_remontre": true,
+     "lit_apres_clic": true
+    },
+    {
+     "lit_au_depart": true,
+     "lit_une_fois_cache": true,
+     "script_tourne": true,
+     "play_cache": "accepté",
+     "lit_apres_play_cache": true,
+     "lit_une_fois_remontre": true,
+     "lit_apres_clic": true
+    },
+    {
+     "lit_au_depart": true,
+     "lit_une_fois_cache": true,
+     "script_tourne": true,
+     "play_cache": "accepté",
+     "lit_apres_play_cache": true,
+     "lit_une_fois_remontre": true,
+     "lit_apres_clic": true
+    }
+   ],
+   "firefox": [
+    {
+     "lit_au_depart": true,
+     "lit_une_fois_cache": true,
+     "script_tourne": true,
+     "play_cache": "accepté",
+     "lit_apres_play_cache": true,
+     "lit_une_fois_remontre": true,
+     "lit_apres_clic": true
+    },
+    {
+     "lit_au_depart": true,
+     "lit_une_fois_cache": true,
+     "script_tourne": true,
+     "play_cache": "accepté",
+     "lit_apres_play_cache": true,
+     "lit_une_fois_remontre": true,
+     "lit_apres_clic": true
+    },
+    {
+     "lit_au_depart": true,
+     "lit_une_fois_cache": true,
+     "script_tourne": true,
+     "play_cache": "accepté",
+     "lit_apres_play_cache": true,
+     "lit_une_fois_remontre": true,
+     "lit_apres_clic": true
+    }
+   ],
+   "webkit": [
+    {
+     "lit_au_depart": true,
+     "lit_une_fois_cache": true,
+     "script_tourne": true,
+     "play_cache": "accepté",
+     "lit_apres_play_cache": true,
+     "lit_une_fois_remontre": true,
+     "lit_apres_clic": true
+    },
+    {
+     "lit_au_depart": true,
+     "lit_une_fois_cache": true,
+     "script_tourne": true,
+     "play_cache": "accepté",
+     "lit_apres_play_cache": true,
+     "lit_une_fois_remontre": true,
+     "lit_apres_clic": true
+    },
+    {
+     "lit_au_depart": true,
+     "lit_une_fois_cache": true,
+     "script_tourne": false,
+     "play_cache": "accepté",
+     "lit_apres_play_cache": true,
+     "lit_une_fois_remontre": true,
+     "lit_apres_clic": true
+    }
+   ]
+  },
+  "Web Audio, sans règle": {
+   "chrome": [
+    {
+     "lit_au_depart": true,
+     "lit_une_fois_cache": true,
+     "script_tourne": true,
+     "play_cache": "en attente",
+     "lit_apres_play_cache": true,
+     "lit_une_fois_remontre": true,
+     "lit_apres_clic": true,
+     "etat_cache": "running",
+     "etat_remontre": "running"
+    },
+    {
+     "lit_au_depart": true,
+     "lit_une_fois_cache": true,
+     "script_tourne": true,
+     "play_cache": "en attente",
+     "lit_apres_play_cache": true,
+     "lit_une_fois_remontre": true,
+     "lit_apres_clic": true,
+     "etat_cache": "running",
+     "etat_remontre": "running"
+    },
+    {
+     "lit_au_depart": true,
+     "lit_une_fois_cache": true,
+     "script_tourne": true,
+     "play_cache": "en attente",
+     "lit_apres_play_cache": true,
+     "lit_une_fois_remontre": true,
+     "lit_apres_clic": true,
+     "etat_cache": "running",
+     "etat_remontre": "running"
+    }
+   ],
+   "firefox": [
+    {
+     "lit_au_depart": true,
+     "lit_une_fois_cache": true,
+     "script_tourne": true,
+     "play_cache": "en attente",
+     "lit_apres_play_cache": true,
+     "lit_une_fois_remontre": true,
+     "lit_apres_clic": true,
+     "etat_cache": "running",
+     "etat_remontre": "running"
+    },
+    {
+     "lit_au_depart": true,
+     "lit_une_fois_cache": true,
+     "script_tourne": true,
+     "play_cache": "en attente",
+     "lit_apres_play_cache": true,
+     "lit_une_fois_remontre": true,
+     "lit_apres_clic": true,
+     "etat_cache": "running",
+     "etat_remontre": "running"
+    },
+    {
+     "lit_au_depart": true,
+     "lit_une_fois_cache": true,
+     "script_tourne": true,
+     "play_cache": "en attente",
+     "lit_apres_play_cache": true,
+     "lit_une_fois_remontre": true,
+     "lit_apres_clic": true,
+     "etat_cache": "running",
+     "etat_remontre": "running"
+    }
+   ],
+   "webkit": [
+    {
+     "lit_au_depart": true,
+     "lit_une_fois_cache": true,
+     "script_tourne": true,
+     "play_cache": "en attente",
+     "lit_apres_play_cache": true,
+     "lit_une_fois_remontre": true,
+     "lit_apres_clic": true,
+     "etat_cache": "running",
+     "etat_remontre": "running"
+    },
+    {
+     "lit_au_depart": true,
+     "lit_une_fois_cache": true,
+     "script_tourne": true,
+     "play_cache": "en attente",
+     "lit_apres_play_cache": true,
+     "lit_une_fois_remontre": true,
+     "lit_apres_clic": true,
+     "etat_cache": "running",
+     "etat_remontre": "running"
+    },
+    {
+     "lit_au_depart": true,
+     "lit_une_fois_cache": true,
+     "script_tourne": true,
+     "play_cache": "en attente",
+     "lit_apres_play_cache": true,
+     "lit_une_fois_remontre": true,
+     "lit_apres_clic": true,
+     "etat_cache": "running",
+     "etat_remontre": "running"
+    }
+   ]
+  },
+  "Web Audio": {
+   "chrome": [
+    {
+     "lit_au_depart": true,
+     "lit_une_fois_cache": false,
+     "script_tourne": true,
+     "play_cache": "InvalidStateError",
+     "lit_apres_play_cache": false,
+     "lit_une_fois_remontre": true,
+     "lit_apres_clic": true,
+     "etat_cache": "interrupted",
+     "etat_remontre": "running"
+    },
+    {
+     "lit_au_depart": true,
+     "lit_une_fois_cache": false,
+     "script_tourne": true,
+     "play_cache": "InvalidStateError",
+     "lit_apres_play_cache": false,
+     "lit_une_fois_remontre": true,
+     "lit_apres_clic": true,
+     "etat_cache": "interrupted",
+     "etat_remontre": "running"
+    },
+    {
+     "lit_au_depart": true,
+     "lit_une_fois_cache": false,
+     "script_tourne": true,
+     "play_cache": "InvalidStateError",
+     "lit_apres_play_cache": false,
+     "lit_une_fois_remontre": true,
+     "lit_apres_clic": true,
+     "etat_cache": "interrupted",
+     "etat_remontre": "running"
+    }
+   ],
+   "firefox": [
+    {
+     "lit_au_depart": true,
+     "lit_une_fois_cache": true,
+     "script_tourne": true,
+     "play_cache": "en attente",
+     "lit_apres_play_cache": true,
+     "lit_une_fois_remontre": true,
+     "lit_apres_clic": true,
+     "etat_cache": "running",
+     "etat_remontre": "running"
+    },
+    {
+     "lit_au_depart": true,
+     "lit_une_fois_cache": true,
+     "script_tourne": true,
+     "play_cache": "en attente",
+     "lit_apres_play_cache": true,
+     "lit_une_fois_remontre": true,
+     "lit_apres_clic": true,
+     "etat_cache": "running",
+     "etat_remontre": "running"
+    },
+    {
+     "lit_au_depart": true,
+     "lit_une_fois_cache": true,
+     "script_tourne": true,
+     "play_cache": "en attente",
+     "lit_apres_play_cache": true,
+     "lit_une_fois_remontre": true,
+     "lit_apres_clic": true,
+     "etat_cache": "running",
+     "etat_remontre": "running"
+    }
+   ],
+   "webkit": [
+    {
+     "lit_au_depart": true,
+     "lit_une_fois_cache": true,
+     "script_tourne": true,
+     "play_cache": "en attente",
+     "lit_apres_play_cache": true,
+     "lit_une_fois_remontre": true,
+     "lit_apres_clic": true,
+     "etat_cache": "running",
+     "etat_remontre": "running"
+    },
+    {
+     "lit_au_depart": true,
+     "lit_une_fois_cache": true,
+     "script_tourne": true,
+     "play_cache": "en attente",
+     "lit_apres_play_cache": true,
+     "lit_une_fois_remontre": true,
+     "lit_apres_clic": true,
+     "etat_cache": "running",
+     "etat_remontre": "running"
+    },
+    {
+     "lit_au_depart": true,
+     "lit_une_fois_cache": true,
+     "script_tourne": true,
+     "play_cache": "en attente",
+     "lit_apres_play_cache": true,
+     "lit_une_fois_remontre": true,
+     "lit_apres_clic": true,
+     "etat_cache": "running",
+     "etat_remontre": "running"
+    }
+   ]
+  },
+  "vidéo sans son": {
+   "chrome": [
+    {
+     "lit_au_depart": true,
+     "lit_une_fois_cache": false,
+     "script_tourne": true,
+     "play_cache": "NotAllowedError",
+     "lit_apres_play_cache": false,
+     "lit_une_fois_remontre": false,
+     "lit_apres_clic": true
+    },
+    {
+     "lit_au_depart": true,
+     "lit_une_fois_cache": false,
+     "script_tourne": true,
+     "play_cache": "NotAllowedError",
+     "lit_apres_play_cache": false,
+     "lit_une_fois_remontre": false,
+     "lit_apres_clic": true
+    },
+    {
+     "lit_au_depart": true,
+     "lit_une_fois_cache": false,
+     "script_tourne": true,
+     "play_cache": "NotAllowedError",
+     "lit_apres_play_cache": false,
+     "lit_une_fois_remontre": false,
+     "lit_apres_clic": true
+    }
+   ],
+   "firefox": [
+    {
+     "lit_au_depart": true,
+     "lit_une_fois_cache": true,
+     "script_tourne": true,
+     "play_cache": "accepté",
+     "lit_apres_play_cache": true,
+     "lit_une_fois_remontre": true,
+     "lit_apres_clic": true
+    },
+    {
+     "lit_au_depart": true,
+     "lit_une_fois_cache": true,
+     "script_tourne": true,
+     "play_cache": "accepté",
+     "lit_apres_play_cache": true,
+     "lit_une_fois_remontre": true,
+     "lit_apres_clic": true
+    },
+    {
+     "lit_au_depart": true,
+     "lit_une_fois_cache": true,
+     "script_tourne": true,
+     "play_cache": "accepté",
+     "lit_apres_play_cache": true,
+     "lit_une_fois_remontre": true,
+     "lit_apres_clic": true
+    }
+   ],
+   "webkit": [
+    {
+     "lit_au_depart": true,
+     "lit_une_fois_cache": true,
+     "script_tourne": true,
+     "play_cache": "accepté",
+     "lit_apres_play_cache": true,
+     "lit_une_fois_remontre": true,
+     "lit_apres_clic": true
+    },
+    {
+     "lit_au_depart": true,
+     "lit_une_fois_cache": true,
+     "script_tourne": true,
+     "play_cache": "accepté",
+     "lit_apres_play_cache": true,
+     "lit_une_fois_remontre": true,
+     "lit_apres_clic": true
+    },
+    {
+     "lit_au_depart": true,
+     "lit_une_fois_cache": true,
+     "script_tourne": true,
+     "play_cache": "accepté",
+     "lit_apres_play_cache": true,
+     "lit_une_fois_remontre": true,
+     "lit_apres_clic": true
+    }
+   ]
+  },
+  "en-tête (self), autre site": {
+   "chrome": [
+    {
+     "lit_au_depart": true,
+     "lit_une_fois_cache": false,
+     "script_tourne": true,
+     "play_cache": "NotAllowedError",
+     "lit_apres_play_cache": false,
+     "lit_une_fois_remontre": false,
+     "lit_apres_clic": true
+    },
+    {
+     "lit_au_depart": true,
+     "lit_une_fois_cache": false,
+     "script_tourne": true,
+     "play_cache": "NotAllowedError",
+     "lit_apres_play_cache": false,
+     "lit_une_fois_remontre": false,
+     "lit_apres_clic": true
+    },
+    {
+     "lit_au_depart": true,
+     "lit_une_fois_cache": false,
+     "script_tourne": true,
+     "play_cache": "NotAllowedError",
+     "lit_apres_play_cache": false,
+     "lit_une_fois_remontre": false,
+     "lit_apres_clic": true
+    }
+   ],
+   "firefox": [
+    {
+     "lit_au_depart": true,
+     "lit_une_fois_cache": true,
+     "script_tourne": true,
+     "play_cache": "accepté",
+     "lit_apres_play_cache": true,
+     "lit_une_fois_remontre": true,
+     "lit_apres_clic": true
+    },
+    {
+     "lit_au_depart": true,
+     "lit_une_fois_cache": true,
+     "script_tourne": true,
+     "play_cache": "accepté",
+     "lit_apres_play_cache": true,
+     "lit_une_fois_remontre": true,
+     "lit_apres_clic": true
+    },
+    {
+     "lit_au_depart": true,
+     "lit_une_fois_cache": true,
+     "script_tourne": true,
+     "play_cache": "accepté",
+     "lit_apres_play_cache": true,
+     "lit_une_fois_remontre": true,
+     "lit_apres_clic": true
+    }
+   ],
+   "webkit": [
+    {
+     "lit_au_depart": true,
+     "lit_une_fois_cache": true,
+     "script_tourne": true,
+     "play_cache": "accepté",
+     "lit_apres_play_cache": true,
+     "lit_une_fois_remontre": true,
+     "lit_apres_clic": true
+    },
+    {
+     "lit_au_depart": true,
+     "lit_une_fois_cache": true,
+     "script_tourne": true,
+     "play_cache": "accepté",
+     "lit_apres_play_cache": true,
+     "lit_une_fois_remontre": true,
+     "lit_apres_clic": true
+    },
+    {
+     "lit_au_depart": true,
+     "lit_une_fois_cache": true,
+     "script_tourne": true,
+     "play_cache": "accepté",
+     "lit_apres_play_cache": true,
+     "lit_une_fois_remontre": true,
+     "lit_apres_clic": true
+    }
+   ]
+  },
+  "en-tête (self), même origine": {
+   "chrome": [
+    {
+     "lit_au_depart": true,
+     "lit_une_fois_cache": true,
+     "script_tourne": true,
+     "play_cache": "accepté",
+     "lit_apres_play_cache": true,
+     "lit_une_fois_remontre": true,
+     "lit_apres_clic": true
+    },
+    {
+     "lit_au_depart": true,
+     "lit_une_fois_cache": true,
+     "script_tourne": true,
+     "play_cache": "accepté",
+     "lit_apres_play_cache": true,
+     "lit_une_fois_remontre": true,
+     "lit_apres_clic": true
+    },
+    {
+     "lit_au_depart": true,
+     "lit_une_fois_cache": true,
+     "script_tourne": true,
+     "play_cache": "accepté",
+     "lit_apres_play_cache": true,
+     "lit_une_fois_remontre": true,
+     "lit_apres_clic": true
+    }
+   ],
+   "firefox": [
+    {
+     "lit_au_depart": true,
+     "lit_une_fois_cache": true,
+     "script_tourne": true,
+     "play_cache": "accepté",
+     "lit_apres_play_cache": true,
+     "lit_une_fois_remontre": true,
+     "lit_apres_clic": true
+    },
+    {
+     "lit_au_depart": true,
+     "lit_une_fois_cache": true,
+     "script_tourne": true,
+     "play_cache": "accepté",
+     "lit_apres_play_cache": true,
+     "lit_une_fois_remontre": true,
+     "lit_apres_clic": true
+    },
+    {
+     "lit_au_depart": true,
+     "lit_une_fois_cache": true,
+     "script_tourne": true,
+     "play_cache": "accepté",
+     "lit_apres_play_cache": true,
+     "lit_une_fois_remontre": true,
+     "lit_apres_clic": true
+    }
+   ],
+   "webkit": [
+    {
+     "lit_au_depart": true,
+     "lit_une_fois_cache": true,
+     "script_tourne": true,
+     "play_cache": "accepté",
+     "lit_apres_play_cache": true,
+     "lit_une_fois_remontre": true,
+     "lit_apres_clic": true
+    },
+    {
+     "lit_au_depart": true,
+     "lit_une_fois_cache": true,
+     "script_tourne": true,
+     "play_cache": "accepté",
+     "lit_apres_play_cache": true,
+     "lit_une_fois_remontre": true,
+     "lit_apres_clic": true
+    },
+    {
+     "lit_au_depart": true,
+     "lit_une_fois_cache": true,
+     "script_tourne": true,
+     "play_cache": "accepté",
+     "lit_apres_play_cache": true,
+     "lit_une_fois_remontre": true,
+     "lit_apres_clic": true
+    }
+   ]
+  }
+ },
+ "controle": {
+  "sans règle": {
+   "chrome": [
+    {
+     "rendu": "[[\"http://localhost:55299/widget\",\"focus-without-user-activation : permis\",\"media-playback-while-not-visible : permis\"]]"
+    },
+    {
+     "rendu": "[[\"http://localhost:55299/widget\",\"focus-without-user-activation : permis\",\"media-playback-while-not-visible : permis\"]]"
+    },
+    {
+     "rendu": "[[\"http://localhost:55299/widget\",\"focus-without-user-activation : permis\",\"media-playback-while-not-visible : permis\"]]"
+    }
+   ],
+   "firefox": [
+    {
+     "rendu": "\"indisponible\""
+    },
+    {
+     "rendu": "\"indisponible\""
+    },
+    {
+     "rendu": "\"indisponible\""
+    }
+   ],
+   "webkit": [
+    {
+     "rendu": "\"indisponible\""
+    },
+    {
+     "rendu": "\"indisponible\""
+    },
+    {
+     "rendu": "\"indisponible\""
+    }
+   ]
+  },
+  "allow 'none'": {
+   "chrome": [
+    {
+     "rendu": "[[\"http://localhost:55299/widget\",\"focus-without-user-activation : bloqué\",\"media-playback-while-not-visible : bloqué\"]]"
+    },
+    {
+     "rendu": "[[\"http://localhost:55299/widget\",\"focus-without-user-activation : bloqué\",\"media-playback-while-not-visible : bloqué\"]]"
+    },
+    {
+     "rendu": "[[\"http://localhost:55299/widget\",\"focus-without-user-activation : bloqué\",\"media-playback-while-not-visible : bloqué\"]]"
+    }
+   ],
+   "firefox": [
+    {
+     "rendu": "\"indisponible\""
+    },
+    {
+     "rendu": "\"indisponible\""
+    },
+    {
+     "rendu": "\"indisponible\""
+    }
+   ],
+   "webkit": [
+    {
+     "rendu": "\"indisponible\""
+    },
+    {
+     "rendu": "\"indisponible\""
+    },
+    {
+     "rendu": "\"indisponible\""
+    }
+   ]
+  },
+  "en-tête (self)": {
+   "chrome": [
+    {
+     "rendu": "[[\"http://localhost:55299/widget\",\"focus-without-user-activation : bloqué\",\"media-playback-while-not-visible : bloqué\"]]"
+    },
+    {
+     "rendu": "[[\"http://localhost:55299/widget\",\"focus-without-user-activation : bloqué\",\"media-playback-while-not-visible : bloqué\"]]"
+    },
+    {
+     "rendu": "[[\"http://localhost:55299/widget\",\"focus-without-user-activation : bloqué\",\"media-playback-while-not-visible : bloqué\"]]"
+    }
+   ],
+   "firefox": [
+    {
+     "rendu": "\"indisponible\""
+    },
+    {
+     "rendu": "\"indisponible\""
+    },
+    {
+     "rendu": "\"indisponible\""
+    }
+   ],
+   "webkit": [
+    {
+     "rendu": "\"indisponible\""
+    },
+    {
+     "rendu": "\"indisponible\""
+    },
+    {
+     "rendu": "\"indisponible\""
+    }
+   ]
+  },
+  "valeur agence et les deux règles": {
+   "chrome": [
+    {
+     "rendu": "[[\"http://localhost:55299/widget\",\"focus-without-user-activation : bloqué\",\"media-playback-while-not-visible : bloqué\"]]"
+    },
+    {
+     "rendu": "[[\"http://localhost:55299/widget\",\"focus-without-user-activation : bloqué\",\"media-playback-while-not-visible : bloqué\"]]"
+    },
+    {
+     "rendu": "[[\"http://localhost:55299/widget\",\"focus-without-user-activation : bloqué\",\"media-playback-while-not-visible : bloqué\"]]"
+    }
+   ],
+   "firefox": [
+    {
+     "rendu": "\"indisponible\""
+    },
+    {
+     "rendu": "\"indisponible\""
+    },
+    {
+     "rendu": "\"indisponible\""
+    }
+   ],
+   "webkit": [
+    {
+     "rendu": "\"indisponible\""
+    },
+    {
+     "rendu": "\"indisponible\""
+    },
+    {
+     "rendu": "\"indisponible\""
+    }
+   ]
+  }
+ },
+ "console": {
+  "chrome": {
+   "Permissions policy violation: focus-without-user-activation is not allowed in this document.": 1
+  },
+  "firefox": {
+   "[JavaScript Warning: \"Permissions Policy: Skipping unsupported feature name “focus-without-user-activation”.\" ": 1,
+   "[JavaScript Warning: \"Permissions Policy: Skipping unsupported feature name “media-playback-while-not-visible”.\" ": 1
+  }
+ }
+}

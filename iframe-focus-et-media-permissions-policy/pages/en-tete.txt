@@ -1,0 +1,1 @@
+Permissions-Policy: focus-without-user-activation=(self), media-playback-while-not-visible=(self)

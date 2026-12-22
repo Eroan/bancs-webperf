@@ -1,0 +1,19 @@
+{
+  "name": "iframe-focus-et-media-permissions-policy",
+  "version": "1.0.0",
+  "description": "Banc : focus et son d'une iframe tierce, bloqués par Permissions-Policy",
+  "type": "module",
+  "license": "MIT",
+  "author": "Eroan Boyer (Agence Web Performance)",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/Eroan/bancs-webperf.git",
+    "directory": "iframe-focus-et-media-permissions-policy"
+  },
+  "scripts": {
+    "banc": "bash run.sh"
+  },
+  "dependencies": {
+    "playwright": "1.65.0"
+  }
+}
