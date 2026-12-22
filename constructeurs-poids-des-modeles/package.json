@@ -1,0 +1,1 @@
+{ "name": "wix-squarespace-poids-des-modeles", "private": true, "type": "module", "dependencies": { "playwright": "1.65.0" } }

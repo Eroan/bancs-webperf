@@ -1,0 +1,2 @@
+{ "name": "hydratation-ecarts-react-vue", "private": true, "type": "module",
+  "dependencies": { "react": "19.3.1", "react-dom": "19.3.1", "vue": "3.5.48", "@vue/server-renderer": "3.5.48", "esbuild": "0.28.2", "playwright": "1.65.0" } }

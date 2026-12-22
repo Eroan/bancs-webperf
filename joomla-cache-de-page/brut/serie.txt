@@ -1,0 +1,196 @@
+### versions
+Joomla! 6.2.2 (debug: No)
+8.4.29
+### liste des commandes
+Available commands:
+  help                            Show the help for a command
+  list                            List the application's available commands
+ cache
+  cache:clean                     Clean cache entries
+ config
+  config:get                      Display the current value of a configuration option
+  config:set                      Set a value for a configuration option
+ core
+  core:autoupdate:register        Register the current site for the automated core update service.
+  core:autoupdate:unregister      Unregister the current site from the unautomated core update service.
+  core:update                     Update Joomla
+  core:update:channel             Manage the update channel for Joomla core updates
+  core:update:check               [core:check-updates] Check for Joomla updates
+ database
+  database:export                 Export the database
+  database:import                 Import the database
+ extension
+  extension:disable               Disable an extension
+  extension:discover              Discover extensions
+  extension:discover:install      Install discovered extensions
+  extension:discover:list         List discovered extensions
+  extension:enable                Enable an extension
+  extension:install               Install an extension from a URL or from a path
+  extension:list                  List installed extensions
+  extension:remove                Remove an extension
+ finder
+  finder:index                    Purge and rebuild the index
+ maintenance
+  maintenance:database            Maintenance Database structure
+ scheduler
+  scheduler:list                  List all scheduled tasks
+  scheduler:run                   Run one or more scheduled tasks
+  scheduler:state                 Enable, disable or trash a scheduled task
+ session
+  session:gc                      Perform session garbage collection
+  session:metadata:gc             Perform session metadata garbage collection
+ site
+  site:create-public-folder       Create a public folder
+  site:down                       Put the site into offline mode
+  site:up                         Put the site into online mode
+ update
+  update:extensions:check         Check for pending extension updates
+  update:joomla:remove-old-files  Remove old system files
+ user
+  user:add                        Add a user
+  user:addtogroup                 Add a user to a group
+  user:delete                     Delete a user
+  user:list                       List all users
+  user:removefromgroup            Remove a user from a group
+  user:reset-password             Change a user's password
+### réglages de sortie d'usine
+caching = 0
+cachetime = 15
+cache_handler = 'file'
+gzip = false
+session_handler = 'database'
+lifetime = 15
+debug = false
+sef = true
+sef_rewrite = false
+api-authentication/basic enabled=0
+system/cache enabled=0
+system/httpheaders enabled=1
+system/sef enabled=1
+api-authentication/token enabled=1
+user/token enabled=1
+### T0 : accueil sans cache, deux lectures
+HTTP/1.1 200 OK
+Set-Cookie: <session>=<valeur>; path=/; HttpOnly
+x-frame-options: SAMEORIGIN
+Expires: Wed, 17 Aug 2005 00:00:00 GMT
+Last-Modified: Tue, 22 Dec 2026 11:39:39 GMT
+Cache-Control: no-store, no-cache, must-revalidate, post-check=0, pre-check=0
+Pragma: no-cache
+Vary: Accept-Encoding
+--
+HTTP/1.1 200 OK
+Set-Cookie: <session>=<valeur>; path=/; HttpOnly
+x-frame-options: SAMEORIGIN
+Expires: Wed, 17 Aug 2005 00:00:00 GMT
+Last-Modified: Tue, 22 Dec 2026 11:39:40 GMT
+Cache-Control: no-store, no-cache, must-revalidate, post-check=0, pre-check=0
+Pragma: no-cache
+Vary: Accept-Encoding
+article 1 : 200
+article 2 : 200
+article 3 : 200
+article 4 : 200
+article 5 : 200
+article 6 : 200
+témoin article : 5  accueil : 4
+### T1 : TTFB médian de 21 lectures (s)
+sans cache : accueil 0.019299 article 0.019591
+cache de modules et vues, mode 1 : accueil 0.017892 article 0.018191
+cache progressif, mode 2 : accueil 0.019001 article 0.023257
+plugin Page Cache, caching=0 : accueil 0.015090 article 0.017456 fichiers 2
+### T2 : en-têtes de la page servie par le plugin (2e lecture), puis revalidation
+HTTP/1.1 200 OK
+Set-Cookie: <session>=<valeur>; path=/; HttpOnly
+x-frame-options: SAMEORIGIN
+Expires: Wed, 17 Aug 2005 00:00:00 GMT
+Last-Modified: Tue, 22 Dec 2026 11:39:46 GMT
+Cache-Control: no-cache
+Pragma: no-cache
+ETag: "35948df5c930aeacc5e9146618ed743f"
+Vary: Accept-Encoding
+ETag = "35948df5c930aeacc5e9146618ed743f"
+browsercache=0, If-None-Match : 200
+browsercache=1, If-None-Match tel que reçu : 200
+browsercache=1, If-None-Match sans guillemets : 304
+./administrator/cache/page
+### T3 : paramètres d'URL
+après / : 1 fichier(s)
+après /?utm_source=a : 2 fichier(s)
+après /?utm_source=b : 3 fichier(s)
+après /?gclid=1 : 4 fichier(s)
+### T4 : article modifié par l'API
+PATCH 200
+en base : Titre modifie
+page servie, nouveau titre : 0 ; ancien titre : 5
+même page, autre URL (?x=1) : nouveau titre 5
+cache:clean expired : 
+
+ [OK] Expired Cache cleaned                                                     
+
+nouveau titre 0
+cache:clean : 
+
+ [OK] Cache cleaned                                                             
+
+nouveau titre 5
+### T5 : durée de vie (cachetime=1 minute)
+à 0 s : 0
+à 66 s : 5
+### T6 : compression
+gzip=0 : 
+HTTP/1.1 200 OK
+Set-Cookie: <session>=<valeur>; path=/; HttpOnly
+x-frame-options: SAMEORIGIN
+Expires: Wed, 17 Aug 2005 00:00:00 GMT
+Last-Modified: Tue, 22 Dec 2026 11:40:55 GMT
+Cache-Control: no-cache
+Pragma: no-cache
+ETag: "35948df5c930aeacc5e9146618ed743f-gzip"
+Vary: Accept-Encoding
+Content-Encoding: gzip
+gzip=true : 
+HTTP/1.1 200 OK
+Set-Cookie: <session>=<valeur>; path=/; HttpOnly
+x-frame-options: SAMEORIGIN
+Expires: Wed, 17 Aug 2005 00:00:00 GMT
+Last-Modified: Tue, 22 Dec 2026 11:40:56 GMT
+Cache-Control: no-cache
+Pragma: no-cache
+ETag: "35948df5c930aeacc5e9146618ed743f-gzip"
+Vary: Accept-Encoding
+Content-Encoding: gzip
+### T7 : ressources de l'accueil (thème Cassiopeia)
+   14994
+/media/mod_menu/css/mod-menu.min.css?a8e85a brut=426 gz=277
+/media/mod_menu/js/menu.min.js?a8e85a brut=5518 gz=1871
+/media/system/css/joomla-fontawesome.min.css?a8e85a brut=102652 gz=27500
+/media/system/js/core.min.js?a8e85a brut=7786 gz=3235
+/media/system/js/fields/passwordview.min.js?a8e85a brut=1237 gz=596
+/media/system/js/keepalive.min.js?a8e85a brut=741 gz=431
+/media/system/js/messages.min.js?a8e85a brut=5542 gz=1815
+/media/templates/site/cassiopeia/css/global/colors_standard.min.css?a8e85a brut=235 gz=151
+/media/templates/site/cassiopeia/css/template.min.css?a8e85a brut=253151 gz=38977
+/media/templates/site/cassiopeia/css/vendor/joomla-custom-elements/joomla-alert.min.css?0.4.1 brut=6075 gz=1631
+/media/templates/site/cassiopeia/js/template.min.js?a8e85a brut=979 gz=574
+fichier statique sans .htaccess :
+HTTP/1.1 200 OK
+Last-Modified: Fri, 27 Nov 2026 17:08:25 GMT
+ETag: "3dcdf-661451ba99440"
+Vary: Accept-Encoding
+access_compat.load alias.conf alias.load auth_basic.load authn_core.load authn_file.load authz_core.load authz_host.load authz_user.load autoindex.conf autoindex.load deflate.conf deflate.load dir.conf dir.load env.load expires.load filter.load mime.conf mime.load mpm_prefork.conf mpm_prefork.load negotiation.conf negotiation.load php.load remoteip.load reqtimeout.conf reqtimeout.load rewrite.load setenvif.conf setenvif.load status.conf status.load 
+avec htaccess.txt livré :
+HTTP/1.1 200 OK
+Last-Modified: Fri, 27 Nov 2026 17:08:25 GMT
+ETag: "3dcdf-661451ba99440"
+Vary: Accept-Encoding
+### T8 : image principale d'un article
+image attachée 200
+article : <img src="/images/essai.jpg" class="" width="800" height="600" loading="lazy">
+accueil : 
+27c27
+<     'class'    => $imageClass,
+---
+>     "class" => $imageClass, "loading" => "eager", "fetchpriority" => "high",
+avec surcharge : <img src="/images/essai.jpg" class="" loading="eager" fetchpriority="high" width="800" height="600">
+### FIN

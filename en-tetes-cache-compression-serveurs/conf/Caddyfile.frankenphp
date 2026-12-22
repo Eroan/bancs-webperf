@@ -1,0 +1,10 @@
+{
+  auto_https off
+  admin off
+  frankenphp
+}
+:443 {
+  tls /tmp/c.pem /tmp/k.pem
+  root * /www
+  php_server
+}

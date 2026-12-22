@@ -1,0 +1,8 @@
+{
+  auto_https off
+  admin off
+}
+:443 {
+  tls /tmp/c.pem /tmp/k.pem
+  reverse_proxy amont:8080
+}

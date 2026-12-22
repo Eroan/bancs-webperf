@@ -1,0 +1,37 @@
+WordPress 7.2 ; WP-CLI 2.12.0
+mariadb from 11.4.14-MariaDB, client 15.2 for debian-linux-gnu (aarch64) using  EditLine wrapper
+## avant
+quoi	n
+transients périmés	14
+contenus à la corbeille	3
+commentaires indésirables	3
+métas de contenus disparus	7
+métas de commentaires disparus	7
+$ wp transient delete --expired
+Success: 7 expired transients deleted from the database.
+$ wp transient delete --expired --network
+Success: 7 expired transients deleted from the database.
+$ wp post delete $(wp post list --post_type=any --post_status=trash --format=ids) --force
+Success: Deleted post 5.
+Success: Deleted post 7.
+Success: Deleted post 9.
+$ wp comment delete $(wp comment list --status=spam --format=ids) --force
+Success: Deleted comment 5.
+Success: Deleted comment 4.
+Success: Deleted comment 3.
+## après WP-CLI
+quoi	n
+transients périmés	0
+contenus à la corbeille	0
+commentaires indésirables	0
+métas de contenus disparus	7
+métas de commentaires disparus	7
+## après SQL
+quoi	n
+transients périmés	0
+contenus à la corbeille	0
+commentaires indésirables	0
+métas de contenus disparus	0
+métas de commentaires disparus	0
+## témoins
+publish | garde | approved | garde | garde

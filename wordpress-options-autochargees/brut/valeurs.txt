@@ -1,0 +1,11 @@
+add_option petite, sans parametre : auto
+add_option 160 Ko, sans parametre : auto-off
+add_option 160 Ko, true : on
+add_option petite, false : off
+auto, puis valeur portee a 160 Ko : auto-off
+auto-off, puis valeur redevenue petite : auto
+ancienne ligne yes, puis valeur portee a 160 Ko : yes
+wp_set_option_autoload( false ) : off
+off, puis update_option sans parametre : off
+off, puis update_option avec true : on
+meme valeur, update_option avec false (valeur inchangee) : on

@@ -1,0 +1,77 @@
+Success: WordPress installed successfully.
+Success: Installed 1 of 1 plugins.
+WordPress 7.2, WooCommerce 11.4.1, PHP 8.4.29, Mailpit v1.35.1
+== 0. wp_mail() seul
+bool(true)
+    1 message(s)
+     -> essai@exemple.test | Essai Mailpit
+== 1. attente
+attente : fait
+    0 message(s)
+== 1. attente-vers-cours
+attente-vers-cours : fait
+    2 message(s)
+     -> boutique@exemple.test | [Banc]: New order #12
+     -> cliente@exemple.test | Your Banc order has been received!
+== 1. attente-vers-pause
+attente-vers-pause : fait
+    2 message(s)
+     -> boutique@exemple.test | [Banc]: New order #13
+     -> cliente@exemple.test | Your Banc order has been received!
+== 1. creee-en-cours
+creee-en-cours : fait
+    1 message(s)
+     -> boutique@exemple.test | [Banc]: New order #14
+== 1. pause-vers-cours
+pause-vers-cours : fait
+    1 message(s)
+     -> cliente@exemple.test | Your Banc order has been received!
+== 1. cours-vers-terminee
+cours-vers-terminee : fait
+    1 message(s)
+     -> cliente@exemple.test | Your Banc order is now complete
+== 1. cours-vers-pause
+cours-vers-pause : fait
+    0 message(s)
+== 2. type « commande en cours » désactivé
+attente-vers-cours : fait
+    1 message(s)
+     -> boutique@exemple.test | [Banc]: New order #18
+== 3. admin_email changé, réglage « Nouvelle commande » jamais enregistré, puis enregistré avec l'ancienne adresse
+attente-vers-cours : fait
+    2 message(s)
+     -> nouvelle@exemple.test | [Banc]: New order #19
+     -> cliente@exemple.test | Your Banc order has been received!
+attente-vers-cours : fait
+    2 message(s)
+     -> boutique@exemple.test | [Banc]: New order #20
+     -> cliente@exemple.test | Your Banc order has been received!
+   options WooCommerce restées à l'ancienne adresse :
+boutique@exemple.test
+boutique@exemple.test
+== 4. envoi différé (fonctionnalité deferred_transactional_emails)
+attente-vers-cours : fait
+  avant la file :
+    0 message(s)
+   1 hook,status,group
+   1 woocommerce_send_queued_transactional_email,pending,woocommerce-emails
+Success: 0 scheduled tasks completed.
+  après la file :
+    2 message(s)
+     -> boutique@exemple.test | [Banc]: New order #21
+     -> cliente@exemple.test | Your Banc order has been received!
+== 5. journal transactional-emails
+2026-12-22T11:31:58+00:00 INFO Email "customer_processing_order" for order #15 sent CONTEXT: {"email_type":"customer_processing_order","status":"sent","recipient":"guest","order":15}
+2026-12-22T11:31:59+00:00 INFO Email "new_order" for order #16 sent CONTEXT: {"email_type":"new_order","status":"sent","recipient":"banc","order":16}
+2026-12-22T11:31:59+00:00 INFO Email "customer_processing_order" for order #16 sent CONTEXT: {"email_type":"customer_processing_order","status":"sent","recipient":"guest","order":16}
+2026-12-22T11:31:59+00:00 INFO Email "customer_completed_order" for order #16 sent CONTEXT: {"email_type":"customer_completed_order","status":"sent","recipient":"guest","order":16}
+2026-12-22T11:32:00+00:00 INFO Email "new_order" for order #17 sent CONTEXT: {"email_type":"new_order","status":"sent","recipient":"banc","order":17}
+2026-12-22T11:32:00+00:00 INFO Email "customer_processing_order" for order #17 sent CONTEXT: {"email_type":"customer_processing_order","status":"sent","recipient":"guest","order":17}
+2026-12-22T11:32:01+00:00 INFO Email "new_order" for order #18 sent CONTEXT: {"email_type":"new_order","status":"sent","recipient":"banc","order":18}
+2026-12-22T11:32:02+00:00 NOTICE Email "customer_processing_order" for order #18 not sent: email type is disabled CONTEXT: {"email_type":"customer_processing_order","status":"disabled","recipient":"guest","order":18}
+2026-12-22T11:32:04+00:00 INFO Email "new_order" for order #19 sent CONTEXT: {"email_type":"new_order","status":"sent","recipient":"guest","order":19}
+2026-12-22T11:32:04+00:00 INFO Email "customer_processing_order" for order #19 sent CONTEXT: {"email_type":"customer_processing_order","status":"sent","recipient":"guest","order":19}
+2026-12-22T11:32:06+00:00 INFO Email "new_order" for order #20 sent CONTEXT: {"email_type":"new_order","status":"sent","recipient":"banc","order":20}
+2026-12-22T11:32:06+00:00 INFO Email "customer_processing_order" for order #20 sent CONTEXT: {"email_type":"customer_processing_order","status":"sent","recipient":"guest","order":20}
+2026-12-22T11:32:11+00:00 INFO Email "new_order" for order #21 sent CONTEXT: {"email_type":"new_order","status":"sent","recipient":"banc","order":21}
+2026-12-22T11:32:11+00:00 INFO Email "customer_processing_order" for order #21 sent CONTEXT: {"email_type":"customer_processing_order","status":"sent","recipient":"guest","order":21}

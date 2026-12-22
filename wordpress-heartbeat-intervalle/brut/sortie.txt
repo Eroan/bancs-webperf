@@ -1,0 +1,20 @@
+{"cas":"defaut","ecran":"tableau de bord","intervalle":60,"focus":true,"requetes":0,"ecarts_s":[],"erreurs":[]}
+{"cas":"defaut","ecran":"liste des articles","intervalle":10,"focus":true,"requetes":4,"ecarts_s":[10,10,10,10],"erreurs":[]}
+{"cas":"defaut","ecran":"éditeur de blocs","intervalle":10,"focus":true,"requetes":4,"ecarts_s":[10,10,10],"erreurs":[]}
+{"cas":"defaut","ecran":"site, connecté","intervalle":null,"focus":null,"interval":null,"minimalInterval":null,"requetes":0,"ecarts_s":[],"erreurs":[]}
+{"cas":"defaut","ecran":"site, anonyme","intervalle":null,"focus":null,"interval":null,"minimalInterval":null,"requetes":0,"ecarts_s":[],"erreurs":[]}
+{"cas":"interval","ecran":"tableau de bord","intervalle":60,"focus":true,"interval":"60","requetes":0,"ecarts_s":[],"erreurs":[]}
+{"cas":"interval","ecran":"liste des articles","intervalle":10,"focus":true,"interval":"60","requetes":4,"ecarts_s":[10,10,10,10],"erreurs":[]}
+{"cas":"interval","ecran":"éditeur de blocs","intervalle":10,"focus":true,"interval":"60","requetes":4,"ecarts_s":[10,10,10],"erreurs":[]}
+{"cas":"interval","ecran":"site, connecté","intervalle":null,"focus":null,"interval":null,"minimalInterval":null,"requetes":0,"ecarts_s":[],"erreurs":[]}
+{"cas":"interval","ecran":"site, anonyme","intervalle":null,"focus":null,"interval":null,"minimalInterval":null,"requetes":0,"ecarts_s":[],"erreurs":[]}
+{"cas":"minimal","ecran":"tableau de bord","intervalle":60,"focus":true,"minimalInterval":60,"requetes":0,"ecarts_s":[],"erreurs":[]}
+{"cas":"minimal","ecran":"liste des articles","intervalle":60,"focus":true,"minimalInterval":60,"requetes":0,"ecarts_s":[],"erreurs":[]}
+{"cas":"minimal","ecran":"éditeur de blocs","intervalle":60,"focus":true,"minimalInterval":60,"requetes":0,"ecarts_s":[],"erreurs":[]}
+{"cas":"minimal","ecran":"site, connecté","intervalle":null,"focus":null,"interval":null,"minimalInterval":null,"requetes":0,"ecarts_s":[],"erreurs":[]}
+{"cas":"minimal","ecran":"site, anonyme","intervalle":null,"focus":null,"interval":null,"minimalInterval":null,"requetes":0,"ecarts_s":[],"erreurs":[]}
+{"cas":"retire","ecran":"tableau de bord","intervalle":null,"focus":null,"interval":null,"minimalInterval":null,"requetes":0,"ecarts_s":[],"erreurs":[]}
+{"cas":"retire","ecran":"liste des articles","intervalle":null,"focus":null,"interval":null,"minimalInterval":null,"requetes":0,"ecarts_s":[],"erreurs":[]}
+{"cas":"retire","ecran":"éditeur de blocs","intervalle":null,"focus":null,"interval":null,"minimalInterval":null,"requetes":0,"ecarts_s":[],"erreurs":[]}
+{"cas":"retire","ecran":"site, connecté","intervalle":null,"focus":null,"interval":null,"minimalInterval":null,"requetes":0,"ecarts_s":[],"erreurs":[]}
+{"cas":"retire","ecran":"site, anonyme","intervalle":null,"focus":null,"interval":null,"minimalInterval":null,"requetes":0,"ecarts_s":[],"erreurs":[]}

@@ -66,6 +66,15 @@ qui en tire chaque chiffre.
 | [`react-transitions-inp/`](react-transitions-inp/) | React 19 : ce que `startTransition` et `useDeferredValue` retirent de l'INP d'une liste filtrée coûteuse en calcul ou en DOM (phases de la pire frappe, rendus jetés, pistes de React, build de profilage), et tâches du chargement d'un composant React rendu par `createRoot().render()` ou `flushSync` (Chrome 159, processeur calibré) |
 | [`yoast-indexables-hors-production/`](yoast-indexables-hors-production/) | Yoast SEO 29.1 hors production (`WP_ENVIRONMENT_TYPE` à `staging`) : article programmé publié, rubrique renommée, slug de type changé laissés à l'ancienne adresse dans `wp_yoast_indexable` et la canonique, écarts gardés au retour en production et après `wp yoast index`, réparés par `build_for_id_and_type()` ou `--reindex` (WordPress 7.2) |
 | [`interaction-contentful-paint/`](interaction-contentful-paint/) | Ce que l'entrée `interaction-contentful-paint` rattache à une interaction : sans changement d'URL (« charger plus »), suites de `fetch`, minuterie antérieure et peinture sans contenu écartées, tailles croissantes seulement, enregistrement arrêté par un geste ou un défilement après la première peinture, élément révélé par `class` ou par `hidden`, navigation douce ; extrait du wiki rejoué (Chrome 159) |
+| [`nginx-bloc-medias-et-refus/`](nginx-bloc-medias-et-refus/) | Bloc nginx `location ^~ /wp-content/uploads/` posé pour les 404 de médias : neutralise-t-il les refus d'accès écrits en expression régulière (`wc-logs`, sauvegardes, `.php`) ? Bloc fautif, bloc corrigé et témoin sans bloc, nginx 1.30.6 |
+| [`en-tetes-cache-compression-serveurs/`](en-tetes-cache-compression-serveurs/) | En-têtes de cache, compression et `103 Early Hints` sous nginx, Apache, OpenLiteSpeed, Caddy et FrankenPHP : types compressés par défaut, requête portant `Via`, `.htaccess` écrits par WP Rocket, WP Fastest Cache, LiteSpeed Cache et Autoptimize, réglage qui fait sortir un `103` |
+| [`wordpress-courriels-woocommerce-mailpit/`](wordpress-courriels-woocommerce-mailpit/) | Courriels de WooCommerce selon le changement de statut d'une commande, capturés par Mailpit : qui reçoit quoi, quels passages n'envoient rien, mu-plugin de redirection hors production |
+| [`wordpress-options-autochargees/`](wordpress-options-autochargees/) | Options autochargées de WordPress : coût de 1, 5 et 20 Mo inutiles sur une page rendue par PHP sans cache objet, effet du passage à `off`, valeur `autoload` écrite selon l'appel |
+| [`wordpress-heartbeat-intervalle/`](wordpress-heartbeat-intervalle/) | Heartbeat de WordPress : requêtes par écran, `interval` contre `minimalInterval` dans l'éditeur et la liste des articles, script retiré |
+| [`wordpress-nettoyage-base-orphelins/`](wordpress-nettoyage-base-orphelins/) | Nettoyage de la base WordPress en WP-CLI et SQL (transients périmés, corbeille, indésirables, métas orphelines) : ce que les commandes retirent, témoins gardés |
+| [`constructeurs-poids-des-modeles/`](constructeurs-poids-des-modeles/) | Poids de la page d'accueil de vingt modèles publics Wix, Squarespace, Webflow et Framer : HTML, scripts, styles et polices référencés |
+| [`joomla-cache-de-page/`](joomla-cache-de-page/) | Cache de page de Joomla : en-têtes d'un site neuf, plugin « Page Cache », délai avant qu'un article modifié apparaisse, ressources du thème par défaut |
+| [`hydratation-ecarts-react-vue/`](hydratation-ecarts-react-vue/) | Écart entre le HTML du serveur et le rendu du client en React et Vue : DOM gardé, corrigé ou reconstruit, signalement en production, temps ajouté à l'hydratation |
 
 ## Principes communs
 
@@ -83,3 +92,4 @@ qui en tire chaque chiffre.
 
 Code du dépôt : MIT (voir `LICENSE`). Le code tiers récupéré par les scripts garde sa
 propre licence et n'est pas redistribué.
+Les blocs `.htaccess` extraits d'extensions WordPress gardent leur licence (GPL), dite dans le protocole du banc.

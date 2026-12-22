@@ -1,0 +1,32 @@
+$ wp option list --autoload=on --format=total_bytes
+1255670
+$ wp option list --autoload=on --fields=option_name,size_bytes,autoload --format=csv | sort -t, -k2 -rn | head
+banc_grosse,900000,on
+banc_2,100000,on
+banc_1,100000,on
+banc_0,100000,on
+_transient_wp_styles_for_blocks,26553,on
+_transient_wp_core_block_css_files,24384,on
+wp_user_roles,3133,on
+cron,1214,on
+_transient_doing_cron,33,on
+ping_sites,27,on
+$ SQL par préfixe
+prefixe	n	ko
+banc	4	1172
+	3	50
+wp	6	3
+widget	18	1
+cron	1	1
+$ santé du site
+critical : Autoloaded options are configuration settings for plugins and themes that are automatically loaded with every page load in WordPress. Having too many autoloaded options can slow down your site. Your site has 123 autoloaded options (size: 1 MB) in the options table, which could cause your site to be slow. You can review the options being autoloaded in your database and remove any options that are no longer needed by your site.
+$ wp option get-autoload banc_grosse
+on
+$ wp option set-autoload banc_grosse off
+Success: Updated autoload value for 'banc_grosse' option.
+$ wp option get-autoload banc_grosse
+off
+$ wp option list --autoload=on --format=total_bytes
+355670
+$ wp option set-autoload banc_grosse on
+Success: Updated autoload value for 'banc_grosse' option.

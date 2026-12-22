@@ -1,0 +1,30 @@
+{
+ "wix": [
+  "https://www.wix.com/demone2/wh-vacation-rent",
+  "https://www.wix.com/demone2/wh-evervale-stud",
+  "https://www.wix.com/demone2/sonnenbloom",
+  "https://www.wix.com/demone2/miroir-chic",
+  "https://www.wix.com/demone2/all-letters"
+ ],
+ "squarespace": [
+  "https://adri-fluid-demo.squarespace.com/",
+  "https://almar-fluid-demo.squarespace.com/",
+  "https://altaloma-fluid-demo.squarespace.com/",
+  "https://amal-fluid-demo.squarespace.com/",
+  "https://anise-fluid-demo.squarespace.com/"
+ ],
+ "webflow": [
+  "https://booth-voice.webflow.io/",
+  "https://clara-theo.webflow.io/",
+  "https://granitt-template.webflow.io/",
+  "https://northbay-template.webflow.io/",
+  "https://cranez.webflow.io/"
+ ],
+ "framer": [
+  "https://adigun.framer.website/",
+  "https://adscale.framer.website/",
+  "https://airtemplate.framer.website/",
+  "https://altitude-consulting.framer.website/",
+  "https://arpeggio.framer.website/"
+ ]
+}
