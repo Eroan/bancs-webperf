@@ -1,0 +1,4 @@
+.bouton { padding: .6em 1.2em; line-height: 1.2; }
+@supports (text-box: trim-both cap alphabetic) {
+  .bouton { padding-block: .85em; text-box: trim-both cap alphabetic; }
+}

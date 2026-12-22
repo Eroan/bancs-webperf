@@ -1,0 +1,555 @@
+{
+ "date": "2026-12-22",
+ "moteurs": [
+  {
+   "moteur": "Chrome",
+   "version": "159.0.8154.113",
+   "image display_none_seul 375": {
+    "demandes": 1,
+    "avant_la_fin_du_script": true,
+    "boite": 0
+   },
+   "image display_none_seul 1280": {
+    "demandes": 1,
+    "avant_la_fin_du_script": true,
+    "boite": 400
+   },
+   "image lazy_et_display_none 375": {
+    "demandes": 0,
+    "avant_la_fin_du_script": null,
+    "boite": 0
+   },
+   "image lazy_et_display_none 1280": {
+    "demandes": 1,
+    "avant_la_fin_du_script": false,
+    "boite": 400
+   },
+   "image picture_source_vide 375": {
+    "demandes": 0,
+    "avant_la_fin_du_script": null,
+    "boite": 0
+   },
+   "image picture_source_vide 1280": {
+    "demandes": 1,
+    "avant_la_fin_du_script": true,
+    "boite": 400
+   },
+   "importmap une_carte": {
+    "a": "a",
+    "b": "b",
+    "message": false
+   },
+   "importmap deux_cartes": {
+    "a": "a",
+    "b": "b",
+    "message": false
+   },
+   "importmap meme_nom_deux_fois": {
+    "a": "a",
+    "b": "b",
+    "message": true
+   },
+   "datalist sans_script": {
+    "Nice": true,
+    "Lyon": true,
+    "vide": true
+   },
+   "datalist avec_script": {
+    "Nice": false,
+    "Lyon": true,
+    "vide": true
+   },
+   "until-found sans_regle": {
+    "ecran": false,
+    "media_print": false,
+    "sans_javascript": false,
+    "dans_le_pdf": false
+   },
+   "until-found avec_regle": {
+    "ecran": false,
+    "media_print": true,
+    "sans_javascript": true,
+    "dans_le_pdf": true
+   },
+   "text-box": {
+    "applique": true,
+    "rogne": 38.7,
+    "repli": 38.4
+   },
+   ":heading": false,
+   "controle tableaux": [
+    {
+     "titre": "Délais et prix de livraison en France, décembre 2026",
+     "entetes": 6,
+     "sansScope": 0,
+     "fusionnees": 0,
+     "affichage": "table"
+    },
+    {
+     "titre": "Ventes par branche",
+     "entetes": 5,
+     "sansScope": 0,
+     "fusionnees": 0,
+     "affichage": "table"
+    },
+    {
+     "titre": "(sans titre)",
+     "entetes": 0,
+     "sansScope": 0,
+     "fusionnees": 0,
+     "affichage": "table"
+    }
+   ],
+   "axe tableaux": [],
+   "viewport avec_initial_scale 0": {
+    "echelle": 1,
+    "largeur_vue": 390,
+    "mise_en_page": 390
+   },
+   "viewport avec_initial_scale 600": {
+    "echelle": 1,
+    "largeur_vue": 390,
+    "mise_en_page": 390
+   },
+   "viewport avec_initial_scale 1000": {
+    "echelle": 1,
+    "largeur_vue": 390,
+    "mise_en_page": 390
+   },
+   "viewport sans_initial_scale 0": {
+    "echelle": 1,
+    "largeur_vue": 390,
+    "mise_en_page": 390
+   },
+   "viewport sans_initial_scale 600": {
+    "echelle": 0.65,
+    "largeur_vue": 600,
+    "mise_en_page": 390
+   },
+   "viewport sans_initial_scale 1000": {
+    "echelle": 0.39,
+    "largeur_vue": 1000,
+    "mise_en_page": 390
+   },
+   "tableau simple": {
+    "table": 1,
+    "row": 4,
+    "columnheader": 3,
+    "rowheader": 3,
+    "cell": 6,
+    "nom": "Délais et prix de livraison en France, décembre 2026",
+    "axe": []
+   },
+   "tableau libelles_complets": {
+    "table": 1,
+    "row": 3,
+    "columnheader": 3,
+    "rowheader": 2,
+    "cell": 7,
+    "nom": "Ventes par branche",
+    "axe": []
+   },
+   "tableau grille_sans_role": {
+    "table": 0,
+    "row": 0,
+    "columnheader": 0,
+    "rowheader": 0,
+    "cell": 0,
+    "nom": null,
+    "axe": []
+   },
+   "tableau grille_avec_roles": {
+    "table": 1,
+    "row": 0,
+    "columnheader": 2,
+    "rowheader": 0,
+    "cell": 2,
+    "nom": "",
+    "axe": [
+     "aria-required-children",
+     "aria-required-parent"
+    ]
+   },
+   "tableau table_display_grid": {
+    "table": 1,
+    "row": 4,
+    "columnheader": 3,
+    "rowheader": 3,
+    "cell": 6,
+    "nom": "Délais et prix de livraison en France, décembre 2026",
+    "axe": []
+   },
+   "tableau table_tout_en_block": {
+    "table": 1,
+    "row": 4,
+    "columnheader": 3,
+    "rowheader": 3,
+    "cell": 6,
+    "nom": "Délais et prix de livraison en France, décembre 2026",
+    "axe": []
+   },
+   "nom button > div": {
+    "nom": "Offre exemple",
+    "axe": []
+   },
+   "nom button > section": {
+    "nom": "Offre exemple",
+    "axe": []
+   },
+   "nom button > figure": {
+    "nom": "",
+    "axe": []
+   },
+   "nom button > article": {
+    "nom": "",
+    "axe": []
+   },
+   "nom button > aside": {
+    "nom": "",
+    "axe": []
+   },
+   "nom button > blockquote": {
+    "nom": "",
+    "axe": []
+   },
+   "nom button > nav": {
+    "nom": "",
+    "axe": []
+   },
+   "nom a > div": {
+    "nom": "Offre exemple",
+    "axe": []
+   },
+   "nom a > section": {
+    "nom": "Offre exemple",
+    "axe": []
+   },
+   "nom a > figure": {
+    "nom": "",
+    "axe": []
+   },
+   "nom a > article": {
+    "nom": "",
+    "axe": []
+   },
+   "nom a > aside": {
+    "nom": "",
+    "axe": []
+   },
+   "nom a > blockquote": {
+    "nom": "",
+    "axe": []
+   },
+   "nom a > nav": {
+    "nom": "",
+    "axe": []
+   },
+   "nom temoin bouton vide": {
+    "nom": "",
+    "axe": [
+     "button-name"
+    ]
+   },
+   "nom temoin lien vide": {
+    "nom": "",
+    "axe": [
+     "link-name"
+    ]
+   },
+   "nom button > figure, image et legende": {
+    "nom": "",
+    "axe": []
+   },
+   "nom a > figure, image et legende": {
+    "nom": "",
+    "axe": []
+   },
+   "nom a > article, titre et texte": {
+    "nom": "",
+    "axe": []
+   },
+   "nom lien dans la legende": {
+    "nom": "Offre exemple",
+    "axe": []
+   },
+   "zones body": {
+    "banner": 1,
+    "contentinfo": 1,
+    "sectionheader": 0,
+    "sectionfooter": 0
+   },
+   "zones main": {
+    "banner": 0,
+    "contentinfo": 0,
+    "sectionheader": 1,
+    "sectionfooter": 1
+   },
+   "zones section": {
+    "banner": 0,
+    "contentinfo": 0,
+    "sectionheader": 1,
+    "sectionfooter": 1
+   },
+   "zones article": {
+    "banner": 0,
+    "contentinfo": 0,
+    "sectionheader": 1,
+    "sectionfooter": 1
+   },
+   "zones aside": {
+    "banner": 0,
+    "contentinfo": 0,
+    "sectionheader": 1,
+    "sectionfooter": 1
+   },
+   "zones nav": {
+    "banner": 0,
+    "contentinfo": 0,
+    "sectionheader": 1,
+    "sectionfooter": 1
+   },
+   "zones div": {
+    "banner": 1,
+    "contentinfo": 1,
+    "sectionheader": 0,
+    "sectionfooter": 0
+   },
+   "select personnalisable": {
+    "nom": "Coupe",
+    "valeur_ferme": "Droite",
+    "options": [
+     "Droite , près du corps",
+     "Large"
+    ]
+   }
+  },
+  {
+   "moteur": "Firefox",
+   "version": "159.0",
+   "image display_none_seul 375": {
+    "demandes": 1,
+    "avant_la_fin_du_script": true,
+    "boite": 0
+   },
+   "image display_none_seul 1280": {
+    "demandes": 1,
+    "avant_la_fin_du_script": true,
+    "boite": 400
+   },
+   "image lazy_et_display_none 375": {
+    "demandes": 0,
+    "avant_la_fin_du_script": null,
+    "boite": 0
+   },
+   "image lazy_et_display_none 1280": {
+    "demandes": 1,
+    "avant_la_fin_du_script": false,
+    "boite": 400
+   },
+   "image picture_source_vide 375": {
+    "demandes": 0,
+    "avant_la_fin_du_script": null,
+    "boite": 0
+   },
+   "image picture_source_vide 1280": {
+    "demandes": 1,
+    "avant_la_fin_du_script": true,
+    "boite": 400
+   },
+   "importmap une_carte": {
+    "a": "a",
+    "b": "b",
+    "message": false
+   },
+   "importmap deux_cartes": {
+    "a": "a",
+    "b": "erreur",
+    "message": true
+   },
+   "importmap meme_nom_deux_fois": {
+    "a": "a",
+    "b": "b",
+    "message": true
+   },
+   "datalist sans_script": {
+    "Nice": true,
+    "Lyon": true,
+    "vide": true
+   },
+   "datalist avec_script": {
+    "Nice": false,
+    "Lyon": true,
+    "vide": true
+   },
+   "until-found sans_regle": {
+    "ecran": false,
+    "media_print": false,
+    "sans_javascript": false
+   },
+   "until-found avec_regle": {
+    "ecran": false,
+    "media_print": true,
+    "sans_javascript": true
+   },
+   "text-box": {
+    "applique": true,
+    "rogne": 38.7,
+    "repli": 38.4
+   },
+   ":heading": false,
+   "controle tableaux": [
+    {
+     "titre": "Délais et prix de livraison en France, décembre 2026",
+     "entetes": 6,
+     "sansScope": 0,
+     "fusionnees": 0,
+     "affichage": "table"
+    },
+    {
+     "titre": "Ventes par branche",
+     "entetes": 5,
+     "sansScope": 0,
+     "fusionnees": 0,
+     "affichage": "table"
+    },
+    {
+     "titre": "(sans titre)",
+     "entetes": 0,
+     "sansScope": 0,
+     "fusionnees": 0,
+     "affichage": "table"
+    }
+   ],
+   "axe tableaux": []
+  },
+  {
+   "moteur": "WebKit",
+   "version": "27.2",
+   "image display_none_seul 375": {
+    "demandes": 1,
+    "avant_la_fin_du_script": true,
+    "boite": 0
+   },
+   "image display_none_seul 1280": {
+    "demandes": 1,
+    "avant_la_fin_du_script": true,
+    "boite": 400
+   },
+   "image lazy_et_display_none 375": {
+    "demandes": 0,
+    "avant_la_fin_du_script": null,
+    "boite": 0
+   },
+   "image lazy_et_display_none 1280": {
+    "demandes": 1,
+    "avant_la_fin_du_script": false,
+    "boite": 400
+   },
+   "image picture_source_vide 375": {
+    "demandes": 0,
+    "avant_la_fin_du_script": null,
+    "boite": 0
+   },
+   "image picture_source_vide 1280": {
+    "demandes": 1,
+    "avant_la_fin_du_script": true,
+    "boite": 400
+   },
+   "importmap une_carte": {
+    "a": "a",
+    "b": "b",
+    "message": false
+   },
+   "importmap deux_cartes": {
+    "a": "a",
+    "b": "b",
+    "message": false
+   },
+   "importmap meme_nom_deux_fois": {
+    "a": "a",
+    "b": "b",
+    "message": true
+   },
+   "datalist sans_script": {
+    "Nice": true,
+    "Lyon": true,
+    "vide": true
+   },
+   "datalist avec_script": {
+    "Nice": false,
+    "Lyon": true,
+    "vide": true
+   },
+   "until-found sans_regle": {
+    "ecran": false,
+    "media_print": false,
+    "sans_javascript": false
+   },
+   "until-found avec_regle": {
+    "ecran": false,
+    "media_print": true,
+    "sans_javascript": true
+   },
+   "text-box": {
+    "applique": true,
+    "rogne": 38.6,
+    "repli": 38.4
+   },
+   ":heading": true,
+   "controle tableaux": [
+    {
+     "titre": "Délais et prix de livraison en France, décembre 2026",
+     "entetes": 6,
+     "sansScope": 0,
+     "fusionnees": 0,
+     "affichage": "table"
+    },
+    {
+     "titre": "Ventes par branche",
+     "entetes": 5,
+     "sansScope": 0,
+     "fusionnees": 0,
+     "affichage": "table"
+    },
+    {
+     "titre": "(sans titre)",
+     "entetes": 0,
+     "sansScope": 0,
+     "fusionnees": 0,
+     "affichage": "table"
+    }
+   ],
+   "axe tableaux": [],
+   "viewport avec_initial_scale 0": {
+    "echelle": 1,
+    "largeur_vue": 390,
+    "mise_en_page": 390
+   },
+   "viewport avec_initial_scale 600": {
+    "echelle": 1,
+    "largeur_vue": 390,
+    "mise_en_page": 390
+   },
+   "viewport avec_initial_scale 1000": {
+    "echelle": 1,
+    "largeur_vue": 390,
+    "mise_en_page": 390
+   },
+   "viewport sans_initial_scale 0": {
+    "echelle": 1,
+    "largeur_vue": 390,
+    "mise_en_page": 390
+   },
+   "viewport sans_initial_scale 600": {
+    "echelle": 1,
+    "largeur_vue": 390,
+    "mise_en_page": 390
+   },
+   "viewport sans_initial_scale 1000": {
+    "echelle": 1,
+    "largeur_vue": 390,
+    "mise_en_page": 390
+   }
+  }
+ ]
+}

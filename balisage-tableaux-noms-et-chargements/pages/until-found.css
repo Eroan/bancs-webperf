@@ -1,0 +1,3 @@
+@media print, (scripting: none) {
+  [hidden="until-found"] { display: block; content-visibility: visible; }
+}

@@ -1,0 +1,11 @@
+{
+  "name": "balisage-tableaux-noms-et-chargements",
+  "version": "1.0.0",
+  "description": "Banc : tableaux de données, noms accessibles, until-found, image absente sur mobile, viewport, import maps, datalist, text-box",
+  "type": "module",
+  "license": "MIT",
+  "author": "Eroan Boyer (Agence Web Performance)",
+  "repository": { "type": "git", "url": "https://github.com/Eroan/bancs-webperf.git", "directory": "balisage-tableaux-noms-et-chargements" },
+  "scripts": { "banc": "bash run.sh" },
+  "dependencies": { "axe-core": "4.14.1", "playwright": "1.65.0" }
+}
