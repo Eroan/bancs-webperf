@@ -86,6 +86,10 @@ qui en tire chaque chiffre.
 | [`lecteurs-video-integres/`](lecteurs-video-integres/) | Lecteurs vidéo intégrés (YouTube, Vimeo, Bunny, Mux et autres) : octets, requêtes et cookies avant toute lecture, avec le code d'intégration par défaut |
 | [`encodage-photo-avif-webp/`](encodage-photo-avif-webp/) | Encoder une photo avant import : qualité AVIF et WebP à atteindre pour SSIMULACRA2 70, poids, coût du 4:4:4 sur une photo et sur un visuel à texte coloré |
 | [`icone-de-site-wordpress/`](icone-de-site-wordpress/) | Icône de site WordPress 7.2 : balises imprimées, réponse de `/favicon.ico` sans fichier à la racine, SVG ajouté par filtre et icône demandée par Chrome |
+| [`releve-tiers-domaines-fr/`](releve-tiers-domaines-fr/) | Outils tiers nommés dans le HTML d'accueil des 1 500 premiers domaines en `.fr` : parts des CMP, chats, outils de mesure, pixels, cartes et widgets d'avis, avec une colonne WordPress |
+| [`cmp-poids-sites-fr/`](cmp-poids-sites-fr/) | Ce que charge chaque CMP à la première visite sur des sites réels en `.fr` : requêtes, octets, JavaScript, nœuds ajoutés, mode de pose de la balise |
+| [`poids-scripts-tiers-marketing/`](poids-scripts-tiers-marketing/) | Poids transféré et décodé, durée de cache des scripts publics d'outils de mesure, de publicité, de chat et de carte |
+| [`carte-page-contact/`](carte-page-contact/) | Carte d'une page contact : iframe Google Maps, iframe différée, façade au clic, Leaflet avec OpenStreetMap ; requêtes, octets, cookies, accessibilité de la façade |
 
 ## Principes communs
 

@@ -1,0 +1,20 @@
+pixel	Meta, bibliothèque	https://connect.facebook.net/en_US/fbevents.js
+pixel	TikTok, chargeur	https://analytics.tiktok.com/i18n/pixel/events.js?sdkid=C0000000000000000000&lib=ttq
+pixel	LinkedIn Insight Tag, chargeur	https://snap.licdn.com/li.lms-analytics/insight.min.js
+pixel	LinkedIn Insight Tag, bibliothèque	https://snap.licdn.com/li.lms-analytics/insight.beta.min.js
+pixel	Pinterest, chargeur	https://s.pinimg.com/ct/core.js
+pixel	Microsoft Ads (UET)	https://bat.bing.com/bat.js
+pixel	Google Ads (gtag.js)	https://www.googletagmanager.com/gtag/js?id=AW-000000000
+mesure	GA4 (gtag.js)	https://www.googletagmanager.com/gtag/js?id=G-0000000000
+mesure	Matomo Cloud (matomo.js)	https://cdn.matomo.cloud/matomo.js
+mesure	Matomo auto-hébergé (dépôt, 5.x)	https://raw.githubusercontent.com/matomo-org/matomo/5.x-dev/matomo.js
+mesure	Plausible	https://plausible.io/js/script.js
+mesure	Umami Cloud	https://cloud.umami.is/script.js
+mesure	Fathom	https://cdn.usefathom.com/script.js
+mesure	Piano Analytics	https://tag.aticdn.net/piano-analytics.js
+chat	Crisp, chargeur	https://client.crisp.chat/l.js
+chat	Brevo Conversations	https://conversations-widget.brevo.com/brevo-conversations.js
+chat	Zendesk, chargeur	https://static.zdassets.com/ekr/snippet.js
+courriel	Brevo, traceur (chargeur)	https://cdn.brevo.com/js/sdk-loader.js
+courriel	Brevo, traceur (ancien)	https://sibautomation.com/sa.js
+carte	Leaflet 1.9.4	https://unpkg.com/leaflet@1.9.4/dist/leaflet.js

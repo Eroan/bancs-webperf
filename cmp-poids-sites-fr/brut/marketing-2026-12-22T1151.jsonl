@@ -1,0 +1,61 @@
+{"chrome":"Chrome/159.0.8154.113","date":"2026-12-22","parCmp":6}
+{"cmp":"HubSpot (script de suivi)","site":1,"requetes":0,"octets":0,"js":0,"jsDecode":0,"hotes":0,"cache":null,"mode":"aucune balise externe","noeuds":null,"tcf":false,"consentMode":false}
+{"cmp":"HubSpot (script de suivi)","site":3,"requetes":30,"octets":1067059,"js":442907,"jsDecode":1402603,"hotes":17,"cache":"public, max-age=90","mode":"async","noeuds":null,"tcf":false,"consentMode":false}
+{"cmp":"HubSpot (script de suivi)","site":4,"requetes":123,"octets":1636216,"js":935602,"jsDecode":3485176,"hotes":22,"cache":"public, max-age=31536000","mode":"async","noeuds":17,"tcf":false,"consentMode":false}
+{"cmp":"HubSpot (script de suivi)","site":2,"requetes":4,"octets":71952,"js":70972,"jsDecode":182615,"hotes":4,"cache":"public, max-age=90","mode":"async","noeuds":null,"tcf":false,"consentMode":true}
+{"cmp":"HubSpot (script de suivi)","site":5,"requetes":0,"octets":0,"js":0,"jsDecode":0,"hotes":0,"cache":null,"mode":"async","noeuds":null,"tcf":false,"consentMode":true}
+{"cmp":"HubSpot (script de suivi)","site":6,"requetes":11,"octets":139885,"js":134259,"jsDecode":379635,"hotes":10,"cache":"public, max-age=90","mode":"async","noeuds":14,"tcf":false,"consentMode":false}
+{"cmp":"Klaviyo","site":1,"requetes":28,"octets":203061,"js":181559,"jsDecode":570121,"hotes":4,"cache":"max-age=1, stale-while-revalidate=10800, stale-if-error=86400","mode":"async","noeuds":null,"tcf":true,"consentMode":false}
+{"cmp":"Klaviyo","site":2,"requetes":1,"octets":3174,"js":3174,"jsDecode":13731,"hotes":1,"cache":"max-age=1, stale-while-revalidate=10800, stale-if-error=86400","mode":"aucune balise externe","noeuds":null,"tcf":false,"consentMode":false}
+{"cmp":"Klaviyo","site":4,"requetes":12,"octets":75508,"js":75508,"jsDecode":215896,"hotes":2,"cache":"max-age=1, stale-while-revalidate=10800, stale-if-error=86400","mode":"async","noeuds":null,"tcf":false,"consentMode":true}
+{"cmp":"Klaviyo","site":3,"requetes":10,"octets":70171,"js":70171,"jsDecode":196913,"hotes":2,"cache":"max-age=1, stale-while-revalidate=10800, stale-if-error=86400","mode":"async","noeuds":null,"tcf":false,"consentMode":true}
+{"cmp":"Klaviyo","site":5,"requetes":30,"octets":189446,"js":184907,"jsDecode":573805,"hotes":5,"cache":"public, max-age=31557600","mode":"module","noeuds":null,"tcf":false,"consentMode":true}
+{"cmp":"Klaviyo","site":6,"requetes":62,"octets":658961,"js":595288,"jsDecode":2113403,"hotes":6,"cache":"max-age=1, stale-while-revalidate=10800, stale-if-error=86400","mode":"async","noeuds":38,"tcf":true,"consentMode":false}
+{"cmp":"Brevo (traceur)","site":2,"requetes":0,"octets":0,"js":0,"jsDecode":0,"hotes":0,"cache":null,"mode":"aucune balise externe","noeuds":null,"tcf":true,"consentMode":true}
+{"cmp":"Brevo (traceur)","site":1,"requetes":7,"octets":238776,"js":218509,"jsDecode":778203,"hotes":7,"cache":"public, max-age=28800","mode":"async","noeuds":null,"tcf":false,"consentMode":false}
+{"cmp":"Brevo (traceur)","site":4,"requetes":7,"octets":453492,"js":434040,"jsDecode":1585148,"hotes":5,"cache":"public, max-age=28800","mode":"async","noeuds":null,"tcf":false,"consentMode":false}
+{"cmp":"Brevo (traceur)","site":3,"requetes":6,"octets":212927,"js":208419,"jsDecode":778184,"hotes":6,"cache":"public, max-age=28800","mode":"async","noeuds":null,"tcf":true,"consentMode":true}
+{"cmp":"Brevo (traceur)","site":5,"requetes":3,"octets":6914,"js":6543,"jsDecode":20195,"hotes":3,"cache":"public, max-age=28800","mode":"async","noeuds":null,"tcf":false,"consentMode":true}
+{"cmp":"Brevo (traceur)","site":6,"requetes":0,"octets":0,"js":0,"jsDecode":0,"hotes":0,"cache":null,"mode":"async","noeuds":null,"tcf":false,"consentMode":true}
+{"cmp":"Meta","site":1,"requetes":2,"octets":250050,"js":250050,"jsDecode":1028385,"hotes":1,"cache":"public, max-age=1200","mode":"async","noeuds":null,"tcf":true,"consentMode":true}
+{"cmp":"Meta","site":2,"requetes":2,"octets":265199,"js":265199,"jsDecode":1083030,"hotes":1,"cache":"public, max-age=1200","mode":"async","noeuds":null,"tcf":true,"consentMode":false}
+{"cmp":"Meta","site":3,"requetes":2,"octets":250050,"js":250050,"jsDecode":1028385,"hotes":1,"cache":"public, max-age=1200","mode":"async","noeuds":null,"tcf":true,"consentMode":true}
+{"cmp":"Meta","site":4,"requetes":2,"octets":265200,"js":265200,"jsDecode":1083030,"hotes":1,"cache":"public, max-age=1200","mode":"async","noeuds":null,"tcf":true,"consentMode":false}
+{"cmp":"Meta","site":6,"requetes":0,"octets":0,"js":0,"jsDecode":0,"hotes":0,"cache":null,"mode":"aucune balise externe","noeuds":null,"tcf":false,"consentMode":false}
+{"cmp":"Meta","site":5,"requetes":2,"octets":265198,"js":265198,"jsDecode":1083030,"hotes":1,"cache":"public, max-age=1200","mode":"async","noeuds":null,"tcf":true,"consentMode":false}
+{"cmp":"TikTok","site":2,"requetes":5,"octets":156299,"js":154419,"jsDecode":642278,"hotes":1,"cache":"max-age=0, no-cache, no-store","mode":"async","noeuds":null,"tcf":true,"consentMode":true}
+{"cmp":"TikTok","site":4,"requetes":0,"octets":0,"js":0,"jsDecode":0,"hotes":0,"cache":null,"mode":"aucune balise externe","noeuds":null,"tcf":false,"consentMode":false}
+{"cmp":"TikTok","site":3,"requetes":4,"octets":164677,"js":164677,"jsDecode":661517,"hotes":1,"cache":"max-age=0, no-cache, no-store","mode":"async","noeuds":null,"tcf":false,"consentMode":true}
+{"cmp":"TikTok","site":5,"requetes":0,"octets":0,"js":0,"jsDecode":0,"hotes":0,"cache":null,"mode":"aucune balise externe","noeuds":null,"tcf":true,"consentMode":true}
+{"cmp":"TikTok","site":6,"requetes":0,"octets":0,"js":0,"jsDecode":0,"hotes":0,"cache":null,"mode":"aucune balise externe","noeuds":null,"tcf":false,"consentMode":false}
+{"cmp":"LinkedIn Insight","site":1,"requetes":2,"octets":22294,"js":21964,"jsDecode":62550,"hotes":2,"cache":"max-age=86400","mode":"async","noeuds":null,"tcf":true,"consentMode":true}
+{"cmp":"LinkedIn Insight","site":2,"requetes":0,"octets":0,"js":0,"jsDecode":0,"hotes":0,"cache":null,"mode":"aucune balise externe","noeuds":null,"tcf":false,"consentMode":false}
+{"cmp":"LinkedIn Insight","site":3,"requetes":2,"octets":22098,"js":21964,"jsDecode":62550,"hotes":2,"cache":"max-age=86400","mode":"async","noeuds":null,"tcf":false,"consentMode":false}
+{"cmp":"LinkedIn Insight","site":5,"requetes":2,"octets":22666,"js":21964,"jsDecode":62550,"hotes":2,"cache":"max-age=86400","mode":"async","noeuds":null,"tcf":false,"consentMode":true}
+{"cmp":"LinkedIn Insight","site":6,"requetes":0,"octets":0,"js":0,"jsDecode":0,"hotes":0,"cache":null,"mode":"aucune balise externe","noeuds":null,"tcf":true,"consentMode":true}
+{"cmp":"Hotjar","site":1,"requetes":0,"octets":0,"js":0,"jsDecode":0,"hotes":0,"cache":null,"mode":"aucune balise externe","noeuds":null,"tcf":false,"consentMode":false}
+{"cmp":"Hotjar","site":3,"erreur":"net::ERR_SSL_PROTOCOL_ERROR"}
+{"cmp":"Hotjar","site":2,"requetes":0,"octets":0,"js":0,"jsDecode":0,"hotes":0,"cache":null,"mode":"aucune balise externe","noeuds":null,"tcf":false,"consentMode":false}
+{"cmp":"TikTok","site":1,"erreur":"Navigation timeout of 40000 ms exceeded"}
+{"cmp":"Hotjar","site":4,"requetes":0,"octets":0,"js":0,"jsDecode":0,"hotes":0,"cache":null,"mode":"aucune balise externe","noeuds":null,"tcf":false,"consentMode":false}
+{"cmp":"Hotjar","site":5,"requetes":0,"octets":0,"js":0,"jsDecode":0,"hotes":0,"cache":null,"mode":"aucune balise externe","noeuds":null,"tcf":false,"consentMode":false}
+{"cmp":"Hotjar","site":6,"requetes":0,"octets":0,"js":0,"jsDecode":0,"hotes":0,"cache":null,"mode":"aucune balise externe","noeuds":null,"tcf":false,"consentMode":false}
+{"cmp":"Clarity","site":1,"requetes":0,"octets":0,"js":0,"jsDecode":0,"hotes":0,"cache":null,"mode":"aucune balise externe","noeuds":null,"tcf":false,"consentMode":true}
+{"cmp":"Clarity","site":2,"requetes":0,"octets":0,"js":0,"jsDecode":0,"hotes":0,"cache":null,"mode":"aucune balise externe","noeuds":null,"tcf":true,"consentMode":false}
+{"cmp":"Clarity","site":3,"requetes":0,"octets":0,"js":0,"jsDecode":0,"hotes":0,"cache":null,"mode":"aucune balise externe","noeuds":null,"tcf":true,"consentMode":true}
+{"cmp":"Clarity","site":4,"requetes":3,"octets":27205,"js":26930,"jsDecode":74902,"hotes":3,"cache":"no-cache, no-store","mode":"async","noeuds":null,"tcf":false,"consentMode":false}
+{"cmp":"Contentsquare","site":1,"erreur":"net::ERR_SSL_PROTOCOL_ERROR"}
+{"cmp":"LinkedIn Insight","site":4,"erreur":"Navigation timeout of 40000 ms exceeded"}
+{"cmp":"Clarity","site":5,"requetes":8,"octets":30038,"js":28080,"jsDecode":76450,"hotes":4,"cache":"no-cache, no-store","mode":"async","noeuds":null,"tcf":true,"consentMode":false}
+{"cmp":"Clarity","site":6,"requetes":0,"octets":0,"js":0,"jsDecode":0,"hotes":0,"cache":null,"mode":"aucune balise externe","noeuds":null,"tcf":false,"consentMode":false}
+{"cmp":"Contentsquare","site":2,"requetes":2,"octets":202003,"js":202003,"jsDecode":698854,"hotes":1,"cache":"public, s-maxage=60, max-age=300, stale-while-revalidate=300","mode":"synchrone","noeuds":null,"tcf":true,"consentMode":false}
+{"cmp":"Contentsquare","site":4,"requetes":0,"octets":0,"js":0,"jsDecode":0,"hotes":0,"cache":null,"mode":"aucune balise externe","noeuds":null,"tcf":false,"consentMode":false}
+{"cmp":"Contentsquare","site":5,"requetes":2,"octets":186602,"js":186602,"jsDecode":653067,"hotes":1,"cache":"public, s-maxage=60, max-age=300, stale-while-revalidate=300","mode":"async","noeuds":null,"tcf":false,"consentMode":true}
+{"cmp":"Matomo","site":1,"requetes":2,"octets":1214,"js":1214,"jsDecode":2084,"hotes":1,"cache":"max-age=7200","mode":"async","noeuds":null,"tcf":false,"consentMode":true}
+{"cmp":"Matomo","site":3,"erreur":"net::ERR_NAME_NOT_RESOLVED"}
+{"cmp":"Matomo","site":2,"requetes":2,"octets":22498,"js":22416,"jsDecode":68253,"hotes":1,"cache":null,"mode":"async","noeuds":null,"tcf":false,"consentMode":false}
+{"cmp":"Matomo","site":4,"requetes":3,"octets":182707,"js":182602,"jsDecode":181813,"hotes":1,"cache":null,"mode":"async","noeuds":null,"tcf":false,"consentMode":false}
+{"cmp":"Matomo","site":5,"requetes":0,"octets":0,"js":0,"jsDecode":0,"hotes":0,"cache":null,"mode":"aucune balise externe","noeuds":null,"tcf":true,"consentMode":true}
+{"cmp":"Matomo","site":6,"requetes":2,"octets":58545,"js":58401,"jsDecode":214476,"hotes":2,"cache":"max-age=691200","mode":"async","noeuds":null,"tcf":false,"consentMode":false}
+{"cmp":"Contentsquare","site":3,"erreur":"Navigation timeout of 40000 ms exceeded"}
+{"cmp":"Contentsquare","site":6,"erreur":"Navigation timeout of 40000 ms exceeded"}

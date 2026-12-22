@@ -1,0 +1,20 @@
+pixel	Meta, bibliothèque	200	101917	444534	br	public, max-age=1200	https://connect.facebook.net/en_US/fbevents.js
+pixel	TikTok, chargeur	200	1835	4491	gzip	max-age=0, no-cache, no-store	https://analytics.tiktok.com/i18n/pixel/events.js?sdkid=C0000000000000000000&lib=ttq
+pixel	LinkedIn Insight Tag, chargeur	200	21682	62550	gzip	max-age=79680	https://snap.licdn.com/li.lms-analytics/insight.min.js
+pixel	LinkedIn Insight Tag, bibliothèque	200	21544	62285	gzip	max-age=52304	https://snap.licdn.com/li.lms-analytics/insight.beta.min.js
+pixel	Pinterest, chargeur	200	2829	8285	br	max-age=7200	https://s.pinimg.com/ct/core.js
+pixel	Microsoft Ads (UET)	200	16768	60183	gzip	private,max-age=1800	https://bat.bing.com/bat.js
+pixel	Google Ads (gtag.js)	200	153600	445246	br	private, max-age=900	https://www.googletagmanager.com/gtag/js?id=AW-000000000
+mesure	GA4 (gtag.js)	200	156756	452163	br	private, max-age=900	https://www.googletagmanager.com/gtag/js?id=G-0000000000
+mesure	Matomo Cloud (matomo.js)	200	27769	86661	br	max-age=691200	https://cdn.matomo.cloud/matomo.js
+mesure	Matomo auto-hébergé (dépôt, 5.x)	200	22204	68294	gzip	max-age=300	https://raw.githubusercontent.com/matomo-org/matomo/5.x-dev/matomo.js
+mesure	Plausible	200	1271	2841	br	public, max-age=86400, must-revalidate	https://plausible.io/js/script.js
+mesure	Umami Cloud	200	4498	9727	br	public, max-age=86400, must-revalidate	https://cloud.umami.is/script.js
+mesure	Fathom	200	2100	6981	br	public, max-age=0	https://cdn.usefathom.com/script.js
+mesure	Piano Analytics	200	28381	89428	gzip	max-age=14400	https://tag.aticdn.net/piano-analytics.js
+chat	Crisp, chargeur	200	2875	7639	br	public, max-age=10800	https://client.crisp.chat/l.js
+chat	Brevo Conversations	200	16625	73238	gzip	public, max-age=1800, s-maxage=1800, stale-while-revalidate=300, stale-if-error=1800	https://conversations-widget.brevo.com/brevo-conversations.js
+chat	Zendesk, chargeur	200	4351	10664	br	public, max-age=3600, s-maxage=60	https://static.zdassets.com/ekr/snippet.js
+courriel	Brevo, traceur (chargeur)	200	1122	3442	gzip	public, max-age=28800	https://cdn.brevo.com/js/sdk-loader.js
+courriel	Brevo, traceur (ancien)	400	11	11			https://sibautomation.com/sa.js
+carte	Leaflet 1.9.4	200	42488	147552	gzip	public, max-age=31536000	https://unpkg.com/leaflet@1.9.4/dist/leaflet.js

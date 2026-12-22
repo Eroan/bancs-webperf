@@ -1,0 +1,73 @@
+{
+ "cmp": {
+  "Axeptio": "axept\\.io|axeptioSettings",
+  "Didomi": "privacy-center\\.org|didomiConfig|sdk\\.privacy-center|didomiOnReady",
+  "tarteaucitron": "tarteaucitron",
+  "OneTrust": "cookielaw\\.org|otSDKStub|optanon|onetrust",
+  "Cookiebot": "consent\\.cookiebot\\.(com|eu)",
+  "Complianz": "complianz|cmplz",
+  "CookieYes": "cdn-cookieyes\\.com|cookie-law-info",
+  "Cookie Compliance (Hu-manity)": "plugins/cookie-notice/|cdn\\.hu-manity\\.co",
+  "iubenda": "iubenda\\.com",
+  "Usercentrics": "usercentrics\\.eu",
+  "Sirdata": "sddan\\.com|consentframework\\.com",
+  "Quantcast ou InMobi": "quantcast\\.mgr|cmp\\.inmobi\\.com|cmp\\.quantcast",
+  "FastCMP": "fastcmp\\.com|FAST_CMP",
+  "Consentmanager": "consentmanager\\.net",
+  "TrustCommander ou Commanders Act": "trustcommander\\.net",
+  "Bibliothèque nommée cookieconsent (Osano, orestbida)": "cookieconsent",
+  "Orejime ou Klaro": "orejime|klaro",
+  "Real Cookie Banner": "real-cookie-banner",
+  "Moove GDPR": "gdpr-cookie-compliance",
+  "Borlabs": "borlabs-cookie",
+  "AppConsent (SFBX)": "appconsent\\.io",
+  "TrustArc": "trustarc\\.com",
+  "Pandectes": "pandectes"
+ },
+ "chat": {
+  "Crisp": "client\\.crisp\\.chat",
+  "HubSpot (script de suivi)": "js(-eu1|-na1|-na2|-ap1)?\\.hs-scripts\\.com|js(-eu1)?\\.hs-analytics\\.net",
+  "Brevo (conversations)": "conversations-widget\\.(brevo|sendinblue)\\.com",
+  "Intercom": "widget\\.intercom\\.io|intercomSettings",
+  "Tawk.to": "embed\\.tawk\\.to",
+  "Zendesk": "static\\.zdassets\\.com|zopim",
+  "iAdvize": "iadvize",
+  "Tidio": "code\\.tidio\\.co",
+  "Smartsupp": "smartsuppchat",
+  "LiveChat": "cdn\\.livechatinc\\.com",
+  "Freshchat ou Freshworks": "wchat\\.freshchat\\.com|fw-cdn\\.com",
+  "Gorgias": "gorgias"
+ },
+ "mesure": {
+  "Google Tag Manager": "googletagmanager\\.com/(gtm\\.js|ns\\.html)|GTM-[A-Z0-9]{5,}",
+  "gtag.js": "googletagmanager\\.com/gtag/js",
+  "Matomo": "matomo\\.(js|php)|piwik\\.(js|php)|_paq",
+  "Piano Analytics (AT Internet)": "piano-analytics|atinternet|xiti\\.com|smarttag\\.js|tag\\.aticdn\\.net",
+  "Plausible": "plausible\\.io/js|plausible\\.js|data-domain=[^>]*script[^>]*plausible",
+  "Umami": "umami\\.is|umami\\.js",
+  "Fathom": "usefathom\\.com",
+  "Clarity": "clarity\\.ms",
+  "Hotjar": "static\\.hotjar\\.com|hjid",
+  "Contentsquare": "contentsquare\\.net|_uxa"
+ },
+ "pixels": {
+  "Meta": "connect\\.facebook\\.net/[^\"']*fbevents\\.js|fbq\\(",
+  "TikTok": "analytics\\.tiktok\\.com",
+  "LinkedIn Insight": "snap\\.licdn\\.com|_linkedin_partner_id",
+  "Pinterest": "pintrk\\(|s\\.pinimg\\.com/ct",
+  "Google Ads": "AW-[0-9]{7,}",
+  "Microsoft Ads": "bat\\.bing\\.com"
+ },
+ "courriel": {"Klaviyo": "static\\.klaviyo\\.com", "Brevo (traceur)": "sibautomation\\.com|cdn\\.brevo\\.com/js/sdk-loader"},
+ "cartes et avis": {
+  "Google Maps (iframe)": "google\\.[a-z.]+/maps/embed|maps\\.google\\.[a-z.]+/maps\\?",
+  "Google Maps (API)": "maps\\.googleapis\\.com/maps/api/js",
+  "Leaflet ou OpenStreetMap": "leaflet(\\.min)?\\.js|openstreetmap\\.org/export/embed",
+  "Elfsight": "elfsight(cdn)?\\.com",
+  "Trustindex": "trustindex",
+  "Smash Balloon Instagram": "plugins/instagram-feed",
+  "Trustpilot": "widget\\.trustpilot\\.com",
+  "Avis Vérifiés": "avis-verifies|netreviews|skeepers"
+ },
+ "cms": {"WordPress": "/wp-content/|/wp-includes/", "PrestaShop": "prestashop", "Shopify": "cdn\\.shopify\\.com"}
+}

@@ -1,0 +1,29 @@
+<!-- Page contact : l'adresse et l'itinéraire en HTML, la carte Google seulement au clic.
+     Remplacer l'adresse, la destination encodée et l'URL d'intégration (data-src). -->
+<div class="carte-facade" data-src="https://www.google.com/maps?q=Tour+Eiffel,+Paris&z=15&output=embed"
+     data-titre="Plan d'accès">
+  <address>Tour Eiffel, 5 avenue Anatole-France, 75007 Paris</address>
+  <p><a href="https://www.google.com/maps/dir/?api=1&destination=Tour+Eiffel%2C+Paris">Calculer un itinéraire</a></p>
+  <button type="button">Afficher la carte (Google Maps)</button>
+</div>
+<style>
+  .carte-facade { display: grid; place-content: center; gap: .5rem; text-align: center;
+    width: 100%; max-width: 600px; aspect-ratio: 3 / 2; min-height: 200px; background: #e9eef2; }
+  .carte-facade iframe { width: 100%; height: 100%; border: 0; }
+  .carte-facade.ouverte { display: block; }
+</style>
+<script>
+document.querySelectorAll('.carte-facade').forEach(function (bloc) {
+  bloc.querySelector('button').addEventListener('click', function () {
+    var cadre = document.createElement('iframe');
+    cadre.title = bloc.dataset.titre;
+    cadre.referrerPolicy = 'strict-origin-when-cross-origin';
+    cadre.allowFullscreen = true;
+    cadre.src = bloc.dataset.src;
+    this.replaceWith(cadre);
+    bloc.after.apply(bloc, bloc.querySelectorAll('address, p'));  // l'adresse reste lisible sous la carte
+    bloc.classList.add('ouverte');
+    cadre.focus();
+  });
+});
+</script>

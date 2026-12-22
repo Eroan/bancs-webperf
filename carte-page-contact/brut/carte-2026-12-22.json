@@ -1,0 +1,161 @@
+{
+ "chrome": "Chrome/159.0.8154.113",
+ "mesures": [
+  {
+   "variante": "iframe, à l'écran",
+   "passage": 1,
+   "charge": {
+    "requetes": 42,
+    "octets": 805628,
+    "js": 467134,
+    "cookies": 0
+   }
+  },
+  {
+   "variante": "iframe loading=\"lazy\", 4 000 px plus bas",
+   "passage": 1,
+   "charge": {
+    "requetes": 0,
+    "octets": 0,
+    "js": 0,
+    "cookies": 0
+   }
+  },
+  {
+   "variante": "façade : bouton, iframe au clic",
+   "passage": 1,
+   "charge": {
+    "requetes": 0,
+    "octets": 0,
+    "js": 0,
+    "cookies": 0
+   },
+   "clic": {
+    "requetes": 42,
+    "octets": 805555,
+    "js": 467133,
+    "cookies": 0,
+    "etat": {
+     "iframe": true,
+     "focus": "IFRAME",
+     "adresse": true,
+     "hauteur": 400
+    }
+   }
+  },
+  {
+   "variante": "Leaflet 1.9.4 et tuiles OpenStreetMap",
+   "passage": 1,
+   "charge": {
+    "requetes": 10,
+    "octets": 460702,
+    "js": 147710,
+    "cookies": 0
+   }
+  },
+  {
+   "variante": "iframe, à l'écran",
+   "passage": 2,
+   "charge": {
+    "requetes": 44,
+    "octets": 805882,
+    "js": 467135,
+    "cookies": 0
+   }
+  },
+  {
+   "variante": "iframe loading=\"lazy\", 4 000 px plus bas",
+   "passage": 2,
+   "charge": {
+    "requetes": 0,
+    "octets": 0,
+    "js": 0,
+    "cookies": 0
+   }
+  },
+  {
+   "variante": "façade : bouton, iframe au clic",
+   "passage": 2,
+   "charge": {
+    "requetes": 0,
+    "octets": 0,
+    "js": 0,
+    "cookies": 0
+   },
+   "clic": {
+    "requetes": 42,
+    "octets": 805623,
+    "js": 467133,
+    "cookies": 0,
+    "etat": {
+     "iframe": true,
+     "focus": "IFRAME",
+     "adresse": true,
+     "hauteur": 400
+    }
+   }
+  },
+  {
+   "variante": "Leaflet 1.9.4 et tuiles OpenStreetMap",
+   "passage": 2,
+   "charge": {
+    "requetes": 10,
+    "octets": 460699,
+    "js": 147710,
+    "cookies": 0
+   }
+  },
+  {
+   "variante": "iframe, à l'écran",
+   "passage": 3,
+   "charge": {
+    "requetes": 42,
+    "octets": 805611,
+    "js": 467135,
+    "cookies": 0
+   }
+  },
+  {
+   "variante": "iframe loading=\"lazy\", 4 000 px plus bas",
+   "passage": 3,
+   "charge": {
+    "requetes": 0,
+    "octets": 0,
+    "js": 0,
+    "cookies": 0
+   }
+  },
+  {
+   "variante": "façade : bouton, iframe au clic",
+   "passage": 3,
+   "charge": {
+    "requetes": 0,
+    "octets": 0,
+    "js": 0,
+    "cookies": 0
+   },
+   "clic": {
+    "requetes": 42,
+    "octets": 805565,
+    "js": 467134,
+    "cookies": 0,
+    "etat": {
+     "iframe": true,
+     "focus": "IFRAME",
+     "adresse": true,
+     "hauteur": 400
+    }
+   }
+  },
+  {
+   "variante": "Leaflet 1.9.4 et tuiles OpenStreetMap",
+   "passage": 3,
+   "charge": {
+    "requetes": 10,
+    "octets": 460703,
+    "js": 147710,
+    "cookies": 0
+   }
+  }
+ ]
+}
