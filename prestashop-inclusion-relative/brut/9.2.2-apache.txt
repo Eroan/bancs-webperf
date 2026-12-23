@@ -1,0 +1,26 @@
+# PrestaShop 9.2.2 ; Smarty 4.6.1 ; PHP 8.5.14 ; thème hummingbird
+ÉTAT aucune surcharge : HTTP 200
+[[BANC relatif display : principal du module, partiel du module ]]
+[[BANC relatif fetch : ERREUR SmartyException Template './_partials/partiel.tpl' cannot be relative to template of resource type 'module' ]]
+[[BANC prefixe display : principal du module, partiel du module ]]
+[[BANC prefixe fetch : principal du module, partiel du module ]]
+ÉTAT partiel seul : HTTP 200
+[[BANC relatif display : principal du module, partiel du module ]]
+[[BANC relatif fetch : ERREUR SmartyException Template './_partials/partiel.tpl' cannot be relative to template of resource type 'module' ]]
+[[BANC prefixe display : principal du module, partiel du THEME ]]
+[[BANC prefixe fetch : principal du module, partiel du THEME ]]
+ÉTAT principal seul : HTTP 200
+[[BANC relatif display : ERREUR SmartyException Unable to load template 'file:./_partials/partiel.tpl' in '/themes/hummingbird/modules/bancrel/views/templates/hook/relatif.tpl' ]]
+[[BANC relatif fetch : ERREUR SmartyException Template './_partials/partiel.tpl' cannot be relative to template of resource type 'module' ]]
+[[BANC prefixe display : principal du THEME, partiel du module ]]
+[[BANC prefixe fetch : principal du THEME, partiel du module ]]
+ÉTAT principal et partiel : HTTP 200
+[[BANC relatif display : principal du THEME, partiel du THEME ]]
+[[BANC relatif fetch : ERREUR SmartyException Template './_partials/partiel.tpl' cannot be relative to template of resource type 'module' ]]
+[[BANC prefixe display : principal du THEME, partiel du THEME ]]
+[[BANC prefixe fetch : principal du THEME, partiel du THEME ]]
+ÉTAT aucune surcharge, contrôle final : HTTP 200
+[[BANC relatif display : principal du module, partiel du module ]]
+[[BANC relatif fetch : ERREUR SmartyException Template './_partials/partiel.tpl' cannot be relative to template of resource type 'module' ]]
+[[BANC prefixe display : principal du module, partiel du module ]]
+[[BANC prefixe fetch : principal du module, partiel du module ]]
