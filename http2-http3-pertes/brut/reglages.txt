@@ -1,0 +1,12 @@
+lent-0 : qdisc netem 80d7: root refcnt 11 limit 1000 delay 150ms rate 1600Kbit seed 15923670013920356982
+lent-0-c : qdisc netem 80d8: root refcnt 11 limit 1000 delay 150ms rate 1600Kbit seed 15026156500234153150
+lent-1 : qdisc netem 80d9: root refcnt 11 limit 1000 delay 150ms loss 1% rate 1600Kbit seed 7067101286825859921
+lent-1-c : qdisc netem 80da: root refcnt 11 limit 1000 delay 150ms loss 1% rate 1600Kbit seed 5283361592842241247
+lent-3 : qdisc netem 80db: root refcnt 11 limit 1000 delay 150ms loss 3% rate 1600Kbit seed 8707431302830403916
+lent-3-c : qdisc netem 80dc: root refcnt 11 limit 1000 delay 150ms loss 3% rate 1600Kbit seed 16074529806025100070
+rapide-0 : qdisc netem 80dd: root refcnt 11 limit 1000 delay 60ms rate 9Mbit seed 9535145481331566561
+rapide-0-c : qdisc netem 80de: root refcnt 11 limit 1000 delay 60ms rate 9Mbit seed 2079767432502238365
+rapide-1 : qdisc netem 80df: root refcnt 11 limit 1000 delay 60ms loss 1% rate 9Mbit seed 6531621208567581395
+rapide-1-c : qdisc netem 80e0: root refcnt 11 limit 1000 delay 60ms loss 1% rate 9Mbit seed 15001185792388697802
+rapide-3 : qdisc netem 80e1: root refcnt 11 limit 1000 delay 60ms loss 3% rate 9Mbit seed 2177412139406988645
+rapide-3-c : qdisc netem 80e2: root refcnt 11 limit 1000 delay 60ms loss 3% rate 9Mbit seed 2640583007325020456

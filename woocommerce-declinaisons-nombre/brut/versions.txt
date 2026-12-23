@@ -1,0 +1,6 @@
+WordPress 7.2
+WooCommerce 11.4.1
+PHP 8.4.26
+MariaDB 11.4.14
+Redis 8.10.2
+chrome 159.0.8154.113

@@ -209,6 +209,12 @@ qui en tire chaque chiffre.
 | [`carrousel-anime-et-clics/`](carrousel-anime-et-clics/) | Carrousel en mouvement, animé en CSS ou en JavaScript : occupation du fil principal et durée des clics ailleurs dans la page |
 | [`woocommerce-base-distante/`](woocommerce-base-distante/) | Boutique WooCommerce, base de données à 0, 0,5 et 1,5 ms, sans Redis, avec Redis voisin ou distant : durée des pages et requêtes |
 | [`woocommerce-recherche-plein-texte/`](woocommerce-recherche-plein-texte/) | Index plein texte de WooCommerce à 100 000 commandes : durée des recherches, commandes trouvées, coût de l’index |
+| [`http2-http3-pertes/`](http2-http3-pertes/) | HTTP/2 et HTTP/3 sur nginx et Caddy à 0, 1 et 3 % de paquets perdus : ouverture, premier affichage, image principale, page complète |
+| [`priorites-serveurs-chrome/`](priorites-serveurs-chrome/) | Image principale face à un script ou à huit images, sur nginx 1.30, nginx 1.31, Caddy en HTTP/2 et en HTTP/3 : qui applique la priorité envoyée par Chrome |
+| [`icones-svg-methodes/`](icones-svg-methodes/) | Quarante icônes en ligne, en sprite, en fichiers, en masque CSS ou en police : poids en gzip et Brotli, affichage, travail du navigateur |
+| [`content-visibility-pages-longues/`](content-visibility-pages-longues/) | `content-visibility: auto` sur 60 et 240 blocs, avec et sans hauteur réservée : rendu, clics, ancre, défilement |
+| [`woocommerce-declinaisons-nombre/`](woocommerce-declinaisons-nombre/) | Fiche produit de 10 à 300 déclinaisons, données dans la page ou demandées au serveur : poids, temps serveur, durée d’un choix |
+| [`woocommerce-filtres-10000-produits/`](woocommerce-filtres-10000-produits/) | Filtres, tri et recherche de WooCommerce à 1 000 et 10 000 produits, avec et sans table des attributs, comptes gardés ou recalculés |
 | [`wordpress-import-redis-suspension/`](wordpress-import-redis-suspension/) | Import d'articles avec un cache objet Redis local ou distant : suspension des ajouts, des comptages, de l'invalidation, Redis coupé |
 
 ## Principes communs

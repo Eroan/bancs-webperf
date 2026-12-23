@@ -1,0 +1,4 @@
+option par défaut : no
+après régénération : yes, 560 lignes
+produits 1000 declinaisons 800 prix 1800 attributs 2800 
+produits 10000 declinaisons 8000 prix 18000 attributs 28000 

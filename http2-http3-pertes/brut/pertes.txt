@@ -1,0 +1,12 @@
+lent-0 20448 0
+lent-0-c 21896 0
+lent-1 20178 207
+lent-1-c 21469 241
+lent-3 20216 646
+lent-3-c 21294 625
+rapide-0 20396 0
+rapide-0-c 22482 0
+rapide-1 20238 215
+rapide-1-c 21927 231
+rapide-3 20240 613
+rapide-3-c 21359 660
