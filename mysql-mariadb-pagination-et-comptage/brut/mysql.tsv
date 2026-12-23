@@ -1,0 +1,25 @@
+OFFSET	0	0.144	f2ec4ce7	10
+identifiants puis lignes	0	0.361	f2ec4ce7	31
+repère	0	0.101	f2ec4ce7	10
+OFFSET	1000	0.686	90429a5c	1010
+identifiants puis lignes	1000	0.230	90429a5c	1031
+repère	1000	0.044	90429a5c	10
+repère en couple	1000	0.566	90429a5c	1010
+OFFSET	10000	4.993	83b45acd	10010
+identifiants puis lignes	10000	1.187	83b45acd	10031
+repère	10000	0.055	83b45acd	10
+repère en couple	10000	5.054	83b45acd	10010
+OFFSET	100000	50.563	67881519	100010
+identifiants puis lignes	100000	10.607	67881519	100031
+repère	100000	0.045	67881519	10
+repère en couple	100000	51.770	67881519	100010
+OFFSET	890000	434.357	ac6a4297	890010
+identifiants puis lignes	890000	95.052	ac6a4297	890031
+repère	890000	0.052	ac6a4297	10
+repère en couple	890000	438.399	ac6a4297	890010
+COUNT table		32.760	44171466	1000002
+COUNT index		60.224	6c1aef18	900001
+COUNT sans index		75.996	c8f6ced6	1000003
+COUNT borné		0.228	216aa5e9	2003
+CALC		451.266	6c1aef18	900001
+estimation		0	943840	0

@@ -1,0 +1,16 @@
+versions	WordPress 7.2, Redis Object Cache 3.1.2, v=8.10.2
+titre lu avant	Ancien titre ; Redis branché : 1
+GET	valeur de 4096 octets
+SET	exception : MISCONF Redis is configured to save RDB snapshots, but it's currently unable to persist to disk
+DEL	exception : MISCONF Redis is configured to save RDB snapshots, but it's currently unable to persist to disk
+FLUSHDB	exception : MISCONF Redis is configured to save RDB snapshots, but it's currently unable to persist to disk
+dernière erreur	valeur de 340 octets
+message	MISCONF Redis is configured to save RDB snapshots, but it's currently unable to persist to disk. Commands that may modify the data set are disabled, because this instance is configured to report errors during writes if RDB snapshotting fails (stop-writes-on-bgsave-error option). Please check the Redis logs for details about the RDB error.
+rdb_last_bgsave_status	err
+enregistrement	page d'erreur : Error establishing a Redis connection
+titre en base	Ancien titre
+titre lu par la page suivante	page d'erreur : Error establishing a Redis connection
+enregistrement après correctif	bool(true)
+titre lu ensuite	Titre final
+journal	45:C 23 Dec 2026 13:18:13.103 # Write error while saving DB to the disk(rdbSaveRio): No space left on device
+journal	1:M 23 Dec 2026 13:18:13.200 # Background saving error

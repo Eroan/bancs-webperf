@@ -1,0 +1,8 @@
+<?php /* mesure.php <tours> <id produit> <versions…> : une requête à la fois, version et page tirées au sort à chaque tour */
+[, $n, $id] = $argv; $V = array_slice($argv, 3); $P = ['article' => '/?p=1', 'boutique' => '/?post_type=product', 'produit' => '/?product=variable-3', 'panier' => '/?page_id=' . trim(file_get_contents('/r/panier.txt'))]; $C = [];
+$une = function ($v, $p, $corps = false) use ($P, &$C) { static $H = []; $c = $H[$v] ??= curl_init(); curl_setopt_array($c, [CURLOPT_URL => "http://wcphp-$v" . ($P[$p] ?? $p), CURLOPT_HTTPHEADER => ['Host: banc'], CURLOPT_RETURNTRANSFER => true, CURLOPT_COOKIE => $p === 'panier' ? ($C[$v] ?? '') : '', CURLOPT_HEADER => $corps]); $b = curl_exec($c); return [curl_getinfo($c, CURLINFO_STARTTRANSFER_TIME) * 1000, curl_getinfo($c, CURLINFO_RESPONSE_CODE), $b]; };
+foreach ($V as $v) { $b = $une($v, "/?add-to-cart=$id", true)[2]; preg_match_all('/^set-cookie: ([^;]+)/mi', $b, $m); $C[$v] = implode('; ', $m[1]); for ($i = 0; $i < 6; $i++) foreach ($P as $p => $_) $une($v, $p); }
+$dans = fn($b) => str_contains(rawurldecode($b), 'Produit 7'); /* le bloc panier transmet ses données encodées pour une adresse */
+$g = $C; $C = []; file_put_contents('/r/temoin-panier.txt', 'sans cookie ' . (int) $dans($une($V[3], 'panier')[2])); $C = $g; file_put_contents('/r/temoin-panier.txt', ', avec cookie ' . (int) $dans($une($V[3], 'panier')[2]), FILE_APPEND);
+file_put_contents('/r/boutique.html', $une($V[3], 'boutique')[2]);
+for ($t = 0; $t < (int) $n; $t++) foreach ($P as $p => $_) { shuffle($V); foreach ($V as $v) { [$ms, $code, $b] = $une($v, $p); printf("%s\t%s\t%.3f\t%d\t%d\t%d\n", $v, $p, $ms, $code, strlen($b), $p === 'panier' ? (int) $dans($b) : (int) str_contains($b, '</html>')); } }

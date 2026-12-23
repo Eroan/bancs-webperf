@@ -1,0 +1,6 @@
+8.4.13	55
+développée : type range, clé statut_date, key_len 87, rows 48453, Using index condition; Backward index scan
+couple : type ref, clé statut_date, key_len 82, rows 48453, Using where; Backward index scan
+11.4.14-MariaDB-ubu2404	53
+développée : type range, clé statut_date, key_len 87, rows 73780, Using where
+couple : type range, clé statut_date, key_len 82, rows 96906, Using where

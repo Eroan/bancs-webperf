@@ -1,0 +1,6 @@
+<?php /* un million d'articles, trois états, index (statut, date, id) comme wp_posts */
+require '/b/commun.php'; $c = cnx($argv[1]);
+q($c, 'CREATE TABLE articles (id bigint unsigned NOT NULL AUTO_INCREMENT PRIMARY KEY, statut varchar(20) NOT NULL, cree datetime NOT NULL, auteur int NOT NULL, titre varchar(200) NOT NULL, contenu text NOT NULL, KEY statut_date (statut, cree, id)) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4');
+$d = 'SELECT 0 d UNION ALL SELECT 1 UNION ALL SELECT 2 UNION ALL SELECT 3 UNION ALL SELECT 4 UNION ALL SELECT 5 UNION ALL SELECT 6 UNION ALL SELECT 7 UNION ALL SELECT 8 UNION ALL SELECT 9';
+for ($l = 0; $l < 10; $l++) q($c, "INSERT INTO articles (statut, cree, auteur, titre, contenu) SELECT IF(x MOD 10 = 0, 'draft', 'publish'), '2015-01-01' + INTERVAL ($l * 100000 + x) * 5 MINUTE, x MOD 50, CONCAT('Article ', x, MD5(x)), REPEAT(MD5(x + $l), 12) FROM (SELECT a.d + 10*b.d + 100*c.d + 1000*e.d + 10000*f.d x FROM ($d) a, ($d) b, ($d) c, ($d) e, ($d) f) t");
+q($c, 'ANALYZE TABLE articles')->fetch_all(); echo q($c, 'SELECT VERSION()')->fetch_row()[0], "\t", q($c, "SELECT ROUND((data_length + index_length) / 1048576) FROM information_schema.tables WHERE table_name = 'articles' AND table_schema = 'banc'")->fetch_row()[0], "\n";

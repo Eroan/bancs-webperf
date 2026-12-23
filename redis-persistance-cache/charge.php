@@ -1,0 +1,6 @@
+<?php /* charge.php <hôte> <cas> : lecteur et écrivain à cadence fixe pendant 8 s ; latence de chaque commande en ms */
+[, $h, $cas] = $argv; $r = new Redis(); $r->connect($h, 6379); $L = []; $E = []; $v = random_bytes(4096); $n = (int) $r->dbSize(); $fin = microtime(true) + 8; $lance = false; $deb = microtime(true); $i = 0;
+while (microtime(true) < $fin) { $i++; if (!$lance && $cas === 'bgsave' && microtime(true) - $deb > 2) { $a = hrtime(true); $r->bgSave(); $GLOBALS['bg'] = (hrtime(true) - $a) / 1e6; $lance = true; }
+  $a = hrtime(true); $r->get('k' . random_int(1, $n)); $L[] = (hrtime(true) - $a) / 1e6; $a = hrtime(true); $r->set('k' . random_int(1, $n), $v); $E[] = (hrtime(true) - $a) / 1e6; usleep(300); }
+$q = function ($t) { sort($t); $c = count($t); return [round($t[(int) ($c * .5)], 3), round($t[(int) ($c * .99)], 3), round($t[(int) ($c * .999)], 3), round(end($t), 1)]; };
+$i = $r->info(); echo json_encode(['cas' => $cas, 'version' => $i['redis_version'], 'cles' => $n, 'lecture' => $q($L), 'ecriture' => $q($E), 'commandes' => count($L), 'bgsave_commande' => $GLOBALS['bg'] ?? null, 'fork_ms' => $i['latest_fork_usec'] / 1000, 'cow_mo' => round(($i['rdb_last_cow_size'] ?? 0) / 1048576), 'ram_mo' => round($i['used_memory'] / 1048576), 'aof' => $i['aof_enabled'], 'dernier' => $i['rdb_last_bgsave_status']]), "\n";

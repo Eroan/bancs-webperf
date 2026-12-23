@@ -1,0 +1,1 @@
+<?php $r = new Redis(); $r->connect($argv[1], 6379); $n = (int) $argv[2]; for ($i = 1; $i <= $n; $i += 1000) { $p = $r->pipeline(); for ($j = $i; $j < $i + 1000 && $j <= $n; $j++) $p->set("k$j", random_bytes(4096)); $p->exec(); } echo $r->dbSize(), "\n";

@@ -1,0 +1,7 @@
+# plans.sh : plans des deux écritures du repère sur 100 000 lignes, sortie dans brut/plans.txt
+P=explbanc; trap 'docker rm -f $P-mysql $P-mariadb >/dev/null 2>&1; docker network rm $P >/dev/null 2>&1' EXIT; docker network create $P >/dev/null
+docker run -d --name $P-mysql --network $P --tmpfs /var/lib/mysql -e MYSQL_ROOT_PASSWORD=banc -e MYSQL_DATABASE=banc mysql:8.4 >/dev/null; docker run -d --name $P-mariadb --network $P --tmpfs /var/lib/mysql -e MARIADB_ROOT_PASSWORD=banc -e MARIADB_DATABASE=banc mariadb:11.4 >/dev/null
+D=$(cd "$(dirname "$0")" && pwd); sed 's/\$l < 10; \$l++/$l < 1; $l++/' $D/genere.php > $D/.g.php
+for s in mysql mariadb; do i=0; until docker run --rm --network $P phpbanc-fpm php -r 'mysqli_report(0); exit(@mysqli_connect("'$P-$s'","root","banc","banc")?0:1);' >/dev/null 2>&1; do i=$((i+1)); [ $i -lt 40 ] || exit 1; sleep 1; done
+docker run --rm --network $P -v $D:/b:ro phpbanc-fpm php /b/.g.php $P-$s
+docker run --rm --network $P -v $D:/b:ro phpbanc-fpm php -r 'require "/b/commun.php"; $c = cnx("'$P-$s'"); $b = ["2015-06-01 00:00:00", 43000]; foreach (["développée" => "cree <= \"$b[0]\" AND (cree < \"$b[0]\" OR id < $b[1])", "couple" => "(cree, id) < (\"$b[0]\", $b[1])"] as $n => $w) { $r = q($c, "EXPLAIN SELECT * FROM articles WHERE statut = \"publish\" AND $w ORDER BY cree DESC, id DESC LIMIT 10")->fetch_assoc(); echo $n, " : type ", $r["type"], ", clé ", $r["key"], ", key_len ", $r["key_len"], ", rows ", $r["rows"], ", ", $r["Extra"], "\n"; }'; done; rm -f $D/.g.php

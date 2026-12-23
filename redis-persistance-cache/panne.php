@@ -1,0 +1,3 @@
+<?php /* panne.php <hôte> : ce que rend chaque commande */
+$r = new Redis(); $r->connect($argv[1], 6379); $t = function ($n, $f) { try { $x = $f(); echo "$n\t", is_bool($x) ? var_export($x, true) : (is_string($x) ? 'valeur de ' . strlen($x) . ' octets' : $x), "\n"; } catch (RedisException $e) { echo "$n\texception : ", strtok($e->getMessage(), '.'), "\n"; } };
+$t('GET', fn() => $r->get('k1')); $t('SET', fn() => $r->set('k1', 'neuf')); $t('DEL', fn() => $r->del('k1')); $t('FLUSHDB', fn() => $r->flushDB()); $t('dernière erreur', fn() => (string) $r->getLastError()); echo "message\t", $r->getLastError(), "\n"; $i = $r->info('persistence'); echo "rdb_last_bgsave_status\t", $i['rdb_last_bgsave_status'], "\n";

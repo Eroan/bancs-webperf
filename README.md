@@ -184,6 +184,11 @@ qui en tire chaque chiffre.
 | [`http-un-fichier-ou-plusieurs/`](http-un-fichier-ou-plusieurs/) | Le même JavaScript en 1, 6, 25, 100 ou 300 fichiers, en HTTP/1.1, HTTP/2 et HTTP/3, avec et sans pertes |
 | [`wordpress-points-d-entree-et-extensions/`](wordpress-points-d-entree-et-extensions/) | `SHORTINIT`, `admin-ajax.php`, `template_redirect`, API REST ; 20 à 100 extensions selon ce qu'elles font |
 | [`wordpress-gd-ou-imagick/`](wordpress-gd-ou-imagick/) | Miniatures d'une photo de 24 ou 48 mégapixels : durée, mémoire comptée par PHP, mémoire réelle, Imagick borné |
+| [`mysql-mariadb-pagination-et-comptage/`](mysql-mariadb-pagination-et-comptage/) | Dix lignes loin dans une liste d'un million : `OFFSET`, identifiants d'abord, repère ; coût du nombre total |
+| [`redis-persistance-cache/`](redis-persistance-cache/) | Redis en cache : coût d'un instantané RDB et de l'AOF, puis WordPress quand l'instantané échoue |
+| [`php-fpm-modes-et-premiere-requete/`](php-fpm-modes-et-premiere-requete/) | PHP-FPM `static`, `dynamic`, `ondemand` : processus neuf, première page après une pause, rafales |
+| [`versions-php-woocommerce/`](versions-php-woocommerce/) | Pages WooCommerce sans cache de PHP 8.1 à 8.6 |
+| [`compression-niveaux-a-la-volee/`](compression-niveaux-a-la-volee/) | Niveaux de gzip, Brotli et Zstandard sur du HTML, du CSS et du JavaScript réels : taille et temps |
 
 ## Principes communs
 

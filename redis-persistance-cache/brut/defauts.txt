@@ -1,0 +1,8 @@
+save
+3600 1 300 100 60 10000
+appendonly
+no
+appendfsync
+everysec
+stop-writes-on-bgsave-error
+yes
