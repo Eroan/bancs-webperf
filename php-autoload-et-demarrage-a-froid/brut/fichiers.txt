@@ -1,0 +1,2 @@
+fichiers du cache : 512, 25936 Ko
+fichiers du cache : 0, 4 Ko

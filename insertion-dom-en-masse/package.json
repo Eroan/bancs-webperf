@@ -1,0 +1,19 @@
+{
+  "name": "insertion-dom-en-masse",
+  "version": "1.0.0",
+  "description": "Banc : insertion de mille cartes dans la page, dix écritures, trois moteurs",
+  "scripts": {
+    "banc": "node banc.mjs"
+  },
+  "license": "MIT",
+  "type": "module",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/Eroan/bancs-webperf.git",
+    "directory": "insertion-dom-en-masse"
+  },
+  "author": "Eroan Boyer (Agence Web Performance)",
+  "dependencies": {
+    "playwright": "1.65.0"
+  }
+}

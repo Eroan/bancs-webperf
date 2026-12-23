@@ -1,0 +1,14 @@
+1|/oc|sans rien faire|nouveau
+1|/oc|après opcache_reset()|nouveau
+1|/oc|après redémarrage de PHP-FPM|nouveau
+1|/oc|dossier vidé, puis redémarrage|nouveau
+0|/oc|sans rien faire|ancien
+0|/oc|après opcache_reset()|ancien
+0|/oc|après redémarrage de PHP-FPM|ancien
+0|/oc|dossier vidé, puis redémarrage|nouveau
+0||sans rien faire|ancien
+0||après opcache_reset()|nouveau
+0||après redémarrage de PHP-FPM|nouveau
+0||dossier vidé, puis redémarrage|nouveau
+prechargement|classe mère absente|code 0
+prechargement|fichier de la liste supprimé|code 70

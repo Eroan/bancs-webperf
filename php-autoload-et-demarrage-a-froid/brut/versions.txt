@@ -1,0 +1,3 @@
+WordPress 7.2
+PHP 8.4.28
+Composer version 2.10.3

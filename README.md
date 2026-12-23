@@ -175,6 +175,9 @@ qui en tire chaque chiffre.
 | [`redis-serialisation-compression/`](redis-serialisation-compression/) | Cache objet WordPress dans Redis : mémoire et durée selon le sérialiseur (PHP, igbinary) et la compression (lzf, lz4, zstd) de phpredis, sur les valeurs d'une boutique WooCommerce |
 | [`localstorage-cout-synchrone/`](localstorage-cout-synchrone/) | `localStorage` : premier accès selon le volume stocké, lectures, écritures, gros état JSON (Chrome, Firefox, WebKit) |
 | [`javascript-cache-de-code-v8/`](javascript-cache-de-code-v8/) | Cache de code compilé de V8 : visites successives, adresse changée, script en ligne, Service Worker, petit fichier ; commentaire `//# allFunctionsCalledOnLoad` (Chrome 159) |
+| [`wordpress-appels-http-sortants/`](wordpress-appels-http-sortants/) | Appels `wp_remote_get()` vers un service rapide, lent, muet ou absent : durée subie par la page, `blocking`, `timeout`, appels groupés, pages voisines bloquées (WordPress 7.2) |
+| [`php-autoload-et-demarrage-a-froid/`](php-autoload-et-demarrage-a-froid/) | Autoload de Composer par niveau, préchargement, première page après un redémarrage de PHP-FPM avec et sans `opcache.file_cache`, code périmé servi par ce cache (PHP 8.4) |
+| [`insertion-dom-en-masse/`](insertion-dom-en-masse/) | Mille cartes insérées de dix façons (`innerHTML`, `insertAdjacentHTML`, `createElement`, `template`, `DocumentFragment`), dans Chrome, Firefox et WebKit |
 
 ## Principes communs
 

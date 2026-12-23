@@ -1,0 +1,150 @@
+0	HTTP, un appel	3.355	200
+0	HTTP, un appel	0.613	200
+0	HTTP, un appel	0.359	200
+0	HTTP, un appel	0.390	200
+0	HTTP, un appel	0.366	200
+0	HTTP, un appel	0.353	200
+0	HTTP, un appel	0.326	200
+0	HTTP, un appel	0.411	200
+0	HTTP, un appel	0.418	200
+0	HTTP, un appel	0.381	200
+0	HTTP, un appel	0.339	200
+0	HTTP, un appel	0.279	200
+0	HTTP, un appel	0.272	200
+0	HTTP, un appel	0.255	200
+0	HTTP, un appel	0.384	200
+0	HTTPS, un appel	5.013	200
+0	HTTPS, un appel	1.651	200
+0	HTTPS, un appel	1.399	200
+0	HTTPS, un appel	1.666	200
+0	HTTPS, un appel	1.502	200
+0	HTTPS, un appel	1.388	200
+0	HTTPS, un appel	1.367	200
+0	HTTPS, un appel	1.342	200
+0	HTTPS, un appel	1.542	200
+0	HTTPS, un appel	1.539	200
+0	HTTPS, un appel	1.463	200
+0	HTTPS, un appel	1.401	200
+0	HTTPS, un appel	1.298	200
+0	HTTPS, un appel	1.347	200
+0	HTTPS, un appel	1.617	200
+0	HTTPS, cinq appels à la suite	7.614	5
+0	HTTPS, cinq appels à la suite	7.091	5
+0	HTTPS, cinq appels à la suite	7.211	5
+0	HTTPS, cinq appels à la suite	7.498	5
+0	HTTPS, cinq appels à la suite	7.487	5
+0	HTTPS, cinq appels à la suite	7.013	5
+0	HTTPS, cinq appels à la suite	7.264	5
+0	HTTPS, cinq appels à la suite	6.829	5
+0	HTTPS, cinq appels à la suite	6.816	5
+0	HTTPS, cinq appels à la suite	6.888	5
+0	HTTPS, cinq appels à la suite	6.735	5
+0	HTTPS, cinq appels à la suite	6.434	5
+0	HTTPS, cinq appels à la suite	6.241	5
+0	HTTPS, cinq appels à la suite	6.320	5
+0	HTTPS, cinq appels à la suite	7.000	5
+0	HTTPS, cinq appels en parallèle	3.858	5
+0	HTTPS, cinq appels en parallèle	3.946	5
+0	HTTPS, cinq appels en parallèle	3.812	5
+0	HTTPS, cinq appels en parallèle	3.903	5
+0	HTTPS, cinq appels en parallèle	3.763	5
+0	HTTPS, cinq appels en parallèle	3.812	5
+0	HTTPS, cinq appels en parallèle	3.616	5
+0	HTTPS, cinq appels en parallèle	4.107	5
+0	HTTPS, cinq appels en parallèle	3.580	5
+0	HTTPS, cinq appels en parallèle	3.572	5
+0	HTTPS, cinq appels en parallèle	3.512	5
+0	HTTPS, cinq appels en parallèle	3.636	5
+0	HTTPS, cinq appels en parallèle	3.515	5
+0	HTTPS, cinq appels en parallèle	3.668	5
+0	HTTPS, cinq appels en parallèle	3.709	5
+0	transient lu en base	0.358	1
+0	transient lu en base	0.367	1
+0	transient lu en base	0.231	1
+0	transient lu en base	0.188	1
+0	transient lu en base	0.177	1
+0	transient lu en base	0.272	1
+0	transient lu en base	0.205	1
+0	transient lu en base	0.279	1
+0	transient lu en base	0.315	1
+0	transient lu en base	0.353	1
+0	transient lu en base	0.317	1
+0	transient lu en base	0.237	1
+0	transient lu en base	0.208	1
+0	transient lu en base	0.295	1
+0	transient lu en base	0.344	1
+20	HTTP, un appel	71.969	200
+20	HTTP, un appel	45.817	200
+20	HTTP, un appel	47.148	200
+20	HTTP, un appel	43.047	200
+20	HTTP, un appel	45.909	200
+20	HTTP, un appel	42.374	200
+20	HTTP, un appel	43.919	200
+20	HTTP, un appel	46.920	200
+20	HTTP, un appel	46.324	200
+20	HTTP, un appel	47.547	200
+20	HTTP, un appel	42.727	200
+20	HTTP, un appel	43.781	200
+20	HTTP, un appel	48.075	200
+20	HTTP, un appel	47.383	200
+20	HTTP, un appel	46.367	200
+20	HTTPS, un appel	80.092	200
+20	HTTPS, un appel	72.858	200
+20	HTTPS, un appel	70.324	200
+20	HTTPS, un appel	72.946	200
+20	HTTPS, un appel	78.095	200
+20	HTTPS, un appel	72.102	200
+20	HTTPS, un appel	75.929	200
+20	HTTPS, un appel	77.007	200
+20	HTTPS, un appel	71.338	200
+20	HTTPS, un appel	77.059	200
+20	HTTPS, un appel	71.741	200
+20	HTTPS, un appel	73.177	200
+20	HTTPS, un appel	74.647	200
+20	HTTPS, un appel	71.796	200
+20	HTTPS, un appel	68.230	200
+20	HTTPS, cinq appels à la suite	368.314	5
+20	HTTPS, cinq appels à la suite	375.959	5
+20	HTTPS, cinq appels à la suite	368.769	5
+20	HTTPS, cinq appels à la suite	408.843	5
+20	HTTPS, cinq appels à la suite	366.400	5
+20	HTTPS, cinq appels à la suite	380.488	5
+20	HTTPS, cinq appels à la suite	367.628	5
+20	HTTPS, cinq appels à la suite	373.429	5
+20	HTTPS, cinq appels à la suite	379.288	5
+20	HTTPS, cinq appels à la suite	351.049	5
+20	HTTPS, cinq appels à la suite	356.032	5
+20	HTTPS, cinq appels à la suite	481.891	5
+20	HTTPS, cinq appels à la suite	361.836	5
+20	HTTPS, cinq appels à la suite	374.928	5
+20	HTTPS, cinq appels à la suite	357.798	5
+20	HTTPS, cinq appels en parallèle	64.369	5
+20	HTTPS, cinq appels en parallèle	63.856	5
+20	HTTPS, cinq appels en parallèle	63.803	5
+20	HTTPS, cinq appels en parallèle	63.915	5
+20	HTTPS, cinq appels en parallèle	67.057	5
+20	HTTPS, cinq appels en parallèle	63.985	5
+20	HTTPS, cinq appels en parallèle	66.899	5
+20	HTTPS, cinq appels en parallèle	64.312	5
+20	HTTPS, cinq appels en parallèle	64.765	5
+20	HTTPS, cinq appels en parallèle	64.040	5
+20	HTTPS, cinq appels en parallèle	67.278	5
+20	HTTPS, cinq appels en parallèle	63.849	5
+20	HTTPS, cinq appels en parallèle	63.832	5
+20	HTTPS, cinq appels en parallèle	63.965	5
+20	HTTPS, cinq appels en parallèle	64.016	5
+20	transient lu en base	0.428	1
+20	transient lu en base	0.348	1
+20	transient lu en base	0.398	1
+20	transient lu en base	0.323	1
+20	transient lu en base	0.336	1
+20	transient lu en base	0.336	1
+20	transient lu en base	0.319	1
+20	transient lu en base	0.296	1
+20	transient lu en base	0.299	1
+20	transient lu en base	0.263	1
+20	transient lu en base	0.272	1
+20	transient lu en base	0.266	1
+20	transient lu en base	0.237	1
+20	transient lu en base	0.296	1
+20	transient lu en base	0.337	1
