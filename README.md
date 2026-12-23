@@ -166,6 +166,15 @@ qui en tire chaque chiffre.
 | [`charger-plus/`](charger-plus/) | « Charger plus » posé sur une pagination, face au défilement infini : focus, adresse, erreur serveur, double clic, retour arrière, pied de page atteignable |
 | [`carte-svg-cliquable/`](carte-svg-cliquable/) | Carte SVG cliquable : liens, `role="img"`, `onclick`, `<img>`, image map ; arbre d'accessibilité, clavier, axe-core |
 | [`webgl-cout/`](webgl-cout/) | three.js 0.188 : poids d'une scène minimale, limite de contextes, boucle de rendu hors écran, candidat LCP, mémoire sans `dispose()` |
+| [`php-sessions-verrou/`](php-sessions-verrou/) | Session PHP ouverte et requêtes d'un même visiteur : attente avec sessions en fichiers, dans Redis, avec verrou phpredis ; `read_and_close`, `session_write_close()`, écritures perdues, pool occupé (PHP 8.4, phpredis 6.4) |
+| [`php-travail-apres-reponse/`](php-travail-apres-reponse/) | Travail après l'envoi de la page : `fastcgi_finish_request()`, `litespeed_finish_request()`, `flush()`, fonction d'arrêt, sous nginx et PHP-FPM, Apache mod_php, OpenLiteSpeed ; `echo` qui arrête le travail, processus occupé, session |
+| [`cookies-poids-et-limites/`](cookies-poids-et-limites/) | Cookies trop lourds : taille refusée et erreur de nginx, Apache, OpenLiteSpeed, Caddy et Node, relèvement, octets envoyés en HTTP/1.1 et HTTP/2 par Chrome |
+| [`tcp-fenetre-initiale/`](tcp-fenetre-initiale/) | Fenêtre TCP initiale et « règle des 14 Ko » : octets par aller-retour, `initcwnd` 10, 20, 30, tickets TLS, `ssl_buffer_size`, liaison étroite, inactivité |
+| [`wordpress-wp-query-cout/`](wordpress-wp-query-cout/) | Coût des options de `WP_Query` sur 20 000 articles (`no_found_rows`, caches, métadonnée ou taxonomie, tri, pagination) et latence entre PHP et la base (socket, TCP, TLS, connexion persistante, page complète) |
+| [`php-fpm-socket-unix-ou-tcp/`](php-fpm-socket-unix-ou-tcp/) | nginx vers PHP-FPM par socket Unix ou TCP local, connexions gardées (`fastcgi_keep_conn`) : durée, débit, processus immobilisés, file pleine |
+| [`redis-serialisation-compression/`](redis-serialisation-compression/) | Cache objet WordPress dans Redis : mémoire et durée selon le sérialiseur (PHP, igbinary) et la compression (lzf, lz4, zstd) de phpredis, sur les valeurs d'une boutique WooCommerce |
+| [`localstorage-cout-synchrone/`](localstorage-cout-synchrone/) | `localStorage` : premier accès selon le volume stocké, lectures, écritures, gros état JSON (Chrome, Firefox, WebKit) |
+| [`javascript-cache-de-code-v8/`](javascript-cache-de-code-v8/) | Cache de code compilé de V8 : visites successives, adresse changée, script en ligne, Service Worker, petit fichier ; commentaire `//# allFunctionsCalledOnLoad` (Chrome 159) |
 
 ## Principes communs
 

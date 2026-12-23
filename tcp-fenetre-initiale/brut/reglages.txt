@@ -1,0 +1,8 @@
+iw10 : 172.26.0.0/16 proto kernel scope link src 172.26.0.2 initcwnd 10  ; qdisc netem 801b: root refcnt 11 limit 10000 delay 100ms seed 15983993904127610695
+iw20 : 172.26.0.0/16 proto kernel scope link src 172.26.0.3 initcwnd 20  ; qdisc netem 801c: root refcnt 11 limit 10000 delay 100ms seed 14655738727360240132
+iw30 : 172.26.0.0/16 proto kernel scope link src 172.26.0.4 initcwnd 30  ; qdisc netem 801d: root refcnt 11 limit 10000 delay 100ms seed 8588725150227023323
+iw10b4 : 172.26.0.0/16 proto kernel scope link src 172.26.0.5 initcwnd 10  ; qdisc netem 801e: root refcnt 11 limit 10000 delay 100ms seed 10197355178420515057
+iw10tk : 172.26.0.0/16 proto kernel scope link src 172.26.0.6 initcwnd 10  ; qdisc netem 801f: root refcnt 11 limit 10000 delay 100ms seed 5833352759144247203
+iw10ac : 172.26.0.0/16 proto kernel scope link src 172.26.0.7 initcwnd 10  ; qdisc netem 8020: root refcnt 11 limit 10000 delay 100ms seed 14572506838646163396
+etroit10 : 172.26.0.0/16 proto kernel scope link src 172.26.0.8 initcwnd 10  ; qdisc netem 8021: root refcnt 11 limit 20 delay 100ms rate 5Mbit seed 6226049593503752812
+etroit30 : 172.26.0.0/16 proto kernel scope link src 172.26.0.9 initcwnd 30  ; qdisc netem 8022: root refcnt 11 limit 20 delay 100ms rate 5Mbit seed 15388814939632268909

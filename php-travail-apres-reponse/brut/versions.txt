@@ -1,0 +1,6 @@
+PHP-FPM 8.4.28
+nginx version: nginx/1.26.3
+Server version: Apache/2.4.72 (Debian)
+mod_php 8.4.29
+LiteSpeed/1.9.6 Open (BUILD built: Fri Dec 18 16:32:44 UTC 2026) 
+/usr/local/lsws/lsphp84

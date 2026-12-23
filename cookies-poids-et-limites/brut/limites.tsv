@@ -1,0 +1,9 @@
+nginx 1.30.9, HTTP/1.1	8182	400	 400 Request Header Or Cookie Too Large 400 Bad Request Request Header Or Cookie Too Large nginx/1.30.9 
+nginx 1.30.9, HTTP/2	10247	000	(aucune réponse, connexion ou flux coupé)
+nginx, `large_client_header_buffers 4 32k`, HTTP/1.1	32758	400	 400 Request Header Or Cookie Too Large 400 Bad Request Request Header Or Cookie Too Large nginx/1.30.9 
+nginx, `large_client_header_buffers 4 32k`, HTTP/2	40998	000	(aucune réponse, connexion ou flux coupé)
+Apache 2.4.71	8183	400	 400 Bad Request Bad Request Your browser sent a request that this server could not understand. Size of a request header field exceeds server limit. 
+Apache, `LimitRequestFieldSize 32768`	32761	400	 400 Bad Request Bad Request Your browser sent a request that this server could not understand. Size of a request header field exceeds server limit. 
+OpenLiteSpeed 1.9.6	65443	414	 414 Request-URI Too Large @media (prefers-color-scheme:dark){body{background-color:#000!important}} 414 Request-URI Too Large The request URL is over the maxim
+Caddy 2.11.7	14259	431	431 Request Header Fields Too Large
+Node 24	16331	431	(aucune réponse, connexion ou flux coupé)

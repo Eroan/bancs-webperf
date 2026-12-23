@@ -1,0 +1,17 @@
+### s.php?m=aucune&ms=0
+HTTP/1.1 200 OK
+### s.php?m=verrou&ms=0
+HTTP/1.1 200 OK
+Set-Cookie: PHPSESSID=<id>; path=/
+Expires: Thu, 19 Nov 1981 08:52:00 GMT
+Cache-Control: no-store, no-cache, must-revalidate
+Pragma: no-cache
+### s.php?m=rc&ms=0
+HTTP/1.1 200 OK
+Set-Cookie: PHPSESSID=<id>; path=/
+Expires: Thu, 19 Nov 1981 08:52:00 GMT
+Cache-Control: no-store, no-cache, must-revalidate
+Pragma: no-cache
+### s.php?m=sanscache&ms=0
+HTTP/1.1 200 OK
+Set-Cookie: PHPSESSID=<id>; path=/

@@ -1,0 +1,1 @@
+articles 20000 métadonnées 200000 relations 20000

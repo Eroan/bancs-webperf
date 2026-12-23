@@ -1,0 +1,3 @@
+grande	4	170978
+petite	380	35098
+moyenne	31	91133

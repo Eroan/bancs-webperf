@@ -1,0 +1,210 @@
+nginx-fpm	rien	0.000605	0.000738	475	200	complet	non
+nginx-fpm	direct	0.501525	0.501668	475	200	complet	oui
+nginx-fpm	arret	0.503337	0.503722	475	200	complet	oui
+nginx-fpm	flush	0.503235	0.503491	475	200	complet	oui
+nginx-fpm	accel	0.000709	0.502634	868	200	complet	oui
+nginx-fpm	longueur	0.504117	0.504328	475	200	complet	oui
+nginx-fpm	finish	0.000751	0.000904	475	200	complet	oui
+nginx-fpm	finish-echo	0.000994	0.001202	475	200	complet	non
+nginx-fpm	finish-ignore	0.000881	0.001161	475	200	complet	oui
+nginx-fpm	finish-tampon	0.000446	0.000581	475	200	complet	oui
+nginx-fpm	rien	0.000692	0.000903	475	200	complet	non
+nginx-fpm	direct	0.502406	0.502607	475	200	complet	oui
+nginx-fpm	arret	0.501443	0.501541	475	200	complet	oui
+nginx-fpm	flush	0.503598	0.503840	475	200	complet	oui
+nginx-fpm	accel	0.002834	0.504612	868	200	complet	oui
+nginx-fpm	longueur	0.502286	0.502513	475	200	complet	oui
+nginx-fpm	finish	0.000897	0.001037	475	200	complet	oui
+nginx-fpm	finish-echo	0.000858	0.000957	475	200	complet	non
+nginx-fpm	finish-ignore	0.000632	0.000746	475	200	complet	oui
+nginx-fpm	finish-tampon	0.000457	0.000578	475	200	complet	oui
+nginx-fpm	rien	0.000811	0.000977	475	200	complet	non
+nginx-fpm	direct	0.502968	0.503304	475	200	complet	oui
+nginx-fpm	arret	0.503487	0.503651	475	200	complet	oui
+nginx-fpm	flush	0.501366	0.501492	475	200	complet	oui
+nginx-fpm	accel	0.000938	0.502168	868	200	complet	oui
+nginx-fpm	longueur	0.511184	0.511489	475	200	complet	oui
+nginx-fpm	finish	0.000687	0.000790	475	200	complet	oui
+nginx-fpm	finish-echo	0.000682	0.000832	475	200	complet	non
+nginx-fpm	finish-ignore	0.000428	0.000510	475	200	complet	oui
+nginx-fpm	finish-tampon	0.000785	0.000970	475	200	complet	oui
+nginx-fpm	rien	0.001348	0.001597	475	200	complet	non
+nginx-fpm	direct	0.502667	0.502999	475	200	complet	oui
+nginx-fpm	arret	0.502200	0.502651	475	200	complet	oui
+nginx-fpm	flush	0.504299	0.504671	475	200	complet	oui
+nginx-fpm	accel	0.000698	0.510239	868	200	complet	oui
+nginx-fpm	longueur	0.503913	0.504189	475	200	complet	oui
+nginx-fpm	finish	0.001202	0.001398	475	200	complet	oui
+nginx-fpm	finish-echo	0.000786	0.000964	475	200	complet	non
+nginx-fpm	finish-ignore	0.000766	0.000963	475	200	complet	oui
+nginx-fpm	finish-tampon	0.000613	0.000818	475	200	complet	oui
+nginx-fpm	rien	0.000977	0.001178	475	200	complet	non
+nginx-fpm	direct	0.505133	0.505420	475	200	complet	oui
+nginx-fpm	arret	0.502094	0.502315	475	200	complet	oui
+nginx-fpm	flush	0.502053	0.502397	475	200	complet	oui
+nginx-fpm	accel	0.000287	0.503650	868	200	complet	oui
+nginx-fpm	longueur	0.502849	0.503112	475	200	complet	oui
+nginx-fpm	finish	0.000756	0.000938	475	200	complet	oui
+nginx-fpm	finish-echo	0.001045	0.001240	475	200	complet	non
+nginx-fpm	finish-ignore	0.001405	0.001640	475	200	complet	oui
+nginx-fpm	finish-tampon	0.000746	0.000895	475	200	complet	oui
+nginx-fpm	saturation	0.001525	0.001777	475	200	complet
+nginx-fpm	saturation	0.499167	0.499558	475	200	complet
+nginx-fpm	saturation	0.001595	0.001977	475	200	complet
+nginx-fpm	saturation	0.001705	0.002189	475	200	complet
+nginx-fpm	saturation	0.498851	0.499118	475	200	complet
+nginx-fpm	saturation	0.002223	0.002432	475	200	complet
+nginx-fpm	saturation	0.496479	0.496677	475	200	complet
+nginx-fpm	saturation	0.498088	0.498348	475	200	complet
+nginx-fpm	saturation	0.496790	0.497117	475	200	complet
+nginx-fpm	saturation	0.000748	0.000882	475	200	complet
+nginx-fpm	session-ouverte	0.494202	0.494406	475	200	complet
+nginx-fpm	session-ferme	0.000683	0.000847	475	200	complet
+nginx-fpm	saturation	0.001620	0.001767	475	200	complet
+nginx-fpm	saturation	0.003212	0.003320	475	200	complet
+nginx-fpm	saturation	0.500926	0.501163	475	200	complet
+nginx-fpm	saturation	0.000846	0.001044	475	200	complet
+nginx-fpm	saturation	0.000790	0.000901	475	200	complet
+nginx-fpm	saturation	0.503101	0.503300	475	200	complet
+nginx-fpm	saturation	0.001060	0.001180	475	200	complet
+nginx-fpm	saturation	0.501390	0.501661	475	200	complet
+nginx-fpm	saturation	0.501085	0.501389	475	200	complet
+nginx-fpm	saturation	0.503207	0.503422	475	200	complet
+nginx-fpm	session-ouverte	0.491373	0.491563	475	200	complet
+nginx-fpm	session-ferme	0.000556	0.000692	475	200	complet
+nginx-fpm	saturation	0.000613	0.000810	475	200	complet
+nginx-fpm	saturation	0.001858	0.002060	475	200	complet
+nginx-fpm	saturation	0.000401	0.000569	475	200	complet
+nginx-fpm	saturation	0.500967	0.501126	475	200	complet
+nginx-fpm	saturation	0.000858	0.001103	475	200	complet
+nginx-fpm	saturation	0.498292	0.498465	475	200	complet
+nginx-fpm	saturation	0.500044	0.500383	475	200	complet
+nginx-fpm	saturation	0.499529	0.499761	475	200	complet
+nginx-fpm	saturation	0.497995	0.498139	475	200	complet
+nginx-fpm	saturation	0.004461	0.004603	475	200	complet
+nginx-fpm	session-ouverte	0.494432	0.495079	475	200	complet
+nginx-fpm	session-ferme	0.000642	0.000776	475	200	complet
+nginx-fpm	saturation	0.000611	0.000720	475	200	complet
+nginx-fpm	saturation	0.503056	0.503249	475	200	complet
+nginx-fpm	saturation	0.000530	0.000635	475	200	complet
+nginx-fpm	saturation	0.000648	0.000740	475	200	complet
+nginx-fpm	saturation	0.000529	0.000625	475	200	complet
+nginx-fpm	saturation	0.000649	0.000728	475	200	complet
+nginx-fpm	saturation	0.504013	0.504339	475	200	complet
+nginx-fpm	saturation	0.505871	0.506044	475	200	complet
+nginx-fpm	saturation	0.505949	0.506205	475	200	complet
+nginx-fpm	saturation	0.503945	0.504193	475	200	complet
+nginx-fpm	session-ouverte	0.493508	0.493808	475	200	complet
+nginx-fpm	session-ferme	0.000420	0.000582	475	200	complet
+nginx-fpm	saturation	0.002258	0.002592	475	200	complet
+nginx-fpm	saturation	0.000715	0.000979	475	200	complet
+nginx-fpm	saturation	0.003063	0.003276	475	200	complet
+nginx-fpm	saturation	0.496646	0.496868	475	200	complet
+nginx-fpm	saturation	0.001280	0.001515	475	200	complet
+nginx-fpm	saturation	0.500087	0.500255	475	200	complet
+nginx-fpm	saturation	0.495222	0.495775	475	200	complet
+nginx-fpm	saturation	0.495704	0.495910	475	200	complet
+nginx-fpm	saturation	0.001132	0.001317	475	200	complet
+nginx-fpm	saturation	0.494895	0.495154	475	200	complet
+nginx-fpm	session-ouverte	0.495215	0.495726	475	200	complet
+nginx-fpm	session-ferme	0.000544	0.000657	475	200	complet
+mod_php	rien	0.000441	0.000542	287	200	complet	non
+mod_php	direct	0.501960	0.502103	287	200	complet	oui
+mod_php	arret	0.504187	0.504687	287	200	complet	oui
+mod_php	flush	0.001141	0.502090	293	200	complet	oui
+mod_php	accel	0.001373	0.504818	293	200	complet	oui
+mod_php	longueur	0.001149	0.502259	293	200	complet	oui
+mod_php	finish	0.001081	0.001214	304	200	indisponible	non
+mod_php	finish-echo	0.001897	0.002372	304	200	indisponible	non
+mod_php	finish-ignore	0.001014	0.001227	304	200	indisponible	non
+mod_php	finish-tampon	0.000672	0.000796	304	200	indisponible	non
+mod_php	rien	0.000906	0.001092	287	200	complet	non
+mod_php	direct	0.505906	0.506197	287	200	complet	oui
+mod_php	arret	0.501830	0.501936	287	200	complet	oui
+mod_php	flush	0.000785	0.503678	293	200	complet	oui
+mod_php	accel	0.000591	0.504796	293	200	complet	oui
+mod_php	longueur	0.000803	0.502308	293	200	complet	oui
+mod_php	finish	0.000686	0.000797	304	200	indisponible	non
+mod_php	finish-echo	0.000654	0.000772	304	200	indisponible	non
+mod_php	finish-ignore	0.000594	0.000727	304	200	indisponible	non
+mod_php	finish-tampon	0.000581	0.000718	304	200	indisponible	non
+mod_php	rien	0.000658	0.000799	287	200	complet	non
+mod_php	direct	0.505202	0.505457	287	200	complet	oui
+mod_php	arret	0.502668	0.502880	287	200	complet	oui
+mod_php	flush	0.001162	0.502332	293	200	complet	oui
+mod_php	accel	0.000816	0.502775	293	200	complet	oui
+mod_php	longueur	0.000495	0.504349	293	200	complet	oui
+mod_php	finish	0.000602	0.000716	304	200	indisponible	non
+mod_php	finish-echo	0.000880	0.001090	304	200	indisponible	non
+mod_php	finish-ignore	0.000466	0.000581	304	200	indisponible	non
+mod_php	finish-tampon	0.001522	0.001769	304	200	indisponible	non
+mod_php	rien	0.001036	0.001322	287	200	complet	non
+mod_php	direct	0.502687	0.502885	287	200	complet	oui
+mod_php	arret	0.503498	0.503762	287	200	complet	oui
+mod_php	flush	0.000792	0.502335	293	200	complet	oui
+mod_php	accel	0.001204	0.503121	293	200	complet	oui
+mod_php	longueur	0.000962	0.503273	293	200	complet	oui
+mod_php	finish	0.000871	0.000974	304	200	indisponible	non
+mod_php	finish-echo	0.001161	0.001337	304	200	indisponible	non
+mod_php	finish-ignore	0.000885	0.001046	304	200	indisponible	non
+mod_php	finish-tampon	0.000966	0.001138	304	200	indisponible	non
+mod_php	rien	0.000987	0.001195	287	200	complet	non
+mod_php	direct	0.505911	0.506363	287	200	complet	oui
+mod_php	arret	0.503692	0.503884	287	200	complet	oui
+mod_php	flush	0.000730	0.503993	293	200	complet	oui
+mod_php	accel	0.000559	0.504086	293	200	complet	oui
+mod_php	longueur	0.000763	0.504696	293	200	complet	oui
+mod_php	finish	0.001051	0.001296	304	200	indisponible	non
+mod_php	finish-echo	0.000909	0.001144	304	200	indisponible	non
+mod_php	finish-ignore	0.001033	0.001304	304	200	indisponible	non
+mod_php	finish-tampon	0.000993	0.001214	304	200	indisponible	non
+litespeed	rien	0.000441	0.000530	287	200	complet	non
+litespeed	direct	0.000806	0.501961	293	200	complet	oui
+litespeed	arret	0.001414	0.502420	293	200	complet	oui
+litespeed	flush	0.001256	0.503529	293	200	complet	oui
+litespeed	accel	0.003323	0.507898	293	200	complet	oui
+litespeed	longueur	0.001104	0.501564	293	200	complet	oui
+litespeed	finish	0.000924	0.001082	287	200	complet	oui
+litespeed	finish-echo	0.001419	0.001588	287	200	complet	oui
+litespeed	finish-ignore	0.000951	0.001059	287	200	complet	oui
+litespeed	finish-tampon	0.000630	0.000738	287	200	complet	oui
+litespeed	rien	0.000682	0.000827	287	200	complet	non
+litespeed	direct	0.001300	0.502204	293	200	complet	oui
+litespeed	arret	0.000503	0.500871	293	200	complet	oui
+litespeed	flush	0.000913	0.502573	293	200	complet	oui
+litespeed	accel	0.000713	0.501237	293	200	complet	oui
+litespeed	longueur	0.001561	0.501967	293	200	complet	oui
+litespeed	finish	0.002792	0.002892	287	200	complet	oui
+litespeed	finish-echo	0.000538	0.000620	287	200	complet	oui
+litespeed	finish-ignore	0.000966	0.001174	287	200	complet	oui
+litespeed	finish-tampon	0.000665	0.000789	287	200	complet	oui
+litespeed	rien	0.000919	0.001128	287	200	complet	non
+litespeed	direct	0.000712	0.501907	293	200	complet	oui
+litespeed	arret	0.000623	0.504420	293	200	complet	oui
+litespeed	flush	0.000505	0.501073	293	200	complet	oui
+litespeed	accel	0.001243	0.502264	293	200	complet	oui
+litespeed	longueur	0.000526	0.505042	293	200	complet	oui
+litespeed	finish	0.000498	0.000632	287	200	complet	oui
+litespeed	finish-echo	0.001334	0.001529	287	200	complet	oui
+litespeed	finish-ignore	0.001185	0.001282	287	200	complet	oui
+litespeed	finish-tampon	0.001295	0.001480	287	200	complet	oui
+litespeed	rien	0.000892	0.001022	287	200	complet	non
+litespeed	direct	0.001646	0.503075	293	200	complet	oui
+litespeed	arret	0.000948	0.504629	293	200	complet	oui
+litespeed	flush	0.001030	0.503152	293	200	complet	oui
+litespeed	accel	0.001035	0.503607	293	200	complet	oui
+litespeed	longueur	0.001756	0.502095	293	200	complet	oui
+litespeed	finish	0.001823	0.002012	287	200	complet	oui
+litespeed	finish-echo	0.001200	0.001380	287	200	complet	oui
+litespeed	finish-ignore	0.000923	0.001104	287	200	complet	oui
+litespeed	finish-tampon	0.001452	0.001607	287	200	complet	oui
+litespeed	rien	0.001273	0.001464	287	200	complet	non
+litespeed	direct	0.002946	0.503965	293	200	complet	oui
+litespeed	arret	0.001129	0.502392	293	200	complet	oui
+litespeed	flush	0.001117	0.505216	293	200	complet	oui
+litespeed	accel	0.000571	0.505157	293	200	complet	oui
+litespeed	longueur	0.000941	0.504537	293	200	complet	oui
+litespeed	finish	0.001169	0.001346	287	200	complet	oui
+litespeed	finish-echo	0.000764	0.000909	287	200	complet	oui
+litespeed	finish-ignore	0.001016	0.001160	287	200	complet	oui
+litespeed	finish-tampon	0.001026	0.001240	287	200	complet	oui

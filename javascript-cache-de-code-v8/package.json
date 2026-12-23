@@ -1,0 +1,19 @@
+{
+  "name": "javascript-cache-de-code-v8",
+  "version": "1.0.0",
+  "description": "Banc : cache de code de V8 et indices de compilation",
+  "scripts": {
+    "banc": "node banc.mjs"
+  },
+  "license": "MIT",
+  "type": "module",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/Eroan/bancs-webperf.git",
+    "directory": "javascript-cache-de-code-v8"
+  },
+  "author": "Eroan Boyer (Agence Web Performance)",
+  "dependencies": {
+    "playwright": "1.65.0"
+  }
+}

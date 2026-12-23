@@ -1,0 +1,9 @@
+62 valeurs /
+31 valeurs /?page_id=6
+267 valeurs /shop/
+202 valeurs /?product_cat=banc
+266 valeurs /product-category/banc/
+31 valeurs /?p=105
+159 valeurs /product/produit-de-banc-94/
+31 valeurs /?page_id=7
+137 valeurs /cart/

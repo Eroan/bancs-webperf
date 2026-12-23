@@ -1,0 +1,5 @@
+200 /
+200 /?page_id=6
+200 /?product_cat=banc
+200 /?p=105
+200 /?page_id=7

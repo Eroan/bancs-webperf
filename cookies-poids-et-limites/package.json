@@ -1,0 +1,19 @@
+{
+  "name": "cookies-poids-et-limites",
+  "version": "1.0.0",
+  "description": "Banc : poids et limites des cookies",
+  "scripts": {
+    "banc": "bash run.sh"
+  },
+  "license": "MIT",
+  "type": "module",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/Eroan/bancs-webperf.git",
+    "directory": "cookies-poids-et-limites"
+  },
+  "author": "Eroan Boyer (Agence Web Performance)",
+  "dependencies": {
+    "playwright": "1.65.0"
+  }
+}
