@@ -1,0 +1,3 @@
+<?php
+// mu-plugins/styles-de-blocs-a-la-demande.php : annule la coupure d'Elementor (priorité 1), WordPress 6.9+
+add_filter( 'wp_should_output_buffer_template_for_enhancement', '__return_true', 2 );

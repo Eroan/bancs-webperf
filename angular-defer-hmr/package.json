@@ -1,0 +1,19 @@
+{
+  "name": "angular-defer-hmr",
+  "version": "1.0.0",
+  "description": "Banc : @defer d'Angular sous ng serve, avec et sans rechargement à chaud",
+  "scripts": {
+    "banc": "bash run.sh"
+  },
+  "license": "MIT",
+  "type": "module",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/Eroan/bancs-webperf.git",
+    "directory": "angular-defer-hmr"
+  },
+  "author": "Eroan Boyer (Agence Web Performance)",
+  "dependencies": {
+    "playwright": "1.65.0"
+  }
+}

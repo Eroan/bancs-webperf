@@ -1,0 +1,19 @@
+{
+  "name": "turnstile-element-actif",
+  "version": "1.0.0",
+  "description": "Banc : élément actif du document quand le focus entre dans un widget Turnstile",
+  "scripts": {
+    "banc": "bash run.sh"
+  },
+  "license": "MIT",
+  "type": "module",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/Eroan/bancs-webperf.git",
+    "directory": "turnstile-element-actif"
+  },
+  "author": "Eroan Boyer (Agence Web Performance)",
+  "dependencies": {
+    "playwright": "1.65.0"
+  }
+}

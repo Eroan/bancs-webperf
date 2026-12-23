@@ -1,0 +1,19 @@
+{
+  "name": "initiateur-scheduler-yield",
+  "version": "1.0.0",
+  "description": "Banc : initiateur d'une requête lancée après scheduler.yield(), selon la provenance de la réponse",
+  "scripts": {
+    "banc": "bash run.sh"
+  },
+  "license": "MIT",
+  "type": "module",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/Eroan/bancs-webperf.git",
+    "directory": "initiateur-scheduler-yield"
+  },
+  "author": "Eroan Boyer (Agence Web Performance)",
+  "dependencies": {
+    "playwright": "1.65.0"
+  }
+}

@@ -1,0 +1,151 @@
+{
+ "etat": "sans-hmr",
+ "chrome": "159.0.8154.113",
+ "mesures": [
+  {
+   "passage": 1,
+   "debut": [
+    "idle"
+   ],
+   "repos": [
+    "timer",
+    "idle"
+   ],
+   "apresGestes": [
+    "timer",
+    "idle",
+    "interaction",
+    "hover"
+   ],
+   "codeAvantGestes": {
+    "timer": "séparé",
+    "idle": "séparé",
+    "interaction": "non reçu",
+    "hover": "non reçu"
+   },
+   "codeApres": {
+    "timer": "séparé",
+    "idle": "séparé",
+    "interaction": "séparé",
+    "hover": "séparé"
+   },
+   "avertissements": []
+  },
+  {
+   "passage": 2,
+   "debut": [
+    "idle"
+   ],
+   "repos": [
+    "timer",
+    "idle"
+   ],
+   "apresGestes": [
+    "timer",
+    "idle",
+    "interaction",
+    "hover"
+   ],
+   "codeAvantGestes": {
+    "timer": "séparé",
+    "idle": "séparé",
+    "interaction": "non reçu",
+    "hover": "non reçu"
+   },
+   "codeApres": {
+    "timer": "séparé",
+    "idle": "séparé",
+    "interaction": "séparé",
+    "hover": "séparé"
+   },
+   "avertissements": []
+  },
+  {
+   "passage": 3,
+   "debut": [
+    "idle"
+   ],
+   "repos": [
+    "timer",
+    "idle"
+   ],
+   "apresGestes": [
+    "timer",
+    "idle",
+    "interaction",
+    "hover"
+   ],
+   "codeAvantGestes": {
+    "timer": "séparé",
+    "idle": "séparé",
+    "interaction": "non reçu",
+    "hover": "non reçu"
+   },
+   "codeApres": {
+    "timer": "séparé",
+    "idle": "séparé",
+    "interaction": "séparé",
+    "hover": "séparé"
+   },
+   "avertissements": []
+  },
+  {
+   "passage": 4,
+   "debut": [
+    "idle"
+   ],
+   "repos": [
+    "timer",
+    "idle"
+   ],
+   "apresGestes": [
+    "timer",
+    "idle",
+    "interaction",
+    "hover"
+   ],
+   "codeAvantGestes": {
+    "timer": "séparé",
+    "idle": "séparé",
+    "interaction": "non reçu",
+    "hover": "non reçu"
+   },
+   "codeApres": {
+    "timer": "séparé",
+    "idle": "séparé",
+    "interaction": "séparé",
+    "hover": "séparé"
+   },
+   "avertissements": []
+  },
+  {
+   "passage": 5,
+   "debut": [
+    "idle"
+   ],
+   "repos": [
+    "timer",
+    "idle"
+   ],
+   "apresGestes": [
+    "timer",
+    "idle",
+    "interaction",
+    "hover"
+   ],
+   "codeAvantGestes": {
+    "timer": "séparé",
+    "idle": "séparé",
+    "interaction": "non reçu",
+    "hover": "non reçu"
+   },
+   "codeApres": {
+    "timer": "séparé",
+    "idle": "séparé",
+    "interaction": "séparé",
+    "hover": "séparé"
+   },
+   "avertissements": []
+  }
+ ]
+}

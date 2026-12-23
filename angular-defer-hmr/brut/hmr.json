@@ -1,0 +1,161 @@
+{
+ "etat": "hmr",
+ "chrome": "159.0.8154.113",
+ "mesures": [
+  {
+   "passage": 1,
+   "debut": [
+    "idle"
+   ],
+   "repos": [
+    "timer",
+    "idle"
+   ],
+   "apresGestes": [
+    "timer",
+    "idle",
+    "interaction",
+    "hover"
+   ],
+   "codeAvantGestes": {
+    "timer": "principal",
+    "idle": "principal",
+    "interaction": "principal",
+    "hover": "principal"
+   },
+   "codeApres": {
+    "timer": "principal",
+    "idle": "principal",
+    "interaction": "principal",
+    "hover": "principal"
+   },
+   "avertissements": [
+    "NG0751"
+   ]
+  },
+  {
+   "passage": 2,
+   "debut": [
+    "idle"
+   ],
+   "repos": [
+    "timer",
+    "idle"
+   ],
+   "apresGestes": [
+    "timer",
+    "idle",
+    "interaction",
+    "hover"
+   ],
+   "codeAvantGestes": {
+    "timer": "principal",
+    "idle": "principal",
+    "interaction": "principal",
+    "hover": "principal"
+   },
+   "codeApres": {
+    "timer": "principal",
+    "idle": "principal",
+    "interaction": "principal",
+    "hover": "principal"
+   },
+   "avertissements": [
+    "NG0751"
+   ]
+  },
+  {
+   "passage": 3,
+   "debut": [
+    "idle"
+   ],
+   "repos": [
+    "timer",
+    "idle"
+   ],
+   "apresGestes": [
+    "timer",
+    "idle",
+    "interaction",
+    "hover"
+   ],
+   "codeAvantGestes": {
+    "timer": "principal",
+    "idle": "principal",
+    "interaction": "principal",
+    "hover": "principal"
+   },
+   "codeApres": {
+    "timer": "principal",
+    "idle": "principal",
+    "interaction": "principal",
+    "hover": "principal"
+   },
+   "avertissements": [
+    "NG0751"
+   ]
+  },
+  {
+   "passage": 4,
+   "debut": [
+    "idle"
+   ],
+   "repos": [
+    "timer",
+    "idle"
+   ],
+   "apresGestes": [
+    "timer",
+    "idle",
+    "interaction",
+    "hover"
+   ],
+   "codeAvantGestes": {
+    "timer": "principal",
+    "idle": "principal",
+    "interaction": "principal",
+    "hover": "principal"
+   },
+   "codeApres": {
+    "timer": "principal",
+    "idle": "principal",
+    "interaction": "principal",
+    "hover": "principal"
+   },
+   "avertissements": [
+    "NG0751"
+   ]
+  },
+  {
+   "passage": 5,
+   "debut": [
+    "idle"
+   ],
+   "repos": [
+    "timer",
+    "idle"
+   ],
+   "apresGestes": [
+    "timer",
+    "idle",
+    "interaction",
+    "hover"
+   ],
+   "codeAvantGestes": {
+    "timer": "principal",
+    "idle": "principal",
+    "interaction": "principal",
+    "hover": "principal"
+   },
+   "codeApres": {
+    "timer": "principal",
+    "idle": "principal",
+    "interaction": "principal",
+    "hover": "principal"
+   },
+   "avertissements": [
+    "NG0751"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,13 @@
+SET
+Aggregate  (cost=58773.26..58773.28 rows=1 width=8) (actual time=211.313..211.313 rows=1.00 loops=1)
+  Buffers: shared hit=2479 read=30931 dirtied=29680 written=28866
+  ->  Seq Scan on pgbench_accounts  (cost=0.00..58773.26 rows=1 width=0) (actual time=0.083..176.432 rows=1465025.00 loops=1)
+        Filter: (abalance <> 0)
+        Rows Removed by Filter: 534975
+        Prefetch: avg=28.98 max=64 capacity=94
+        I/O: count=3160 waits=11 size=9.79 in-progress=3.04
+        Buffers: shared hit=2479 read=30931 dirtied=29680 written=28866
+Planning:
+  Buffers: shared hit=45 read=15
+Planning Time: 0.231 ms
+Execution Time: 211.418 ms

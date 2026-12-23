@@ -1,0 +1,19 @@
+{
+  "name": "service-worker-part-sans-reseau",
+  "version": "1.0.0",
+  "description": "Banc : part des ressources interceptées par un Service Worker servies sans réseau, trois indicateurs lus dans la page contre le journal du serveur",
+  "scripts": {
+    "banc": "bash run.sh"
+  },
+  "license": "MIT",
+  "type": "module",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/Eroan/bancs-webperf.git",
+    "directory": "service-worker-part-sans-reseau"
+  },
+  "author": "Eroan Boyer (Agence Web Performance)",
+  "dependencies": {
+    "playwright": "1.65.0"
+  }
+}

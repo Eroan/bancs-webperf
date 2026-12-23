@@ -1,0 +1,42 @@
+0	18.7	sync	sync 3	716.851	451.244	271.042
+0	18.7	sync, jit off	sync 3	434.409	309.747	223.959
+0	18.7	worker, jit off	worker 3	319.639	230.348	193.482
+0	19.0	sync	sync min 2 max 8	461.008	296.210	200.128
+0	18.7	worker	worker 3	382.950	265.837	211.159
+0	19.0	worker	worker min 2 max 8	291.120	221.872	182.765
+0	19.0	io_uring	io_uring min 2 max 8	757.202	333.902	276.718
+1	18.7	sync	sync 3	458.743	314.168	221.424
+1	18.7	sync, jit off	sync 3	397.030	323.529	220.788
+1	18.7	worker, jit off	worker 3	302.764	245.183	201.071
+1	19.0	sync	sync min 2 max 8	371.367	290.713	207.796
+1	18.7	worker	worker 3	387.660	261.095	253.728
+1	19.0	worker	worker min 2 max 8	294.815	211.746	213.699
+1	19.0	io_uring	io_uring min 2 max 8	322.376	271.972	202.202
+2	18.7	sync	sync 3	476.631	335.757	235.537
+2	18.7	sync, jit off	sync 3	398.099	297.559	202.959
+2	18.7	worker, jit off	worker 3	311.951	231.646	238.211
+2	19.0	sync	sync min 2 max 8	377.023	264.316	188.589
+2	18.7	worker	worker 3	382.291	262.295	258.094
+2	19.0	worker	worker min 2 max 8	294.739	227.545	185.035
+2	19.0	io_uring	io_uring min 2 max 8	340.575	277.293	191.878
+3	18.7	sync	sync 3	469.336	327.701	244.126
+3	18.7	sync, jit off	sync 3	394.351	278.635	222.719
+3	18.7	worker, jit off	worker 3	300.552	253.255	183.352
+3	19.0	sync	sync min 2 max 8	388.486	276.060	199.405
+3	18.7	worker	worker 3	415.695	288.677	234.733
+3	19.0	worker	worker min 2 max 8	301.786	227.228	187.081
+3	19.0	io_uring	io_uring min 2 max 8	366.981	308.915	231.636
+4	18.7	sync	sync 3	500.336	328.308	255.756
+4	18.7	sync, jit off	sync 3	415.360	344.556	218.076
+4	18.7	worker, jit off	worker 3	317.391	234.659	192.017
+4	19.0	sync	sync min 2 max 8	380.760	276.795	210.093
+4	18.7	worker	worker 3	373.901	270.224	229.602
+4	19.0	worker	worker min 2 max 8	291.213	223.632	212.761
+4	19.0	io_uring	io_uring min 2 max 8	342.930	272.985	191.155
+5	18.7	sync	sync 3	470.933	318.160	263.668
+5	18.7	sync, jit off	sync 3	400.083	281.849	205.400
+5	18.7	worker, jit off	worker 3	379.140	256.902	202.663
+5	19.0	sync	sync min 2 max 8	380.605	301.196	198.794
+5	18.7	worker	worker 3	386.538	271.975	251.575
+5	19.0	worker	worker min 2 max 8	275.312	215.914	219.241
+5	19.0	io_uring	io_uring min 2 max 8	355.300	303.474	202.562

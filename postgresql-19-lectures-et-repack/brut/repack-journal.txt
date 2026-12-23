@@ -1,0 +1,27 @@
+Timing is on.
+VACUUM
+Time: 844.358 ms
+Timing is on.
+REPACK
+Time: 818.737 ms
+Timing is on.
+REPACK
+Time: 1032.450 ms (00:01.032)
+Timing is on.
+VACUUM
+Time: 1532.823 ms (00:01.533)
+Timing is on.
+REPACK
+Time: 753.524 ms
+Timing is on.
+REPACK
+Time: 1948.213 ms (00:01.948)
+Timing is on.
+VACUUM
+Time: 904.913 ms
+Timing is on.
+REPACK
+Time: 787.778 ms
+Timing is on.
+REPACK
+Time: 1032.765 ms (00:01.033)

@@ -1,0 +1,29 @@
+# WordPress 7.2 ; PHP 8.4.29 ; GeneratePress 3.6.1 ; adresse témoin 1
+sans-elementor|blocs|200|[true,true]
+  4675 19512 wp-content/themes/generatepress/assets/css/main.min.css
+# Elementor 4.4.4 ; ELEMENTOR OK 7
+elementor|blocs|200|[false,false]
+  19530 143191 wp-includes/css/dist/block-library/style.min.css
+  4675 19512 wp-content/themes/generatepress/assets/css/main.min.css
+elementor|elementor|200|[false,false]
+  4675 19512 wp-content/themes/generatepress/assets/css/main.min.css
+  7270 54666 wp-content/plugins/elementor/assets/css/frontend.min.css
+  372 1168 wp-content/uploads/elementor/css/post-6.css
+  160 560 wp-content/plugins/elementor/assets/css/widget-heading.min.css
+  308 1178 wp-content/uploads/elementor/css/post-7.css
+  913 3876 wp-content/uploads/elementor/css/base-desktop.css
+  102 87 wp-content/uploads/elementor/css/base-mobile.css
+  412 4689 https://fonts.googleapis.com/css
+  273 2097 https://fonts.googleapis.com/css
+elementor-correctif|blocs|200|[true,true]
+  4675 19512 wp-content/themes/generatepress/assets/css/main.min.css
+elementor-correctif|elementor|200|[true,true]
+  4675 19512 wp-content/themes/generatepress/assets/css/main.min.css
+  7270 54666 wp-content/plugins/elementor/assets/css/frontend.min.css
+  372 1168 wp-content/uploads/elementor/css/post-6.css
+  160 560 wp-content/plugins/elementor/assets/css/widget-heading.min.css
+  308 1178 wp-content/uploads/elementor/css/post-7.css
+  913 3876 wp-content/uploads/elementor/css/base-desktop.css
+  102 87 wp-content/uploads/elementor/css/base-mobile.css
+  412 4689 https://fonts.googleapis.com/css
+  273 2097 https://fonts.googleapis.com/css

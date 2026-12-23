@@ -1,0 +1,330 @@
+{
+ "date": "2026-12-23T10:12:28.071Z",
+ "passages": 3,
+ "moteurs": {
+  "firefox": "159.0"
+ },
+ "mesures": [
+  {
+   "moteur": "firefox",
+   "passage": 1,
+   "cas": "témoin : cadre ordinaire",
+   "pret": true,
+   "cadresCDP": 1,
+   "journal": [
+    [
+     "focusin",
+     "INPUT#avant"
+    ],
+    [
+     "blur immédiat",
+     "BODY"
+    ],
+    [
+     "blur + 0 ms",
+     "IFRAME#cadre"
+    ],
+    [
+     "focusin",
+     "BUTTON#apres"
+    ],
+    [
+     "blur immédiat",
+     "BODY"
+    ],
+    [
+     "blur + 0 ms",
+     "BODY"
+    ],
+    [
+     "focusin",
+     "INPUT#avant"
+    ]
+   ],
+   "cadres": 1,
+   "enfants": "",
+   "suite": [
+    "IFRAME#cadre",
+    "BUTTON#apres",
+    "BODY",
+    "INPUT#avant"
+   ]
+  },
+  {
+   "moteur": "firefox",
+   "passage": 1,
+   "cas": "passe toujours, visible",
+   "pret": true,
+   "cadresCDP": 1,
+   "journal": [
+    [
+     "focusin",
+     "INPUT#avant"
+    ],
+    [
+     "blur immédiat",
+     "BODY"
+    ],
+    [
+     "blur + 0 ms",
+     "DIV"
+    ],
+    [
+     "focusin",
+     "BUTTON#apres"
+    ]
+   ],
+   "cadres": 0,
+   "enfants": "DIV, DIV, INPUT",
+   "suite": [
+    "DIV dans #hote",
+    "DIV dans #hote",
+    "DIV dans #hote",
+    "BUTTON#apres"
+   ]
+  },
+  {
+   "moteur": "firefox",
+   "passage": 1,
+   "cas": "défi interactif forcé",
+   "pret": true,
+   "cadresCDP": 1,
+   "journal": [
+    [
+     "focusin",
+     "INPUT#avant"
+    ],
+    [
+     "blur immédiat",
+     "BODY"
+    ],
+    [
+     "blur + 0 ms",
+     "DIV"
+    ]
+   ],
+   "cadres": 0,
+   "enfants": "DIV, DIV, INPUT",
+   "suite": [
+    "DIV dans #hote",
+    "DIV dans #hote",
+    "DIV dans #hote",
+    "DIV dans #hote"
+   ]
+  },
+  {
+   "moteur": "firefox",
+   "passage": 2,
+   "cas": "témoin : cadre ordinaire",
+   "pret": true,
+   "cadresCDP": 1,
+   "journal": [
+    [
+     "focusin",
+     "INPUT#avant"
+    ],
+    [
+     "blur immédiat",
+     "BODY"
+    ],
+    [
+     "blur + 0 ms",
+     "IFRAME#cadre"
+    ],
+    [
+     "focusin",
+     "BUTTON#apres"
+    ],
+    [
+     "blur immédiat",
+     "BODY"
+    ],
+    [
+     "blur + 0 ms",
+     "BODY"
+    ],
+    [
+     "focusin",
+     "INPUT#avant"
+    ]
+   ],
+   "cadres": 1,
+   "enfants": "",
+   "suite": [
+    "IFRAME#cadre",
+    "BUTTON#apres",
+    "BODY",
+    "INPUT#avant"
+   ]
+  },
+  {
+   "moteur": "firefox",
+   "passage": 2,
+   "cas": "passe toujours, visible",
+   "pret": true,
+   "cadresCDP": 1,
+   "journal": [
+    [
+     "focusin",
+     "INPUT#avant"
+    ],
+    [
+     "blur immédiat",
+     "BODY"
+    ],
+    [
+     "blur + 0 ms",
+     "DIV"
+    ],
+    [
+     "focusin",
+     "BUTTON#apres"
+    ]
+   ],
+   "cadres": 0,
+   "enfants": "DIV, DIV, INPUT",
+   "suite": [
+    "DIV dans #hote",
+    "DIV dans #hote",
+    "DIV dans #hote",
+    "BUTTON#apres"
+   ]
+  },
+  {
+   "moteur": "firefox",
+   "passage": 2,
+   "cas": "défi interactif forcé",
+   "pret": true,
+   "cadresCDP": 1,
+   "journal": [
+    [
+     "focusin",
+     "INPUT#avant"
+    ],
+    [
+     "blur immédiat",
+     "BODY"
+    ],
+    [
+     "blur + 0 ms",
+     "DIV"
+    ]
+   ],
+   "cadres": 0,
+   "enfants": "DIV, DIV, INPUT",
+   "suite": [
+    "DIV dans #hote",
+    "DIV dans #hote",
+    "DIV dans #hote",
+    "DIV dans #hote"
+   ]
+  },
+  {
+   "moteur": "firefox",
+   "passage": 3,
+   "cas": "témoin : cadre ordinaire",
+   "pret": true,
+   "cadresCDP": 1,
+   "journal": [
+    [
+     "focusin",
+     "INPUT#avant"
+    ],
+    [
+     "blur immédiat",
+     "BODY"
+    ],
+    [
+     "blur + 0 ms",
+     "IFRAME#cadre"
+    ],
+    [
+     "focusin",
+     "BUTTON#apres"
+    ],
+    [
+     "blur immédiat",
+     "BODY"
+    ],
+    [
+     "blur + 0 ms",
+     "BODY"
+    ],
+    [
+     "focusin",
+     "INPUT#avant"
+    ]
+   ],
+   "cadres": 1,
+   "enfants": "",
+   "suite": [
+    "IFRAME#cadre",
+    "BUTTON#apres",
+    "BODY",
+    "INPUT#avant"
+   ]
+  },
+  {
+   "moteur": "firefox",
+   "passage": 3,
+   "cas": "passe toujours, visible",
+   "pret": true,
+   "cadresCDP": 1,
+   "journal": [
+    [
+     "focusin",
+     "INPUT#avant"
+    ],
+    [
+     "blur immédiat",
+     "BODY"
+    ],
+    [
+     "blur + 0 ms",
+     "DIV"
+    ],
+    [
+     "focusin",
+     "BUTTON#apres"
+    ]
+   ],
+   "cadres": 0,
+   "enfants": "DIV, DIV, INPUT",
+   "suite": [
+    "DIV dans #hote",
+    "DIV dans #hote",
+    "DIV dans #hote",
+    "BUTTON#apres"
+   ]
+  },
+  {
+   "moteur": "firefox",
+   "passage": 3,
+   "cas": "défi interactif forcé",
+   "pret": true,
+   "cadresCDP": 1,
+   "journal": [
+    [
+     "focusin",
+     "INPUT#avant"
+    ],
+    [
+     "blur immédiat",
+     "BODY"
+    ],
+    [
+     "blur + 0 ms",
+     "DIV"
+    ]
+   ],
+   "cadres": 0,
+   "enfants": "DIV, DIV, INPUT",
+   "suite": [
+    "DIV dans #hote",
+    "DIV dans #hote",
+    "DIV dans #hote",
+    "DIV dans #hote"
+   ]
+  }
+ ]
+}

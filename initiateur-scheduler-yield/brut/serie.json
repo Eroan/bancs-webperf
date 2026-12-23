@@ -1,0 +1,2707 @@
+{
+ "date": "2026-12-23T10:11:13.281Z",
+ "passages": 5,
+ "mesures": [
+  {
+   "passage": 1,
+   "debug": true,
+   "chargement": "premier chargement",
+   "cas": "direct",
+   "type": "script",
+   "ou": "app.js:2",
+   "source": "réseau"
+  },
+  {
+   "passage": 1,
+   "debug": true,
+   "chargement": "premier chargement",
+   "cas": "promesse-setTimeout",
+   "type": "script",
+   "ou": "app.js:2",
+   "source": "réseau"
+  },
+  {
+   "passage": 1,
+   "debug": true,
+   "chargement": "premier chargement",
+   "cas": "ecouteur-load",
+   "type": "script",
+   "ou": "app.js:2",
+   "source": "réseau"
+  },
+  {
+   "passage": 1,
+   "debug": true,
+   "chargement": "premier chargement",
+   "cas": "yield-premier-niveau",
+   "type": "parser",
+   "ou": "document:5",
+   "source": "réseau"
+  },
+  {
+   "passage": 1,
+   "debug": true,
+   "chargement": "premier chargement",
+   "cas": "yield-domcontentloaded",
+   "type": "parser",
+   "ou": "document:6",
+   "source": "réseau"
+  },
+  {
+   "passage": 1,
+   "debug": true,
+   "chargement": "premier chargement",
+   "cas": "yield-load",
+   "type": "other",
+   "ou": "",
+   "source": "réseau"
+  },
+  {
+   "passage": 1,
+   "debug": true,
+   "chargement": "rechargement du même onglet",
+   "cas": "direct",
+   "type": "script",
+   "ou": "app.js:2",
+   "source": "cache mémoire"
+  },
+  {
+   "passage": 1,
+   "debug": true,
+   "chargement": "rechargement du même onglet",
+   "cas": "promesse-setTimeout",
+   "type": "script",
+   "ou": "app.js:2",
+   "source": "cache mémoire"
+  },
+  {
+   "passage": 1,
+   "debug": true,
+   "chargement": "rechargement du même onglet",
+   "cas": "ecouteur-load",
+   "type": "script",
+   "ou": "app.js:2",
+   "source": "cache mémoire"
+  },
+  {
+   "passage": 1,
+   "debug": true,
+   "chargement": "rechargement du même onglet",
+   "cas": "yield-premier-niveau",
+   "type": "script",
+   "ou": "app.js:2",
+   "source": "cache mémoire"
+  },
+  {
+   "passage": 1,
+   "debug": true,
+   "chargement": "rechargement du même onglet",
+   "cas": "yield-domcontentloaded",
+   "type": "script",
+   "ou": "app.js:2",
+   "source": "cache mémoire"
+  },
+  {
+   "passage": 1,
+   "debug": true,
+   "chargement": "rechargement du même onglet",
+   "cas": "yield-load",
+   "type": "script",
+   "ou": "app.js:2",
+   "source": "cache mémoire"
+  },
+  {
+   "passage": 1,
+   "debug": true,
+   "chargement": "retour par navigation, même onglet",
+   "cas": "direct",
+   "type": "script",
+   "ou": "app.js:2",
+   "source": "cache mémoire"
+  },
+  {
+   "passage": 1,
+   "debug": true,
+   "chargement": "retour par navigation, même onglet",
+   "cas": "promesse-setTimeout",
+   "type": "script",
+   "ou": "app.js:2",
+   "source": "cache mémoire"
+  },
+  {
+   "passage": 1,
+   "debug": true,
+   "chargement": "retour par navigation, même onglet",
+   "cas": "ecouteur-load",
+   "type": "script",
+   "ou": "app.js:2",
+   "source": "cache mémoire"
+  },
+  {
+   "passage": 1,
+   "debug": true,
+   "chargement": "retour par navigation, même onglet",
+   "cas": "yield-premier-niveau",
+   "type": "script",
+   "ou": "app.js:2",
+   "source": "cache mémoire"
+  },
+  {
+   "passage": 1,
+   "debug": true,
+   "chargement": "retour par navigation, même onglet",
+   "cas": "yield-domcontentloaded",
+   "type": "script",
+   "ou": "app.js:2",
+   "source": "cache mémoire"
+  },
+  {
+   "passage": 1,
+   "debug": true,
+   "chargement": "retour par navigation, même onglet",
+   "cas": "yield-load",
+   "type": "script",
+   "ou": "app.js:2",
+   "source": "cache mémoire"
+  },
+  {
+   "passage": 1,
+   "debug": true,
+   "chargement": "nouvel onglet",
+   "cas": "direct",
+   "type": "script",
+   "ou": "app.js:2",
+   "source": "cache disque"
+  },
+  {
+   "passage": 1,
+   "debug": true,
+   "chargement": "nouvel onglet",
+   "cas": "promesse-setTimeout",
+   "type": "script",
+   "ou": "app.js:2",
+   "source": "cache disque"
+  },
+  {
+   "passage": 1,
+   "debug": true,
+   "chargement": "nouvel onglet",
+   "cas": "ecouteur-load",
+   "type": "script",
+   "ou": "app.js:2",
+   "source": "cache disque"
+  },
+  {
+   "passage": 1,
+   "debug": true,
+   "chargement": "nouvel onglet",
+   "cas": "yield-premier-niveau",
+   "type": "parser",
+   "ou": "document:5",
+   "source": "cache disque"
+  },
+  {
+   "passage": 1,
+   "debug": true,
+   "chargement": "nouvel onglet",
+   "cas": "yield-domcontentloaded",
+   "type": "parser",
+   "ou": "document:6",
+   "source": "cache disque"
+  },
+  {
+   "passage": 1,
+   "debug": true,
+   "chargement": "nouvel onglet",
+   "cas": "yield-load",
+   "type": "other",
+   "ou": "",
+   "source": "cache disque"
+  },
+  {
+   "passage": 1,
+   "debug": true,
+   "chargement": "rechargement, cache désactivé",
+   "cas": "direct",
+   "type": "script",
+   "ou": "app.js:2",
+   "source": "réseau"
+  },
+  {
+   "passage": 1,
+   "debug": true,
+   "chargement": "rechargement, cache désactivé",
+   "cas": "promesse-setTimeout",
+   "type": "script",
+   "ou": "app.js:2",
+   "source": "réseau"
+  },
+  {
+   "passage": 1,
+   "debug": true,
+   "chargement": "rechargement, cache désactivé",
+   "cas": "ecouteur-load",
+   "type": "script",
+   "ou": "app.js:2",
+   "source": "réseau"
+  },
+  {
+   "passage": 1,
+   "debug": true,
+   "chargement": "rechargement, cache désactivé",
+   "cas": "yield-premier-niveau",
+   "type": "parser",
+   "ou": "document:5",
+   "source": "réseau"
+  },
+  {
+   "passage": 1,
+   "debug": true,
+   "chargement": "rechargement, cache désactivé",
+   "cas": "yield-domcontentloaded",
+   "type": "parser",
+   "ou": "document:6",
+   "source": "réseau"
+  },
+  {
+   "passage": 1,
+   "debug": true,
+   "chargement": "rechargement, cache désactivé",
+   "cas": "yield-load",
+   "type": "other",
+   "ou": "",
+   "source": "réseau"
+  },
+  {
+   "passage": 1,
+   "debug": false,
+   "chargement": "premier chargement",
+   "cas": "direct",
+   "type": "parser",
+   "ou": "document:5",
+   "source": "réseau"
+  },
+  {
+   "passage": 1,
+   "debug": false,
+   "chargement": "premier chargement",
+   "cas": "promesse-setTimeout",
+   "type": "parser",
+   "ou": "document:5",
+   "source": "réseau"
+  },
+  {
+   "passage": 1,
+   "debug": false,
+   "chargement": "premier chargement",
+   "cas": "ecouteur-load",
+   "type": "other",
+   "ou": "",
+   "source": "réseau"
+  },
+  {
+   "passage": 1,
+   "debug": false,
+   "chargement": "premier chargement",
+   "cas": "yield-premier-niveau",
+   "type": "parser",
+   "ou": "document:5",
+   "source": "réseau"
+  },
+  {
+   "passage": 1,
+   "debug": false,
+   "chargement": "premier chargement",
+   "cas": "yield-domcontentloaded",
+   "type": "parser",
+   "ou": "document:6",
+   "source": "réseau"
+  },
+  {
+   "passage": 1,
+   "debug": false,
+   "chargement": "premier chargement",
+   "cas": "yield-load",
+   "type": "other",
+   "ou": "",
+   "source": "réseau"
+  },
+  {
+   "passage": 1,
+   "debug": false,
+   "chargement": "rechargement du même onglet",
+   "cas": "direct",
+   "type": "script",
+   "ou": "app.js:2",
+   "source": "cache mémoire"
+  },
+  {
+   "passage": 1,
+   "debug": false,
+   "chargement": "rechargement du même onglet",
+   "cas": "promesse-setTimeout",
+   "type": "script",
+   "ou": "app.js:2",
+   "source": "cache mémoire"
+  },
+  {
+   "passage": 1,
+   "debug": false,
+   "chargement": "rechargement du même onglet",
+   "cas": "ecouteur-load",
+   "type": "script",
+   "ou": "app.js:2",
+   "source": "cache mémoire"
+  },
+  {
+   "passage": 1,
+   "debug": false,
+   "chargement": "rechargement du même onglet",
+   "cas": "yield-premier-niveau",
+   "type": "script",
+   "ou": "app.js:2",
+   "source": "cache mémoire"
+  },
+  {
+   "passage": 1,
+   "debug": false,
+   "chargement": "rechargement du même onglet",
+   "cas": "yield-domcontentloaded",
+   "type": "script",
+   "ou": "app.js:2",
+   "source": "cache mémoire"
+  },
+  {
+   "passage": 1,
+   "debug": false,
+   "chargement": "rechargement du même onglet",
+   "cas": "yield-load",
+   "type": "script",
+   "ou": "app.js:2",
+   "source": "cache mémoire"
+  },
+  {
+   "passage": 1,
+   "debug": false,
+   "chargement": "retour par navigation, même onglet",
+   "cas": "direct",
+   "type": "script",
+   "ou": "app.js:2",
+   "source": "cache mémoire"
+  },
+  {
+   "passage": 1,
+   "debug": false,
+   "chargement": "retour par navigation, même onglet",
+   "cas": "promesse-setTimeout",
+   "type": "script",
+   "ou": "app.js:2",
+   "source": "cache mémoire"
+  },
+  {
+   "passage": 1,
+   "debug": false,
+   "chargement": "retour par navigation, même onglet",
+   "cas": "ecouteur-load",
+   "type": "script",
+   "ou": "app.js:2",
+   "source": "cache mémoire"
+  },
+  {
+   "passage": 1,
+   "debug": false,
+   "chargement": "retour par navigation, même onglet",
+   "cas": "yield-premier-niveau",
+   "type": "script",
+   "ou": "app.js:2",
+   "source": "cache mémoire"
+  },
+  {
+   "passage": 1,
+   "debug": false,
+   "chargement": "retour par navigation, même onglet",
+   "cas": "yield-domcontentloaded",
+   "type": "script",
+   "ou": "app.js:2",
+   "source": "cache mémoire"
+  },
+  {
+   "passage": 1,
+   "debug": false,
+   "chargement": "retour par navigation, même onglet",
+   "cas": "yield-load",
+   "type": "script",
+   "ou": "app.js:2",
+   "source": "cache mémoire"
+  },
+  {
+   "passage": 1,
+   "debug": false,
+   "chargement": "nouvel onglet",
+   "cas": "direct",
+   "type": "parser",
+   "ou": "document:5",
+   "source": "cache disque"
+  },
+  {
+   "passage": 1,
+   "debug": false,
+   "chargement": "nouvel onglet",
+   "cas": "promesse-setTimeout",
+   "type": "parser",
+   "ou": "document:5",
+   "source": "cache disque"
+  },
+  {
+   "passage": 1,
+   "debug": false,
+   "chargement": "nouvel onglet",
+   "cas": "ecouteur-load",
+   "type": "other",
+   "ou": "",
+   "source": "cache disque"
+  },
+  {
+   "passage": 1,
+   "debug": false,
+   "chargement": "nouvel onglet",
+   "cas": "yield-premier-niveau",
+   "type": "parser",
+   "ou": "document:5",
+   "source": "cache disque"
+  },
+  {
+   "passage": 1,
+   "debug": false,
+   "chargement": "nouvel onglet",
+   "cas": "yield-domcontentloaded",
+   "type": "parser",
+   "ou": "document:6",
+   "source": "cache disque"
+  },
+  {
+   "passage": 1,
+   "debug": false,
+   "chargement": "nouvel onglet",
+   "cas": "yield-load",
+   "type": "other",
+   "ou": "",
+   "source": "cache disque"
+  },
+  {
+   "passage": 1,
+   "debug": false,
+   "chargement": "rechargement, cache désactivé",
+   "cas": "direct",
+   "type": "parser",
+   "ou": "document:5",
+   "source": "réseau"
+  },
+  {
+   "passage": 1,
+   "debug": false,
+   "chargement": "rechargement, cache désactivé",
+   "cas": "promesse-setTimeout",
+   "type": "parser",
+   "ou": "document:5",
+   "source": "réseau"
+  },
+  {
+   "passage": 1,
+   "debug": false,
+   "chargement": "rechargement, cache désactivé",
+   "cas": "ecouteur-load",
+   "type": "other",
+   "ou": "",
+   "source": "réseau"
+  },
+  {
+   "passage": 1,
+   "debug": false,
+   "chargement": "rechargement, cache désactivé",
+   "cas": "yield-premier-niveau",
+   "type": "parser",
+   "ou": "document:5",
+   "source": "réseau"
+  },
+  {
+   "passage": 1,
+   "debug": false,
+   "chargement": "rechargement, cache désactivé",
+   "cas": "yield-domcontentloaded",
+   "type": "parser",
+   "ou": "document:6",
+   "source": "réseau"
+  },
+  {
+   "passage": 1,
+   "debug": false,
+   "chargement": "rechargement, cache désactivé",
+   "cas": "yield-load",
+   "type": "other",
+   "ou": "",
+   "source": "réseau"
+  },
+  {
+   "passage": 2,
+   "debug": true,
+   "chargement": "premier chargement",
+   "cas": "direct",
+   "type": "script",
+   "ou": "app.js:2",
+   "source": "réseau"
+  },
+  {
+   "passage": 2,
+   "debug": true,
+   "chargement": "premier chargement",
+   "cas": "promesse-setTimeout",
+   "type": "script",
+   "ou": "app.js:2",
+   "source": "réseau"
+  },
+  {
+   "passage": 2,
+   "debug": true,
+   "chargement": "premier chargement",
+   "cas": "ecouteur-load",
+   "type": "script",
+   "ou": "app.js:2",
+   "source": "réseau"
+  },
+  {
+   "passage": 2,
+   "debug": true,
+   "chargement": "premier chargement",
+   "cas": "yield-premier-niveau",
+   "type": "parser",
+   "ou": "document:5",
+   "source": "réseau"
+  },
+  {
+   "passage": 2,
+   "debug": true,
+   "chargement": "premier chargement",
+   "cas": "yield-domcontentloaded",
+   "type": "parser",
+   "ou": "document:6",
+   "source": "réseau"
+  },
+  {
+   "passage": 2,
+   "debug": true,
+   "chargement": "premier chargement",
+   "cas": "yield-load",
+   "type": "other",
+   "ou": "",
+   "source": "réseau"
+  },
+  {
+   "passage": 2,
+   "debug": true,
+   "chargement": "rechargement du même onglet",
+   "cas": "direct",
+   "type": "script",
+   "ou": "app.js:2",
+   "source": "cache mémoire"
+  },
+  {
+   "passage": 2,
+   "debug": true,
+   "chargement": "rechargement du même onglet",
+   "cas": "promesse-setTimeout",
+   "type": "script",
+   "ou": "app.js:2",
+   "source": "cache mémoire"
+  },
+  {
+   "passage": 2,
+   "debug": true,
+   "chargement": "rechargement du même onglet",
+   "cas": "ecouteur-load",
+   "type": "script",
+   "ou": "app.js:2",
+   "source": "cache mémoire"
+  },
+  {
+   "passage": 2,
+   "debug": true,
+   "chargement": "rechargement du même onglet",
+   "cas": "yield-premier-niveau",
+   "type": "script",
+   "ou": "app.js:2",
+   "source": "cache mémoire"
+  },
+  {
+   "passage": 2,
+   "debug": true,
+   "chargement": "rechargement du même onglet",
+   "cas": "yield-domcontentloaded",
+   "type": "script",
+   "ou": "app.js:2",
+   "source": "cache mémoire"
+  },
+  {
+   "passage": 2,
+   "debug": true,
+   "chargement": "rechargement du même onglet",
+   "cas": "yield-load",
+   "type": "script",
+   "ou": "app.js:2",
+   "source": "cache mémoire"
+  },
+  {
+   "passage": 2,
+   "debug": true,
+   "chargement": "retour par navigation, même onglet",
+   "cas": "direct",
+   "type": "script",
+   "ou": "app.js:2",
+   "source": "cache mémoire"
+  },
+  {
+   "passage": 2,
+   "debug": true,
+   "chargement": "retour par navigation, même onglet",
+   "cas": "promesse-setTimeout",
+   "type": "script",
+   "ou": "app.js:2",
+   "source": "cache mémoire"
+  },
+  {
+   "passage": 2,
+   "debug": true,
+   "chargement": "retour par navigation, même onglet",
+   "cas": "ecouteur-load",
+   "type": "script",
+   "ou": "app.js:2",
+   "source": "cache mémoire"
+  },
+  {
+   "passage": 2,
+   "debug": true,
+   "chargement": "retour par navigation, même onglet",
+   "cas": "yield-premier-niveau",
+   "type": "script",
+   "ou": "app.js:2",
+   "source": "cache mémoire"
+  },
+  {
+   "passage": 2,
+   "debug": true,
+   "chargement": "retour par navigation, même onglet",
+   "cas": "yield-domcontentloaded",
+   "type": "script",
+   "ou": "app.js:2",
+   "source": "cache mémoire"
+  },
+  {
+   "passage": 2,
+   "debug": true,
+   "chargement": "retour par navigation, même onglet",
+   "cas": "yield-load",
+   "type": "script",
+   "ou": "app.js:2",
+   "source": "cache mémoire"
+  },
+  {
+   "passage": 2,
+   "debug": true,
+   "chargement": "nouvel onglet",
+   "cas": "direct",
+   "type": "script",
+   "ou": "app.js:2",
+   "source": "cache disque"
+  },
+  {
+   "passage": 2,
+   "debug": true,
+   "chargement": "nouvel onglet",
+   "cas": "promesse-setTimeout",
+   "type": "script",
+   "ou": "app.js:2",
+   "source": "cache disque"
+  },
+  {
+   "passage": 2,
+   "debug": true,
+   "chargement": "nouvel onglet",
+   "cas": "ecouteur-load",
+   "type": "script",
+   "ou": "app.js:2",
+   "source": "cache disque"
+  },
+  {
+   "passage": 2,
+   "debug": true,
+   "chargement": "nouvel onglet",
+   "cas": "yield-premier-niveau",
+   "type": "parser",
+   "ou": "document:5",
+   "source": "cache disque"
+  },
+  {
+   "passage": 2,
+   "debug": true,
+   "chargement": "nouvel onglet",
+   "cas": "yield-domcontentloaded",
+   "type": "parser",
+   "ou": "document:6",
+   "source": "cache disque"
+  },
+  {
+   "passage": 2,
+   "debug": true,
+   "chargement": "nouvel onglet",
+   "cas": "yield-load",
+   "type": "other",
+   "ou": "",
+   "source": "cache disque"
+  },
+  {
+   "passage": 2,
+   "debug": true,
+   "chargement": "rechargement, cache désactivé",
+   "cas": "direct",
+   "type": "script",
+   "ou": "app.js:2",
+   "source": "réseau"
+  },
+  {
+   "passage": 2,
+   "debug": true,
+   "chargement": "rechargement, cache désactivé",
+   "cas": "promesse-setTimeout",
+   "type": "script",
+   "ou": "app.js:2",
+   "source": "réseau"
+  },
+  {
+   "passage": 2,
+   "debug": true,
+   "chargement": "rechargement, cache désactivé",
+   "cas": "ecouteur-load",
+   "type": "script",
+   "ou": "app.js:2",
+   "source": "réseau"
+  },
+  {
+   "passage": 2,
+   "debug": true,
+   "chargement": "rechargement, cache désactivé",
+   "cas": "yield-premier-niveau",
+   "type": "parser",
+   "ou": "document:5",
+   "source": "réseau"
+  },
+  {
+   "passage": 2,
+   "debug": true,
+   "chargement": "rechargement, cache désactivé",
+   "cas": "yield-domcontentloaded",
+   "type": "parser",
+   "ou": "document:6",
+   "source": "réseau"
+  },
+  {
+   "passage": 2,
+   "debug": true,
+   "chargement": "rechargement, cache désactivé",
+   "cas": "yield-load",
+   "type": "other",
+   "ou": "",
+   "source": "réseau"
+  },
+  {
+   "passage": 2,
+   "debug": false,
+   "chargement": "premier chargement",
+   "cas": "direct",
+   "type": "parser",
+   "ou": "document:5",
+   "source": "réseau"
+  },
+  {
+   "passage": 2,
+   "debug": false,
+   "chargement": "premier chargement",
+   "cas": "promesse-setTimeout",
+   "type": "parser",
+   "ou": "document:5",
+   "source": "réseau"
+  },
+  {
+   "passage": 2,
+   "debug": false,
+   "chargement": "premier chargement",
+   "cas": "ecouteur-load",
+   "type": "other",
+   "ou": "",
+   "source": "réseau"
+  },
+  {
+   "passage": 2,
+   "debug": false,
+   "chargement": "premier chargement",
+   "cas": "yield-premier-niveau",
+   "type": "parser",
+   "ou": "document:5",
+   "source": "réseau"
+  },
+  {
+   "passage": 2,
+   "debug": false,
+   "chargement": "premier chargement",
+   "cas": "yield-domcontentloaded",
+   "type": "parser",
+   "ou": "document:6",
+   "source": "réseau"
+  },
+  {
+   "passage": 2,
+   "debug": false,
+   "chargement": "premier chargement",
+   "cas": "yield-load",
+   "type": "other",
+   "ou": "",
+   "source": "réseau"
+  },
+  {
+   "passage": 2,
+   "debug": false,
+   "chargement": "rechargement du même onglet",
+   "cas": "direct",
+   "type": "script",
+   "ou": "app.js:2",
+   "source": "cache mémoire"
+  },
+  {
+   "passage": 2,
+   "debug": false,
+   "chargement": "rechargement du même onglet",
+   "cas": "promesse-setTimeout",
+   "type": "script",
+   "ou": "app.js:2",
+   "source": "cache mémoire"
+  },
+  {
+   "passage": 2,
+   "debug": false,
+   "chargement": "rechargement du même onglet",
+   "cas": "ecouteur-load",
+   "type": "script",
+   "ou": "app.js:2",
+   "source": "cache mémoire"
+  },
+  {
+   "passage": 2,
+   "debug": false,
+   "chargement": "rechargement du même onglet",
+   "cas": "yield-premier-niveau",
+   "type": "script",
+   "ou": "app.js:2",
+   "source": "cache mémoire"
+  },
+  {
+   "passage": 2,
+   "debug": false,
+   "chargement": "rechargement du même onglet",
+   "cas": "yield-domcontentloaded",
+   "type": "script",
+   "ou": "app.js:2",
+   "source": "cache mémoire"
+  },
+  {
+   "passage": 2,
+   "debug": false,
+   "chargement": "rechargement du même onglet",
+   "cas": "yield-load",
+   "type": "script",
+   "ou": "app.js:2",
+   "source": "cache mémoire"
+  },
+  {
+   "passage": 2,
+   "debug": false,
+   "chargement": "retour par navigation, même onglet",
+   "cas": "direct",
+   "type": "script",
+   "ou": "app.js:2",
+   "source": "cache mémoire"
+  },
+  {
+   "passage": 2,
+   "debug": false,
+   "chargement": "retour par navigation, même onglet",
+   "cas": "promesse-setTimeout",
+   "type": "script",
+   "ou": "app.js:2",
+   "source": "cache mémoire"
+  },
+  {
+   "passage": 2,
+   "debug": false,
+   "chargement": "retour par navigation, même onglet",
+   "cas": "ecouteur-load",
+   "type": "script",
+   "ou": "app.js:2",
+   "source": "cache mémoire"
+  },
+  {
+   "passage": 2,
+   "debug": false,
+   "chargement": "retour par navigation, même onglet",
+   "cas": "yield-premier-niveau",
+   "type": "script",
+   "ou": "app.js:2",
+   "source": "cache mémoire"
+  },
+  {
+   "passage": 2,
+   "debug": false,
+   "chargement": "retour par navigation, même onglet",
+   "cas": "yield-domcontentloaded",
+   "type": "script",
+   "ou": "app.js:2",
+   "source": "cache mémoire"
+  },
+  {
+   "passage": 2,
+   "debug": false,
+   "chargement": "retour par navigation, même onglet",
+   "cas": "yield-load",
+   "type": "script",
+   "ou": "app.js:2",
+   "source": "cache mémoire"
+  },
+  {
+   "passage": 2,
+   "debug": false,
+   "chargement": "nouvel onglet",
+   "cas": "direct",
+   "type": "parser",
+   "ou": "document:5",
+   "source": "cache disque"
+  },
+  {
+   "passage": 2,
+   "debug": false,
+   "chargement": "nouvel onglet",
+   "cas": "promesse-setTimeout",
+   "type": "parser",
+   "ou": "document:5",
+   "source": "cache disque"
+  },
+  {
+   "passage": 2,
+   "debug": false,
+   "chargement": "nouvel onglet",
+   "cas": "ecouteur-load",
+   "type": "other",
+   "ou": "",
+   "source": "cache disque"
+  },
+  {
+   "passage": 2,
+   "debug": false,
+   "chargement": "nouvel onglet",
+   "cas": "yield-premier-niveau",
+   "type": "parser",
+   "ou": "document:5",
+   "source": "cache disque"
+  },
+  {
+   "passage": 2,
+   "debug": false,
+   "chargement": "nouvel onglet",
+   "cas": "yield-domcontentloaded",
+   "type": "parser",
+   "ou": "document:6",
+   "source": "cache disque"
+  },
+  {
+   "passage": 2,
+   "debug": false,
+   "chargement": "nouvel onglet",
+   "cas": "yield-load",
+   "type": "other",
+   "ou": "",
+   "source": "cache disque"
+  },
+  {
+   "passage": 2,
+   "debug": false,
+   "chargement": "rechargement, cache désactivé",
+   "cas": "direct",
+   "type": "parser",
+   "ou": "document:5",
+   "source": "réseau"
+  },
+  {
+   "passage": 2,
+   "debug": false,
+   "chargement": "rechargement, cache désactivé",
+   "cas": "promesse-setTimeout",
+   "type": "parser",
+   "ou": "document:5",
+   "source": "réseau"
+  },
+  {
+   "passage": 2,
+   "debug": false,
+   "chargement": "rechargement, cache désactivé",
+   "cas": "ecouteur-load",
+   "type": "other",
+   "ou": "",
+   "source": "réseau"
+  },
+  {
+   "passage": 2,
+   "debug": false,
+   "chargement": "rechargement, cache désactivé",
+   "cas": "yield-premier-niveau",
+   "type": "parser",
+   "ou": "document:5",
+   "source": "réseau"
+  },
+  {
+   "passage": 2,
+   "debug": false,
+   "chargement": "rechargement, cache désactivé",
+   "cas": "yield-domcontentloaded",
+   "type": "parser",
+   "ou": "document:6",
+   "source": "réseau"
+  },
+  {
+   "passage": 2,
+   "debug": false,
+   "chargement": "rechargement, cache désactivé",
+   "cas": "yield-load",
+   "type": "other",
+   "ou": "",
+   "source": "réseau"
+  },
+  {
+   "passage": 3,
+   "debug": true,
+   "chargement": "premier chargement",
+   "cas": "direct",
+   "type": "script",
+   "ou": "app.js:2",
+   "source": "réseau"
+  },
+  {
+   "passage": 3,
+   "debug": true,
+   "chargement": "premier chargement",
+   "cas": "promesse-setTimeout",
+   "type": "script",
+   "ou": "app.js:2",
+   "source": "réseau"
+  },
+  {
+   "passage": 3,
+   "debug": true,
+   "chargement": "premier chargement",
+   "cas": "ecouteur-load",
+   "type": "script",
+   "ou": "app.js:2",
+   "source": "réseau"
+  },
+  {
+   "passage": 3,
+   "debug": true,
+   "chargement": "premier chargement",
+   "cas": "yield-premier-niveau",
+   "type": "parser",
+   "ou": "document:5",
+   "source": "réseau"
+  },
+  {
+   "passage": 3,
+   "debug": true,
+   "chargement": "premier chargement",
+   "cas": "yield-domcontentloaded",
+   "type": "parser",
+   "ou": "document:6",
+   "source": "réseau"
+  },
+  {
+   "passage": 3,
+   "debug": true,
+   "chargement": "premier chargement",
+   "cas": "yield-load",
+   "type": "other",
+   "ou": "",
+   "source": "réseau"
+  },
+  {
+   "passage": 3,
+   "debug": true,
+   "chargement": "rechargement du même onglet",
+   "cas": "direct",
+   "type": "script",
+   "ou": "app.js:2",
+   "source": "cache mémoire"
+  },
+  {
+   "passage": 3,
+   "debug": true,
+   "chargement": "rechargement du même onglet",
+   "cas": "promesse-setTimeout",
+   "type": "script",
+   "ou": "app.js:2",
+   "source": "cache mémoire"
+  },
+  {
+   "passage": 3,
+   "debug": true,
+   "chargement": "rechargement du même onglet",
+   "cas": "ecouteur-load",
+   "type": "script",
+   "ou": "app.js:2",
+   "source": "cache mémoire"
+  },
+  {
+   "passage": 3,
+   "debug": true,
+   "chargement": "rechargement du même onglet",
+   "cas": "yield-premier-niveau",
+   "type": "script",
+   "ou": "app.js:2",
+   "source": "cache mémoire"
+  },
+  {
+   "passage": 3,
+   "debug": true,
+   "chargement": "rechargement du même onglet",
+   "cas": "yield-domcontentloaded",
+   "type": "script",
+   "ou": "app.js:2",
+   "source": "cache mémoire"
+  },
+  {
+   "passage": 3,
+   "debug": true,
+   "chargement": "rechargement du même onglet",
+   "cas": "yield-load",
+   "type": "script",
+   "ou": "app.js:2",
+   "source": "cache mémoire"
+  },
+  {
+   "passage": 3,
+   "debug": true,
+   "chargement": "retour par navigation, même onglet",
+   "cas": "direct",
+   "type": "script",
+   "ou": "app.js:2",
+   "source": "cache mémoire"
+  },
+  {
+   "passage": 3,
+   "debug": true,
+   "chargement": "retour par navigation, même onglet",
+   "cas": "promesse-setTimeout",
+   "type": "script",
+   "ou": "app.js:2",
+   "source": "cache mémoire"
+  },
+  {
+   "passage": 3,
+   "debug": true,
+   "chargement": "retour par navigation, même onglet",
+   "cas": "ecouteur-load",
+   "type": "script",
+   "ou": "app.js:2",
+   "source": "cache mémoire"
+  },
+  {
+   "passage": 3,
+   "debug": true,
+   "chargement": "retour par navigation, même onglet",
+   "cas": "yield-premier-niveau",
+   "type": "script",
+   "ou": "app.js:2",
+   "source": "cache mémoire"
+  },
+  {
+   "passage": 3,
+   "debug": true,
+   "chargement": "retour par navigation, même onglet",
+   "cas": "yield-domcontentloaded",
+   "type": "script",
+   "ou": "app.js:2",
+   "source": "cache mémoire"
+  },
+  {
+   "passage": 3,
+   "debug": true,
+   "chargement": "retour par navigation, même onglet",
+   "cas": "yield-load",
+   "type": "script",
+   "ou": "app.js:2",
+   "source": "cache mémoire"
+  },
+  {
+   "passage": 3,
+   "debug": true,
+   "chargement": "nouvel onglet",
+   "cas": "direct",
+   "type": "script",
+   "ou": "app.js:2",
+   "source": "cache disque"
+  },
+  {
+   "passage": 3,
+   "debug": true,
+   "chargement": "nouvel onglet",
+   "cas": "promesse-setTimeout",
+   "type": "script",
+   "ou": "app.js:2",
+   "source": "cache disque"
+  },
+  {
+   "passage": 3,
+   "debug": true,
+   "chargement": "nouvel onglet",
+   "cas": "ecouteur-load",
+   "type": "script",
+   "ou": "app.js:2",
+   "source": "cache disque"
+  },
+  {
+   "passage": 3,
+   "debug": true,
+   "chargement": "nouvel onglet",
+   "cas": "yield-premier-niveau",
+   "type": "parser",
+   "ou": "document:5",
+   "source": "cache disque"
+  },
+  {
+   "passage": 3,
+   "debug": true,
+   "chargement": "nouvel onglet",
+   "cas": "yield-domcontentloaded",
+   "type": "parser",
+   "ou": "document:6",
+   "source": "cache disque"
+  },
+  {
+   "passage": 3,
+   "debug": true,
+   "chargement": "nouvel onglet",
+   "cas": "yield-load",
+   "type": "other",
+   "ou": "",
+   "source": "cache disque"
+  },
+  {
+   "passage": 3,
+   "debug": true,
+   "chargement": "rechargement, cache désactivé",
+   "cas": "direct",
+   "type": "script",
+   "ou": "app.js:2",
+   "source": "réseau"
+  },
+  {
+   "passage": 3,
+   "debug": true,
+   "chargement": "rechargement, cache désactivé",
+   "cas": "promesse-setTimeout",
+   "type": "script",
+   "ou": "app.js:2",
+   "source": "réseau"
+  },
+  {
+   "passage": 3,
+   "debug": true,
+   "chargement": "rechargement, cache désactivé",
+   "cas": "ecouteur-load",
+   "type": "script",
+   "ou": "app.js:2",
+   "source": "réseau"
+  },
+  {
+   "passage": 3,
+   "debug": true,
+   "chargement": "rechargement, cache désactivé",
+   "cas": "yield-premier-niveau",
+   "type": "parser",
+   "ou": "document:5",
+   "source": "réseau"
+  },
+  {
+   "passage": 3,
+   "debug": true,
+   "chargement": "rechargement, cache désactivé",
+   "cas": "yield-domcontentloaded",
+   "type": "parser",
+   "ou": "document:6",
+   "source": "réseau"
+  },
+  {
+   "passage": 3,
+   "debug": true,
+   "chargement": "rechargement, cache désactivé",
+   "cas": "yield-load",
+   "type": "other",
+   "ou": "",
+   "source": "réseau"
+  },
+  {
+   "passage": 3,
+   "debug": false,
+   "chargement": "premier chargement",
+   "cas": "direct",
+   "type": "parser",
+   "ou": "document:5",
+   "source": "réseau"
+  },
+  {
+   "passage": 3,
+   "debug": false,
+   "chargement": "premier chargement",
+   "cas": "promesse-setTimeout",
+   "type": "parser",
+   "ou": "document:5",
+   "source": "réseau"
+  },
+  {
+   "passage": 3,
+   "debug": false,
+   "chargement": "premier chargement",
+   "cas": "ecouteur-load",
+   "type": "other",
+   "ou": "",
+   "source": "réseau"
+  },
+  {
+   "passage": 3,
+   "debug": false,
+   "chargement": "premier chargement",
+   "cas": "yield-premier-niveau",
+   "type": "parser",
+   "ou": "document:5",
+   "source": "réseau"
+  },
+  {
+   "passage": 3,
+   "debug": false,
+   "chargement": "premier chargement",
+   "cas": "yield-domcontentloaded",
+   "type": "parser",
+   "ou": "document:6",
+   "source": "réseau"
+  },
+  {
+   "passage": 3,
+   "debug": false,
+   "chargement": "premier chargement",
+   "cas": "yield-load",
+   "type": "other",
+   "ou": "",
+   "source": "réseau"
+  },
+  {
+   "passage": 3,
+   "debug": false,
+   "chargement": "rechargement du même onglet",
+   "cas": "direct",
+   "type": "script",
+   "ou": "app.js:2",
+   "source": "cache mémoire"
+  },
+  {
+   "passage": 3,
+   "debug": false,
+   "chargement": "rechargement du même onglet",
+   "cas": "promesse-setTimeout",
+   "type": "script",
+   "ou": "app.js:2",
+   "source": "cache mémoire"
+  },
+  {
+   "passage": 3,
+   "debug": false,
+   "chargement": "rechargement du même onglet",
+   "cas": "ecouteur-load",
+   "type": "script",
+   "ou": "app.js:2",
+   "source": "cache mémoire"
+  },
+  {
+   "passage": 3,
+   "debug": false,
+   "chargement": "rechargement du même onglet",
+   "cas": "yield-premier-niveau",
+   "type": "script",
+   "ou": "app.js:2",
+   "source": "cache mémoire"
+  },
+  {
+   "passage": 3,
+   "debug": false,
+   "chargement": "rechargement du même onglet",
+   "cas": "yield-domcontentloaded",
+   "type": "script",
+   "ou": "app.js:2",
+   "source": "cache mémoire"
+  },
+  {
+   "passage": 3,
+   "debug": false,
+   "chargement": "rechargement du même onglet",
+   "cas": "yield-load",
+   "type": "script",
+   "ou": "app.js:2",
+   "source": "cache mémoire"
+  },
+  {
+   "passage": 3,
+   "debug": false,
+   "chargement": "retour par navigation, même onglet",
+   "cas": "direct",
+   "type": "script",
+   "ou": "app.js:2",
+   "source": "cache mémoire"
+  },
+  {
+   "passage": 3,
+   "debug": false,
+   "chargement": "retour par navigation, même onglet",
+   "cas": "promesse-setTimeout",
+   "type": "script",
+   "ou": "app.js:2",
+   "source": "cache mémoire"
+  },
+  {
+   "passage": 3,
+   "debug": false,
+   "chargement": "retour par navigation, même onglet",
+   "cas": "ecouteur-load",
+   "type": "script",
+   "ou": "app.js:2",
+   "source": "cache mémoire"
+  },
+  {
+   "passage": 3,
+   "debug": false,
+   "chargement": "retour par navigation, même onglet",
+   "cas": "yield-premier-niveau",
+   "type": "script",
+   "ou": "app.js:2",
+   "source": "cache mémoire"
+  },
+  {
+   "passage": 3,
+   "debug": false,
+   "chargement": "retour par navigation, même onglet",
+   "cas": "yield-domcontentloaded",
+   "type": "script",
+   "ou": "app.js:2",
+   "source": "cache mémoire"
+  },
+  {
+   "passage": 3,
+   "debug": false,
+   "chargement": "retour par navigation, même onglet",
+   "cas": "yield-load",
+   "type": "script",
+   "ou": "app.js:2",
+   "source": "cache mémoire"
+  },
+  {
+   "passage": 3,
+   "debug": false,
+   "chargement": "nouvel onglet",
+   "cas": "direct",
+   "type": "parser",
+   "ou": "document:5",
+   "source": "cache disque"
+  },
+  {
+   "passage": 3,
+   "debug": false,
+   "chargement": "nouvel onglet",
+   "cas": "promesse-setTimeout",
+   "type": "parser",
+   "ou": "document:5",
+   "source": "cache disque"
+  },
+  {
+   "passage": 3,
+   "debug": false,
+   "chargement": "nouvel onglet",
+   "cas": "ecouteur-load",
+   "type": "other",
+   "ou": "",
+   "source": "cache disque"
+  },
+  {
+   "passage": 3,
+   "debug": false,
+   "chargement": "nouvel onglet",
+   "cas": "yield-premier-niveau",
+   "type": "parser",
+   "ou": "document:5",
+   "source": "cache disque"
+  },
+  {
+   "passage": 3,
+   "debug": false,
+   "chargement": "nouvel onglet",
+   "cas": "yield-domcontentloaded",
+   "type": "parser",
+   "ou": "document:6",
+   "source": "cache disque"
+  },
+  {
+   "passage": 3,
+   "debug": false,
+   "chargement": "nouvel onglet",
+   "cas": "yield-load",
+   "type": "other",
+   "ou": "",
+   "source": "cache disque"
+  },
+  {
+   "passage": 3,
+   "debug": false,
+   "chargement": "rechargement, cache désactivé",
+   "cas": "direct",
+   "type": "parser",
+   "ou": "document:5",
+   "source": "réseau"
+  },
+  {
+   "passage": 3,
+   "debug": false,
+   "chargement": "rechargement, cache désactivé",
+   "cas": "promesse-setTimeout",
+   "type": "parser",
+   "ou": "document:5",
+   "source": "réseau"
+  },
+  {
+   "passage": 3,
+   "debug": false,
+   "chargement": "rechargement, cache désactivé",
+   "cas": "ecouteur-load",
+   "type": "other",
+   "ou": "",
+   "source": "réseau"
+  },
+  {
+   "passage": 3,
+   "debug": false,
+   "chargement": "rechargement, cache désactivé",
+   "cas": "yield-premier-niveau",
+   "type": "parser",
+   "ou": "document:5",
+   "source": "réseau"
+  },
+  {
+   "passage": 3,
+   "debug": false,
+   "chargement": "rechargement, cache désactivé",
+   "cas": "yield-domcontentloaded",
+   "type": "parser",
+   "ou": "document:6",
+   "source": "réseau"
+  },
+  {
+   "passage": 3,
+   "debug": false,
+   "chargement": "rechargement, cache désactivé",
+   "cas": "yield-load",
+   "type": "other",
+   "ou": "",
+   "source": "réseau"
+  },
+  {
+   "passage": 4,
+   "debug": true,
+   "chargement": "premier chargement",
+   "cas": "direct",
+   "type": "script",
+   "ou": "app.js:2",
+   "source": "réseau"
+  },
+  {
+   "passage": 4,
+   "debug": true,
+   "chargement": "premier chargement",
+   "cas": "promesse-setTimeout",
+   "type": "script",
+   "ou": "app.js:2",
+   "source": "réseau"
+  },
+  {
+   "passage": 4,
+   "debug": true,
+   "chargement": "premier chargement",
+   "cas": "ecouteur-load",
+   "type": "script",
+   "ou": "app.js:2",
+   "source": "réseau"
+  },
+  {
+   "passage": 4,
+   "debug": true,
+   "chargement": "premier chargement",
+   "cas": "yield-premier-niveau",
+   "type": "parser",
+   "ou": "document:5",
+   "source": "réseau"
+  },
+  {
+   "passage": 4,
+   "debug": true,
+   "chargement": "premier chargement",
+   "cas": "yield-domcontentloaded",
+   "type": "parser",
+   "ou": "document:6",
+   "source": "réseau"
+  },
+  {
+   "passage": 4,
+   "debug": true,
+   "chargement": "premier chargement",
+   "cas": "yield-load",
+   "type": "other",
+   "ou": "",
+   "source": "réseau"
+  },
+  {
+   "passage": 4,
+   "debug": true,
+   "chargement": "rechargement du même onglet",
+   "cas": "direct",
+   "type": "script",
+   "ou": "app.js:2",
+   "source": "cache mémoire"
+  },
+  {
+   "passage": 4,
+   "debug": true,
+   "chargement": "rechargement du même onglet",
+   "cas": "promesse-setTimeout",
+   "type": "script",
+   "ou": "app.js:2",
+   "source": "cache mémoire"
+  },
+  {
+   "passage": 4,
+   "debug": true,
+   "chargement": "rechargement du même onglet",
+   "cas": "ecouteur-load",
+   "type": "script",
+   "ou": "app.js:2",
+   "source": "cache mémoire"
+  },
+  {
+   "passage": 4,
+   "debug": true,
+   "chargement": "rechargement du même onglet",
+   "cas": "yield-premier-niveau",
+   "type": "script",
+   "ou": "app.js:2",
+   "source": "cache mémoire"
+  },
+  {
+   "passage": 4,
+   "debug": true,
+   "chargement": "rechargement du même onglet",
+   "cas": "yield-domcontentloaded",
+   "type": "script",
+   "ou": "app.js:2",
+   "source": "cache mémoire"
+  },
+  {
+   "passage": 4,
+   "debug": true,
+   "chargement": "rechargement du même onglet",
+   "cas": "yield-load",
+   "type": "script",
+   "ou": "app.js:2",
+   "source": "cache mémoire"
+  },
+  {
+   "passage": 4,
+   "debug": true,
+   "chargement": "retour par navigation, même onglet",
+   "cas": "direct",
+   "type": "script",
+   "ou": "app.js:2",
+   "source": "cache mémoire"
+  },
+  {
+   "passage": 4,
+   "debug": true,
+   "chargement": "retour par navigation, même onglet",
+   "cas": "promesse-setTimeout",
+   "type": "script",
+   "ou": "app.js:2",
+   "source": "cache mémoire"
+  },
+  {
+   "passage": 4,
+   "debug": true,
+   "chargement": "retour par navigation, même onglet",
+   "cas": "ecouteur-load",
+   "type": "script",
+   "ou": "app.js:2",
+   "source": "cache mémoire"
+  },
+  {
+   "passage": 4,
+   "debug": true,
+   "chargement": "retour par navigation, même onglet",
+   "cas": "yield-premier-niveau",
+   "type": "script",
+   "ou": "app.js:2",
+   "source": "cache mémoire"
+  },
+  {
+   "passage": 4,
+   "debug": true,
+   "chargement": "retour par navigation, même onglet",
+   "cas": "yield-domcontentloaded",
+   "type": "script",
+   "ou": "app.js:2",
+   "source": "cache mémoire"
+  },
+  {
+   "passage": 4,
+   "debug": true,
+   "chargement": "retour par navigation, même onglet",
+   "cas": "yield-load",
+   "type": "script",
+   "ou": "app.js:2",
+   "source": "cache mémoire"
+  },
+  {
+   "passage": 4,
+   "debug": true,
+   "chargement": "nouvel onglet",
+   "cas": "direct",
+   "type": "script",
+   "ou": "app.js:2",
+   "source": "cache disque"
+  },
+  {
+   "passage": 4,
+   "debug": true,
+   "chargement": "nouvel onglet",
+   "cas": "promesse-setTimeout",
+   "type": "script",
+   "ou": "app.js:2",
+   "source": "cache disque"
+  },
+  {
+   "passage": 4,
+   "debug": true,
+   "chargement": "nouvel onglet",
+   "cas": "ecouteur-load",
+   "type": "script",
+   "ou": "app.js:2",
+   "source": "cache disque"
+  },
+  {
+   "passage": 4,
+   "debug": true,
+   "chargement": "nouvel onglet",
+   "cas": "yield-premier-niveau",
+   "type": "parser",
+   "ou": "document:5",
+   "source": "cache disque"
+  },
+  {
+   "passage": 4,
+   "debug": true,
+   "chargement": "nouvel onglet",
+   "cas": "yield-domcontentloaded",
+   "type": "parser",
+   "ou": "document:6",
+   "source": "cache disque"
+  },
+  {
+   "passage": 4,
+   "debug": true,
+   "chargement": "nouvel onglet",
+   "cas": "yield-load",
+   "type": "other",
+   "ou": "",
+   "source": "cache disque"
+  },
+  {
+   "passage": 4,
+   "debug": true,
+   "chargement": "rechargement, cache désactivé",
+   "cas": "direct",
+   "type": "script",
+   "ou": "app.js:2",
+   "source": "réseau"
+  },
+  {
+   "passage": 4,
+   "debug": true,
+   "chargement": "rechargement, cache désactivé",
+   "cas": "promesse-setTimeout",
+   "type": "script",
+   "ou": "app.js:2",
+   "source": "réseau"
+  },
+  {
+   "passage": 4,
+   "debug": true,
+   "chargement": "rechargement, cache désactivé",
+   "cas": "ecouteur-load",
+   "type": "script",
+   "ou": "app.js:2",
+   "source": "réseau"
+  },
+  {
+   "passage": 4,
+   "debug": true,
+   "chargement": "rechargement, cache désactivé",
+   "cas": "yield-premier-niveau",
+   "type": "parser",
+   "ou": "document:5",
+   "source": "réseau"
+  },
+  {
+   "passage": 4,
+   "debug": true,
+   "chargement": "rechargement, cache désactivé",
+   "cas": "yield-domcontentloaded",
+   "type": "parser",
+   "ou": "document:6",
+   "source": "réseau"
+  },
+  {
+   "passage": 4,
+   "debug": true,
+   "chargement": "rechargement, cache désactivé",
+   "cas": "yield-load",
+   "type": "other",
+   "ou": "",
+   "source": "réseau"
+  },
+  {
+   "passage": 4,
+   "debug": false,
+   "chargement": "premier chargement",
+   "cas": "direct",
+   "type": "parser",
+   "ou": "document:5",
+   "source": "réseau"
+  },
+  {
+   "passage": 4,
+   "debug": false,
+   "chargement": "premier chargement",
+   "cas": "promesse-setTimeout",
+   "type": "parser",
+   "ou": "document:5",
+   "source": "réseau"
+  },
+  {
+   "passage": 4,
+   "debug": false,
+   "chargement": "premier chargement",
+   "cas": "ecouteur-load",
+   "type": "other",
+   "ou": "",
+   "source": "réseau"
+  },
+  {
+   "passage": 4,
+   "debug": false,
+   "chargement": "premier chargement",
+   "cas": "yield-premier-niveau",
+   "type": "parser",
+   "ou": "document:5",
+   "source": "réseau"
+  },
+  {
+   "passage": 4,
+   "debug": false,
+   "chargement": "premier chargement",
+   "cas": "yield-domcontentloaded",
+   "type": "parser",
+   "ou": "document:6",
+   "source": "réseau"
+  },
+  {
+   "passage": 4,
+   "debug": false,
+   "chargement": "premier chargement",
+   "cas": "yield-load",
+   "type": "other",
+   "ou": "",
+   "source": "réseau"
+  },
+  {
+   "passage": 4,
+   "debug": false,
+   "chargement": "rechargement du même onglet",
+   "cas": "direct",
+   "type": "script",
+   "ou": "app.js:2",
+   "source": "cache mémoire"
+  },
+  {
+   "passage": 4,
+   "debug": false,
+   "chargement": "rechargement du même onglet",
+   "cas": "promesse-setTimeout",
+   "type": "script",
+   "ou": "app.js:2",
+   "source": "cache mémoire"
+  },
+  {
+   "passage": 4,
+   "debug": false,
+   "chargement": "rechargement du même onglet",
+   "cas": "ecouteur-load",
+   "type": "script",
+   "ou": "app.js:2",
+   "source": "cache mémoire"
+  },
+  {
+   "passage": 4,
+   "debug": false,
+   "chargement": "rechargement du même onglet",
+   "cas": "yield-premier-niveau",
+   "type": "script",
+   "ou": "app.js:2",
+   "source": "cache mémoire"
+  },
+  {
+   "passage": 4,
+   "debug": false,
+   "chargement": "rechargement du même onglet",
+   "cas": "yield-domcontentloaded",
+   "type": "script",
+   "ou": "app.js:2",
+   "source": "cache mémoire"
+  },
+  {
+   "passage": 4,
+   "debug": false,
+   "chargement": "rechargement du même onglet",
+   "cas": "yield-load",
+   "type": "script",
+   "ou": "app.js:2",
+   "source": "cache mémoire"
+  },
+  {
+   "passage": 4,
+   "debug": false,
+   "chargement": "retour par navigation, même onglet",
+   "cas": "direct",
+   "type": "script",
+   "ou": "app.js:2",
+   "source": "cache mémoire"
+  },
+  {
+   "passage": 4,
+   "debug": false,
+   "chargement": "retour par navigation, même onglet",
+   "cas": "promesse-setTimeout",
+   "type": "script",
+   "ou": "app.js:2",
+   "source": "cache mémoire"
+  },
+  {
+   "passage": 4,
+   "debug": false,
+   "chargement": "retour par navigation, même onglet",
+   "cas": "ecouteur-load",
+   "type": "script",
+   "ou": "app.js:2",
+   "source": "cache mémoire"
+  },
+  {
+   "passage": 4,
+   "debug": false,
+   "chargement": "retour par navigation, même onglet",
+   "cas": "yield-premier-niveau",
+   "type": "script",
+   "ou": "app.js:2",
+   "source": "cache mémoire"
+  },
+  {
+   "passage": 4,
+   "debug": false,
+   "chargement": "retour par navigation, même onglet",
+   "cas": "yield-domcontentloaded",
+   "type": "script",
+   "ou": "app.js:2",
+   "source": "cache mémoire"
+  },
+  {
+   "passage": 4,
+   "debug": false,
+   "chargement": "retour par navigation, même onglet",
+   "cas": "yield-load",
+   "type": "script",
+   "ou": "app.js:2",
+   "source": "cache mémoire"
+  },
+  {
+   "passage": 4,
+   "debug": false,
+   "chargement": "nouvel onglet",
+   "cas": "direct",
+   "type": "parser",
+   "ou": "document:5",
+   "source": "cache disque"
+  },
+  {
+   "passage": 4,
+   "debug": false,
+   "chargement": "nouvel onglet",
+   "cas": "promesse-setTimeout",
+   "type": "parser",
+   "ou": "document:5",
+   "source": "cache disque"
+  },
+  {
+   "passage": 4,
+   "debug": false,
+   "chargement": "nouvel onglet",
+   "cas": "ecouteur-load",
+   "type": "other",
+   "ou": "",
+   "source": "cache disque"
+  },
+  {
+   "passage": 4,
+   "debug": false,
+   "chargement": "nouvel onglet",
+   "cas": "yield-premier-niveau",
+   "type": "parser",
+   "ou": "document:5",
+   "source": "cache disque"
+  },
+  {
+   "passage": 4,
+   "debug": false,
+   "chargement": "nouvel onglet",
+   "cas": "yield-domcontentloaded",
+   "type": "parser",
+   "ou": "document:6",
+   "source": "cache disque"
+  },
+  {
+   "passage": 4,
+   "debug": false,
+   "chargement": "nouvel onglet",
+   "cas": "yield-load",
+   "type": "other",
+   "ou": "",
+   "source": "cache disque"
+  },
+  {
+   "passage": 4,
+   "debug": false,
+   "chargement": "rechargement, cache désactivé",
+   "cas": "direct",
+   "type": "parser",
+   "ou": "document:5",
+   "source": "réseau"
+  },
+  {
+   "passage": 4,
+   "debug": false,
+   "chargement": "rechargement, cache désactivé",
+   "cas": "promesse-setTimeout",
+   "type": "parser",
+   "ou": "document:5",
+   "source": "réseau"
+  },
+  {
+   "passage": 4,
+   "debug": false,
+   "chargement": "rechargement, cache désactivé",
+   "cas": "ecouteur-load",
+   "type": "other",
+   "ou": "",
+   "source": "réseau"
+  },
+  {
+   "passage": 4,
+   "debug": false,
+   "chargement": "rechargement, cache désactivé",
+   "cas": "yield-premier-niveau",
+   "type": "parser",
+   "ou": "document:5",
+   "source": "réseau"
+  },
+  {
+   "passage": 4,
+   "debug": false,
+   "chargement": "rechargement, cache désactivé",
+   "cas": "yield-domcontentloaded",
+   "type": "parser",
+   "ou": "document:6",
+   "source": "réseau"
+  },
+  {
+   "passage": 4,
+   "debug": false,
+   "chargement": "rechargement, cache désactivé",
+   "cas": "yield-load",
+   "type": "other",
+   "ou": "",
+   "source": "réseau"
+  },
+  {
+   "passage": 5,
+   "debug": true,
+   "chargement": "premier chargement",
+   "cas": "direct",
+   "type": "script",
+   "ou": "app.js:2",
+   "source": "réseau"
+  },
+  {
+   "passage": 5,
+   "debug": true,
+   "chargement": "premier chargement",
+   "cas": "promesse-setTimeout",
+   "type": "script",
+   "ou": "app.js:2",
+   "source": "réseau"
+  },
+  {
+   "passage": 5,
+   "debug": true,
+   "chargement": "premier chargement",
+   "cas": "ecouteur-load",
+   "type": "script",
+   "ou": "app.js:2",
+   "source": "réseau"
+  },
+  {
+   "passage": 5,
+   "debug": true,
+   "chargement": "premier chargement",
+   "cas": "yield-premier-niveau",
+   "type": "parser",
+   "ou": "document:5",
+   "source": "réseau"
+  },
+  {
+   "passage": 5,
+   "debug": true,
+   "chargement": "premier chargement",
+   "cas": "yield-domcontentloaded",
+   "type": "parser",
+   "ou": "document:6",
+   "source": "réseau"
+  },
+  {
+   "passage": 5,
+   "debug": true,
+   "chargement": "premier chargement",
+   "cas": "yield-load",
+   "type": "other",
+   "ou": "",
+   "source": "réseau"
+  },
+  {
+   "passage": 5,
+   "debug": true,
+   "chargement": "rechargement du même onglet",
+   "cas": "direct",
+   "type": "script",
+   "ou": "app.js:2",
+   "source": "cache mémoire"
+  },
+  {
+   "passage": 5,
+   "debug": true,
+   "chargement": "rechargement du même onglet",
+   "cas": "promesse-setTimeout",
+   "type": "script",
+   "ou": "app.js:2",
+   "source": "cache mémoire"
+  },
+  {
+   "passage": 5,
+   "debug": true,
+   "chargement": "rechargement du même onglet",
+   "cas": "ecouteur-load",
+   "type": "script",
+   "ou": "app.js:2",
+   "source": "cache mémoire"
+  },
+  {
+   "passage": 5,
+   "debug": true,
+   "chargement": "rechargement du même onglet",
+   "cas": "yield-premier-niveau",
+   "type": "script",
+   "ou": "app.js:2",
+   "source": "cache mémoire"
+  },
+  {
+   "passage": 5,
+   "debug": true,
+   "chargement": "rechargement du même onglet",
+   "cas": "yield-domcontentloaded",
+   "type": "script",
+   "ou": "app.js:2",
+   "source": "cache mémoire"
+  },
+  {
+   "passage": 5,
+   "debug": true,
+   "chargement": "rechargement du même onglet",
+   "cas": "yield-load",
+   "type": "script",
+   "ou": "app.js:2",
+   "source": "cache mémoire"
+  },
+  {
+   "passage": 5,
+   "debug": true,
+   "chargement": "retour par navigation, même onglet",
+   "cas": "direct",
+   "type": "script",
+   "ou": "app.js:2",
+   "source": "cache mémoire"
+  },
+  {
+   "passage": 5,
+   "debug": true,
+   "chargement": "retour par navigation, même onglet",
+   "cas": "promesse-setTimeout",
+   "type": "script",
+   "ou": "app.js:2",
+   "source": "cache mémoire"
+  },
+  {
+   "passage": 5,
+   "debug": true,
+   "chargement": "retour par navigation, même onglet",
+   "cas": "ecouteur-load",
+   "type": "script",
+   "ou": "app.js:2",
+   "source": "cache mémoire"
+  },
+  {
+   "passage": 5,
+   "debug": true,
+   "chargement": "retour par navigation, même onglet",
+   "cas": "yield-premier-niveau",
+   "type": "script",
+   "ou": "app.js:2",
+   "source": "cache mémoire"
+  },
+  {
+   "passage": 5,
+   "debug": true,
+   "chargement": "retour par navigation, même onglet",
+   "cas": "yield-domcontentloaded",
+   "type": "script",
+   "ou": "app.js:2",
+   "source": "cache mémoire"
+  },
+  {
+   "passage": 5,
+   "debug": true,
+   "chargement": "retour par navigation, même onglet",
+   "cas": "yield-load",
+   "type": "script",
+   "ou": "app.js:2",
+   "source": "cache mémoire"
+  },
+  {
+   "passage": 5,
+   "debug": true,
+   "chargement": "nouvel onglet",
+   "cas": "direct",
+   "type": "script",
+   "ou": "app.js:2",
+   "source": "cache disque"
+  },
+  {
+   "passage": 5,
+   "debug": true,
+   "chargement": "nouvel onglet",
+   "cas": "promesse-setTimeout",
+   "type": "script",
+   "ou": "app.js:2",
+   "source": "cache disque"
+  },
+  {
+   "passage": 5,
+   "debug": true,
+   "chargement": "nouvel onglet",
+   "cas": "ecouteur-load",
+   "type": "script",
+   "ou": "app.js:2",
+   "source": "cache disque"
+  },
+  {
+   "passage": 5,
+   "debug": true,
+   "chargement": "nouvel onglet",
+   "cas": "yield-premier-niveau",
+   "type": "parser",
+   "ou": "document:5",
+   "source": "cache disque"
+  },
+  {
+   "passage": 5,
+   "debug": true,
+   "chargement": "nouvel onglet",
+   "cas": "yield-domcontentloaded",
+   "type": "parser",
+   "ou": "document:6",
+   "source": "cache disque"
+  },
+  {
+   "passage": 5,
+   "debug": true,
+   "chargement": "nouvel onglet",
+   "cas": "yield-load",
+   "type": "other",
+   "ou": "",
+   "source": "cache disque"
+  },
+  {
+   "passage": 5,
+   "debug": true,
+   "chargement": "rechargement, cache désactivé",
+   "cas": "direct",
+   "type": "script",
+   "ou": "app.js:2",
+   "source": "réseau"
+  },
+  {
+   "passage": 5,
+   "debug": true,
+   "chargement": "rechargement, cache désactivé",
+   "cas": "promesse-setTimeout",
+   "type": "script",
+   "ou": "app.js:2",
+   "source": "réseau"
+  },
+  {
+   "passage": 5,
+   "debug": true,
+   "chargement": "rechargement, cache désactivé",
+   "cas": "ecouteur-load",
+   "type": "script",
+   "ou": "app.js:2",
+   "source": "réseau"
+  },
+  {
+   "passage": 5,
+   "debug": true,
+   "chargement": "rechargement, cache désactivé",
+   "cas": "yield-premier-niveau",
+   "type": "parser",
+   "ou": "document:5",
+   "source": "réseau"
+  },
+  {
+   "passage": 5,
+   "debug": true,
+   "chargement": "rechargement, cache désactivé",
+   "cas": "yield-domcontentloaded",
+   "type": "parser",
+   "ou": "document:6",
+   "source": "réseau"
+  },
+  {
+   "passage": 5,
+   "debug": true,
+   "chargement": "rechargement, cache désactivé",
+   "cas": "yield-load",
+   "type": "other",
+   "ou": "",
+   "source": "réseau"
+  },
+  {
+   "passage": 5,
+   "debug": false,
+   "chargement": "premier chargement",
+   "cas": "direct",
+   "type": "parser",
+   "ou": "document:5",
+   "source": "réseau"
+  },
+  {
+   "passage": 5,
+   "debug": false,
+   "chargement": "premier chargement",
+   "cas": "promesse-setTimeout",
+   "type": "parser",
+   "ou": "document:5",
+   "source": "réseau"
+  },
+  {
+   "passage": 5,
+   "debug": false,
+   "chargement": "premier chargement",
+   "cas": "ecouteur-load",
+   "type": "other",
+   "ou": "",
+   "source": "réseau"
+  },
+  {
+   "passage": 5,
+   "debug": false,
+   "chargement": "premier chargement",
+   "cas": "yield-premier-niveau",
+   "type": "parser",
+   "ou": "document:5",
+   "source": "réseau"
+  },
+  {
+   "passage": 5,
+   "debug": false,
+   "chargement": "premier chargement",
+   "cas": "yield-domcontentloaded",
+   "type": "parser",
+   "ou": "document:6",
+   "source": "réseau"
+  },
+  {
+   "passage": 5,
+   "debug": false,
+   "chargement": "premier chargement",
+   "cas": "yield-load",
+   "type": "other",
+   "ou": "",
+   "source": "réseau"
+  },
+  {
+   "passage": 5,
+   "debug": false,
+   "chargement": "rechargement du même onglet",
+   "cas": "direct",
+   "type": "script",
+   "ou": "app.js:2",
+   "source": "cache mémoire"
+  },
+  {
+   "passage": 5,
+   "debug": false,
+   "chargement": "rechargement du même onglet",
+   "cas": "promesse-setTimeout",
+   "type": "script",
+   "ou": "app.js:2",
+   "source": "cache mémoire"
+  },
+  {
+   "passage": 5,
+   "debug": false,
+   "chargement": "rechargement du même onglet",
+   "cas": "ecouteur-load",
+   "type": "script",
+   "ou": "app.js:2",
+   "source": "cache mémoire"
+  },
+  {
+   "passage": 5,
+   "debug": false,
+   "chargement": "rechargement du même onglet",
+   "cas": "yield-premier-niveau",
+   "type": "script",
+   "ou": "app.js:2",
+   "source": "cache mémoire"
+  },
+  {
+   "passage": 5,
+   "debug": false,
+   "chargement": "rechargement du même onglet",
+   "cas": "yield-domcontentloaded",
+   "type": "script",
+   "ou": "app.js:2",
+   "source": "cache mémoire"
+  },
+  {
+   "passage": 5,
+   "debug": false,
+   "chargement": "rechargement du même onglet",
+   "cas": "yield-load",
+   "type": "script",
+   "ou": "app.js:2",
+   "source": "cache mémoire"
+  },
+  {
+   "passage": 5,
+   "debug": false,
+   "chargement": "retour par navigation, même onglet",
+   "cas": "direct",
+   "type": "script",
+   "ou": "app.js:2",
+   "source": "cache mémoire"
+  },
+  {
+   "passage": 5,
+   "debug": false,
+   "chargement": "retour par navigation, même onglet",
+   "cas": "promesse-setTimeout",
+   "type": "script",
+   "ou": "app.js:2",
+   "source": "cache mémoire"
+  },
+  {
+   "passage": 5,
+   "debug": false,
+   "chargement": "retour par navigation, même onglet",
+   "cas": "ecouteur-load",
+   "type": "script",
+   "ou": "app.js:2",
+   "source": "cache mémoire"
+  },
+  {
+   "passage": 5,
+   "debug": false,
+   "chargement": "retour par navigation, même onglet",
+   "cas": "yield-premier-niveau",
+   "type": "script",
+   "ou": "app.js:2",
+   "source": "cache mémoire"
+  },
+  {
+   "passage": 5,
+   "debug": false,
+   "chargement": "retour par navigation, même onglet",
+   "cas": "yield-domcontentloaded",
+   "type": "script",
+   "ou": "app.js:2",
+   "source": "cache mémoire"
+  },
+  {
+   "passage": 5,
+   "debug": false,
+   "chargement": "retour par navigation, même onglet",
+   "cas": "yield-load",
+   "type": "script",
+   "ou": "app.js:2",
+   "source": "cache mémoire"
+  },
+  {
+   "passage": 5,
+   "debug": false,
+   "chargement": "nouvel onglet",
+   "cas": "direct",
+   "type": "parser",
+   "ou": "document:5",
+   "source": "cache disque"
+  },
+  {
+   "passage": 5,
+   "debug": false,
+   "chargement": "nouvel onglet",
+   "cas": "promesse-setTimeout",
+   "type": "parser",
+   "ou": "document:5",
+   "source": "cache disque"
+  },
+  {
+   "passage": 5,
+   "debug": false,
+   "chargement": "nouvel onglet",
+   "cas": "ecouteur-load",
+   "type": "other",
+   "ou": "",
+   "source": "cache disque"
+  },
+  {
+   "passage": 5,
+   "debug": false,
+   "chargement": "nouvel onglet",
+   "cas": "yield-premier-niveau",
+   "type": "parser",
+   "ou": "document:5",
+   "source": "cache disque"
+  },
+  {
+   "passage": 5,
+   "debug": false,
+   "chargement": "nouvel onglet",
+   "cas": "yield-domcontentloaded",
+   "type": "parser",
+   "ou": "document:6",
+   "source": "cache disque"
+  },
+  {
+   "passage": 5,
+   "debug": false,
+   "chargement": "nouvel onglet",
+   "cas": "yield-load",
+   "type": "other",
+   "ou": "",
+   "source": "cache disque"
+  },
+  {
+   "passage": 5,
+   "debug": false,
+   "chargement": "rechargement, cache désactivé",
+   "cas": "direct",
+   "type": "parser",
+   "ou": "document:5",
+   "source": "réseau"
+  },
+  {
+   "passage": 5,
+   "debug": false,
+   "chargement": "rechargement, cache désactivé",
+   "cas": "promesse-setTimeout",
+   "type": "parser",
+   "ou": "document:5",
+   "source": "réseau"
+  },
+  {
+   "passage": 5,
+   "debug": false,
+   "chargement": "rechargement, cache désactivé",
+   "cas": "ecouteur-load",
+   "type": "other",
+   "ou": "",
+   "source": "réseau"
+  },
+  {
+   "passage": 5,
+   "debug": false,
+   "chargement": "rechargement, cache désactivé",
+   "cas": "yield-premier-niveau",
+   "type": "parser",
+   "ou": "document:5",
+   "source": "réseau"
+  },
+  {
+   "passage": 5,
+   "debug": false,
+   "chargement": "rechargement, cache désactivé",
+   "cas": "yield-domcontentloaded",
+   "type": "parser",
+   "ou": "document:6",
+   "source": "réseau"
+  },
+  {
+   "passage": 5,
+   "debug": false,
+   "chargement": "rechargement, cache désactivé",
+   "cas": "yield-load",
+   "type": "other",
+   "ou": "",
+   "source": "réseau"
+  }
+ ],
+ "chrome": "159.0.8154.113"
+}

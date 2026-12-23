@@ -1,0 +1,378 @@
+{
+ "date": "2026-12-23T10:12:28.070Z",
+ "passages": 3,
+ "moteurs": {
+  "webkit": "27.2"
+ },
+ "mesures": [
+  {
+   "moteur": "webkit",
+   "passage": 1,
+   "cas": "témoin : cadre ordinaire",
+   "pret": true,
+   "cadresCDP": 1,
+   "journal": [
+    [
+     "focusin",
+     "INPUT#avant"
+    ],
+    [
+     "blur immédiat",
+     "IFRAME#cadre"
+    ],
+    [
+     "blur + 0 ms",
+     "IFRAME#cadre"
+    ],
+    [
+     "focusin",
+     "INPUT#avant"
+    ],
+    [
+     "blur immédiat",
+     "IFRAME#cadre"
+    ],
+    [
+     "blur + 0 ms",
+     "IFRAME#cadre"
+    ]
+   ],
+   "cadres": 1,
+   "enfants": "",
+   "suite": [
+    "IFRAME#cadre",
+    "BODY",
+    "INPUT#avant",
+    "IFRAME#cadre"
+   ]
+  },
+  {
+   "moteur": "webkit",
+   "passage": 1,
+   "cas": "passe toujours, visible",
+   "pret": true,
+   "cadresCDP": 1,
+   "journal": [
+    [
+     "focusin",
+     "INPUT#avant"
+    ],
+    [
+     "blur immédiat",
+     "DIV"
+    ],
+    [
+     "blur + 0 ms",
+     "DIV"
+    ],
+    [
+     "focusin",
+     "INPUT#avant"
+    ],
+    [
+     "blur immédiat",
+     "DIV"
+    ],
+    [
+     "blur + 0 ms",
+     "DIV"
+    ]
+   ],
+   "cadres": 0,
+   "enfants": "DIV, DIV, INPUT",
+   "suite": [
+    "DIV dans #hote",
+    "BODY",
+    "INPUT#avant",
+    "DIV dans #hote"
+   ]
+  },
+  {
+   "moteur": "webkit",
+   "passage": 1,
+   "cas": "défi interactif forcé",
+   "pret": true,
+   "cadresCDP": 1,
+   "journal": [
+    [
+     "focusin",
+     "INPUT#avant"
+    ],
+    [
+     "blur immédiat",
+     "DIV"
+    ],
+    [
+     "blur + 0 ms",
+     "DIV"
+    ],
+    [
+     "focusin",
+     "INPUT#avant"
+    ],
+    [
+     "blur immédiat",
+     "DIV"
+    ],
+    [
+     "blur + 0 ms",
+     "DIV"
+    ]
+   ],
+   "cadres": 0,
+   "enfants": "DIV, DIV, INPUT",
+   "suite": [
+    "DIV dans #hote",
+    "BODY",
+    "INPUT#avant",
+    "DIV dans #hote"
+   ]
+  },
+  {
+   "moteur": "webkit",
+   "passage": 2,
+   "cas": "témoin : cadre ordinaire",
+   "pret": true,
+   "cadresCDP": 1,
+   "journal": [
+    [
+     "focusin",
+     "INPUT#avant"
+    ],
+    [
+     "blur immédiat",
+     "IFRAME#cadre"
+    ],
+    [
+     "blur + 0 ms",
+     "IFRAME#cadre"
+    ],
+    [
+     "focusin",
+     "INPUT#avant"
+    ],
+    [
+     "blur immédiat",
+     "IFRAME#cadre"
+    ],
+    [
+     "blur + 0 ms",
+     "IFRAME#cadre"
+    ]
+   ],
+   "cadres": 1,
+   "enfants": "",
+   "suite": [
+    "IFRAME#cadre",
+    "BODY",
+    "INPUT#avant",
+    "IFRAME#cadre"
+   ]
+  },
+  {
+   "moteur": "webkit",
+   "passage": 2,
+   "cas": "passe toujours, visible",
+   "pret": true,
+   "cadresCDP": 1,
+   "journal": [
+    [
+     "focusin",
+     "INPUT#avant"
+    ],
+    [
+     "blur immédiat",
+     "DIV"
+    ],
+    [
+     "blur + 0 ms",
+     "DIV"
+    ],
+    [
+     "focusin",
+     "INPUT#avant"
+    ],
+    [
+     "blur immédiat",
+     "DIV"
+    ],
+    [
+     "blur + 0 ms",
+     "DIV"
+    ]
+   ],
+   "cadres": 0,
+   "enfants": "DIV, DIV, INPUT",
+   "suite": [
+    "DIV dans #hote",
+    "BODY",
+    "INPUT#avant",
+    "DIV dans #hote"
+   ]
+  },
+  {
+   "moteur": "webkit",
+   "passage": 2,
+   "cas": "défi interactif forcé",
+   "pret": true,
+   "cadresCDP": 1,
+   "journal": [
+    [
+     "focusin",
+     "INPUT#avant"
+    ],
+    [
+     "blur immédiat",
+     "DIV"
+    ],
+    [
+     "blur + 0 ms",
+     "DIV"
+    ],
+    [
+     "focusin",
+     "INPUT#avant"
+    ],
+    [
+     "blur immédiat",
+     "DIV"
+    ],
+    [
+     "blur + 0 ms",
+     "DIV"
+    ]
+   ],
+   "cadres": 0,
+   "enfants": "DIV, DIV, INPUT",
+   "suite": [
+    "DIV dans #hote",
+    "BODY",
+    "INPUT#avant",
+    "DIV dans #hote"
+   ]
+  },
+  {
+   "moteur": "webkit",
+   "passage": 3,
+   "cas": "témoin : cadre ordinaire",
+   "pret": true,
+   "cadresCDP": 1,
+   "journal": [
+    [
+     "focusin",
+     "INPUT#avant"
+    ],
+    [
+     "blur immédiat",
+     "IFRAME#cadre"
+    ],
+    [
+     "blur + 0 ms",
+     "IFRAME#cadre"
+    ],
+    [
+     "focusin",
+     "INPUT#avant"
+    ],
+    [
+     "blur immédiat",
+     "IFRAME#cadre"
+    ],
+    [
+     "blur + 0 ms",
+     "IFRAME#cadre"
+    ]
+   ],
+   "cadres": 1,
+   "enfants": "",
+   "suite": [
+    "IFRAME#cadre",
+    "BODY",
+    "INPUT#avant",
+    "IFRAME#cadre"
+   ]
+  },
+  {
+   "moteur": "webkit",
+   "passage": 3,
+   "cas": "passe toujours, visible",
+   "pret": true,
+   "cadresCDP": 1,
+   "journal": [
+    [
+     "focusin",
+     "INPUT#avant"
+    ],
+    [
+     "blur immédiat",
+     "DIV"
+    ],
+    [
+     "blur + 0 ms",
+     "DIV"
+    ],
+    [
+     "focusin",
+     "INPUT#avant"
+    ],
+    [
+     "blur immédiat",
+     "DIV"
+    ],
+    [
+     "blur + 0 ms",
+     "DIV"
+    ]
+   ],
+   "cadres": 0,
+   "enfants": "DIV, DIV, INPUT",
+   "suite": [
+    "DIV dans #hote",
+    "BODY",
+    "INPUT#avant",
+    "DIV dans #hote"
+   ]
+  },
+  {
+   "moteur": "webkit",
+   "passage": 3,
+   "cas": "défi interactif forcé",
+   "pret": true,
+   "cadresCDP": 1,
+   "journal": [
+    [
+     "focusin",
+     "INPUT#avant"
+    ],
+    [
+     "blur immédiat",
+     "DIV"
+    ],
+    [
+     "blur + 0 ms",
+     "DIV"
+    ],
+    [
+     "focusin",
+     "INPUT#avant"
+    ],
+    [
+     "blur immédiat",
+     "DIV"
+    ],
+    [
+     "blur + 0 ms",
+     "DIV"
+    ]
+   ],
+   "cadres": 0,
+   "enfants": "DIV, DIV, INPUT",
+   "suite": [
+    "DIV dans #hote",
+    "BODY",
+    "INPUT#avant",
+    "DIV dans #hote"
+   ]
+  }
+ ]
+}

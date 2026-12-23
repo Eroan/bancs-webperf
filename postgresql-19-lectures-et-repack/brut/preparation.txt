@@ -1,0 +1,2 @@
+# 19.0 : PostgreSQL 19.0, 10000000 lignes, 1281 MB, sommes de contrôle on, jit off
+# 18.7 : PostgreSQL 18.7, 10000000 lignes, 1281 MB, sommes de contrôle on, jit on
