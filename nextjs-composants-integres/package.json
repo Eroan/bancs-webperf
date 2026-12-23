@@ -1,0 +1,19 @@
+{
+  "name": "banc-nextjs-composants-integres",
+  "version": "1.0.0",
+  "description": "Banc : balisage, préchargements, priorités et requêtes produits par next/image, next/script et le préchargement des liens de next/link (Next.js App Router, avec et sans Partial Prefetching)",
+  "scripts": {
+    "banc": "bash run.sh"
+  },
+  "license": "MIT",
+  "type": "module",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/Eroan/bancs-webperf.git",
+    "directory": "nextjs-composants-integres"
+  },
+  "author": "Eroan Boyer (Agence Web Performance)",
+  "dependencies": {
+    "playwright": "1.65.0"
+  }
+}
