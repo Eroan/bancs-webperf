@@ -67,4 +67,21 @@ Fichier produit par `synthese.py`. nginx version: nginx/1.30.9 ; chrome 159.0.81
 | servi par le domaine du site, `async` dans le `<head>` | 120 | 104 à 276 | 276 | 272 à 292 | 267 | 91 | 231 | 223 à 235 |
 | servi par le domaine du site, `defer` | 264 | 132 à 276 | 280 | 272 à 292 | 267 | 102 | 233 | 213 à 235 |
 
+## Page suivante : premiers affichages retardés par le script sorti du cache
+
+Critère : plus de 50 ms au-delà du plus lent des chargements sans script tiers.
+
+| Place du script | 1,6 Mbit/s et 150 ms | 9 Mbit/s et 60 ms |
+|---|---|---|
+| aucun script tiers | 0 sur 7 | 0 sur 7 |
+| `async` dans le `<head>`, avant la feuille de style | 5 sur 7 | 4 sur 7 |
+| `async` dans le `<head>`, après la feuille | 3 sur 7 | 0 sur 7 |
+| `async fetchpriority="low"` dans le `<head>` | 2 sur 7 | 2 sur 7 |
+| `defer` dans le `<head>` | 0 sur 7 | 3 sur 7 |
+| `async` en fin de `<body>` | 0 sur 7 | 5 sur 7 |
+| inséré après `load` | 0 sur 7 | 0 sur 7 |
+| inséré après `load`, au repos (`requestIdleCallback`) | 0 sur 7 | 0 sur 7 |
+| servi par le domaine du site, `async` dans le `<head>` | 2 sur 7 | 3 sur 7 |
+| servi par le domaine du site, `defer` | 0 sur 7 | 6 sur 7 |
+
 Durées en millisecondes depuis le début de la navigation. « Mesure envoyée » : instant où le script tiers a fini son travail et envoie sa requête.

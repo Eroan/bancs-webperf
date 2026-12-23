@@ -12,5 +12,8 @@ for reseau, lib, page in ((a, b, i) for a, b in (('lent', '1,6 Mbit/s et 150 ms'
     o += ['', f"## {lib}, {'première page' if page == 1 else 'page suivante, script et feuille en cache'}", '', '| Place du script | FCP | min à max | LCP | min à max | `load` | Script reçu | Mesure envoyée | min à max |', '|---|---|---|---|---|---|---|---|---|']
     for v in T['variantes']:
         k = (reseau, page, v); a = v == 'aucun'; o.append(f"| {N[v]} | {f(m(k, 'fcp'))} | {e(k, 'fcp')} | {f(m(k, 'lcp'))} | {e(k, 'lcp')} | {f(m(k, 'load'))} | {'' if a else f(m(k, 'recu'))} | {'' if a else f(m(k, 'envoi'))} | {'' if a else e(k, 'envoi')} |")
+o += ['', '## Page suivante : premiers affichages retardés par le script sorti du cache', '', 'Critère : plus de 50 ms au-delà du plus lent des chargements sans script tiers.', '', '| Place du script | 1,6 Mbit/s et 150 ms | 9 Mbit/s et 60 ms |', '|---|---|---|']
+S = {x: max(r['fcp'] for r in G[x, 2, 'aucun']) + 50 for x in ('lent', 'rapide')}
+for v in T['variantes']: o.append(f'| {N[v]} | ' + ' | '.join(f"{sum(r['fcp'] > S[x] for r in G[x, 2, v])} sur {len(G[x, 2, v])}" for x in S) + ' |')
 o += ['', 'Durées en millisecondes depuis le début de la navigation. « Mesure envoyée » : instant où le script tiers a fini son travail et envoie sa requête.']
 open('RESULTATS.md', 'w').write('\n'.join(o) + '\n'); print('\n'.join(o))
