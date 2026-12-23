@@ -1,0 +1,2 @@
+lent : qdisc netem 8043: root refcnt 11 limit 1000 delay 150ms rate 1600Kbit seed 1269356089700545973
+rapide : qdisc netem 8044: root refcnt 11 limit 1000 delay 60ms rate 9Mbit seed 4893482994426577282

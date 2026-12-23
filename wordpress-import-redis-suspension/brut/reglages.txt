@@ -1,0 +1,1 @@
+qdisc netem 805a: root refcnt 11 limit 20000 delay 500us seed 16972091695658790283

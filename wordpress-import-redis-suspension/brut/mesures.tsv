@@ -1,0 +1,48 @@
+local	sans-redis	0.27	6007	54.5	0	Hello world!	0	redis	Import sans-redis 199	200	redis	Hello world!	0	redis
+local	tout	0.67	6005	54.6	8417	Hello world!	0	redis	Import tout 199	0	redis	-
+local	ajouts+comptes	0.76	6006	54.6	10820	Hello world!	0	redis	Import ajouts+comptes 199	200	redis	-
+local	comptes	0.70	5807	54.6	11222	Hello world!	0	redis	Import comptes 199	200	redis	-
+local	ajouts	0.86	8001	54.7	12815	Hello world!	0	redis	Import ajouts 199	200	redis	-
+local	rien	0.82	7403	54.6	12818	Hello world!	0	redis	Import rien 199	200	redis	-
+local	rien	0.74	7403	54.6	12818	Hello world!	0	redis	Import rien 199	200	redis	-
+local	ajouts	0.88	8001	54.7	12815	Hello world!	0	redis	Import ajouts 199	200	redis	-
+local	comptes	0.65	5807	54.6	11222	Hello world!	0	redis	Import comptes 199	200	redis	-
+local	ajouts+comptes	0.53	6006	54.6	10820	Hello world!	0	redis	Import ajouts+comptes 199	200	redis	-
+local	tout	0.57	6005	54.6	8417	Hello world!	0	redis	Import tout 199	0	redis	-
+local	sans-redis	0.29	6007	54.5	0	Hello world!	0	redis	Import sans-redis 199	200	redis	Hello world!	0	redis
+local	sans-redis	0.27	6007	54.5	0	Hello world!	0	redis	Import sans-redis 199	200	redis	Hello world!	0	redis
+local	tout	0.54	6005	54.6	8417	Hello world!	0	redis	Import tout 199	0	redis	-
+local	ajouts+comptes	0.64	6006	54.6	10820	Hello world!	0	redis	Import ajouts+comptes 199	200	redis	-
+local	comptes	0.70	5807	54.6	11222	Hello world!	0	redis	Import comptes 199	200	redis	-
+local	ajouts	0.87	8001	54.7	12815	Hello world!	0	redis	Import ajouts 199	200	redis	-
+local	rien	0.80	7403	54.6	12818	Hello world!	0	redis	Import rien 199	200	redis	-
+local	rien	0.78	7403	54.6	12818	Hello world!	0	redis	Import rien 199	200	redis	-
+local	ajouts	0.79	8001	54.7	12815	Hello world!	0	redis	Import ajouts 199	200	redis	-
+local	comptes	0.71	5807	54.6	11222	Hello world!	0	redis	Import comptes 199	200	redis	-
+local	ajouts+comptes	0.74	6006	54.6	10820	Hello world!	0	redis	Import ajouts+comptes 199	200	redis	-
+local	tout	0.60	6005	54.6	8417	Hello world!	0	redis	Import tout 199	0	redis	-
+local	sans-redis	0.29	6007	54.5	0	Hello world!	0	redis	Import sans-redis 199	200	redis	Hello world!	0	redis
+distant	sans-redis	0.27	6007	54.5	0	Hello world!	0	redis	Import sans-redis 199	200	redis	Hello world!	0	redis
+distant	tout	10.08	6005	54.6	8417	Hello world!	0	redis	Import tout 199	0	redis	-
+distant	ajouts+comptes	13.01	6006	54.6	10820	Hello world!	0	redis	Import ajouts+comptes 199	200	redis	-
+distant	comptes	12.93	5807	54.6	11222	Hello world!	0	redis	Import comptes 199	200	redis	-
+distant	ajouts	15.03	8001	54.7	12815	Hello world!	0	redis	Import ajouts 199	200	redis	-
+distant	rien	14.95	7403	54.6	12818	Hello world!	0	redis	Import rien 199	200	redis	-
+distant	rien	14.84	7403	54.6	12818	Hello world!	0	redis	Import rien 199	200	redis	-
+distant	ajouts	15.16	8001	54.7	12815	Hello world!	0	redis	Import ajouts 199	200	redis	-
+distant	comptes	13.47	5807	54.6	11222	Hello world!	0	redis	Import comptes 199	200	redis	-
+distant	ajouts+comptes	12.53	6006	54.6	10820	Hello world!	0	redis	Import ajouts+comptes 199	200	redis	-
+distant	tout	10.18	6005	54.6	8417	Hello world!	0	redis	Import tout 199	0	redis	-
+distant	sans-redis	0.28	6007	54.5	0	Hello world!	0	redis	Import sans-redis 199	200	redis	Hello world!	0	redis
+distant	sans-redis	0.27	6007	54.5	0	Hello world!	0	redis	Import sans-redis 199	200	redis	Hello world!	0	redis
+distant	tout	10.29	6005	54.6	8417	Hello world!	0	redis	Import tout 199	0	redis	-
+distant	ajouts+comptes	12.56	6006	54.6	10820	Hello world!	0	redis	Import ajouts+comptes 199	200	redis	-
+distant	comptes	13.14	5807	54.6	11222	Hello world!	0	redis	Import comptes 199	200	redis	-
+distant	ajouts	15.41	8001	54.7	12815	Hello world!	0	redis	Import ajouts 199	200	redis	-
+distant	rien	15.03	7403	54.7	12818	Hello world!	0	redis	Import rien 199	200	redis	-
+distant	rien	14.89	7403	54.7	12818	Hello world!	0	redis	Import rien 199	200	redis	-
+distant	ajouts	15.11	8001	54.7	12815	Hello world!	0	redis	Import ajouts 199	200	redis	-
+distant	comptes	13.14	5807	54.6	11222	Hello world!	0	redis	Import comptes 199	200	redis	-
+distant	ajouts+comptes	13.02	6006	54.6	10820	Hello world!	0	redis	Import ajouts+comptes 199	200	redis	-
+distant	tout	10.11	6005	54.6	8417	Hello world!	0	redis	Import tout 199	0	redis	-
+distant	sans-redis	0.28	6007	54.5	0	Hello world!	0	redis	Import sans-redis 199	200	redis	Hello world!	0	redis

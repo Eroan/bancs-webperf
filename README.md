@@ -198,6 +198,12 @@ qui en tire chaque chiffre.
 | [`wordpress-options-autochargees-reseau/`](wordpress-options-autochargees-reseau/) | Options autochargées de 100 Ko à 10 Mo lues en base ou dans Redis, en local puis par le réseau |
 | [`wordpress-revisions-gros-volume/`](wordpress-revisions-gros-volume/) | 100 000 révisions : effet sur les pages, durée des suppressions, place rendue |
 | [`opcache-revalidation-cout/`](opcache-revalidation-cout/) | Revérification des fichiers par OPcache : appels système et durée d'une page WooCommerce |
+| [`css-bloquant-poids/`](css-bloquant-poids/) | Feuille bloquante de 7 à 200 Ko transmis, avec ou sans CSS critique en ligne : premier affichage et LCP sur deux réseaux |
+| [`images-prioritaires-et-poids/`](images-prioritaires-et-poids/) | Une à cinq images en `fetchpriority="high"`, avant ou après l'image principale ; image principale de 50 à 1 000 Ko : LCP sur deux réseaux |
+| [`dom-taille-profondeur-interaction/`](dom-taille-profondeur-interaction/) | DOM de 400 à 12 000 éléments, profondeur et enfants par parent : coût de six gestes en style, mise en page et durée du clic |
+| [`navigation-prefetch-prerender/`](navigation-prefetch-prerender/) | Navigation au clic sans préparation, avec prefetch, avec prerender, selon l'avance sur le clic et l'attente du serveur |
+| [`woocommerce-commandes-100000/`](woocommerce-commandes-100000/) | WooCommerce à 1 000 et 100 000 commandes : HPOS contre stockage en articles, pages d'administration, espace client, création, place en base |
+| [`wordpress-import-redis-suspension/`](wordpress-import-redis-suspension/) | Import d'articles avec un cache objet Redis local ou distant : suspension des ajouts, des comptages, de l'invalidation, Redis coupé |
 
 ## Principes communs
 
