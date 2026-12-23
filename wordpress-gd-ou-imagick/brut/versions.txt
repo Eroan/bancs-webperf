@@ -1,0 +1,4 @@
+WordPress 7.2
+PHP 8.4.29
+bundled (2.1.0 compatible)
+ImageMagick 7.1.1-43 Q16 aarch64 22550

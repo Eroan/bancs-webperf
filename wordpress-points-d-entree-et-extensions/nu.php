@@ -1,0 +1,1 @@
+<?php header('Content-Type: application/json'); $c = new mysqli(getenv('WORDPRESS_DB_HOST'), 'wp', 'banc', 'wp'); echo json_encode(array('v' => $c->query("SELECT option_value FROM wp_options WHERE option_name = 'banc_valeur'")->fetch_row()[0]));

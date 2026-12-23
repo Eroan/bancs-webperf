@@ -1,0 +1,5 @@
+<?php /* mesure.php <passages> : une requête à la fois, ordre tiré au sort ; « cas, ms, octets, code, vérification » */
+$h = 'http://entree-web'; $cas = array('PHP seul, sans WordPress' => '/nu.php', '`SHORTINIT`' => '/court.php', '`admin-ajax.php`' => '/wp-admin/admin-ajax.php?action=banc', 'REST' => '/index.php?rest_route=/banc/v1/valeur', '`template_redirect`' => '/?banc=1', "page d'accueil" => '/');
+foreach (array('vide', 'crochets', 'options', 'classes') as $g) foreach (array(20, 50, 100) as $n) $cas["ext $g $n"] = "/?ext=$g-$n";
+$c = curl_init(); curl_setopt_array($c, array(CURLOPT_RETURNTRANSFER => true, CURLOPT_HTTPHEADER => array('Host: banc')));
+for ($p = -5; $p < (int) $argv[1]; $p++) { $k = array_keys($cas); shuffle($k); foreach ($k as $n) { curl_setopt($c, CURLOPT_URL, $h . $cas[$n]); $b = curl_exec($c); if ($p >= 0) printf("%s\t%.3f\t%d\t%d\t%d\n", $n, curl_getinfo($c, CURLINFO_STARTTRANSFER_TIME) * 1000, strlen($b), curl_getinfo($c, CURLINFO_RESPONSE_CODE), strpos($b, '"v":"quarante-deux"') !== false); } }

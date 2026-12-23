@@ -1,0 +1,6 @@
+<?php /* 100 extensions de chaque genre */
+$r = '/var/www/html/fausses'; foreach (array('vide', 'crochets', 'options', 'classes') as $g) for ($i = 1; $i <= 100; $i++) { $d = "$r/$g/ext$i"; mkdir($d, 0755, true); $c = "<?php\n/* Plugin Name: Banc $g $i */\ndefined('ABSPATH') || exit;\n";
+  if ($g === 'crochets') { foreach (array('init', 'wp_loaded', 'wp', 'template_redirect', 'wp_enqueue_scripts', 'wp_head', 'wp_footer', 'the_content', 'body_class', 'plugins_loaded') as $h) $c .= "add_filter('$h', 'banc_c{$i}_$h'); function banc_c{$i}_$h(\$v = null) { return \$v; }\n"; }
+  if ($g === 'options') $c .= "add_action('init', function () { get_option('banc_absente_$i'); });\n";
+  if ($g === 'classes') { for ($k = 1; $k <= 20; $k++) { $m = ''; for ($x = 0; $x < 25; $x++) $m .= "  public function m$x(\$a, \$b = array()) { if (empty(\$a)) { return \$b; } \$b['k$x'] = apply_filters('banc_{$i}_{$k}_$x', \$a); return array_merge(\$b, array('n' => '$x', 'e' => count(\$b))); }\n"; file_put_contents("$d/classe$k.php", "<?php\nclass Banc_{$i}_$k {\n$m}\n"); $c .= "require __DIR__ . '/classe$k.php';\n"; } $c .= "add_action('init', function () { for (\$k = 1; \$k <= 20; \$k++) { \$n = 'Banc_{$i}_' . \$k; new \$n(); } });\n"; }
+  file_put_contents("$d/ext$i.php", $c); }

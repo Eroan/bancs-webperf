@@ -1,0 +1,6 @@
+<?php /* table de la forme de wp_postmeta : 1,5 million de lignes */
+require '/b/commun.php'; $c = cnx($argv[1]); $n = (int) $argv[2];
+q($c, 'CREATE TABLE meta (meta_id bigint unsigned NOT NULL AUTO_INCREMENT PRIMARY KEY, post_id bigint unsigned NOT NULL DEFAULT 0, meta_key varchar(255), meta_value longtext, quantite varchar(20) NOT NULL DEFAULT "0", KEY post_id (post_id)) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4');
+$d = 'SELECT 0 d UNION ALL SELECT 1 UNION ALL SELECT 2 UNION ALL SELECT 3 UNION ALL SELECT 4 UNION ALL SELECT 5 UNION ALL SELECT 6 UNION ALL SELECT 7 UNION ALL SELECT 8 UNION ALL SELECT 9';
+for ($l = 0; $l < $n / 100000; $l++) q($c, "INSERT INTO meta (post_id, meta_key, meta_value, quantite) SELECT ($l * 100000 + x) DIV 15, CONCAT('_cle_', x MOD 40), CONCAT(MD5(x + $l), ' ', REPEAT(MD5(x * 7 + $l), 1 + x MOD 4)), x MOD 500 FROM (SELECT a.d + 10*b.d + 100*c.d + 1000*e.d + 10000*f.d x FROM ($d) a, ($d) b, ($d) c, ($d) e, ($d) f) t");
+q($c, 'ANALYZE TABLE meta'); $r = q($c, 'SELECT COUNT(*) FROM meta')->fetch_row()[0]; $m = q($c, "SELECT ROUND((data_length + index_length) / 1048576) FROM information_schema.tables WHERE table_name = 'meta' AND table_schema = 'banc'")->fetch_row()[0]; echo q($c, 'SELECT VERSION()')->fetch_row()[0], "\t$r\t$m\n";

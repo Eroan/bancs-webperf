@@ -1,0 +1,5 @@
+h1 : qdisc netem 8030: root refcnt 11 limit 1000 delay 50ms rate 10Mbit seed 6311798701222671612
+h2 : qdisc netem 8031: root refcnt 11 limit 1000 delay 50ms rate 10Mbit seed 13540489633628616753
+h3 : qdisc netem 8032: root refcnt 11 limit 1000 delay 50ms rate 10Mbit seed 967318037402814412
+h2p : qdisc netem 8033: root refcnt 11 limit 1000 delay 50ms loss 1% rate 10Mbit seed 10542336175612418652
+h3p : qdisc netem 8034: root refcnt 11 limit 1000 delay 50ms loss 1% rate 10Mbit seed 11689742217785699375

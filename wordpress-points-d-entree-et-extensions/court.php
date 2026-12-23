@@ -1,0 +1,1 @@
+<?php define('SHORTINIT', true); require __DIR__ . '/wp-load.php'; header('Content-Type: application/json'); echo json_encode(array('v' => $wpdb->get_var("SELECT option_value FROM $wpdb->options WHERE option_name = 'banc_valeur'")));

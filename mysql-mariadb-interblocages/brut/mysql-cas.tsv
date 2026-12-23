@@ -1,0 +1,13 @@
+version	8.4.13
+innodb_lock_wait_timeout d'usine	50
+innodb_rollback_on_timeout d'usine	0
+innodb_print_all_deadlocks d'usine	0
+même ligne, écriture	erreur 1205 en 2001 ms
+même ligne, lecture simple	réussi en 0 ms
+même ligne, `SELECT … FOR UPDATE`	erreur 1205 en 2004 ms
+même ligne, `FOR UPDATE NOWAIT`	erreur 3572 en 0 ms
+dix lignes, `FOR UPDATE SKIP LOCKED`	réussi en 1 ms
+autre ligne, écriture	réussi en 0 ms
+après l'erreur 1205, `COMMIT` : lignes gardées de la première requête	1
+filtre sans index, écriture sur une autre ligne	erreur 1205 en 2005 ms
+filtre avec index, écriture sur une autre ligne	réussi en 0 ms

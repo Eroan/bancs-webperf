@@ -178,6 +178,12 @@ qui en tire chaque chiffre.
 | [`wordpress-appels-http-sortants/`](wordpress-appels-http-sortants/) | Appels `wp_remote_get()` vers un service rapide, lent, muet ou absent : durée subie par la page, `blocking`, `timeout`, appels groupés, pages voisines bloquées (WordPress 7.2) |
 | [`php-autoload-et-demarrage-a-froid/`](php-autoload-et-demarrage-a-froid/) | Autoload de Composer par niveau, préchargement, première page après un redémarrage de PHP-FPM avec et sans `opcache.file_cache`, code périmé servi par ce cache (PHP 8.4) |
 | [`insertion-dom-en-masse/`](insertion-dom-en-masse/) | Mille cartes insérées de dix façons (`innerHTML`, `insertAdjacentHTML`, `createElement`, `template`, `DocumentFragment`), dans Chrome, Firefox et WebKit |
+| [`mysql-mariadb-alter-en-service/`](mysql-mariadb-alter-en-service/) | Index, colonne, changement de type, `FULLTEXT`, `OPTIMIZE TABLE` sur 1,5 million de lignes pendant que le site lit et écrit : ce qui bloque sous MySQL 8.4, MariaDB 11.4 et 10.11 |
+| [`mysql-mariadb-interblocages/`](mysql-mariadb-interblocages/) | Erreurs 1213 et 1205 : ordre des écritures, reprise, transaction restée ouverte, écriture sans index |
+| [`wordpress-ruee-cache-expire/`](wordpress-ruee-cache-expire/) | Bloc coûteux dont le transient expire sous vingt visiteurs : sans garde, verrou, ancienne valeur servie, tâche planifiée |
+| [`http-un-fichier-ou-plusieurs/`](http-un-fichier-ou-plusieurs/) | Le même JavaScript en 1, 6, 25, 100 ou 300 fichiers, en HTTP/1.1, HTTP/2 et HTTP/3, avec et sans pertes |
+| [`wordpress-points-d-entree-et-extensions/`](wordpress-points-d-entree-et-extensions/) | `SHORTINIT`, `admin-ajax.php`, `template_redirect`, API REST ; 20 à 100 extensions selon ce qu'elles font |
+| [`wordpress-gd-ou-imagick/`](wordpress-gd-ou-imagick/) | Miniatures d'une photo de 24 ou 48 mégapixels : durée, mémoire comptée par PHP, mémoire réelle, Imagick borné |
 
 ## Principes communs
 
