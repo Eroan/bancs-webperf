@@ -52,3 +52,9 @@ serveur), une seule exécution de `ready` par chargement, aucune erreur de page.
 Playwright 1.65.0, navigateurs sans fenêtre (Chrome stable par `channel: 'chrome'`, Firefox et WebKit de Playwright),
 un contexte neuf par chargement, 5 passages, variantes alternées. Garde « machine au repos » de `run.sh` (inactivité
 médiane ≥ 85 %). Pas de bridage processeur : le verdict porte sur un ordre, pas sur une durée.
+
+## Reprise avec jQuery 4
+
+Même banc, mêmes attendus, jQuery 4.1.0 servi à la place de la version 3 (paquet `jquery4`), 3 passages, le 2026-12-23. Résultats dans `RESULTATS-jquery4.md`.
+
+`JQUERY=jquery4 NOM=jquery4-p3 PASSAGES=3 node banc.mjs && python3 synthese.py brut/jquery4-p3.json RESULTATS-jquery4.md`

@@ -1,0 +1,4 @@
+100 Ko : 66 options, 100346 octets en base, 101861 en Redis (PHP), 101068 en Redis (igbinary)
+800 Ko : 526 options, 800200 octets en base, 812722 en Redis (PHP), 806409 en Redis (igbinary)
+3000 Ko : 1975 options, 3000117 octets en base, 3048391 en Redis (PHP), 3024689 en Redis (igbinary)
+10000 Ko : 6578 options, 10000568 octets en base, 10163917 en Redis (PHP), 10084979 en Redis (igbinary)

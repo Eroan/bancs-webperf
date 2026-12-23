@@ -20,7 +20,7 @@ qui en tire chaque chiffre.
 | [`minification-html-compression/`](minification-html-compression/) | Minification du HTML (projet Minifier Benchmarks, 127 pages réelles) : gain brut, après gzip 6 et Brotli 5 et 11, octets gagnés par page, éléments et texte perdus (icônes et liens vides retirés), part de `removeEmptyElements` et `removeUnusedCSS` |
 | [`contenu-personnalise-sans-decalage/`](contenu-personnalise-sans-decalage/) | Bloc personnalisé lu dans `localStorage` au-dessus du premier écran : script `async`, `blocking="render"`, script en ligne après la zone, hauteur réservée ; décalage et premier rendu (Chrome, Firefox, WebKit) |
 | [`scripts-document-en-flux/`](scripts-document-en-flux/) | Document HTML envoyé en flux : un script `defer`, `async`, `type="module"` ou module `async` s'exécute-t-il avant la suite du document ? Report des scripts async par WebKit tant que la page n'a pas été peinte (Chrome, Firefox, WebKit) |
-| [`jquery-ready-differe/`](jquery-ready-differe/) | jQuery 3 chargé en `defer` : `ready` part-il avant un script différé qui arrive tard ? Correctif `holdReady` posé à la définition de `window.jQuery` (Chrome, Firefox, WebKit) |
+| [`jquery-ready-differe/`](jquery-ready-differe/) | jQuery 3 ou 4 chargé en `defer` : `ready` part-il avant un script différé qui arrive tard ? Correctif `holdReady` posé à la définition de `window.jQuery` (Chrome, Firefox, WebKit) |
 | [`docker-desktop-memoire-vmm/`](docker-desktop-memoire-vmm/) | Docker Desktop sous Docker VMM (4.101, Mac Apple Silicon) rend-il à l'hôte la mémoire d'un conteneur terminé ? Allocation en tmpfs et cache de pages d'un volume, mémoire résidente de la VM et `/proc/meminfo`, limites de la mémoire résidente comme instrument |
 | [`client-hints-preferences/`](client-hints-preferences/) | Client hints de préférence utilisateur (`Sec-CH-Prefers-*`, `Sec-CH-Forced-Colors`) demandés par `Accept-CH` et `Critical-CH` : lesquels Chrome 159 envoie, valeur littérale, requête relancée |
 | [`redirection-cross-origin-tao/`](redirection-cross-origin-tao/) | Redirection venue d'une autre origine et `Timing-Allow-Origin` : `redirectCount` et durée dans Navigation Timing sous Chrome 159, selon l'en-tête et la façon dont la navigation part (URL ouverte, page, `no-referrer`) |
@@ -192,6 +192,12 @@ qui en tire chaque chiffre.
 | [`php-fpm-modes-et-premiere-requete/`](php-fpm-modes-et-premiere-requete/) | PHP-FPM `static`, `dynamic`, `ondemand` : processus neuf, première page après une pause, rafales |
 | [`versions-php-woocommerce/`](versions-php-woocommerce/) | Pages WooCommerce sans cache de PHP 8.1 à 8.6 |
 | [`compression-niveaux-a-la-volee/`](compression-niveaux-a-la-volee/) | Niveaux de gzip, Brotli et Zstandard sur du HTML, du CSS et du JavaScript réels : taille et temps |
+| [`polices-prechargees-nombre/`](polices-prechargees-nombre/) | Précharger 0 à 5 polices, avant ou après la feuille de style : premier affichage et LCP sur deux réseaux ; place de la balise sous WordPress |
+| [`wp-cron-chevauchement/`](wp-cron-chevauchement/) | Deux passages du cron de WordPress qui se chevauchent : tâches jouées deux fois avec `wp-cron.php`, WP-CLI 2, WP-CLI 3, `flock` |
+| [`php-fpm-nombre-de-processus/`](php-fpm-nombre-de-processus/) | 5 à 40 processus PHP-FPM sur 4 cœurs : pages qui calculent, qui attendent, pages lentes ; qui doit exécuter le cron |
+| [`wordpress-options-autochargees-reseau/`](wordpress-options-autochargees-reseau/) | Options autochargées de 100 Ko à 10 Mo lues en base ou dans Redis, en local puis par le réseau |
+| [`wordpress-revisions-gros-volume/`](wordpress-revisions-gros-volume/) | 100 000 révisions : effet sur les pages, durée des suppressions, place rendue |
+| [`opcache-revalidation-cout/`](opcache-revalidation-cout/) | Revérification des fichiers par OPcache : appels système et durée d'une page WooCommerce |
 
 ## Principes communs
 

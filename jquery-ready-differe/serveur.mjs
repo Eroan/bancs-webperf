@@ -1,8 +1,8 @@
-// Serveur du banc : pages des variantes, jQuery 3.7.1 du paquet npm, avance.js servi en retard sur demande.
+// Serveur du banc : pages des variantes, jQuery du paquet npm (3.7.1, ou 4.1.0 avec JQUERY=jquery4), avance.js servi en retard sur demande.
 import { createServer } from 'node:http';
 import { readFileSync } from 'node:fs';
 
-const JQ = readFileSync(new URL('./node_modules/jquery/dist/jquery.min.js', import.meta.url));
+const JQ = readFileSync(new URL(`./node_modules/${process.env.JQUERY || 'jquery'}/dist/jquery.min.js`, import.meta.url));
 const CORRECTIF = readFileSync(new URL('./correctif.js', import.meta.url), 'utf8').trim();
 export const VARIANTES = {
   'defer-lent':               { defer: true,  lent: true,  correctif: false },

@@ -1,0 +1,4 @@
+lent-texte : qdisc netem 803a: root refcnt 11 limit 1000 delay 150ms rate 1600Kbit seed 6030820835703877747
+rapide-texte : qdisc netem 803b: root refcnt 11 limit 1000 delay 60ms rate 9Mbit seed 3500278617346125527
+lent-image : qdisc netem 803c: root refcnt 11 limit 1000 delay 150ms rate 1600Kbit seed 7922280602415976477
+rapide-image : qdisc netem 803d: root refcnt 11 limit 1000 delay 60ms rate 9Mbit seed 6185281371193854003

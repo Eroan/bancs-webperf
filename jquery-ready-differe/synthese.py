@@ -36,7 +36,7 @@ temoins.append((f"avance.js servi {d['retard_ms']} ms ou plus après sa demande 
 temoins.append(('une seule exécution de ready, aucune erreur de page, dans chaque chargement',
                 all(len(instants(m).get('ready', [])) == 1 and not m['erreurs'] for m in M)))
 
-L = ['# Résultats : jQuery 3 en `defer`, `ready` avant les scripts différés qui le suivent\n',
+L = ['# Résultats : jQuery ' + d['jquery'].split('.')[0] + ' en `defer`, `ready` avant les scripts différés qui le suivent\n',
      f"Série `{os.path.basename(src)}` du {d['date'][:10]} : {d['passages']} passages, avance.js retardé de {d['retard_ms']} ms, "
      f"jQuery {d['jquery']}, Playwright {d['playwright']}, navigateurs sans fenêtre. Moteurs : "
      + ', '.join(f'{k} {v}' for k, v in d['moteurs'].items()) + '.\n',

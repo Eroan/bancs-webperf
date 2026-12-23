@@ -1,0 +1,2 @@
+mariadb from 11.4.14-MariaDB, client 15.2 for debian-linux-gnu (aarch64) using  EditLine wrapper
+PHP 8.4.28 ; phpredis 6.4.0 ; igbinary 3.2.17RC1 ; Redis 8.10.2

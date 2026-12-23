@@ -1,0 +1,11 @@
+// mesure.mjs <réseau> <cas> <port> <passages> : mobile émulé, contexte neuf (cache et connexion à ouvrir), ordre tiré au sort
+import { chromium } from 'playwright'; const [, , reseau, CAS, port, P] = process.argv;
+const b = await chromium.launch({ channel: 'chrome', headless: true });
+const t = async (cas, n, place) => { const c = await b.newContext({ ignoreHTTPSErrors: true, viewport: { width: 390, height: 844 }, deviceScaleFactor: 2 }); const p = await c.newPage();
+  await p.addInitScript(() => { window.__l = []; window.__c = 0; new PerformanceObserver((l) => l.getEntries().forEach((e) => __l.push([Math.round(e.startTime), e.element?.tagName || '']))).observe({ type: 'largest-contentful-paint', buffered: true }); new PerformanceObserver((l) => l.getEntries().forEach((e) => { __c += e.value; })).observe({ type: 'layout-shift', buffered: true }); });
+  await p.goto(`https://localhost:${port}/${cas}${n}${place}.html`, { waitUntil: 'load', timeout: 60000 }); await p.evaluate(() => document.fonts.ready); await p.waitForTimeout(150);
+  const r = await p.evaluate(() => { const R = performance.getEntriesByType('resource'), f = R.filter((x) => x.name.endsWith('.woff2')), g = (s) => R.find((x) => x.name.endsWith(s)); return { proto: performance.getEntriesByType('navigation')[0].nextHopProtocol, fcp: Math.round(performance.getEntriesByName('first-contentful-paint')[0].startTime), lcp: __l.at(-1)[0], el: __l.at(-1)[1], cls: +__c.toFixed(4), css: Math.round(g('style.css').responseEnd), img: Math.round(g('hero.jpg')?.responseEnd || 0), polices: f.length, titre: Math.round(g('f1.woff2').responseEnd), texte: Math.round(g('f2.woff2').responseEnd), derniere: Math.round(Math.max(...f.map((x) => x.responseEnd))) }; });
+  await c.close(); return r; };
+await t(CAS, 0, 'avant'); const V = []; for (const cas of [CAS]) for (const [n, place] of [[0, 'avant'], [1, 'avant'], [2, 'avant'], [3, 'avant'], [5, 'avant'], [1, 'apres'], [2, 'apres'], [5, 'apres']]) V.push([cas, n, place]);
+for (let i = 0; i < +P; i++) for (const [cas, n, place] of V.toSorted(() => Math.random() - .5)) console.log(JSON.stringify({ reseau, cas, n, place, ...(await t(cas, n, place)) }));
+console.error('chrome ' + b.version()); await b.close();

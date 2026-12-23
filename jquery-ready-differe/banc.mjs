@@ -1,6 +1,6 @@
 // Banc : ordre de jQuery ready, de l'exécution d'avance.js et de DOMContentLoaded, par variante et par moteur.
 import { chromium, firefox, webkit } from 'playwright';
-import { writeFileSync } from 'node:fs';
+import { readFileSync, writeFileSync } from 'node:fs';
 import { demarrer, VARIANTES, RETARD } from './serveur.mjs';
 
 const PASSAGES = +(process.env.PASSAGES || 5);
@@ -13,7 +13,7 @@ const MOTEURS = [
 const { serveur, port, journal } = await demarrer();
 const base = `http://127.0.0.1:${port}`;
 if (await (await fetch(`${base}/__banc`)).text() !== 'banc-jquery-ready-differe') { console.error('BANC ABSENT'); process.exit(1); }
-const resultats = { date: new Date().toISOString(), passages: PASSAGES, retard_ms: RETARD, playwright: '1.65.0', jquery: '3.7.1', moteurs: {}, mesures: [] };
+const resultats = { date: new Date().toISOString(), passages: PASSAGES, retard_ms: RETARD, playwright: '1.65.0', jquery: readFileSync(new URL(`./node_modules/${process.env.JQUERY || 'jquery'}/package.json`, import.meta.url), 'utf8').match(/"version": "([^"]+)/)[1], moteurs: {}, mesures: [] };
 const noms = Object.keys(VARIANTES);
 for (const [moteur, lancer] of MOTEURS) {
   const nav = await lancer();

@@ -1,0 +1,5 @@
+remplissage	3.8
+WP-CLI, 1 000 révisions par wp_delete_post_revision()	1.3
+SQL, révisions au-delà des 5 dernières	2.3
+SQL, métas orphelines	0.8
+OPTIMIZE TABLE	0.2
