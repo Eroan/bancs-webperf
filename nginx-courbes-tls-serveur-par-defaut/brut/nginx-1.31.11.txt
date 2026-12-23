@@ -1,0 +1,41 @@
+version|1.31.11|3.5.10
+test|site-seul|ok
+127.0.0.1 - - [23/Dec/2026:16:01:11 +0000] "" 400 0 "-" "-"
+groupe|site-seul|X25519|accepté
+127.0.0.1 - - [23/Dec/2026:16:01:11 +0000] "" 400 0 "-" "-"
+groupe|site-seul|prime256v1|accepté
+127.0.0.1 - - [23/Dec/2026:16:01:11 +0000] "" 400 0 "-" "-"
+groupe|site-seul|secp384r1|accepté
+127.0.0.1 - - [23/Dec/2026:16:01:11 +0000] "" 400 0 "-" "-"
+groupe|site-seul|X448|accepté
+127.0.0.1 - - [23/Dec/2026:16:01:11 +0000] "" 400 0 "-" "-"
+groupe|site-seul|ffdhe2048|accepté
+127.0.0.1 - - [23/Dec/2026:16:01:11 +0000] "" 400 0 "-" "-"
+groupe|site-seul|X25519MLKEM768|accepté
+test|http|ok
+127.0.0.1 - - [23/Dec/2026:16:01:13 +0000] "" 400 0 "-" "-"
+groupe|http|X25519|accepté
+127.0.0.1 - - [23/Dec/2026:16:01:13 +0000] "" 400 0 "-" "-"
+groupe|http|prime256v1|accepté
+groupe|http|secp384r1|refusé
+groupe|http|X448|refusé
+groupe|http|ffdhe2048|refusé
+groupe|http|X25519MLKEM768|refusé
+test|serveur-par-defaut|ok
+127.0.0.1 - - [23/Dec/2026:16:01:15 +0000] "" 400 0 "-" "-"
+groupe|serveur-par-defaut|X25519|accepté
+127.0.0.1 - - [23/Dec/2026:16:01:15 +0000] "" 400 0 "-" "-"
+groupe|serveur-par-defaut|prime256v1|accepté
+groupe|serveur-par-defaut|secp384r1|refusé
+groupe|serveur-par-defaut|X448|refusé
+groupe|serveur-par-defaut|ffdhe2048|refusé
+groupe|serveur-par-defaut|X25519MLKEM768|refusé
+test|serveur-unique|ok
+127.0.0.1 - - [23/Dec/2026:16:01:17 +0000] "" 400 0 "-" "-"
+groupe|serveur-unique|X25519|accepté
+127.0.0.1 - - [23/Dec/2026:16:01:17 +0000] "" 400 0 "-" "-"
+groupe|serveur-unique|prime256v1|accepté
+groupe|serveur-unique|secp384r1|refusé
+groupe|serveur-unique|X448|refusé
+groupe|serveur-unique|ffdhe2048|refusé
+groupe|serveur-unique|X25519MLKEM768|refusé
