@@ -215,6 +215,12 @@ qui en tire chaque chiffre.
 | [`content-visibility-pages-longues/`](content-visibility-pages-longues/) | `content-visibility: auto` sur 60 et 240 blocs, avec et sans hauteur réservée : rendu, clics, ancre, défilement |
 | [`woocommerce-declinaisons-nombre/`](woocommerce-declinaisons-nombre/) | Fiche produit de 10 à 300 déclinaisons, données dans la page ou demandées au serveur : poids, temps serveur, durée d’un choix |
 | [`woocommerce-filtres-10000-produits/`](woocommerce-filtres-10000-produits/) | Filtres, tri et recherche de WooCommerce à 1 000 et 10 000 produits, avec et sans table des attributs, comptes gardés ou recalculés |
+| [`early-hints-temps-serveur/`](early-hints-temps-serveur/) | Early Hints (103) relayés par nginx, selon le temps de serveur (50, 300, 1 000 ms) et ce qui est annoncé : feuille, image, police |
+| [`css-import-chaine/`](css-import-chaine/) | `@import` en chaîne, `<link>`, préchargement et autre origine : le même CSS livré de sept façons |
+| [`images-sizes-faux/`](images-sizes-faux/) | `sizes` juste, absent, par défaut de WordPress ou `auto` sur une grille de douze photos : fichiers choisis, poids, LCP |
+| [`video-fond-premier-ecran/`](video-fond-premier-ecran/) | Vidéo de fond au premier écran : avec ou sans `poster`, préchargé, vidéo ajoutée après `load`, fichier donné après `load` |
+| [`woocommerce-robots-facettes/`](woocommerce-robots-facettes/) | Robots sur les pages filtrées d’une boutique de 10 000 produits, sans défense, avec limite de débit et avec processus PHP séparés |
+| [`action-scheduler-un-million/`](action-scheduler-un-million/) | Table d’Action Scheduler à un million d’actions terminées, avec et sans 100 000 en retard : pages, recherches, réservation d’un lot |
 | [`wordpress-import-redis-suspension/`](wordpress-import-redis-suspension/) | Import d'articles avec un cache objet Redis local ou distant : suspension des ajouts, des comptages, de l'invalidation, Redis coupé |
 
 ## Principes communs

@@ -1,0 +1,24 @@
+# `@import` : combien il retarde le premier affichage
+
+## Question
+
+Les mêmes règles, livrées par `<link>` ou par `@import`, à un ou deux niveaux, depuis le site ou depuis une autre origine : quel écart au premier affichage ? Précharger les feuilles importées suffit-il ?
+
+## Montage
+
+- 24 Ko de CSS (gzip) en trois tiers. Sept cas : une feuille ; trois `<link>` ; une feuille qui en importe deux ; une chaîne de trois ; la même chaîne préchargée ; un `<link>` vers une autre origine ; un `@import` vers une autre origine.
+- nginx 1.30.9 en HTTP/2. L'autre origine est un second serveur, connexion et TLS à ouvrir, même réseau.
+- Débit et latence posés par `tc netem` : 1,6 Mbit/s et 150 ms, 9 Mbit/s et 60 ms. Chrome sans fenêtre, mobile émulé, contexte neuf, ordre tiré au sort.
+- Témoins : nombre de feuilles reçues par cas, poids total identique.
+
+## Attendus écrits avant la série
+
+Un aller-retour perdu par niveau d'import, trois de plus vers une autre origine. Préchargement : retour au niveau des `<link>`.
+
+## Limites
+
+L'autre origine répond aussi vite que le site. Le relais de ports de Docker Desktop termine la connexion TCP avant Chrome : l'ouverture d'une connexion y coûte moins que sur un vrai réseau. Série jouée sur un poste de travail en service, processeur inactif à 70 % au moins avant le départ.
+
+## Rejouer
+
+`ln -s <dossier d'un banc avec Playwright>/node_modules node_modules ; bash run.sh 9 && python3 synthese.py`

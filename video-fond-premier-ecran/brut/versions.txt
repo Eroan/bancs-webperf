@@ -1,0 +1,4 @@
+chrome 159.0.8154.113
+nginx version: nginx/1.30.9
+sonde lent : 474 ms ligne libre
+sonde rapide : 193 ms ligne libre

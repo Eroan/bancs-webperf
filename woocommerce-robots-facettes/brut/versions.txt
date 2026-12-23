@@ -1,0 +1,5 @@
+WordPress 7.2
+WooCommerce 11.4.1
+PHP 8.4.28
+nginx 1.30.9
+PHP limité à 2 cœurs

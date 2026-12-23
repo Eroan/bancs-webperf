@@ -1,0 +1,5 @@
+WordPress 7.2
+WooCommerce 11.4.1
+Action Scheduler 4.2.0
+PHP 8.4.26
+MariaDB 11.4.14

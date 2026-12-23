@@ -1,0 +1,1 @@
+produits 10000 declinaisons 8000 prix 18000 attributs 28000 
