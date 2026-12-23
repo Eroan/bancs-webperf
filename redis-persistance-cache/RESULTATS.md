@@ -41,3 +41,26 @@ Les maxima isolés (jusqu'à 230 ms) apparaissent dans plusieurs modes et vienne
 | titre lu ensuite | Titre final |
 | journal | 45:C 23 Dec 2026 13:18:13.103 # Write error while saving DB to the disk(rdbSaveRio): No space left on device |
 | journal | 1:M 23 Dec 2026 13:18:13.200 # Background saving error |
+
+## Même panne avec le drop-in de SpinupWP
+
+| Relevé | Valeur |
+|---|---|
+| drop-in | SpinupWP Redis Object Cache Drop-In 1.9.0 (sha256 3dc517b6fe9cabb2…) |
+| titre lu avant | Ancien titre ; Redis branché : 1 |
+| rdb_last_bgsave_status | err |
+| enregistrement | erreur fatale PHP : Call to a member function get() on null |
+| titre en base | Ancien titre |
+| titre lu par la page suivante | erreur fatale PHP : Call to a member function get() on null |
+| enregistrement après correctif | bool(true) |
+| titre lu ensuite | Titre final |
+
+## Persistance coupée, puis redémarrage
+
+Valeur « ancien » enregistrée sur disque, persistance coupée, valeur changée en « nouveau », Redis redémarré.
+
+| Réglage | Valeur relue | Persistance après redémarrage |
+|---|---|---|
+| CONFIG SET save '' seul | ancien | 3600 1 300 100 60 10000 |
+| save "" aussi dans redis.conf, dump.rdb laissé | ancien | coupée |
+| save "" dans redis.conf, dump.rdb supprimé | vide | coupée |

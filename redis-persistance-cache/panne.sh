@@ -13,7 +13,7 @@ docker run --rm -v $P-v:/v wordpress:7.2-php8.4-apache sh -c '[ -f /v/wp-load.ph
 c() { docker exec $E -e WORDPRESS_CONFIG_EXTRA="$X" $P-wp php "$@"; }
 i=0; until c -r 'mysqli_report(0); exit(@mysqli_connect("'$P-db'","wp","banc","wp")?0:1);' >/dev/null 2>&1; do i=$((i+1)); [ $i -lt 60 ]; sleep 1; done
 wp() { docker run --rm --user 33:33 --network $P-net -v $P-v:/var/www/html $E -e WORDPRESS_CONFIG_EXTRA="$X" -e HOME=/tmp wordpress:cli-php8.4 wp "$@"; }
-wp core install --url=http://banc --title='Ancien titre' --admin_user=banc --admin_password=banc --admin_email=banc@example.test --skip-email >/dev/null; wp plugin install redis-cache --activate >/dev/null 2>&1; docker exec $P-wp cp /var/www/html/wp-content/plugins/redis-cache/includes/object-cache.php /var/www/html/wp-content/object-cache.php
+wp core install --url=http://banc --title='Ancien titre' --admin_user=banc --admin_password=banc --admin_email=banc@example.test --skip-email >/dev/null; wp plugin install redis-cache --activate >/dev/null 2>&1; if [ -n "${DROPIN:-}" ]; then docker cp "$DROPIN" $P-wp:/var/www/html/wp-content/object-cache.php >/dev/null; else docker exec $P-wp cp /var/www/html/wp-content/plugins/redis-cache/includes/object-cache.php /var/www/html/wp-content/object-cache.php; fi
 L='$_SERVER["HTTP_HOST"]="banc"; require "/var/www/html/wp-load.php"; '
 { echo "versions	WordPress $(wp core version), Redis Object Cache $(wp plugin get redis-cache --field=version), $(docker exec $P-r redis-server --version | cut -d' ' -f3)"
   echo "titre lu avant	$(c -r "$L"'echo get_option("blogname"), " ; Redis branché : ", (int) $GLOBALS["wp_object_cache"]->redis_status();')"
@@ -23,4 +23,4 @@ L='$_SERVER["HTTP_HOST"]="banc"; require "/var/www/html/wp-load.php"; '
   echo "titre en base	$(c -r '$m=new mysqli("'$P-db'","wp","banc","wp"); echo $m->query("SELECT option_value FROM wp_options WHERE option_name=\"blogname\"")->fetch_row()[0];')"
   echo "titre lu par la page suivante	$(c -r "$L"'echo get_option("blogname"), " ; Redis branché : ", (int) $GLOBALS["wp_object_cache"]->redis_status(), " ; erreurs : ", json_encode($GLOBALS["wp_object_cache"]->errors);' | python3 filtre.py)"
   docker exec $P-r redis-cli config set save '' >/dev/null
-  echo "enregistrement après correctif	$(c -r "$L"'var_dump(update_option("blogname", "Titre final"));' | head -1)"; echo "titre lu ensuite	$(c -r "$L"'echo get_option("blogname");')"; docker logs $P-r 2>&1 | grep -iE 'error|failed' | tail -2 | sed 's/^/journal	/'; } | tee brut/panne.tsv
+  echo "enregistrement après correctif	$(c -r "$L"'var_dump(update_option("blogname", "Titre final"));' | head -1)"; echo "titre lu ensuite	$(c -r "$L"'echo get_option("blogname");')"; docker logs $P-r 2>&1 | grep -iE 'error|failed' | tail -2 | sed 's/^/journal	/'; } | tee "${SORTIE:-brut/panne.tsv}"

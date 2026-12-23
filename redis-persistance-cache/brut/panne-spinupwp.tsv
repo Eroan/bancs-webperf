@@ -1,0 +1,8 @@
+drop-in	SpinupWP Redis Object Cache Drop-In 1.9.0 (sha256 3dc517b6fe9cabb2…)
+titre lu avant	Ancien titre ; Redis branché : 1
+rdb_last_bgsave_status	err
+enregistrement	erreur fatale PHP : Call to a member function get() on null
+titre en base	Ancien titre
+titre lu par la page suivante	erreur fatale PHP : Call to a member function get() on null
+enregistrement après correctif	bool(true)
+titre lu ensuite	Titre final

@@ -11,6 +11,9 @@
 - Un disque plein ne se voit pas toujours après coup : Redis efface le fichier entamé.
 - `panne.sh` : `/data` limité à 1 Mo, `--save '2 1'`, 2 000 clés écrites, instantané en échec ; puis lecture, écriture, suppression, et changement du titre d'un site WordPress.
 
+- `redemarrage.sh` : persistance coupée à chaud, puis dans `redis.conf`, avec et sans l'ancien `dump.rdb`, Redis redémarré.
+- Drop-in de SpinupWP : `DROPIN=<object-cache.php de l'extension spinupwp> SORTIE=<fichier> bash panne.sh`.
+
 ## Attendus écrits avant la série
 
 `everysec` invisible sur la médiane, `always` nettement plus cher en écriture, `fork` proportionnel aux données. En panne : lectures servies, écritures refusées.
@@ -22,4 +25,4 @@ Un seul client, disque du poste à travers une machine virtuelle : le coût de `
 
 ## Rejouer
 
-`bash run.sh && bash panne.sh && python3 synthese.py`
+`bash run.sh && bash panne.sh && bash redemarrage.sh && python3 synthese.py`
