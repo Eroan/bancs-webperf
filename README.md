@@ -185,6 +185,8 @@ qui en tire chaque chiffre.
 | [`wordpress-points-d-entree-et-extensions/`](wordpress-points-d-entree-et-extensions/) | `SHORTINIT`, `admin-ajax.php`, `template_redirect`, API REST ; 20 à 100 extensions selon ce qu'elles font |
 | [`wordpress-gd-ou-imagick/`](wordpress-gd-ou-imagick/) | Miniatures d'une photo de 24 ou 48 mégapixels : durée, mémoire comptée par PHP, mémoire réelle, Imagick borné |
 | [`mysql-mariadb-pagination-et-comptage/`](mysql-mariadb-pagination-et-comptage/) | Dix lignes loin dans une liste d'un million : `OFFSET`, identifiants d'abord, repère ; coût du nombre total |
+| [`mysql-buffer-pool-parc/`](mysql-buffer-pool-parc/) | MySQL 8.4 partagé par quinze sites : buffer pool de 128 Mo, 512 Mo ou 2 Go, recherche WordPress sur une grosse table, cache des tables ouvertes qui déborde |
+| [`opcache-defauts-woocommerce/`](opcache-defauts-woocommerce/) | WooCommerce sous PHP 8.6 avec OPcache aux valeurs par défaut, bien dimensionné ou saturé ; reconnaître la saturation sans `opcache_get_status()` |
 | [`redis-persistance-cache/`](redis-persistance-cache/) | Redis en cache : coût d'un instantané RDB et de l'AOF, puis WordPress quand l'instantané échoue |
 | [`php-fpm-modes-et-premiere-requete/`](php-fpm-modes-et-premiere-requete/) | PHP-FPM `static`, `dynamic`, `ondemand` : processus neuf, première page après une pause, rafales |
 | [`versions-php-woocommerce/`](versions-php-woocommerce/) | Pages WooCommerce sans cache de PHP 8.1 à 8.6 |

@@ -1,0 +1,9 @@
+== defaut
+PHP 8.6.0, 128 Mo, 8 Mo de chaînes, 10000 fichiers
+fichiers chargés : 1338 ; absents du cache : 0 ; pic de mémoire : 8.2 Mo
+== memoire
+PHP 8.6.0, 48 Mo, 8 Mo de chaînes, 10000 fichiers
+fichiers chargés : 1338 ; absents du cache : 288 ; pic de mémoire : 20.9 Mo
+== cles
+PHP 8.6.0, 512 Mo, 32 Mo de chaînes, 900 fichiers
+fichiers chargés : 1338 ; absents du cache : 357 ; pic de mémoire : 23.3 Mo

@@ -1,0 +1,5 @@
+<?php /* tables.php <hôte> <réglage> <passage> <chauffe> <mesures> : une connexion par page, 25 tables d'un site tiré au hasard parmi 14 */
+[, $h, $nom, $pas, $ch, $n] = $argv; mysqli_report(MYSQLI_REPORT_ERROR | MYSQLI_REPORT_STRICT); mt_srand(11);
+$etat = function () use ($h) { $c = mysqli_connect($h, 'root', 'banc'); $r = []; foreach ($c->query("SHOW GLOBAL STATUS WHERE Variable_name IN ('Table_open_cache_hits','Table_open_cache_misses','Table_open_cache_overflows','Opened_tables')") as $l) $r[$l['Variable_name']] = (int) $l['Value']; return $r; };
+$page = function () use ($h) { $c = mysqli_connect($h, 'root', 'banc', 's' . mt_rand(1, 14)); $a = hrtime(true); $d = mt_rand(1, 65); $ok = 0; for ($i = $d; $i < $d + 25; $i++) $ok += count($c->query("SELECT * FROM wp_x$i WHERE id=1")->fetch_all()); $ms = (hrtime(true) - $a) / 1e6; $c->close(); return [$ms, $ok === 25]; };
+for ($i = 0; $i < $ch; $i++) $page(); $e = $etat(); for ($i = 0; $i < $n; $i++) { [$ms, $ok] = $page(); printf("page\t%s\t%s\ttables\t%.3f\t%d\n", $nom, $pas, $ms, $ok); } $f = $etat(); foreach ($f as $k => $v) printf("etat\t%s\t%s\t%s\t%d\n", $nom, $pas, $k, $v - $e[$k]);

@@ -1,0 +1,6 @@
+defaut PHP 8.6.0 128 8 10000
+chaines PHP 8.6.0 128 32 10000
+parc PHP 8.6.0 512 32 20000
+large PHP 8.6.0 512 64 50000
+memoire PHP 8.6.0 48 8 10000
+cles PHP 8.6.0 512 32 900
