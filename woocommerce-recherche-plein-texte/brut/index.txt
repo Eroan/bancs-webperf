@@ -1,0 +1,6 @@
+commandes 100000
+avant 47185920 0
+duree 2
+options yes yes yes
+apres 57671680 13893632
+order_addresses_fts

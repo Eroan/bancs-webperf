@@ -1,0 +1,2 @@
+lent : qdisc netem 8075: root refcnt 11 limit 1000 delay 150ms rate 1600Kbit seed 1144422916390015883
+rapide : qdisc netem 8076: root refcnt 11 limit 1000 delay 60ms rate 9Mbit seed 4662015273656497909

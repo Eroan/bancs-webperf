@@ -1,0 +1,1 @@
+HPOS : yes ; synchronisation : no

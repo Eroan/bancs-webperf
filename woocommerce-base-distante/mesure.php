@@ -1,0 +1,8 @@
+<?php /* mesure.php <tours> <id produit> <latence base µs> <mode Redis> <adresse Redis> : pages tirées au sort, une à la fois, échauffement jeté */
+[, $n, $id, $lat, $mode, $hr] = $argv; $ids = explode( ' ', trim( file_get_contents( '/r/pages.txt' ) ) );
+$P = [ 'accueil' => '/', 'catégorie' => '/?product_cat=vestes', 'fiche produit' => '/?product=variable-3', 'panier' => '/?page_id=' . $ids[0], 'commande' => '/?page_id=' . $ids[1] ]; $c = curl_init(); $jar = '';
+$une = function ( $u, $tete = false ) use ( $c, &$jar, $mode ) { curl_setopt_array( $c, [ CURLOPT_URL => 'http://wcdist-php' . $u, CURLOPT_HTTPHEADER => array_merge( [ 'Host: banc', 'X-Banc: 1' ], $mode === 'sans' ? [ 'X-Sans-Redis: 1' ] : [] ), CURLOPT_RETURNTRANSFER => true, CURLOPT_COOKIE => $jar, CURLOPT_HEADER => $tete ] ); $b = curl_exec( $c ); return [ curl_getinfo( $c, CURLINFO_TOTAL_TIME ) * 1000, curl_getinfo( $c, CURLINFO_RESPONSE_CODE ), $b ]; };
+$r = new Redis(); $r->connect( $hr ); $cmd = fn() => (int) $r->info( 'stats' )['total_commands_processed'];
+preg_match_all( '/^set-cookie: ([^;]+)/mi', $une( "/?add-to-cart=$id", true )[2], $m ); $jar = implode( '; ', $m[1] );
+for ( $i = 0; $i < 3; $i++ ) foreach ( $P as $u ) $une( $u );
+for ( $t = 0; $t < (int) $n; $t++ ) { $K = array_keys( $P ); shuffle( $K ); foreach ( $K as $p ) { $a = $cmd(); [ $ms, $code, $b ] = $une( $P[ $p ] ); $z = $cmd(); preg_match( '/banc (\d+) requetes/', $b, $q ); $ok = in_array( $p, [ 'panier', 'commande' ], true ) ? (int) str_contains( rawurldecode( $b ), 'Produit 7' ) : (int) str_contains( $b, '</html>' ); printf( "%d\t%s\t%s\t%.2f\t%d\t%d\t%d\t%d\n", $lat, $mode, $p, $ms, $code, $q[1] ?? -1, $z - $a - 1, $ok ); } }

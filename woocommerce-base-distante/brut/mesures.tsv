@@ -1,0 +1,600 @@
+0	sans	panier	36.20	200	109	0	1
+0	sans	accueil	25.09	200	68	0	1
+0	sans	commande	33.71	200	86	0	1
+0	sans	fiche produit	33.05	200	94	0	1
+0	sans	catégorie	33.44	200	82	0	1
+0	sans	panier	41.47	200	109	0	1
+0	sans	accueil	24.68	200	68	0	1
+0	sans	fiche produit	33.29	200	94	0	1
+0	sans	catégorie	34.15	200	82	0	1
+0	sans	commande	34.17	200	86	0	1
+0	sans	fiche produit	32.30	200	94	0	1
+0	sans	catégorie	31.97	200	82	0	1
+0	sans	commande	32.86	200	86	0	1
+0	sans	accueil	25.64	200	68	0	1
+0	sans	panier	38.93	200	109	0	1
+0	sans	accueil	24.96	200	68	0	1
+0	sans	panier	39.70	200	109	0	1
+0	sans	catégorie	33.43	200	82	0	1
+0	sans	commande	31.59	200	86	0	1
+0	sans	fiche produit	30.75	200	94	0	1
+0	sans	commande	32.60	200	86	0	1
+0	sans	catégorie	32.35	200	82	0	1
+0	sans	fiche produit	32.98	200	94	0	1
+0	sans	panier	38.62	200	109	0	1
+0	sans	accueil	24.49	200	68	0	1
+0	sans	panier	39.57	200	109	0	1
+0	sans	commande	32.69	200	86	0	1
+0	sans	fiche produit	31.03	200	94	0	1
+0	sans	accueil	23.20	200	68	0	1
+0	sans	catégorie	30.54	200	82	0	1
+0	sans	fiche produit	31.04	200	94	0	1
+0	sans	catégorie	32.73	200	82	0	1
+0	sans	panier	38.49	200	109	0	1
+0	sans	commande	31.61	200	86	0	1
+0	sans	accueil	23.46	200	68	0	1
+0	sans	accueil	23.55	200	68	0	1
+0	sans	fiche produit	31.28	200	94	0	1
+0	sans	panier	38.29	200	109	0	1
+0	sans	catégorie	31.79	200	82	0	1
+0	sans	commande	31.17	200	86	0	1
+0	sans	panier	38.66	200	109	0	1
+0	sans	catégorie	32.23	200	82	0	1
+0	sans	accueil	23.46	200	68	0	1
+0	sans	fiche produit	30.26	200	94	0	1
+0	sans	commande	30.31	200	86	0	1
+0	sans	accueil	22.85	200	68	0	1
+0	sans	panier	35.32	200	109	0	1
+0	sans	fiche produit	29.68	200	94	0	1
+0	sans	commande	31.97	200	86	0	1
+0	sans	catégorie	34.35	200	82	0	1
+0	sans	panier	38.82	200	109	0	1
+0	sans	fiche produit	32.85	200	94	0	1
+0	sans	accueil	27.16	200	68	0	1
+0	sans	catégorie	37.42	200	82	0	1
+0	sans	commande	31.48	200	86	0	1
+0	sans	accueil	24.21	200	68	0	1
+0	sans	panier	40.26	200	109	0	1
+0	sans	catégorie	35.25	200	82	0	1
+0	sans	commande	33.19	200	86	0	1
+0	sans	fiche produit	33.03	200	94	0	1
+0	sans	accueil	23.93	200	68	0	1
+0	sans	commande	31.04	200	86	0	1
+0	sans	panier	35.91	200	109	0	1
+0	sans	catégorie	31.21	200	82	0	1
+0	sans	fiche produit	30.01	200	94	0	1
+0	sans	panier	35.84	200	109	0	1
+0	sans	fiche produit	29.56	200	94	0	1
+0	sans	catégorie	30.87	200	82	0	1
+0	sans	accueil	22.73	200	68	0	1
+0	sans	commande	29.99	200	86	0	1
+0	sans	fiche produit	29.22	200	94	0	1
+0	sans	catégorie	29.78	200	82	0	1
+0	sans	accueil	22.28	200	68	0	1
+0	sans	commande	29.48	200	86	0	1
+0	sans	panier	36.16	200	109	0	1
+0	voisin	panier	38.98	200	19	173	1
+0	voisin	catégorie	34.85	200	15	174	1
+0	voisin	fiche produit	32.75	200	18	229	1
+0	voisin	accueil	24.60	200	15	95	1
+0	voisin	commande	33.40	200	22	111	1
+0	voisin	fiche produit	30.87	200	18	218	1
+0	voisin	commande	31.52	200	22	111	1
+0	voisin	accueil	23.87	200	15	95	1
+0	voisin	catégorie	34.33	200	15	174	1
+0	voisin	panier	55.51	200	19	173	1
+0	voisin	commande	36.19	200	22	111	1
+0	voisin	catégorie	37.13	200	15	174	1
+0	voisin	panier	41.53	200	19	173	1
+0	voisin	fiche produit	40.27	200	18	218	1
+0	voisin	accueil	28.54	200	15	95	1
+0	voisin	fiche produit	37.98	200	18	218	1
+0	voisin	panier	42.11	200	19	173	1
+0	voisin	commande	35.75	200	22	111	1
+0	voisin	catégorie	38.57	200	15	174	1
+0	voisin	accueil	27.43	200	15	95	1
+0	voisin	fiche produit	45.81	200	15	202	1
+0	voisin	accueil	27.21	200	15	95	1
+0	voisin	catégorie	46.47	200	15	174	1
+0	voisin	panier	43.92	200	19	173	1
+0	voisin	commande	35.68	200	22	111	1
+0	voisin	accueil	27.13	200	15	95	1
+0	voisin	panier	39.64	200	19	173	1
+0	voisin	catégorie	36.17	200	15	174	1
+0	voisin	commande	34.19	200	22	111	1
+0	voisin	fiche produit	35.79	200	18	229	1
+0	voisin	commande	35.86	200	22	111	1
+0	voisin	panier	42.24	200	19	173	1
+0	voisin	catégorie	36.94	200	15	174	1
+0	voisin	accueil	27.48	200	15	95	1
+0	voisin	fiche produit	41.12	200	15	204	1
+0	voisin	fiche produit	36.38	200	15	204	1
+0	voisin	catégorie	37.62	200	15	174	1
+0	voisin	accueil	27.09	200	15	95	1
+0	voisin	commande	36.71	200	22	111	1
+0	voisin	panier	41.48	200	19	173	1
+0	voisin	catégorie	35.05	200	15	174	1
+0	voisin	commande	35.08	200	22	111	1
+0	voisin	panier	39.78	200	19	173	1
+0	voisin	fiche produit	34.40	200	15	204	1
+0	voisin	accueil	25.74	200	15	95	1
+0	voisin	panier	41.86	200	19	173	1
+0	voisin	fiche produit	34.17	200	15	204	1
+0	voisin	accueil	26.24	200	15	95	1
+0	voisin	catégorie	35.91	200	15	174	1
+0	voisin	commande	35.71	200	22	111	1
+0	voisin	accueil	25.55	200	15	95	1
+0	voisin	catégorie	37.24	200	15	174	1
+0	voisin	panier	44.07	200	19	173	1
+0	voisin	fiche produit	36.79	200	15	204	1
+0	voisin	commande	34.22	200	22	111	1
+0	voisin	commande	35.01	200	22	111	1
+0	voisin	panier	39.65	200	19	173	1
+0	voisin	fiche produit	35.96	200	18	216	1
+0	voisin	accueil	25.37	200	15	95	1
+0	voisin	catégorie	35.01	200	15	174	1
+0	voisin	commande	35.10	200	22	111	1
+0	voisin	catégorie	34.40	200	15	174	1
+0	voisin	fiche produit	31.41	200	15	204	1
+0	voisin	accueil	27.04	200	15	95	1
+0	voisin	panier	40.88	200	19	173	1
+0	voisin	panier	39.66	200	19	173	1
+0	voisin	accueil	25.83	200	15	95	1
+0	voisin	fiche produit	33.13	200	15	202	1
+0	voisin	commande	33.52	200	22	111	1
+0	voisin	catégorie	34.15	200	15	174	1
+0	voisin	commande	34.52	200	22	111	1
+0	voisin	fiche produit	33.78	200	15	204	1
+0	voisin	accueil	25.86	200	15	95	1
+0	voisin	panier	38.58	200	19	173	1
+0	voisin	catégorie	33.55	200	15	174	1
+500	sans	catégorie	117.08	200	82	0	1
+500	sans	accueil	94.73	200	68	0	1
+500	sans	panier	159.65	200	109	0	1
+500	sans	commande	120.54	200	86	0	1
+500	sans	fiche produit	128.16	200	94	0	1
+500	sans	accueil	97.81	200	68	0	1
+500	sans	commande	126.58	200	86	0	1
+500	sans	panier	154.10	200	109	0	1
+500	sans	catégorie	121.81	200	82	0	1
+500	sans	fiche produit	128.44	200	94	0	1
+500	sans	accueil	99.48	200	68	0	1
+500	sans	fiche produit	131.38	200	94	0	1
+500	sans	panier	149.41	200	109	0	1
+500	sans	commande	125.16	200	86	0	1
+500	sans	catégorie	124.71	200	82	0	1
+500	sans	fiche produit	130.20	200	94	0	1
+500	sans	panier	150.80	200	109	0	1
+500	sans	commande	125.68	200	86	0	1
+500	sans	catégorie	121.31	200	82	0	1
+500	sans	accueil	96.19	200	68	0	1
+500	sans	catégorie	117.92	200	82	0	1
+500	sans	panier	146.48	200	109	0	1
+500	sans	accueil	96.58	200	68	0	1
+500	sans	fiche produit	131.71	200	94	0	1
+500	sans	commande	125.51	200	86	0	1
+500	sans	catégorie	121.72	200	82	0	1
+500	sans	panier	148.50	200	109	0	1
+500	sans	commande	124.62	200	86	0	1
+500	sans	fiche produit	130.21	200	94	0	1
+500	sans	accueil	99.54	200	68	0	1
+500	sans	accueil	98.97	200	68	0	1
+500	sans	commande	121.57	200	86	0	1
+500	sans	panier	152.01	200	109	0	1
+500	sans	fiche produit	128.35	200	94	0	1
+500	sans	catégorie	121.98	200	82	0	1
+500	sans	fiche produit	124.51	200	94	0	1
+500	sans	panier	129.08	200	109	0	1
+500	sans	catégorie	108.04	200	82	0	1
+500	sans	commande	116.67	200	86	0	1
+500	sans	accueil	92.65	200	68	0	1
+500	sans	accueil	95.18	200	68	0	1
+500	sans	catégorie	115.63	200	82	0	1
+500	sans	panier	143.91	200	109	0	1
+500	sans	fiche produit	129.61	200	94	0	1
+500	sans	commande	127.64	200	86	0	1
+500	sans	catégorie	118.31	200	82	0	1
+500	sans	commande	118.16	200	86	0	1
+500	sans	panier	148.41	200	109	0	1
+500	sans	accueil	94.89	200	68	0	1
+500	sans	fiche produit	130.02	200	94	0	1
+500	sans	panier	150.27	200	109	0	1
+500	sans	catégorie	119.04	200	82	0	1
+500	sans	fiche produit	125.86	200	94	0	1
+500	sans	commande	116.78	200	86	0	1
+500	sans	accueil	92.43	200	68	0	1
+500	sans	catégorie	117.03	200	82	0	1
+500	sans	fiche produit	125.04	200	94	0	1
+500	sans	panier	156.34	200	109	0	1
+500	sans	accueil	97.70	200	68	0	1
+500	sans	commande	121.71	200	86	0	1
+500	sans	catégorie	115.19	200	82	0	1
+500	sans	commande	119.41	200	86	0	1
+500	sans	panier	143.53	200	109	0	1
+500	sans	accueil	93.73	200	68	0	1
+500	sans	fiche produit	130.56	200	94	0	1
+500	sans	accueil	102.13	200	68	0	1
+500	sans	catégorie	127.77	200	82	0	1
+500	sans	commande	130.47	200	86	0	1
+500	sans	panier	159.42	200	109	0	1
+500	sans	fiche produit	128.55	200	94	0	1
+500	sans	accueil	92.77	200	68	0	1
+500	sans	fiche produit	125.46	200	94	0	1
+500	sans	panier	155.58	200	109	0	1
+500	sans	commande	129.09	200	86	0	1
+500	sans	catégorie	125.17	200	82	0	1
+500	voisin	fiche produit	50.16	200	15	204	1
+500	voisin	catégorie	51.28	200	15	174	1
+500	voisin	accueil	43.51	200	15	95	1
+500	voisin	panier	58.64	200	19	173	1
+500	voisin	commande	57.92	200	22	111	1
+500	voisin	accueil	42.15	200	15	95	1
+500	voisin	panier	59.82	200	19	173	1
+500	voisin	catégorie	52.62	200	15	174	1
+500	voisin	commande	59.45	200	22	111	1
+500	voisin	fiche produit	54.32	200	18	218	1
+500	voisin	catégorie	51.95	200	15	174	1
+500	voisin	panier	58.37	200	19	173	1
+500	voisin	commande	57.19	200	22	111	1
+500	voisin	fiche produit	49.78	200	15	204	1
+500	voisin	accueil	42.29	200	15	95	1
+500	voisin	panier	58.56	200	19	173	1
+500	voisin	fiche produit	49.04	200	15	204	1
+500	voisin	accueil	43.17	200	15	95	1
+500	voisin	commande	58.07	200	22	111	1
+500	voisin	catégorie	53.93	200	15	174	1
+500	voisin	panier	58.07	200	19	173	1
+500	voisin	commande	56.86	200	22	111	1
+500	voisin	accueil	42.74	200	15	95	1
+500	voisin	catégorie	52.30	200	15	174	1
+500	voisin	fiche produit	49.94	200	15	204	1
+500	voisin	fiche produit	49.22	200	15	204	1
+500	voisin	catégorie	50.47	200	15	174	1
+500	voisin	accueil	41.81	200	15	95	1
+500	voisin	commande	56.15	200	22	111	1
+500	voisin	panier	58.00	200	19	173	1
+500	voisin	fiche produit	50.74	200	15	204	1
+500	voisin	commande	68.76	200	22	111	1
+500	voisin	panier	60.30	200	19	173	1
+500	voisin	catégorie	52.74	200	15	174	1
+500	voisin	accueil	42.23	200	15	95	1
+500	voisin	catégorie	50.58	200	15	174	1
+500	voisin	fiche produit	51.50	200	15	204	1
+500	voisin	accueil	43.57	200	15	95	1
+500	voisin	panier	57.64	200	19	173	1
+500	voisin	commande	54.07	200	22	111	1
+500	voisin	fiche produit	49.08	200	15	204	1
+500	voisin	accueil	42.59	200	15	95	1
+500	voisin	catégorie	50.37	200	15	174	1
+500	voisin	panier	58.48	200	19	173	1
+500	voisin	commande	54.56	200	22	111	1
+500	voisin	commande	54.50	200	22	111	1
+500	voisin	fiche produit	50.17	200	15	204	1
+500	voisin	catégorie	52.55	200	15	174	1
+500	voisin	accueil	42.84	200	15	95	1
+500	voisin	panier	58.09	200	19	173	1
+500	voisin	commande	56.45	200	22	111	1
+500	voisin	accueil	42.83	200	15	95	1
+500	voisin	fiche produit	50.32	200	15	204	1
+500	voisin	panier	58.11	200	19	173	1
+500	voisin	catégorie	50.17	200	15	174	1
+500	voisin	accueil	42.75	200	15	95	1
+500	voisin	fiche produit	49.99	200	15	204	1
+500	voisin	panier	58.31	200	19	173	1
+500	voisin	catégorie	50.99	200	15	174	1
+500	voisin	commande	58.08	200	22	111	1
+500	voisin	catégorie	65.05	200	15	174	1
+500	voisin	commande	66.29	200	22	111	1
+500	voisin	panier	72.86	200	19	173	1
+500	voisin	accueil	48.36	200	15	95	1
+500	voisin	fiche produit	57.09	200	15	204	1
+500	voisin	accueil	43.31	200	15	95	1
+500	voisin	panier	57.94	200	19	173	1
+500	voisin	catégorie	52.79	200	15	174	1
+500	voisin	fiche produit	54.73	200	15	204	1
+500	voisin	commande	56.10	200	22	111	1
+500	voisin	catégorie	65.89	200	15	174	1
+500	voisin	panier	57.57	200	19	173	1
+500	voisin	fiche produit	48.75	200	15	204	1
+500	voisin	commande	53.86	200	22	111	1
+500	voisin	accueil	43.38	200	15	95	1
+500	distant	fiche produit	248.97	200	15	202	1
+500	distant	catégorie	201.09	200	15	174	1
+500	distant	commande	169.31	200	22	111	1
+500	distant	accueil	131.78	200	15	95	1
+500	distant	panier	220.43	200	19	173	1
+500	distant	accueil	133.13	200	15	95	1
+500	distant	fiche produit	242.24	200	15	204	1
+500	distant	panier	234.99	200	19	173	1
+500	distant	catégorie	183.06	200	15	174	1
+500	distant	commande	161.69	200	22	111	1
+500	distant	commande	167.49	200	22	111	1
+500	distant	catégorie	172.13	200	15	174	1
+500	distant	fiche produit	214.74	200	15	204	1
+500	distant	panier	218.64	200	19	173	1
+500	distant	accueil	130.72	200	15	95	1
+500	distant	panier	221.15	200	19	173	1
+500	distant	fiche produit	239.57	200	15	204	1
+500	distant	commande	163.72	200	22	111	1
+500	distant	accueil	133.85	200	15	95	1
+500	distant	catégorie	196.45	200	15	174	1
+500	distant	catégorie	210.46	200	15	174	1
+500	distant	fiche produit	239.70	200	15	204	1
+500	distant	panier	238.13	200	19	173	1
+500	distant	accueil	138.45	200	15	95	1
+500	distant	commande	169.91	200	22	111	1
+500	distant	catégorie	202.45	200	15	174	1
+500	distant	commande	177.42	200	22	111	1
+500	distant	fiche produit	236.77	200	15	204	1
+500	distant	accueil	142.95	200	15	95	1
+500	distant	panier	229.69	200	19	173	1
+500	distant	accueil	134.12	200	15	95	1
+500	distant	commande	166.35	200	22	111	1
+500	distant	fiche produit	236.48	200	15	202	1
+500	distant	catégorie	220.15	200	15	174	1
+500	distant	panier	233.13	200	19	173	1
+500	distant	panier	232.17	200	19	173	1
+500	distant	fiche produit	224.78	200	15	204	1
+500	distant	accueil	113.27	200	15	95	1
+500	distant	commande	146.80	200	22	111	1
+500	distant	catégorie	186.23	200	15	174	1
+500	distant	catégorie	191.55	200	15	174	1
+500	distant	fiche produit	237.21	200	15	204	1
+500	distant	commande	168.48	200	22	111	1
+500	distant	accueil	126.58	200	15	95	1
+500	distant	panier	227.15	200	19	173	1
+500	distant	fiche produit	239.45	200	15	204	1
+500	distant	catégorie	219.09	200	15	174	1
+500	distant	commande	167.07	200	22	111	1
+500	distant	panier	221.80	200	19	173	1
+500	distant	accueil	130.73	200	15	95	1
+500	distant	panier	224.33	200	19	173	1
+500	distant	catégorie	209.29	200	15	174	1
+500	distant	commande	169.27	200	22	111	1
+500	distant	accueil	125.89	200	15	95	1
+500	distant	fiche produit	236.41	200	15	202	1
+500	distant	panier	230.39	200	19	173	1
+500	distant	catégorie	200.72	200	15	174	1
+500	distant	commande	169.39	200	22	111	1
+500	distant	accueil	135.20	200	15	95	1
+500	distant	fiche produit	257.51	200	15	204	1
+500	distant	fiche produit	259.50	200	15	204	1
+500	distant	catégorie	219.24	200	15	174	1
+500	distant	commande	177.42	200	22	111	1
+500	distant	accueil	111.71	200	15	95	1
+500	distant	panier	199.29	200	19	173	1
+500	distant	catégorie	190.90	200	15	174	1
+500	distant	accueil	131.10	200	15	95	1
+500	distant	panier	219.95	200	19	173	1
+500	distant	fiche produit	231.44	200	15	204	1
+500	distant	commande	175.09	200	22	111	1
+500	distant	accueil	134.10	200	15	95	1
+500	distant	fiche produit	231.72	200	15	204	1
+500	distant	commande	163.50	200	22	111	1
+500	distant	panier	242.80	200	19	173	1
+500	distant	catégorie	206.78	200	15	174	1
+1500	sans	fiche produit	275.55	200	94	0	1
+1500	sans	commande	259.82	200	86	0	1
+1500	sans	catégorie	253.61	200	82	0	1
+1500	sans	accueil	203.52	200	68	0	1
+1500	sans	panier	327.96	200	109	0	1
+1500	sans	catégorie	239.11	200	82	0	1
+1500	sans	commande	256.14	200	86	0	1
+1500	sans	fiche produit	267.86	200	94	0	1
+1500	sans	accueil	211.81	200	68	0	1
+1500	sans	panier	429.58	200	109	0	1
+1500	sans	commande	283.82	200	86	0	1
+1500	sans	accueil	171.72	200	68	0	1
+1500	sans	catégorie	231.12	200	82	0	1
+1500	sans	fiche produit	269.76	200	94	0	1
+1500	sans	panier	318.08	200	109	0	1
+1500	sans	fiche produit	270.64	200	94	0	1
+1500	sans	catégorie	255.44	200	82	0	1
+1500	sans	accueil	186.37	200	68	0	1
+1500	sans	panier	314.09	200	109	0	1
+1500	sans	commande	243.18	200	86	0	1
+1500	sans	fiche produit	265.61	200	94	0	1
+1500	sans	catégorie	247.74	200	82	0	1
+1500	sans	panier	328.86	200	109	0	1
+1500	sans	accueil	201.77	200	68	0	1
+1500	sans	commande	268.39	200	86	0	1
+1500	sans	accueil	204.87	200	68	0	1
+1500	sans	commande	259.58	200	86	0	1
+1500	sans	catégorie	248.80	200	82	0	1
+1500	sans	panier	319.92	200	109	0	1
+1500	sans	fiche produit	285.85	200	94	0	1
+1500	sans	commande	237.01	200	86	0	1
+1500	sans	catégorie	214.31	200	82	0	1
+1500	sans	panier	292.30	200	109	0	1
+1500	sans	fiche produit	274.45	200	94	0	1
+1500	sans	accueil	206.47	200	68	0	1
+1500	sans	catégorie	247.70	200	82	0	1
+1500	sans	fiche produit	276.54	200	94	0	1
+1500	sans	accueil	203.56	200	68	0	1
+1500	sans	panier	311.35	200	109	0	1
+1500	sans	commande	260.15	200	86	0	1
+1500	sans	commande	253.95	200	86	0	1
+1500	sans	panier	305.57	200	109	0	1
+1500	sans	catégorie	245.72	200	82	0	1
+1500	sans	fiche produit	256.33	200	94	0	1
+1500	sans	accueil	208.81	200	68	0	1
+1500	sans	fiche produit	274.35	200	94	0	1
+1500	sans	commande	268.42	200	86	0	1
+1500	sans	panier	323.22	200	109	0	1
+1500	sans	catégorie	244.97	200	82	0	1
+1500	sans	accueil	197.44	200	68	0	1
+1500	sans	panier	284.65	200	109	0	1
+1500	sans	fiche produit	244.49	200	94	0	1
+1500	sans	accueil	195.26	200	68	0	1
+1500	sans	commande	253.51	200	86	0	1
+1500	sans	catégorie	247.20	200	82	0	1
+1500	sans	accueil	193.64	200	68	0	1
+1500	sans	panier	328.26	200	109	0	1
+1500	sans	commande	259.51	200	86	0	1
+1500	sans	catégorie	251.86	200	82	0	1
+1500	sans	fiche produit	265.16	200	94	0	1
+1500	sans	panier	347.18	200	109	0	1
+1500	sans	catégorie	240.14	200	82	0	1
+1500	sans	fiche produit	274.78	200	94	0	1
+1500	sans	commande	265.36	200	86	0	1
+1500	sans	accueil	193.92	200	68	0	1
+1500	sans	fiche produit	285.11	200	94	0	1
+1500	sans	panier	333.01	200	109	0	1
+1500	sans	commande	262.81	200	86	0	1
+1500	sans	accueil	206.11	200	68	0	1
+1500	sans	catégorie	253.69	200	82	0	1
+1500	sans	panier	273.57	200	109	0	1
+1500	sans	commande	237.39	200	86	0	1
+1500	sans	accueil	191.30	200	68	0	1
+1500	sans	catégorie	252.31	200	82	0	1
+1500	sans	fiche produit	266.42	200	94	0	1
+1500	voisin	accueil	76.77	200	15	95	1
+1500	voisin	panier	100.24	200	19	173	1
+1500	voisin	catégorie	87.69	200	15	174	1
+1500	voisin	fiche produit	82.42	200	15	204	1
+1500	voisin	commande	98.89	200	22	111	1
+1500	voisin	catégorie	88.76	200	15	174	1
+1500	voisin	fiche produit	85.14	200	15	204	1
+1500	voisin	accueil	74.93	200	15	95	1
+1500	voisin	panier	100.96	200	19	173	1
+1500	voisin	commande	99.34	200	22	111	1
+1500	voisin	panier	99.02	200	19	173	1
+1500	voisin	accueil	75.96	200	15	95	1
+1500	voisin	catégorie	85.85	200	15	174	1
+1500	voisin	commande	95.60	200	22	111	1
+1500	voisin	fiche produit	82.71	200	15	204	1
+1500	voisin	commande	94.74	200	22	111	1
+1500	voisin	catégorie	85.43	200	15	174	1
+1500	voisin	accueil	74.19	200	15	95	1
+1500	voisin	panier	98.24	200	19	173	1
+1500	voisin	fiche produit	84.31	200	15	202	1
+1500	voisin	fiche produit	86.02	200	15	204	1
+1500	voisin	panier	100.53	200	19	173	1
+1500	voisin	catégorie	85.26	200	15	174	1
+1500	voisin	commande	96.88	200	22	111	1
+1500	voisin	accueil	75.73	200	15	95	1
+1500	voisin	fiche produit	84.15	200	15	204	1
+1500	voisin	panier	91.47	200	19	173	1
+1500	voisin	catégorie	80.86	200	15	174	1
+1500	voisin	accueil	72.86	200	15	95	1
+1500	voisin	commande	97.43	200	22	111	1
+1500	voisin	commande	97.95	200	22	111	1
+1500	voisin	catégorie	105.36	200	15	174	1
+1500	voisin	fiche produit	81.53	200	15	204	1
+1500	voisin	accueil	73.19	200	15	95	1
+1500	voisin	panier	101.22	200	19	173	1
+1500	voisin	catégorie	88.42	200	15	174	1
+1500	voisin	accueil	74.70	200	15	95	1
+1500	voisin	panier	101.14	200	19	173	1
+1500	voisin	fiche produit	84.44	200	15	204	1
+1500	voisin	commande	97.28	200	22	111	1
+1500	voisin	panier	99.07	200	19	173	1
+1500	voisin	commande	98.45	200	22	111	1
+1500	voisin	fiche produit	84.66	200	15	202	1
+1500	voisin	catégorie	81.59	200	15	174	1
+1500	voisin	accueil	72.85	200	15	95	1
+1500	voisin	accueil	74.99	200	15	95	1
+1500	voisin	commande	103.06	200	22	111	1
+1500	voisin	fiche produit	82.90	200	15	204	1
+1500	voisin	catégorie	85.53	200	15	174	1
+1500	voisin	panier	96.14	200	19	173	1
+1500	voisin	catégorie	81.37	200	15	174	1
+1500	voisin	fiche produit	82.60	200	15	204	1
+1500	voisin	commande	95.34	200	22	111	1
+1500	voisin	panier	96.60	200	19	173	1
+1500	voisin	accueil	75.07	200	15	95	1
+1500	voisin	fiche produit	83.80	200	15	202	1
+1500	voisin	commande	96.98	200	22	111	1
+1500	voisin	catégorie	85.31	200	15	174	1
+1500	voisin	panier	95.00	200	19	173	1
+1500	voisin	accueil	72.90	200	15	95	1
+1500	voisin	fiche produit	82.40	200	15	204	1
+1500	voisin	commande	94.66	200	22	111	1
+1500	voisin	catégorie	85.35	200	15	174	1
+1500	voisin	panier	95.90	200	19	173	1
+1500	voisin	accueil	72.80	200	15	95	1
+1500	voisin	commande	97.01	200	22	111	1
+1500	voisin	fiche produit	81.04	200	15	204	1
+1500	voisin	accueil	72.70	200	15	95	1
+1500	voisin	panier	108.78	200	19	173	1
+1500	voisin	catégorie	81.85	200	15	174	1
+1500	voisin	fiche produit	80.78	200	15	204	1
+1500	voisin	panier	96.90	200	19	173	1
+1500	voisin	accueil	75.54	200	15	95	1
+1500	voisin	catégorie	84.06	200	15	174	1
+1500	voisin	commande	97.59	200	22	111	1
+1500	distant	commande	358.50	200	22	111	1
+1500	distant	accueil	272.90	200	15	95	1
+1500	distant	panier	516.98	200	19	173	1
+1500	distant	fiche produit	578.65	200	15	204	1
+1500	distant	catégorie	732.79	200	15	174	1
+1500	distant	panier	509.40	200	19	173	1
+1500	distant	catégorie	456.94	200	15	174	1
+1500	distant	fiche produit	560.05	200	15	204	1
+1500	distant	accueil	245.44	200	15	95	1
+1500	distant	commande	329.72	200	22	111	1
+1500	distant	catégorie	452.20	200	15	174	1
+1500	distant	fiche produit	552.34	200	15	204	1
+1500	distant	accueil	282.23	200	15	95	1
+1500	distant	commande	368.68	200	22	111	1
+1500	distant	panier	518.81	200	19	173	1
+1500	distant	accueil	295.53	200	15	95	1
+1500	distant	fiche produit	543.63	200	15	202	1
+1500	distant	commande	366.48	200	22	111	1
+1500	distant	catégorie	533.67	200	15	174	1
+1500	distant	panier	559.39	200	19	173	1
+1500	distant	fiche produit	534.77	200	15	204	1
+1500	distant	accueil	273.65	200	15	95	1
+1500	distant	catégorie	450.86	200	15	174	1
+1500	distant	commande	357.58	200	22	111	1
+1500	distant	panier	516.51	200	19	173	1
+1500	distant	panier	504.74	200	19	173	1
+1500	distant	catégorie	465.35	200	15	174	1
+1500	distant	fiche produit	637.65	200	15	204	1
+1500	distant	commande	397.37	200	22	111	1
+1500	distant	accueil	301.20	200	15	95	1
+1500	distant	accueil	325.74	200	15	95	1
+1500	distant	commande	358.81	200	22	111	1
+1500	distant	panier	458.36	200	19	173	1
+1500	distant	fiche produit	534.37	200	15	204	1
+1500	distant	catégorie	486.05	200	15	174	1
+1500	distant	accueil	309.42	200	15	95	1
+1500	distant	fiche produit	578.15	200	15	204	1
+1500	distant	commande	362.66	200	22	111	1
+1500	distant	panier	500.57	200	19	173	1
+1500	distant	catégorie	459.50	200	15	174	1
+1500	distant	panier	532.45	200	19	173	1
+1500	distant	commande	381.22	200	22	111	1
+1500	distant	accueil	297.18	200	15	95	1
+1500	distant	catégorie	398.93	200	15	174	1
+1500	distant	fiche produit	547.12	200	15	204	1
+1500	distant	panier	510.62	200	19	173	1
+1500	distant	commande	363.19	200	22	111	1
+1500	distant	accueil	304.16	200	15	95	1
+1500	distant	catégorie	452.38	200	15	174	1
+1500	distant	fiche produit	595.35	200	15	204	1
+1500	distant	fiche produit	658.73	200	15	204	1
+1500	distant	accueil	297.25	200	15	95	1
+1500	distant	commande	364.68	200	22	111	1
+1500	distant	catégorie	455.01	200	15	174	1
+1500	distant	panier	453.17	200	19	173	1
+1500	distant	accueil	266.41	200	15	95	1
+1500	distant	panier	499.24	200	19	173	1
+1500	distant	catégorie	449.08	200	15	174	1
+1500	distant	fiche produit	561.95	200	15	204	1
+1500	distant	commande	350.50	200	22	111	1
+1500	distant	commande	351.93	200	22	111	1
+1500	distant	fiche produit	551.69	200	15	204	1
+1500	distant	panier	495.76	200	19	173	1
+1500	distant	catégorie	542.34	200	15	174	1
+1500	distant	accueil	331.28	200	15	95	1
+1500	distant	accueil	323.68	200	15	95	1
+1500	distant	fiche produit	510.15	200	15	204	1
+1500	distant	commande	362.57	200	22	111	1
+1500	distant	panier	489.87	200	19	173	1
+1500	distant	catégorie	464.73	200	15	174	1
+1500	distant	accueil	306.64	200	15	95	1
+1500	distant	panier	526.44	200	19	173	1
+1500	distant	fiche produit	576.97	200	15	204	1
+1500	distant	commande	402.38	200	22	111	1
+1500	distant	catégorie	464.21	200	15	174	1

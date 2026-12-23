@@ -203,6 +203,12 @@ qui en tire chaque chiffre.
 | [`dom-taille-profondeur-interaction/`](dom-taille-profondeur-interaction/) | DOM de 400 à 12 000 éléments, profondeur et enfants par parent : coût de six gestes en style, mise en page et durée du clic |
 | [`navigation-prefetch-prerender/`](navigation-prefetch-prerender/) | Navigation au clic sans préparation, avec prefetch, avec prerender, selon l'avance sur le clic et l'attente du serveur |
 | [`woocommerce-commandes-100000/`](woocommerce-commandes-100000/) | WooCommerce à 1 000 et 100 000 commandes : HPOS contre stockage en articles, pages d'administration, espace client, création, place en base |
+| [`css-critique-plusieurs-pages/`](css-critique-plusieurs-pages/) | CSS critique en ligne ou feuille externe sur une visite de trois pages : premier affichage et LCP de chaque page, et cumul, sur deux réseaux |
+| [`script-tiers-emplacement/`](script-tiers-emplacement/) | Script tiers de 100 Ko à huit places (`async`, `defer`, fin de page, après `load`…) : premier affichage, LCP et moment de la mesure, première page puis page suivante |
+| [`preconnect-reseaux/`](preconnect-reseaux/) | `preconnect` vers une image, un fond CSS et une police d’une autre origine, `crossorigin` oublié, six origines inutiles, sur deux réseaux |
+| [`carrousel-anime-et-clics/`](carrousel-anime-et-clics/) | Carrousel en mouvement, animé en CSS ou en JavaScript : occupation du fil principal et durée des clics ailleurs dans la page |
+| [`woocommerce-base-distante/`](woocommerce-base-distante/) | Boutique WooCommerce, base de données à 0, 0,5 et 1,5 ms, sans Redis, avec Redis voisin ou distant : durée des pages et requêtes |
+| [`woocommerce-recherche-plein-texte/`](woocommerce-recherche-plein-texte/) | Index plein texte de WooCommerce à 100 000 commandes : durée des recherches, commandes trouvées, coût de l’index |
 | [`wordpress-import-redis-suspension/`](wordpress-import-redis-suspension/) | Import d'articles avec un cache objet Redis local ou distant : suspension des ajouts, des comptages, de l'invalidation, Redis coupé |
 
 ## Principes communs
