@@ -1,0 +1,2 @@
+11.4.14-MariaDB-ubu2404
+usine : table_open_cache 2000, instances 8, table_definition_cache 400

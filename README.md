@@ -7,6 +7,9 @@ qui en tire chaque chiffre.
 
 | Banc | Question |
 |---|---|
+| [`mariadb-cache-de-requetes-boutique/`](mariadb-cache-de-requetes-boutique/) | Cache de requêtes de MariaDB 11.4 (coupé, 64 et 256 Mo) sur une boutique WooCommerce de 10 000 produits sans cache objet, avec et sans écritures |
+| [`mariadb-cache-des-tables/`](mariadb-cache-des-tables/) | MariaDB 11.4 : `table_open_cache` et ses instances, 1 302 tables, un et huit clients |
+| [`nginx-tampons-fastcgi/`](nginx-tampons-fastcgi/) | nginx devant PHP-FPM : tampons FastCGI, fichier temporaire ou aucun tampon, vingt visiteurs lents et un rapide |
 | [`report-interaction/`](report-interaction/) | Reporter les scripts à la première interaction : gain au chargement, mesure d'audience perdue, gestes différés ou perdus (jQuery, GA4, Meta Pixel, WP Rocket Delay JS, chargeur AWP) |
 | [`bridage-reseau-cdp/`](bridage-reseau-cdp/) | Bridage réseau du protocole DevTools (`emulateNetworkConditions`, `emulateNetworkConditionsByRule`) : la latence retarde-t-elle le TTFB, s'ajoute-t-elle au temps du serveur ? |
 | [`no-vary-search-cache/`](no-vary-search-cache/) | `No-Vary-Search` : réutilisation du cache disque selon le `Cache-Control` du HTML, URL revalidée, syntaxes appliquées par Chrome et Firefox |
@@ -25,9 +28,11 @@ qui en tire chaque chiffre.
 | [`client-hints-preferences/`](client-hints-preferences/) | Client hints de préférence utilisateur (`Sec-CH-Prefers-*`, `Sec-CH-Forced-Colors`) demandés par `Accept-CH` et `Critical-CH` : lesquels Chrome 159 envoie, valeur littérale, requête relancée |
 | [`redirection-cross-origin-tao/`](redirection-cross-origin-tao/) | Redirection venue d'une autre origine et `Timing-Allow-Origin` : `redirectCount` et durée dans Navigation Timing sous Chrome 159, selon l'en-tête et la façon dont la navigation part (URL ouverte, page, `no-referrer`) |
 | [`prestashop-isbot/`](prestashop-isbot/) | `Connection::isBot()` de PrestaShop 9.2.1 face aux agents de Lighthouse 13.7.0 et 9.6.8, aux robots et agents d'IA récents, à GTmetrix et au faux positif `none` |
+| [`service-worker-strategies/`](service-worker-strategies/) | Service worker contre cache HTTP à la page suivante : relais, statiques ou HTML depuis le cache, précharge de navigation, worker actif ou arrêté ; Chrome, Firefox, WebKit et sa navigation privée |
 | [`smarty-regex-replace-loading/`](smarty-regex-replace-loading/) | Filtre Smarty `regex_replace` qui pose `loading="lazy"` sur les images d'un bloc HTML : formes de balises, attribut déjà posé, limite d'un `>` dans une valeur (Smarty 5.9.1) |
 | [`redis-docker-exposition/`](redis-docker-exposition/) | Image officielle Redis 8.12.1 sous Docker : port publié sans adresse joignable depuis le réseau, réglages en vigueur sans fichier de configuration (`protected-mode`, `bind`, mot de passe, mémoire, sauvegardes) |
 | [`redis-object-cache-acl-info/`](redis-object-cache-acl-info/) | Redis Object Cache 3.0.0 et 3.0.2 avec un utilisateur ACL limité à son préfixe et privé de `INFO` : page servie ou erreur 500, cache rempli, commandes refusées (WordPress 7.1.5, Redis 8.12.1) |
+| [`tiers-seuil-et-chaines/`](tiers-seuil-et-chaines/) | De 1 à 10 domaines tiers, gestionnaire de balises, `defer`, `fetchpriority="low"`, script synchrone : LCP et premier affichage, trois moteurs |
 | [`valkey-rdb-redis/`](valkey-rdb-redis/) | Valkey 9.2.1 démarré sur le `dump.rdb` de Redis 8.12.1, de Redis 7.2.17 et le sien : format RDB accepté ou refusé |
 | [`xpath-interception-console/`](xpath-interception-console/) | Relever depuis la console le XPath qu'un SDK de placement publicitaire évalue : `document.evaluate` intercepté, `XPathEvaluator` et `createExpression` non vus, pose tardive (Chrome 159) |
 | [`resource-hints-ecarts/`](resource-hints-ecarts/) | Écarts de resource hints (`preload` sans `as`, police sans `crossorigin`, module en `preload`, script `async` préchargé, `preconnect` et `dns-prefetch` inutiles) : requêtes comptées, avertissements de la console, extrait de contrôle (Chrome 159) |

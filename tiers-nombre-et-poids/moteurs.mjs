@@ -1,8 +1,8 @@
 // moteurs.mjs <réseau> <port> <passages> : mêmes pages dans trois moteurs, un port de 127.0.0.1 par « domaine » tiers (pages du dossier /p/)
 import https from 'node:https';
 import { chromium, firefox, webkit } from 'playwright';
-const [, , reseau, port, P] = process.argv;
-const M = { chrome: await chromium.launch({ channel: 'chrome', headless: true }), firefox: await firefox.launch({ headless: true }), webkit: await webkit.launch({ headless: true }) };
+const [, , reseau, port, P, spki] = process.argv;
+const M = { chrome: await chromium.launch({ channel: 'chrome', headless: true, args: ['--ignore-certificate-errors-spki-list=' + spki] }) /* sans cette option, ignoreHTTPSErrors fait ouvrir à Chrome chaque connexion deux fois */, firefox: await firefox.launch({ headless: true }), webkit: await webkit.launch({ headless: true }) };
 const sonde = () => new Promise((ok) => { const d = performance.now(); const q = https.get({ host: '127.0.0.1', port, path: '/vide.html', agent: false, rejectUnauthorized: false }, (r) => { r.resume(); r.on('end', () => ok(performance.now() - d)); }); q.on('error', () => ok(1e6)); });
 const base = Math.min(await sonde(), await sonde(), await sonde()); if (base > 1e4) throw new Error('serveur injoignable');
 const libre = async () => { const d = Date.now(); let n = 0; for (;;) { n = await sonde() < base * 1.2 ? n + 1 : 0; if (n === 2) return Date.now() - d; if (Date.now() - d > 90000) throw new Error('ligne jamais libre'); await new Promise((r) => setTimeout(r, 200)); } };

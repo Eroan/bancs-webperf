@@ -1,0 +1,15 @@
+usine;50;0
+usine;200;0
+usine;800;0
+256 Ko;50;0
+256 Ko;200;0
+256 Ko;800;0
+1 Mo;50;0
+1 Mo;200;0
+1 Mo;800;0
+sans fichier;50;0
+sans fichier;200;0
+sans fichier;800;0
+sans tampon;50;0
+sans tampon;200;0
+sans tampon;800;0

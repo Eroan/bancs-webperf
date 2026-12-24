@@ -111,22 +111,22 @@ Entre parenthèses : écart, puis visites au LCP retardé de plus de 10 %.
 
 | Moteur | Photo | Photo reçue, sans tiers (ms) | 500 Ko de tiers | 2 000 Ko de tiers | Photo demandée (ms) | Premier tiers demandé (ms) | Deuxième tiers, premier octet (ms) |
 |---|---|---|---|---|---|---|---|
-| Chrome | dans le HTML | 1 863 | 1 802 (-61) | 1 796 (-67) | 813 | 2 016 | 2 287 |
-| Firefox | dans le HTML | 1 668 | 2 297 (+629) | 2 337 (+669) | 511 | 993 | 1 438 |
-| WebKit | dans le HTML | 1 622 | 2 238 (+616) | 2 258 (+636) | 515 | 994 | 1 438 |
-| Chrome | insérée par script | 2 142 | 2 538 (+396) | 2 526 (+384) | 1 513 | 1 614 | 2 209 |
-| Firefox | insérée par script | 1 815 | 3 879 (+2064) | 3 919 (+2104) | 1 205 | 988 | 1 251 |
-| WebKit | insérée par script | 1 790 | 3 826 (+2036) | 3 855 (+2065) | 1 181 | 987 | 1 226 |
+| Chrome | dans le HTML | 1 521 | 2 042 (+521) | 2 027 (+506) | 500 | 986 | 1 455 |
+| Firefox | dans le HTML | 1 659 | 2 268 (+609) | 2 277 (+618) | 520 | 1 004 | 1 492 |
+| WebKit | dans le HTML | 1 620 | 2 234 (+614) | 2 235 (+615) | 513 | 994 | 1 483 |
+| Chrome | insérée par script | 1 816 | 3 881 (+2065) | 3 907 (+2091) | 1 201 | 981 | 1 260 |
+| Firefox | insérée par script | 1 815 | 3 870 (+2055) | 3 887 (+2072) | 1 203 | 1 001 | 1 253 |
+| WebKit | insérée par script | 1 791 | 3 831 (+2040) | 3 876 (+2085) | 1 203 | 1 002 | 1 239 |
 
 ### Réseau rapide
 
 | Moteur | Photo | Photo reçue, sans tiers (ms) | 500 Ko de tiers | 2 000 Ko de tiers | Photo demandée (ms) | Premier tiers demandé (ms) | Deuxième tiers, premier octet (ms) |
 |---|---|---|---|---|---|---|---|
-| Chrome | dans le HTML | 638 | 632 (-6) | 623 (-15) | 344 | 672 | 743 |
-| Firefox | dans le HTML | 526 | 619 (+93) | 625 (+99) | 221 | 370 | 473 |
-| WebKit | dans le HTML | 521 | 612 (+91) | 600 (+79) | 215 | 370 | 475 |
-| Chrome | insérée par script | 724 | 738 (+14) | 741 (+17) | 564 | 699 | 775 |
-| Firefox | insérée par script | 591 | 902 (+311) | 892 (+301) | 428 | 370 | 444 |
-| WebKit | insérée par script | 587 | 894 (+307) | 890 (+303) | 423 | 371 | 442 |
+| Chrome | dans le HTML | 498 | 566 (+68) | 578 (+80) | 209 | 367 | 470 |
+| Firefox | dans le HTML | 538 | 614 (+76) | 608 (+70) | 220 | 376 | 484 |
+| WebKit | dans le HTML | 512 | 593 (+81) | 594 (+82) | 218 | 372 | 468 |
+| Chrome | insérée par script | 574 | 905 (+331) | 908 (+334) | 422 | 360 | 437 |
+| Firefox | insérée par script | 595 | 889 (+294) | 899 (+304) | 434 | 378 | 451 |
+| WebKit | insérée par script | 580 | 885 (+305) | 889 (+309) | 412 | 375 | 445 |
 
 Médianes de 7 visites par moteur, page et réseau. Les tiers sont ceux de la page à 2 000 Ko dans les trois dernières colonnes.

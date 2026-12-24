@@ -1,0 +1,4 @@
+nginx version: nginx/1.30.9
+PHP 8.4.28
+page mémoire 4096 octets
+processus PHP 5

@@ -1,0 +1,6 @@
+A 0 tours 121 en 26 s
+A 64 tours 119 en 25 s
+A 256 tours 119 en 25 s
+B 256 tours 119 en 25 s
+B 64 tours 119 en 25 s
+B 0 tours 122 en 26 s

@@ -1,0 +1,1 @@
+mtu 1500, qdisc netem 821c: root refcnt 11 limit 1000 delay 60ms rate 8Mbit seed 14515096208979368353

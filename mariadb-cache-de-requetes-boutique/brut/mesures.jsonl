@@ -1,0 +1,84 @@
+{"serie":"A","mo":0,"etat":"calme","mesure":"page","page":"accueil","mediane":24.3,"max":25.7,"requetes":54,"hits":0,"select":1100,"evictions":0}
+{"serie":"A","mo":0,"etat":"calme","mesure":"page","page":"boutique","mediane":42.6,"max":44.3,"requetes":74,"hits":0,"select":1500,"evictions":0}
+{"serie":"A","mo":0,"etat":"calme","mesure":"page","page":"boutique filtrée","mediane":36.3,"max":38.9,"requetes":75,"hits":0,"select":1520,"evictions":0}
+{"serie":"A","mo":0,"etat":"calme","mesure":"page","page":"catégorie, page 40","mediane":39.8,"max":47.5,"requetes":76,"hits":0,"select":1540,"evictions":0}
+{"serie":"A","mo":0,"etat":"calme","mesure":"page","page":"fiche produit","mediane":32.9,"max":41.4,"requetes":82,"hits":0,"select":1666,"evictions":0}
+{"serie":"A","mo":0,"etat":"calme","mesure":"debit","visiteurs":8,"debit":146.2,"mediane":42,"p95":75.3,"hits":0,"select":99674,"evictions":0}
+{"serie":"A","mo":0,"etat":"calme","mesure":"debit","visiteurs":32,"debit":139.9,"mediane":182.4,"p95":382,"hits":0,"select":94466,"evictions":0}
+{"serie":"A","mo":0,"etat":"vivante","mesure":"page","page":"accueil","mediane":24.3,"max":26.6,"requetes":54,"hits":0,"select":1230,"evictions":0}
+{"serie":"A","mo":0,"etat":"vivante","mesure":"page","page":"boutique","mediane":42.8,"max":44.3,"requetes":74,"hits":0,"select":1682,"evictions":0}
+{"serie":"A","mo":0,"etat":"vivante","mesure":"page","page":"boutique filtrée","mediane":35.4,"max":36.8,"requetes":75,"hits":0,"select":1702,"evictions":0}
+{"serie":"A","mo":0,"etat":"vivante","mesure":"page","page":"catégorie, page 40","mediane":41.1,"max":43.5,"requetes":76,"hits":0,"select":1748,"evictions":0}
+{"serie":"A","mo":0,"etat":"vivante","mesure":"page","page":"fiche produit","mediane":32.2,"max":39.5,"requetes":81,"hits":0,"select":1800,"evictions":0}
+{"serie":"A","mo":0,"etat":"vivante","mesure":"debit","visiteurs":8,"debit":145.2,"mediane":61.7,"p95":77.3,"hits":0,"select":98030,"evictions":0}
+{"serie":"A","mo":0,"etat":"vivante","mesure":"debit","visiteurs":32,"debit":140.9,"mediane":209.5,"p95":389.8,"hits":0,"select":95814,"evictions":0}
+{"serie":"A","mo":64,"etat":"calme","mesure":"page","page":"accueil","mediane":23.3,"max":25.7,"requetes":54,"hits":1060,"select":1100,"evictions":0}
+{"serie":"A","mo":64,"etat":"calme","mesure":"page","page":"boutique","mediane":30.8,"max":32.3,"requetes":74,"hits":1460,"select":1500,"evictions":0}
+{"serie":"A","mo":64,"etat":"calme","mesure":"page","page":"boutique filtrée","mediane":30.8,"max":31.2,"requetes":75,"hits":1480,"select":1520,"evictions":0}
+{"serie":"A","mo":64,"etat":"calme","mesure":"page","page":"catégorie, page 40","mediane":30.8,"max":33.6,"requetes":76,"hits":1500,"select":1540,"evictions":0}
+{"serie":"A","mo":64,"etat":"calme","mesure":"page","page":"fiche produit","mediane":28.5,"max":36.5,"requetes":77,"hits":1528,"select":1635,"evictions":0}
+{"serie":"A","mo":64,"etat":"calme","mesure":"debit","visiteurs":8,"debit":150.5,"mediane":37.2,"p95":79,"hits":86488,"select":99967,"evictions":0}
+{"serie":"A","mo":64,"etat":"calme","mesure":"debit","visiteurs":32,"debit":135.4,"mediane":194.5,"p95":373.5,"hits":85560,"select":90774,"evictions":0}
+{"serie":"A","mo":64,"etat":"vivante","mesure":"page","page":"accueil","mediane":22.9,"max":25.2,"requetes":54,"hits":875,"select":1240,"evictions":0}
+{"serie":"A","mo":64,"etat":"vivante","mesure":"page","page":"boutique","mediane":30.6,"max":44,"requetes":74,"hits":1170,"select":1696,"evictions":0}
+{"serie":"A","mo":64,"etat":"vivante","mesure":"page","page":"boutique filtrée","mediane":30.9,"max":35.2,"requetes":75,"hits":1195,"select":1688,"evictions":0}
+{"serie":"A","mo":64,"etat":"vivante","mesure":"page","page":"catégorie, page 40","mediane":30.6,"max":40.5,"requetes":76,"hits":1202,"select":1708,"evictions":0}
+{"serie":"A","mo":64,"etat":"vivante","mesure":"page","page":"fiche produit","mediane":28.7,"max":35.6,"requetes":83,"hits":1198,"select":1811,"evictions":0}
+{"serie":"A","mo":64,"etat":"vivante","mesure":"debit","visiteurs":8,"debit":153.2,"mediane":62,"p95":74.9,"hits":82014,"select":103160,"evictions":0}
+{"serie":"A","mo":64,"etat":"vivante","mesure":"debit","visiteurs":32,"debit":135.7,"mediane":226.3,"p95":292.2,"hits":70684,"select":92196,"evictions":0}
+{"serie":"A","mo":256,"etat":"calme","mesure":"page","page":"accueil","mediane":22.6,"max":24,"requetes":54,"hits":1060,"select":1100,"evictions":0}
+{"serie":"A","mo":256,"etat":"calme","mesure":"page","page":"boutique","mediane":30.1,"max":32.5,"requetes":74,"hits":1460,"select":1500,"evictions":0}
+{"serie":"A","mo":256,"etat":"calme","mesure":"page","page":"boutique filtrée","mediane":30.6,"max":31.3,"requetes":75,"hits":1480,"select":1520,"evictions":0}
+{"serie":"A","mo":256,"etat":"calme","mesure":"page","page":"catégorie, page 40","mediane":29.3,"max":32.8,"requetes":76,"hits":1500,"select":1540,"evictions":0}
+{"serie":"A","mo":256,"etat":"calme","mesure":"page","page":"fiche produit","mediane":28.1,"max":34.8,"requetes":81,"hits":1532,"select":1635,"evictions":0}
+{"serie":"A","mo":256,"etat":"calme","mesure":"debit","visiteurs":8,"debit":152.2,"mediane":36,"p95":78.7,"hits":87413,"select":101038,"evictions":0}
+{"serie":"A","mo":256,"etat":"calme","mesure":"debit","visiteurs":32,"debit":137.7,"mediane":190,"p95":373.1,"hits":86991,"select":92347,"evictions":0}
+{"serie":"A","mo":256,"etat":"vivante","mesure":"page","page":"accueil","mediane":22.3,"max":24.6,"requetes":54,"hits":873,"select":1240,"evictions":0}
+{"serie":"A","mo":256,"etat":"vivante","mesure":"page","page":"boutique","mediane":30.5,"max":44.3,"requetes":74,"hits":1152,"select":1668,"evictions":0}
+{"serie":"A","mo":256,"etat":"vivante","mesure":"page","page":"boutique filtrée","mediane":31.9,"max":37.2,"requetes":75,"hits":1195,"select":1688,"evictions":0}
+{"serie":"A","mo":256,"etat":"vivante","mesure":"page","page":"catégorie, page 40","mediane":30.4,"max":41.1,"requetes":76,"hits":1214,"select":1709,"evictions":0}
+{"serie":"A","mo":256,"etat":"vivante","mesure":"page","page":"fiche produit","mediane":28.4,"max":34.5,"requetes":77,"hits":1204,"select":1797,"evictions":0}
+{"serie":"A","mo":256,"etat":"vivante","mesure":"debit","visiteurs":8,"debit":153.3,"mediane":61.3,"p95":75.9,"hits":82248,"select":103461,"evictions":0}
+{"serie":"A","mo":256,"etat":"vivante","mesure":"debit","visiteurs":32,"debit":134.7,"mediane":227.4,"p95":295.7,"hits":70072,"select":91758,"evictions":0}
+{"serie":"B","mo":256,"etat":"calme","mesure":"page","page":"accueil","mediane":23.1,"max":24.6,"requetes":54,"hits":1060,"select":1100,"evictions":0}
+{"serie":"B","mo":256,"etat":"calme","mesure":"page","page":"boutique","mediane":30.3,"max":39.9,"requetes":74,"hits":1460,"select":1500,"evictions":0}
+{"serie":"B","mo":256,"etat":"calme","mesure":"page","page":"boutique filtrée","mediane":30.2,"max":33.3,"requetes":75,"hits":1480,"select":1520,"evictions":0}
+{"serie":"B","mo":256,"etat":"calme","mesure":"page","page":"catégorie, page 40","mediane":30.7,"max":34,"requetes":76,"hits":1500,"select":1540,"evictions":0}
+{"serie":"B","mo":256,"etat":"calme","mesure":"page","page":"fiche produit","mediane":27.9,"max":34.7,"requetes":81,"hits":1524,"select":1630,"evictions":0}
+{"serie":"B","mo":256,"etat":"calme","mesure":"debit","visiteurs":8,"debit":151.2,"mediane":35.7,"p95":80.9,"hits":86942,"select":100507,"evictions":0}
+{"serie":"B","mo":256,"etat":"calme","mesure":"debit","visiteurs":32,"debit":135.6,"mediane":192.6,"p95":381.7,"hits":85567,"select":90839,"evictions":0}
+{"serie":"B","mo":256,"etat":"vivante","mesure":"page","page":"accueil","mediane":22.9,"max":25.3,"requetes":54,"hits":869,"select":1240,"evictions":0}
+{"serie":"B","mo":256,"etat":"vivante","mesure":"page","page":"boutique","mediane":29.9,"max":46.4,"requetes":74,"hits":1175,"select":1696,"evictions":0}
+{"serie":"B","mo":256,"etat":"vivante","mesure":"page","page":"boutique filtrée","mediane":30.8,"max":34.5,"requetes":75,"hits":1201,"select":1716,"evictions":0}
+{"serie":"B","mo":256,"etat":"vivante","mesure":"page","page":"catégorie, page 40","mediane":34,"max":41,"requetes":76,"hits":1191,"select":1736,"evictions":0}
+{"serie":"B","mo":256,"etat":"vivante","mesure":"page","page":"fiche produit","mediane":28.6,"max":31.9,"requetes":82,"hits":1180,"select":1798,"evictions":0}
+{"serie":"B","mo":256,"etat":"vivante","mesure":"debit","visiteurs":8,"debit":153.3,"mediane":60.9,"p95":75.5,"hits":82284,"select":103488,"evictions":0}
+{"serie":"B","mo":256,"etat":"vivante","mesure":"debit","visiteurs":32,"debit":129.9,"mediane":234.1,"p95":320.4,"hits":67635,"select":88599,"evictions":0}
+{"serie":"B","mo":64,"etat":"calme","mesure":"page","page":"accueil","mediane":21.6,"max":24.6,"requetes":54,"hits":1060,"select":1100,"evictions":0}
+{"serie":"B","mo":64,"etat":"calme","mesure":"page","page":"boutique","mediane":32.7,"max":42.5,"requetes":74,"hits":1460,"select":1500,"evictions":0}
+{"serie":"B","mo":64,"etat":"calme","mesure":"page","page":"boutique filtrée","mediane":32.8,"max":63.4,"requetes":75,"hits":1480,"select":1520,"evictions":0}
+{"serie":"B","mo":64,"etat":"calme","mesure":"page","page":"catégorie, page 40","mediane":32.3,"max":43,"requetes":76,"hits":1500,"select":1540,"evictions":0}
+{"serie":"B","mo":64,"etat":"calme","mesure":"page","page":"fiche produit","mediane":29.4,"max":39.4,"requetes":81,"hits":1527,"select":1633,"evictions":0}
+{"serie":"B","mo":64,"etat":"calme","mesure":"debit","visiteurs":8,"debit":148,"mediane":43.9,"p95":80.5,"hits":85324,"select":98776,"evictions":0}
+{"serie":"B","mo":64,"etat":"calme","mesure":"debit","visiteurs":32,"debit":128.5,"mediane":199.4,"p95":398.8,"hits":81092,"select":86159,"evictions":0}
+{"serie":"B","mo":64,"etat":"vivante","mesure":"page","page":"accueil","mediane":24.6,"max":35.7,"requetes":54,"hits":859,"select":1268,"evictions":0}
+{"serie":"B","mo":64,"etat":"vivante","mesure":"page","page":"boutique","mediane":30.8,"max":44.4,"requetes":74,"hits":1109,"select":1696,"evictions":0}
+{"serie":"B","mo":64,"etat":"vivante","mesure":"page","page":"boutique filtrée","mediane":31.5,"max":37.9,"requetes":75,"hits":1155,"select":1716,"evictions":0}
+{"serie":"B","mo":64,"etat":"vivante","mesure":"page","page":"catégorie, page 40","mediane":32.9,"max":42.2,"requetes":76,"hits":1169,"select":1736,"evictions":0}
+{"serie":"B","mo":64,"etat":"vivante","mesure":"page","page":"fiche produit","mediane":28.4,"max":38.8,"requetes":83,"hits":1175,"select":1808,"evictions":0}
+{"serie":"B","mo":64,"etat":"vivante","mesure":"debit","visiteurs":8,"debit":148.2,"mediane":63.3,"p95":78,"hits":79073,"select":99651,"evictions":0}
+{"serie":"B","mo":64,"etat":"vivante","mesure":"debit","visiteurs":32,"debit":133.8,"mediane":231,"p95":292.6,"hits":69297,"select":90803,"evictions":0}
+{"serie":"B","mo":0,"etat":"calme","mesure":"page","page":"accueil","mediane":25.2,"max":27,"requetes":54,"hits":0,"select":1100,"evictions":0}
+{"serie":"B","mo":0,"etat":"calme","mesure":"page","page":"boutique","mediane":44.8,"max":48.4,"requetes":74,"hits":0,"select":1500,"evictions":0}
+{"serie":"B","mo":0,"etat":"calme","mesure":"page","page":"boutique filtrée","mediane":36.6,"max":37.6,"requetes":75,"hits":0,"select":1520,"evictions":0}
+{"serie":"B","mo":0,"etat":"calme","mesure":"page","page":"catégorie, page 40","mediane":42.2,"max":44.1,"requetes":76,"hits":0,"select":1540,"evictions":0}
+{"serie":"B","mo":0,"etat":"calme","mesure":"page","page":"fiche produit","mediane":33.7,"max":40.5,"requetes":78,"hits":0,"select":1634,"evictions":0}
+{"serie":"B","mo":0,"etat":"calme","mesure":"debit","visiteurs":8,"debit":143.7,"mediane":45.1,"p95":76.9,"hits":0,"select":95663,"evictions":0}
+{"serie":"B","mo":0,"etat":"calme","mesure":"debit","visiteurs":32,"debit":139.3,"mediane":183,"p95":378.4,"hits":0,"select":93765,"evictions":0}
+{"serie":"B","mo":0,"etat":"vivante","mesure":"page","page":"accueil","mediane":24.9,"max":26.1,"requetes":54,"hits":0,"select":1240,"evictions":0}
+{"serie":"B","mo":0,"etat":"vivante","mesure":"page","page":"boutique","mediane":44,"max":46.3,"requetes":74,"hits":0,"select":1724,"evictions":0}
+{"serie":"B","mo":0,"etat":"vivante","mesure":"page","page":"boutique filtrée","mediane":36.2,"max":40.8,"requetes":75,"hits":0,"select":1716,"evictions":0}
+{"serie":"B","mo":0,"etat":"vivante","mesure":"page","page":"catégorie, page 40","mediane":41,"max":44.5,"requetes":76,"hits":0,"select":1736,"evictions":0}
+{"serie":"B","mo":0,"etat":"vivante","mesure":"page","page":"fiche produit","mediane":33.3,"max":41.4,"requetes":82,"hits":0,"select":1810,"evictions":0}
+{"serie":"B","mo":0,"etat":"vivante","mesure":"debit","visiteurs":8,"debit":145,"mediane":61,"p95":76.2,"hits":0,"select":97910,"evictions":0}
+{"serie":"B","mo":0,"etat":"vivante","mesure":"debit","visiteurs":32,"debit":136.5,"mediane":212,"p95":400.2,"hits":0,"select":92665,"evictions":0}

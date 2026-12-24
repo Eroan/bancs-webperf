@@ -1,0 +1,20 @@
+A;usine;200;{"pages":1880,"s":5.11,"debit":367.9,"mediane":108.337,"p95":120.098,"octets":81765}
+A;usine;800;{"pages":500,"s":5.43,"debit":92,"mediane":435.402,"p95":473.39,"octets":323702}
+A;256 Ko;200;{"pages":1954,"s":5.09,"debit":383.6,"mediane":104.606,"p95":114.422,"octets":81765}
+A;256 Ko;800;{"pages":493,"s":5.42,"debit":90.9,"mediane":442.87,"p95":494.526,"octets":323702}
+A;1 Mo;200;{"pages":1945,"s":5.09,"debit":382.4,"mediane":105.064,"p95":115.239,"octets":81765}
+A;1 Mo;800;{"pages":500,"s":5.44,"debit":92,"mediane":434.964,"p95":469.62,"octets":323702}
+A;sans fichier;200;{"pages":1893,"s":5.08,"debit":372.6,"mediane":107.394,"p95":120.067,"octets":81765}
+A;sans fichier;800;{"pages":474,"s":5.4,"debit":87.7,"mediane":451.424,"p95":517.001,"octets":323702}
+A;sans tampon;200;{"pages":1628,"s":5.12,"debit":318.1,"mediane":125.273,"p95":140.144,"octets":83513}
+A;sans tampon;800;{"pages":428,"s":5.51,"debit":77.6,"mediane":513.354,"p95":557.798,"octets":332060}
+B;sans tampon;200;{"pages":1632,"s":5.12,"debit":318.7,"mediane":126.084,"p95":139.195,"octets":83513}
+B;sans tampon;800;{"pages":432,"s":5.49,"debit":78.7,"mediane":508.023,"p95":573.877,"octets":332060}
+B;sans fichier;200;{"pages":1908,"s":5.09,"debit":374.6,"mediane":106.785,"p95":119.478,"octets":81765}
+B;sans fichier;800;{"pages":483,"s":5.46,"debit":88.5,"mediane":452.276,"p95":521.486,"octets":323702}
+B;1 Mo;200;{"pages":1949,"s":5.1,"debit":382.2,"mediane":104.719,"p95":115.471,"octets":81765}
+B;1 Mo;800;{"pages":500,"s":5.44,"debit":91.8,"mediane":438.234,"p95":476.044,"octets":323702}
+B;256 Ko;200;{"pages":1946,"s":5.11,"debit":381,"mediane":105.271,"p95":115.18,"octets":81765}
+B;256 Ko;800;{"pages":506,"s":5.39,"debit":93.9,"mediane":428.255,"p95":466.304,"octets":323702}
+B;usine;200;{"pages":1919,"s":5.1,"debit":375.9,"mediane":106.678,"p95":119.157,"octets":81765}
+B;usine;800;{"pages":480,"s":5.46,"debit":87.9,"mediane":449.982,"p95":512.931,"octets":323702}
