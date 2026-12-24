@@ -1,6 +1,6 @@
    27990 style.css.gz
    92951 app.js.gz
-   27364 f1.woff2
+   24836 f1.woff2
   110284 hero.jpg
    12237 texte0avant.html.gz
-  270826 total
+  268298 total

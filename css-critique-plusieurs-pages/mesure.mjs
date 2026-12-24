@@ -1,7 +1,7 @@
 // mesure.mjs <réseau> <port> <passages> <ralentissement processeur> : une visite = trois pages dans le même contexte, cache HTTP actif
 import { chromium } from 'playwright'; import { readFileSync } from 'node:fs';
 const [, , reseau, port, P, cpu] = process.argv; const { visites } = JSON.parse(readFileSync('.tmp/www/variantes.json'));
-const b = await chromium.launch({ channel: 'chrome', headless: true });
+const b = await chromium.launch({ channel: 'chrome', headless: true, args: ['--ignore-certificate-errors'] });
 const visite = async (v) => {
   const c = await b.newContext({ ignoreHTTPSErrors: true, viewport: { width: 390, height: 844 }, deviceScaleFactor: 2, isMobile: true }); const p = await c.newPage(); const cdp = await c.newCDPSession(p);
   await cdp.send('Emulation.setCPUThrottlingRate', { rate: +cpu });

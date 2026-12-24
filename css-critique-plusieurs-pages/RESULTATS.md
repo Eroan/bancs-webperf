@@ -18,60 +18,60 @@ Fichier produit par `synthese.py`. nginx version: nginx/1.30.9 ; chrome 159.0.81
 
 | Feuille | Stratégie | Page 1 | Page 2 | Page 3 | Cumul des trois | min à max du cumul |
 |---|---|---|---|---|---|---|
-| 14 Ko | feuille bloquante partout | 1072 | 200 | 196 | 1464 | 1460 à 1504 |
-| 14 Ko | 7 Ko critiques en ligne sur chaque page | 988 | 240 | 240 | 1476 | 1460 à 1496 |
-| 14 Ko | critique sur la première page seulement | 996 | 204 | 204 | 1400 | 1388 à 1420 |
-| 14 Ko | toute la feuille en ligne | 1020 | 272 | 276 | 1568 | 1556 à 1580 |
-| 50 Ko | feuille bloquante partout | 1348 | 200 | 204 | 1756 | 1748 à 1768 |
-| 50 Ko | 7 Ko critiques en ligne sur chaque page | 988 | 244 | 240 | 1472 | 1468 à 1492 |
-| 50 Ko | critique sur la première page seulement | 988 | 204 | 200 | 1392 | 1384 à 1408 |
-| 100 Ko | feuille bloquante partout | 1624 | 204 | 200 | 2028 | 2020 à 2052 |
-| 100 Ko | 7 Ko critiques en ligne sur chaque page | 984 | 244 | 240 | 1468 | 1452 à 1492 |
-| 100 Ko | critique sur la première page seulement | 992 | 200 | 200 | 1396 | 1380 à 1412 |
+| 14 Ko | feuille bloquante partout | 752 | 200 | 204 | 1156 | 1136 à 1184 |
+| 14 Ko | 7 Ko critiques en ligne sur chaque page | 672 | 236 | 244 | 1164 | 1140 à 1176 |
+| 14 Ko | critique sur la première page seulement | 672 | 204 | 200 | 1084 | 1048 à 1104 |
+| 14 Ko | toute la feuille en ligne | 708 | 272 | 268 | 1248 | 1236 à 1268 |
+| 50 Ko | feuille bloquante partout | 1040 | 200 | 200 | 1436 | 1412 à 1460 |
+| 50 Ko | 7 Ko critiques en ligne sur chaque page | 672 | 244 | 240 | 1156 | 1144 à 1168 |
+| 50 Ko | critique sur la première page seulement | 668 | 208 | 204 | 1084 | 1044 à 1128 |
+| 100 Ko | feuille bloquante partout | 1304 | 200 | 204 | 1712 | 1688 à 1724 |
+| 100 Ko | 7 Ko critiques en ligne sur chaque page | 668 | 248 | 244 | 1160 | 1144 à 1176 |
+| 100 Ko | critique sur la première page seulement | 672 | 204 | 204 | 1080 | 1060 à 1104 |
 
 ## 1,6 Mbit/s et 150 ms : image principale (LCP)
 
 | Feuille | Stratégie | Page 1 | Page 2 | Page 3 | Cumul des trois | min à max du cumul |
 |---|---|---|---|---|---|---|
-| 14 Ko | feuille bloquante partout | 2200 | 920 | 920 | 4044 | 4008 à 4048 |
-| 14 Ko | 7 Ko critiques en ligne sur chaque page | 1720 | 960 | 964 | 3648 | 3632 à 3668 |
-| 14 Ko | critique sur la première page seulement | 1728 | 920 | 920 | 3568 | 3552 à 3576 |
-| 14 Ko | toute la feuille en ligne | 1744 | 988 | 992 | 3720 | 3696 à 3744 |
-| 50 Ko | feuille bloquante partout | 2376 | 924 | 920 | 4224 | 4208 à 4268 |
-| 50 Ko | 7 Ko critiques en ligne sur chaque page | 1720 | 960 | 960 | 3644 | 3620 à 3660 |
-| 50 Ko | critique sur la première page seulement | 1716 | 924 | 920 | 3556 | 3548 à 3580 |
-| 100 Ko | feuille bloquante partout | 2664 | 924 | 916 | 4504 | 4496 à 4528 |
-| 100 Ko | 7 Ko critiques en ligne sur chaque page | 1720 | 960 | 968 | 3652 | 3628 à 3688 |
-| 100 Ko | critique sur la première page seulement | 1724 | 920 | 920 | 3564 | 3556 à 3576 |
+| 14 Ko | feuille bloquante partout | 1876 | 920 | 928 | 3728 | 3700 à 3808 |
+| 14 Ko | 7 Ko critiques en ligne sur chaque page | 1404 | 964 | 960 | 3324 | 3320 à 3340 |
+| 14 Ko | critique sur la première page seulement | 1404 | 920 | 924 | 3264 | 3228 à 3280 |
+| 14 Ko | toute la feuille en ligne | 1428 | 988 | 988 | 3408 | 3396 à 3876 |
+| 50 Ko | feuille bloquante partout | 2076 | 924 | 920 | 3924 | 3900 à 3932 |
+| 50 Ko | 7 Ko critiques en ligne sur chaque page | 1404 | 960 | 960 | 3328 | 3316 à 3348 |
+| 50 Ko | critique sur la première page seulement | 1396 | 924 | 920 | 3236 | 3232 à 3260 |
+| 100 Ko | feuille bloquante partout | 2336 | 916 | 924 | 4176 | 4160 à 4200 |
+| 100 Ko | 7 Ko critiques en ligne sur chaque page | 1404 | 964 | 964 | 3328 | 3324 à 3356 |
+| 100 Ko | critique sur la première page seulement | 1416 | 924 | 932 | 3264 | 3244 à 3332 |
 
 ## 9 Mbit/s et 60 ms : premier affichage
 
 | Feuille | Stratégie | Page 1 | Page 2 | Page 3 | Cumul des trois | min à max du cumul |
 |---|---|---|---|---|---|---|
-| 14 Ko | feuille bloquante partout | 440 | 96 | 96 | 632 | 624 à 700 |
-| 14 Ko | 7 Ko critiques en ligne sur chaque page | 424 | 104 | 104 | 632 | 612 à 648 |
-| 14 Ko | critique sur la première page seulement | 424 | 96 | 96 | 620 | 592 à 688 |
-| 14 Ko | toute la feuille en ligne | 424 | 104 | 112 | 648 | 628 à 684 |
-| 50 Ko | feuille bloquante partout | 520 | 96 | 96 | 712 | 700 à 768 |
-| 50 Ko | 7 Ko critiques en ligne sur chaque page | 424 | 100 | 100 | 620 | 616 à 636 |
-| 50 Ko | critique sur la première page seulement | 424 | 96 | 88 | 604 | 584 à 628 |
-| 100 Ko | feuille bloquante partout | 604 | 96 | 92 | 788 | 764 à 816 |
-| 100 Ko | 7 Ko critiques en ligne sur chaque page | 420 | 100 | 100 | 624 | 604 à 676 |
-| 100 Ko | critique sur la première page seulement | 420 | 96 | 92 | 612 | 596 à 648 |
+| 14 Ko | feuille bloquante partout | 324 | 96 | 100 | 524 | 496 à 536 |
+| 14 Ko | 7 Ko critiques en ligne sur chaque page | 304 | 100 | 104 | 508 | 488 à 528 |
+| 14 Ko | critique sur la première page seulement | 292 | 92 | 92 | 480 | 468 à 500 |
+| 14 Ko | toute la feuille en ligne | 308 | 104 | 112 | 536 | 520 à 568 |
+| 50 Ko | feuille bloquante partout | 396 | 100 | 96 | 588 | 572 à 616 |
+| 50 Ko | 7 Ko critiques en ligne sur chaque page | 292 | 104 | 112 | 512 | 500 à 524 |
+| 50 Ko | critique sur la première page seulement | 296 | 96 | 96 | 488 | 468 à 512 |
+| 100 Ko | feuille bloquante partout | 472 | 100 | 96 | 672 | 652 à 688 |
+| 100 Ko | 7 Ko critiques en ligne sur chaque page | 300 | 112 | 104 | 520 | 484 à 544 |
+| 100 Ko | critique sur la première page seulement | 304 | 96 | 92 | 496 | 480 à 520 |
 
 ## 9 Mbit/s et 60 ms : image principale (LCP)
 
 | Feuille | Stratégie | Page 1 | Page 2 | Page 3 | Cumul des trois | min à max du cumul |
 |---|---|---|---|---|---|---|
-| 14 Ko | feuille bloquante partout | 680 | 256 | 248 | 1184 | 1180 à 1256 |
-| 14 Ko | 7 Ko critiques en ligne sur chaque page | 616 | 256 | 260 | 1136 | 1120 à 1148 |
-| 14 Ko | critique sur la première page seulement | 612 | 252 | 252 | 1116 | 1104 à 1176 |
-| 14 Ko | toute la feuille en ligne | 604 | 268 | 264 | 1148 | 1116 à 1156 |
-| 50 Ko | feuille bloquante partout | 720 | 260 | 260 | 1232 | 1216 à 1336 |
-| 50 Ko | 7 Ko critiques en ligne sur chaque page | 612 | 264 | 260 | 1132 | 1116 à 1212 |
-| 50 Ko | critique sur la première page seulement | 604 | 248 | 252 | 1108 | 1100 à 1132 |
-| 100 Ko | feuille bloquante partout | 756 | 248 | 252 | 1256 | 1248 à 1284 |
-| 100 Ko | 7 Ko critiques en ligne sur chaque page | 604 | 260 | 260 | 1124 | 1120 à 1188 |
-| 100 Ko | critique sur la première page seulement | 620 | 248 | 256 | 1128 | 1104 à 1148 |
+| 14 Ko | feuille bloquante partout | 560 | 256 | 256 | 1064 | 1056 à 1140 |
+| 14 Ko | 7 Ko critiques en ligne sur chaque page | 492 | 264 | 256 | 1016 | 1004 à 1024 |
+| 14 Ko | critique sur la première page seulement | 480 | 256 | 260 | 992 | 972 à 1036 |
+| 14 Ko | toute la feuille en ligne | 484 | 268 | 264 | 1016 | 988 à 1044 |
+| 50 Ko | feuille bloquante partout | 592 | 260 | 260 | 1100 | 1084 à 1268 |
+| 50 Ko | 7 Ko critiques en ligne sur chaque page | 488 | 260 | 264 | 1016 | 996 à 1032 |
+| 50 Ko | critique sur la première page seulement | 488 | 256 | 256 | 1000 | 964 à 1060 |
+| 100 Ko | feuille bloquante partout | 636 | 256 | 260 | 1148 | 1136 à 1204 |
+| 100 Ko | 7 Ko critiques en ligne sur chaque page | 484 | 264 | 260 | 1004 | 992 à 1032 |
+| 100 Ko | critique sur la première page seulement | 492 | 252 | 256 | 1008 | 980 à 1016 |
 
 Durées en millisecondes depuis le début de chaque navigation.

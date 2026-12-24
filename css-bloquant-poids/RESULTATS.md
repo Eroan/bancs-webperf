@@ -23,34 +23,34 @@ HTML transmis : 3,1 Ko avec la feuille externe, 10,5 Ko avec 7 Ko de CSS critiqu
 
 | Feuille transmise | Chargement | Feuille reçue | FCP | min à max | FCP, écart à la page sans feuille | LCP (image) | min à max | LCP, écart |
 |---|---|---|---|---|---|---|---|---|
-| aucune | CSS de base en ligne | 0 | 872 | 840 à 888 | +0 | 1648 | 1632 à 1668 | +0 |
-| 7 Ko | bloquante | 1012 | 1036 | 1032 à 1056 | +164 | 2172 | 2132 à 2192 | +524 |
-| 14 Ko | bloquante | 1049 | 1076 | 1064 à 1088 | +204 | 2192 | 2160 à 2208 | +544 |
-| 14 Ko | critique en ligne, feuille sans bloquer | 2268 | 992 | 972 à 1008 | +120 | 1724 | 1712 à 1744 | +76 |
-| 30 Ko | bloquante | 1218 | 1244 | 1236 à 1272 | +372 | 2288 | 2272 à 2304 | +640 |
-| 30 Ko | critique en ligne, feuille sans bloquer | 2353 | 988 | 976 à 1008 | +116 | 1724 | 1708 à 1740 | +76 |
-| 50 Ko | bloquante | 1335 | 1364 | 1356 à 1372 | +492 | 2392 | 2388 à 2408 | +744 |
-| 50 Ko | critique en ligne, feuille sans bloquer | 2459 | 992 | 972 à 1024 | +120 | 1720 | 1708 à 1756 | +72 |
-| 100 Ko | bloquante | 1595 | 1624 | 1616 à 1644 | +752 | 2660 | 2656 à 2680 | +1012 |
-| 100 Ko | critique en ligne, feuille sans bloquer | 2737 | 992 | 980 à 1012 | +120 | 1724 | 1716 à 1752 | +76 |
-| 200 Ko | bloquante | 2139 | 2192 | 2156 à 2208 | +1320 | 3208 | 3188 à 3228 | +1560 |
-| 200 Ko | critique en ligne, feuille sans bloquer | 3271 | 992 | 988 à 1008 | +120 | 1732 | 1720 à 1744 | +84 |
+| aucune | CSS de base en ligne | 0 | 540 | 536 à 556 | +0 | 1328 | 1300 à 1340 | +0 |
+| 7 Ko | bloquante | 686 | 716 | 708 à 736 | +176 | 1840 | 1804 à 1876 | +512 |
+| 14 Ko | bloquante | 725 | 756 | 748 à 768 | +216 | 1876 | 1860 à 1888 | +548 |
+| 14 Ko | critique en ligne, feuille sans bloquer | 1941 | 668 | 656 à 676 | +128 | 1396 | 1388 à 1424 | +68 |
+| 30 Ko | bloquante | 904 | 932 | 912 à 952 | +392 | 1972 | 1956 à 1972 | +644 |
+| 30 Ko | critique en ligne, feuille sans bloquer | 2031 | 660 | 656 à 688 | +120 | 1396 | 1396 à 1428 | +68 |
+| 50 Ko | bloquante | 1011 | 1040 | 1016 à 1056 | +500 | 2072 | 2056 à 2092 | +744 |
+| 50 Ko | critique en ligne, feuille sans bloquer | 2136 | 672 | 656 à 680 | +132 | 1400 | 1392 à 1404 | +72 |
+| 100 Ko | bloquante | 1268 | 1300 | 1280 à 1324 | +760 | 2340 | 2300 à 2356 | +1012 |
+| 100 Ko | critique en ligne, feuille sans bloquer | 2403 | 668 | 656 à 676 | +128 | 1400 | 1392 à 1416 | +72 |
+| 200 Ko | bloquante | 1809 | 1856 | 1840 à 1872 | +1316 | 2876 | 2864 à 2888 | +1548 |
+| 200 Ko | critique en ligne, feuille sans bloquer | 2943 | 660 | 656 à 680 | +120 | 1400 | 1392 à 1416 | +72 |
 
 ## 9 Mbit/s et 60 ms
 
 | Feuille transmise | Chargement | Feuille reçue | FCP | min à max | FCP, écart à la page sans feuille | LCP (image) | min à max | LCP, écart |
 |---|---|---|---|---|---|---|---|---|
-| aucune | CSS de base en ligne | 0 | 372 | 364 à 396 | +0 | 584 | 564 à 592 | +0 |
-| 7 Ko | bloquante | 399 | 424 | 424 à 460 | +52 | 688 | 660 à 708 | +104 |
-| 14 Ko | bloquante | 422 | 456 | 440 à 472 | +84 | 688 | 684 à 708 | +104 |
-| 14 Ko | critique en ligne, feuille sans bloquer | 711 | 440 | 412 à 440 | +68 | 624 | 604 à 636 | +40 |
-| 30 Ko | bloquante | 471 | 508 | 504 à 508 | +136 | 692 | 680 à 724 | +108 |
-| 30 Ko | critique en ligne, feuille sans bloquer | 728 | 440 | 424 à 460 | +68 | 624 | 616 à 648 | +40 |
-| 50 Ko | bloquante | 502 | 540 | 512 à 572 | +168 | 728 | 700 à 776 | +144 |
-| 50 Ko | critique en ligne, feuille sans bloquer | 740 | 424 | 420 à 440 | +52 | 620 | 608 à 636 | +36 |
-| 100 Ko | bloquante | 577 | 620 | 596 à 676 | +248 | 772 | 756 à 836 | +188 |
-| 100 Ko | critique en ligne, feuille sans bloquer | 793 | 432 | 424 à 440 | +60 | 620 | 616 à 628 | +36 |
-| 200 Ko | bloquante | 669 | 708 | 692 à 748 | +336 | 864 | 848 à 912 | +280 |
-| 200 Ko | critique en ligne, feuille sans bloquer | 885 | 424 | 424 à 456 | +52 | 620 | 604 à 656 | +36 |
+| aucune | CSS de base en ligne | 0 | 240 | 236 à 244 | +0 | 448 | 444 à 456 | +0 |
+| 7 Ko | bloquante | 270 | 304 | 292 à 324 | +64 | 540 | 528 à 556 | +92 |
+| 14 Ko | bloquante | 279 | 312 | 304 à 332 | +72 | 548 | 540 à 556 | +100 |
+| 14 Ko | critique en ligne, feuille sans bloquer | 570 | 300 | 288 à 308 | +60 | 484 | 472 à 492 | +36 |
+| 30 Ko | bloquante | 343 | 372 | 372 à 420 | +132 | 564 | 560 à 620 | +116 |
+| 30 Ko | critique en ligne, feuille sans bloquer | 586 | 296 | 288 à 328 | +56 | 480 | 472 à 512 | +32 |
+| 50 Ko | bloquante | 358 | 400 | 384 à 428 | +160 | 588 | 572 à 592 | +140 |
+| 50 Ko | critique en ligne, feuille sans bloquer | 605 | 292 | 288 à 324 | +52 | 488 | 468 à 500 | +40 |
+| 100 Ko | bloquante | 433 | 468 | 456 à 484 | +228 | 628 | 620 à 636 | +180 |
+| 100 Ko | critique en ligne, feuille sans bloquer | 658 | 288 | 280 à 320 | +48 | 484 | 476 à 520 | +36 |
+| 200 Ko | bloquante | 534 | 572 | 560 à 580 | +332 | 728 | 716 à 736 | +280 |
+| 200 Ko | critique en ligne, feuille sans bloquer | 748 | 292 | 288 à 300 | +52 | 476 | 472 à 488 | +28 |
 
 Durées en millisecondes depuis le début de la navigation, connexion comprise.

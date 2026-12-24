@@ -1,6 +1,6 @@
 // mesure.mjs <réseau> <cas> <port> <passages> : mobile émulé, contexte neuf (cache et connexion à ouvrir), ordre tiré au sort
 import { chromium } from 'playwright'; const [, , reseau, CAS, port, P] = process.argv;
-const b = await chromium.launch({ channel: 'chrome', headless: true });
+const b = await chromium.launch({ channel: 'chrome', headless: true, args: ['--ignore-certificate-errors'] });
 const t = async (cas, n, place) => { const c = await b.newContext({ ignoreHTTPSErrors: true, viewport: { width: 390, height: 844 }, deviceScaleFactor: 2 }); const p = await c.newPage();
   await p.addInitScript(() => { window.__l = []; window.__c = 0; new PerformanceObserver((l) => l.getEntries().forEach((e) => __l.push([Math.round(e.startTime), e.element?.tagName || '']))).observe({ type: 'largest-contentful-paint', buffered: true }); new PerformanceObserver((l) => l.getEntries().forEach((e) => { __c += e.value; })).observe({ type: 'layout-shift', buffered: true }); });
   await p.goto(`https://localhost:${port}/${cas}${n}${place}.html`, { waitUntil: 'load', timeout: 60000 }); await p.evaluate(() => document.fonts.ready); await p.waitForTimeout(150);

@@ -1,6 +1,6 @@
 // mesure.mjs <réseau> <port> <passages> <ralentissement processeur> : deux pages de suite dans le même contexte, icônes en cache à la seconde
 import { chromium } from 'playwright'; import { readFileSync } from 'node:fs';
-const [, , reseau, port, P, cpu] = process.argv; const { pages } = JSON.parse(readFileSync('.tmp/www/variantes.json')); const b = await chromium.launch({ channel: 'chrome', headless: true });
+const [, , reseau, port, P, cpu] = process.argv; const { pages } = JSON.parse(readFileSync('.tmp/www/variantes.json')); const b = await chromium.launch({ channel: 'chrome', headless: true, args: ['--ignore-certificate-errors'] });
 const t = async (v) => {
   const c = await b.newContext({ ignoreHTTPSErrors: true, viewport: { width: 390, height: 844 }, deviceScaleFactor: 2, isMobile: true }); const p = await c.newPage(); const cdp = await c.newCDPSession(p); await cdp.send('Emulation.setCPUThrottlingRate', { rate: +cpu }); const S = [];
   for (const k of [1, 2]) { await cdp.send('Performance.disable'); await p.goto('about:blank'); await cdp.send('Performance.enable', { timeDomain: 'threadTicks' });

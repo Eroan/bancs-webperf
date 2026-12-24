@@ -1,2 +1,2 @@
-lent : qdisc netem 81bc: root refcnt 11 limit 1000 delay 150ms rate 1600Kbit seed 682475221937337886
-rapide : qdisc netem 81bd: root refcnt 11 limit 1000 delay 60ms rate 9Mbit seed 9272167196383887919
+lent : qdisc netem 8223: root refcnt 11 limit 1000 delay 150ms rate 1600Kbit seed 10088101694663183380
+rapide : qdisc netem 8224: root refcnt 11 limit 1000 delay 60ms rate 9Mbit seed 14091241156353386847

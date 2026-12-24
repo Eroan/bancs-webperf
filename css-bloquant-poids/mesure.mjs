@@ -2,7 +2,7 @@
 import { chromium } from 'playwright'; import { readFileSync } from 'node:fs';
 const [, , reseau, port, P, cpu] = process.argv;
 const { variantes } = JSON.parse(readFileSync('.tmp/www/variantes.json'));
-const b = await chromium.launch({ channel: 'chrome', headless: true });
+const b = await chromium.launch({ channel: 'chrome', headless: true, args: ['--ignore-certificate-errors'] });
 const t = async (nom) => {
   const c = await b.newContext({ ignoreHTTPSErrors: true, viewport: { width: 390, height: 844 }, deviceScaleFactor: 2, isMobile: true }); const p = await c.newPage();
   if (+cpu > 1) await (await c.newCDPSession(p)).send('Emulation.setCPUThrottlingRate', { rate: +cpu });
