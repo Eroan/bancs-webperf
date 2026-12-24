@@ -1,0 +1,6 @@
+WordPress 7.2
+contact-form-7 6.2.6
+redirection 5.10.1
+woocommerce 11.4.1
+wordpress-seo 29.1
+PHP 8.4.29

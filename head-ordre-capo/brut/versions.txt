@@ -1,0 +1,7 @@
+caddy v2.11.7
+chrome 159.0.8154.113
+nginx version: nginx/1.30.9
+sonde lent caddy-h3 : 476 ms ligne libre
+sonde lent nginx : 482 ms ligne libre
+sonde rapide caddy-h3 : 195 ms ligne libre
+sonde rapide nginx : 202 ms ligne libre

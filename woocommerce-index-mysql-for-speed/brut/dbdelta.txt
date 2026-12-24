@@ -1,0 +1,1 @@
+Added index wp_posts KEY `type_status_author` (`post_type`,`post_status`,`post_author`)

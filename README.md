@@ -222,6 +222,12 @@ qui en tire chaque chiffre.
 | [`woocommerce-robots-facettes/`](woocommerce-robots-facettes/) | Robots sur les pages filtrées d’une boutique de 10 000 produits, sans défense, avec limite de débit et avec processus PHP séparés |
 | [`action-scheduler-un-million/`](action-scheduler-un-million/) | Table d’Action Scheduler à un million d’actions terminées, avec et sans 100 000 en retard : pages, recherches, réservation d’un lot |
 | [`wordpress-import-redis-suspension/`](wordpress-import-redis-suspension/) | Import d'articles avec un cache objet Redis local ou distant : suspension des ajouts, des comptages, de l'invalidation, Redis coupé |
+| [`html-poids-seuils/`](html-poids-seuils/) | HTML de 7 à 197 Ko transférés, surplus en balises, en JSON ou en styles du `head` : premier affichage et LCP |
+| [`css-donnees-embarquees-seuils/`](css-donnees-embarquees-seuils/) | Icônes et police en base64 dans la feuille ou en fichiers, de 2 à 100 Ko : premier affichage et affichage complet |
+| [`head-ordre-capo/`](head-ordre-capo/) | Les mêmes balises de `head` dans huit ordres, sur nginx en HTTP/2 et Caddy en HTTP/3 : ce que vaut le taux d’inversions de CAPO |
+| [`images-lazy-combien/`](images-lazy-combien/) | Vingt-quatre vignettes directes, en `loading="lazy"` ou par script : LCP, octets, cases vides pendant le défilement |
+| [`wordpress-francais-cout/`](wordpress-francais-cout/) | WordPress et WooCommerce en anglais, en français `.l10n.php` et `.mo`, tampon de chaînes d’OPcache de 8 ou 32 Mo |
+| [`woocommerce-index-mysql-for-speed/`](woocommerce-index-mysql-for-speed/) | Index WP MySQL For Speed sur 10 000 produits et 20 000 annonces : pages, requêtes sur les champs, écritures, retour à l’origine |
 
 ## Principes communs
 

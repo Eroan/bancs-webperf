@@ -1,0 +1,122 @@
+index	origine	1	posts	PRIMARY	ID
+index	origine	1	posts	post_name	post_name(191)
+index	origine	1	posts	type_status_date	post_type, post_status, post_date, ID
+index	origine	1	posts	post_parent	post_parent
+index	origine	1	posts	post_author	post_author
+index	origine	1	posts	type_status_author	post_type, post_status, post_author
+taille	origine	1	posts	26.5	10.6
+index	origine	1	postmeta	PRIMARY	meta_id
+index	origine	1	postmeta	post_id	post_id
+index	origine	1	postmeta	meta_key	meta_key(191)
+taille	origine	1	postmeta	33.6	35.1
+index	origine	1	options	PRIMARY	option_id
+index	origine	1	options	option_name	option_name
+index	origine	1	options	autoload	autoload
+taille	origine	1	options	0.1	0.0
+plan	origine	1	valeur rare	m	ref	meta_key	40690	Using where; Using temporary; Using filesort
+plan	origine	1	valeur rare	p	eq_ref	PRIMARY	1	Using where
+plan	origine	1	date à venir	m	ref	meta_key	37108	Using where; Using filesort
+plan	origine	1	date à venir	p	eq_ref	PRIMARY	1	Using where
+plan	origine	1	champs de contenus	wp_postmeta	range	post_id	40	Using index condition
+index	extension	2	posts	PRIMARY	ID
+index	extension	2	posts	post_name	post_name
+index	extension	2	posts	post_parent	post_parent, post_type, post_status
+index	extension	2	posts	type_status_date	post_type, post_status, post_date, post_author
+index	extension	2	posts	post_author	post_author, post_type, post_status, post_date
+index	extension	2	posts	type_status_post_date_gmt	post_type, post_status, post_date_gmt
+index	extension	2	posts	type_status_modified_date_gmt	post_type, post_status, post_modified_gmt
+taille	extension	2	posts	26.5	11.1
+index	extension	2	postmeta	PRIMARY	post_id, meta_key, meta_id
+index	extension	2	postmeta	meta_id	meta_id
+index	extension	2	postmeta	meta_key	meta_key, meta_value(32), post_id, meta_id
+index	extension	2	postmeta	meta_value	meta_value(32), meta_id
+taille	extension	2	postmeta	33.6	60.7
+index	extension	2	options	PRIMARY	option_name
+index	extension	2	options	option_id	option_id
+index	extension	2	options	autoload	autoload
+taille	extension	2	options	0.1	0.1
+plan	extension	2	valeur rare	m	ref	meta_key	1	Using index condition; Using where; Using temporary; Using filesort
+plan	extension	2	valeur rare	p	eq_ref	PRIMARY	1	Using where
+plan	extension	2	date à venir	m	range	meta_key	3464	Using index condition; Using where; Using filesort
+plan	extension	2	date à venir	p	eq_ref	PRIMARY	1	Using where
+plan	extension	2	champs de contenus	wp_postmeta	range	PRIMARY	40	Using where
+index	origine	3	posts	PRIMARY	ID
+index	origine	3	posts	post_name	post_name(191)
+index	origine	3	posts	post_parent	post_parent
+index	origine	3	posts	type_status_date	post_type, post_status, post_date, ID
+index	origine	3	posts	post_author	post_author
+taille	origine	3	posts	26.5	6.1
+index	origine	3	postmeta	PRIMARY	meta_id
+index	origine	3	postmeta	post_id	post_id
+index	origine	3	postmeta	meta_key	meta_key(191)
+taille	origine	3	postmeta	33.6	25.1
+index	origine	3	options	PRIMARY	option_id
+index	origine	3	options	option_name	option_name
+index	origine	3	options	autoload	autoload
+taille	origine	3	options	0.1	0.1
+plan	origine	3	valeur rare	m	ref	meta_key	40774	Using where; Using temporary; Using filesort
+plan	origine	3	valeur rare	p	eq_ref	PRIMARY	1	Using where
+plan	origine	3	date à venir	m	ref	meta_key	41370	Using where; Using filesort
+plan	origine	3	date à venir	p	eq_ref	PRIMARY	1	Using where
+plan	origine	3	champs de contenus	wp_postmeta	range	post_id	40	Using index condition
+index	extension	4	posts	PRIMARY	ID
+index	extension	4	posts	post_name	post_name
+index	extension	4	posts	post_parent	post_parent, post_type, post_status
+index	extension	4	posts	type_status_date	post_type, post_status, post_date, post_author
+index	extension	4	posts	post_author	post_author, post_type, post_status, post_date
+index	extension	4	posts	type_status_post_date_gmt	post_type, post_status, post_date_gmt
+index	extension	4	posts	type_status_modified_date_gmt	post_type, post_status, post_modified_gmt
+taille	extension	4	posts	26.5	11.1
+index	extension	4	postmeta	PRIMARY	post_id, meta_key, meta_id
+index	extension	4	postmeta	meta_id	meta_id
+index	extension	4	postmeta	meta_key	meta_key, meta_value(32), post_id, meta_id
+index	extension	4	postmeta	meta_value	meta_value(32), meta_id
+taille	extension	4	postmeta	33.6	60.7
+index	extension	4	options	PRIMARY	option_name
+index	extension	4	options	option_id	option_id
+index	extension	4	options	autoload	autoload
+taille	extension	4	options	0.1	0.1
+plan	extension	4	valeur rare	m	ref	meta_key	1	Using index condition; Using where; Using temporary; Using filesort
+plan	extension	4	valeur rare	p	eq_ref	PRIMARY	1	Using where
+plan	extension	4	date à venir	m	range	meta_key	3464	Using index condition; Using where; Using filesort
+plan	extension	4	date à venir	p	eq_ref	PRIMARY	1	Using where
+plan	extension	4	champs de contenus	wp_postmeta	range	PRIMARY	40	Using where
+index	retour	5	posts	PRIMARY	ID
+index	retour	5	posts	post_name	post_name(191)
+index	retour	5	posts	post_parent	post_parent
+index	retour	5	posts	type_status_date	post_type, post_status, post_date, ID
+index	retour	5	posts	post_author	post_author
+taille	retour	5	posts	26.5	6.1
+index	retour	5	postmeta	PRIMARY	meta_id
+index	retour	5	postmeta	post_id	post_id
+index	retour	5	postmeta	meta_key	meta_key(191)
+taille	retour	5	postmeta	33.6	25.1
+index	retour	5	options	PRIMARY	option_id
+index	retour	5	options	option_name	option_name
+index	retour	5	options	autoload	autoload
+taille	retour	5	options	0.1	0.1
+plan	retour	5	valeur rare	m	ref	meta_key	40774	Using where; Using temporary; Using filesort
+plan	retour	5	valeur rare	p	eq_ref	PRIMARY	1	Using where
+plan	retour	5	date à venir	m	ref	meta_key	41370	Using where; Using filesort
+plan	retour	5	date à venir	p	eq_ref	PRIMARY	1	Using where
+plan	retour	5	champs de contenus	wp_postmeta	range	post_id	40	Using index condition
+index	dbdelta	6	posts	PRIMARY	ID
+index	dbdelta	6	posts	post_name	post_name(191)
+index	dbdelta	6	posts	post_parent	post_parent
+index	dbdelta	6	posts	type_status_date	post_type, post_status, post_date, ID
+index	dbdelta	6	posts	post_author	post_author
+index	dbdelta	6	posts	type_status_author	post_type, post_status, post_author
+taille	dbdelta	6	posts	26.5	7.6
+index	dbdelta	6	postmeta	PRIMARY	meta_id
+index	dbdelta	6	postmeta	post_id	post_id
+index	dbdelta	6	postmeta	meta_key	meta_key(191)
+taille	dbdelta	6	postmeta	33.6	25.1
+index	dbdelta	6	options	PRIMARY	option_id
+index	dbdelta	6	options	option_name	option_name
+index	dbdelta	6	options	autoload	autoload
+taille	dbdelta	6	options	0.1	0.1
+plan	dbdelta	6	valeur rare	m	ref	meta_key	40774	Using where; Using temporary; Using filesort
+plan	dbdelta	6	valeur rare	p	eq_ref	PRIMARY	1	Using where
+plan	dbdelta	6	date à venir	m	ref	meta_key	41370	Using where; Using filesort
+plan	dbdelta	6	date à venir	p	eq_ref	PRIMARY	1	Using where
+plan	dbdelta	6	champs de contenus	wp_postmeta	range	post_id	40	Using index condition

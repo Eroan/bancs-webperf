@@ -1,0 +1,5 @@
+produits 10000 declinaisons 8000 prix 18000 attributs 0 
+annonces 20000
+produits 10000
+contenus 38010
+champs 543954

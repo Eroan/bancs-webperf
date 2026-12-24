@@ -1,0 +1,11 @@
+{
+	admin off
+	auto_https disable_redirects
+}
+https://localhost:8443 {
+	tls /b/c.pem /b/k.pem
+	root * /b/www
+	file_server {
+		precompressed gzip
+	}
+}

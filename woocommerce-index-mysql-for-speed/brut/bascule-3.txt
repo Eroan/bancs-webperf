@@ -1,0 +1,12 @@
+Index WP MySQL For Speed 1.6.1
+Versions  Plugin:1.6.1 MySQL:11.4.14-MariaDB-ubu2404 WordPress:7.2 WordPress database:64486 php:8.4.26
+disable wp_commentmeta complete. (2 MySQL statements, 0.00s)
+disable wp_comments complete. (2 MySQL statements, 0.00s)
+disable wp_options complete. (2 MySQL statements, 0.00s)
+disable wp_postmeta complete. (2 MySQL statements, 0.67s)
+disable wp_posts complete. (2 MySQL statements, 0.05s)
+disable wp_termmeta complete. (2 MySQL statements, 0.00s)
+disable wp_usermeta complete. (2 MySQL statements, 0.00s)
+disable wp_users complete. (2 MySQL statements, 0.00s)
+disable wp_wc_orders_meta complete. (2 MySQL statements, 0.00s)
+disable wp_woocommerce_order_itemmeta complete. (2 MySQL statements, 0.00s)
