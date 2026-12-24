@@ -22,3 +22,7 @@ Visite enchaînée : la feuille est déjà en cache à la page 2. Un visiteur qu
 ## Rejouer
 
 `ln -s <dossier d'un banc avec Playwright>/node_modules node_modules ; IMAGE=photo.jpg bash run.sh 5 && python3 synthese.py`
+
+## Série rejouée le 24 décembre 2026
+
+La première série passait par des paquets de 65 535 octets, MTU d'usine des conteneurs de Docker Desktop : le démarrage lent de TCP n'y était pas reproduit. `run.sh` ramène le MTU à 1 500 ; les résultats de ce dossier viennent de la série rejouée (sept visites par case). La première reste lisible au commit `294b1c652882310e29f8ffd929ccad7b95d5ebac`.
