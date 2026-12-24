@@ -1,6 +1,6 @@
 # Résultats : le même code en 1, 6, 25, 100 ou 300 fichiers
 
-Série du 2026-12-23, Chrome 159.0.8154.113, nginx 1.30.9, liaison à 10 Mbit/s et 50 ms d'aller-retour, 9 passages à cache vide. 402 632 octets de JavaScript, 1 800 modules ; temps du début de la navigation à l'exécution du dernier script (`defer`).
+Série du 2026-12-24, Chrome 159.0.8154.113, nginx 1.30.9, liaison à 10 Mbit/s et 50 ms d'aller-retour, 9 passages à cache vide. 402 632 octets de JavaScript, 1 800 modules ; temps du début de la navigation à l'exécution du dernier script (`defer`).
 
 Témoins : conformes (protocole de chaque réponse, 1 800 modules exécutés, nombre de fichiers).
 
@@ -8,11 +8,11 @@ Témoins : conformes (protocole de chaque réponse, 1 800 modules exécutés, no
 
 | Liaison | 1 fichier | 6 fichiers | 25 fichiers | 100 fichiers | 300 fichiers |
 |---|---|---|---|---|---|
-| HTTP/1.1 | 368 (299 à 386) | 457 (429 à 491) | 594 (519 à 710) | 1 304 (1 267 à 1 462) | 3 261 (2 958 à 3 613) |
-| HTTP/2 | 305 (303 à 327) | 305 (303 à 335) | 323 (321 à 333) | 424 (417 à 440) | 510 (458 à 608) |
-| HTTP/3 | 341 (330 à 366) | 345 (337 à 356) | 361 (341 à 373) | 387 (375 à 399) | 571 (558 à 597) |
-| HTTP/2, 1 % de pertes | 325 (301 à 381) | 311 (302 à 359) | 334 (323 à 635) | 422 (373 à 435) | 571 (456 à 668) |
-| HTTP/3, 1 % de pertes | 362 (335 à 456) | 385 (339 à 1 210) | 405 (349 à 1 053) | 404 (378 à 643) | 710 (568 à 1 258) |
+| HTTP/1.1 | 453 (374 à 505) | 498 (456 à 537) | 606 (562 à 673) | 1 365 (1 188 à 1 535) | 3 623 (2 941 à 3 909) |
+| HTTP/2 | 367 (363 à 375) | 364 (362 à 368) | 379 (374 à 392) | 404 (400 à 431) | 475 (470 à 486) |
+| HTTP/3 | 336 (331 à 346) | 337 (330 à 371) | 345 (338 à 358) | 382 (375 à 394) | 561 (554 à 570) |
+| HTTP/2, 1 % de pertes | 369 (363 à 492) | 368 (366 à 1 072) | 393 (378 à 731) | 438 (402 à 1 689) | 504 (473 à 681) |
+| HTTP/3, 1 % de pertes | 351 (340 à 462) | 343 (325 à 485) | 361 (339 à 417) | 460 (402 à 900) | 565 (554 à 917) |
 
 ## Poids (octets)
 

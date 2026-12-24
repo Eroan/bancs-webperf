@@ -1,0 +1,2 @@
+lent : mtu 1500, qdisc netem 819d: root refcnt 11 limit 1000 delay 150ms rate 1600Kbit seed 3693813217874143077
+rapide : mtu 1500, qdisc netem 819e: root refcnt 11 limit 1000 delay 60ms rate 9Mbit seed 17724026267678832876

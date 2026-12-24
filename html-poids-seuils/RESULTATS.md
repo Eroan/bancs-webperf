@@ -1,6 +1,6 @@
 # Résultats : poids du HTML et premier écran
 
-Fichier produit par `synthese.py`. chrome 159.0.8154.113 ; nginx 1.30.9 ; sonde lent : 479 ms ligne libre ; sonde rapide : 195 ms ligne libre.
+Fichier produit par `synthese.py`. chrome 159.0.8154.113 ; nginx 1.30.9 ; sonde lent : 483 ms ligne libre ; sonde rapide : 194 ms ligne libre.
 
 ## Témoins
 
@@ -11,36 +11,36 @@ Fichier produit par `synthese.py`. chrome 159.0.8154.113 ; nginx 1.30.9 ; sonde 
 
 | Où est le surplus | HTML transféré (Ko) | HTML décodé (Ko) | Éléments | HTML reçu | FCP | min à max | Écart | LCP | min à max | Écart |
 |---|---|---|---|---|---|---|---|---|---|---|
-| page de base | 7 | 15 | 219 | 516 | 748 | 732 à 764 | +0 | 1260 | 1252 à 1280 | +0 |
-| balises en fin de page | 26 | 69 | 1179 | 621 | 812 | 792 à 848 | +64 | 1328 | 1308 à 1356 | +68 |
-| balises en fin de page | 56 | 152 | 2659 | 778 | 864 | 840 à 896 | +116 | 1364 | 1344 à 1380 | +104 |
-| balises en fin de page | 96 | 263 | 4659 | 977 | 1064 | 1048 à 1088 | +316 | 1568 | 1556 à 1580 | +308 |
-| balises en fin de page | 196 | 541 | 9619 | 1565 | 1616 | 1600 à 1812 | +868 | 2392 | 2376 à 2544 | +1132 |
-| données JSON en fin de page | 27 | 58 | 220 | 617 | 804 | 792 à 856 | +56 | 1320 | 1316 à 1360 | +60 |
-| données JSON en fin de page | 57 | 125 | 220 | 768 | 848 | 832 à 872 | +100 | 1356 | 1348 à 1364 | +96 |
-| données JSON en fin de page | 96 | 213 | 220 | 975 | 1048 | 1032 à 1064 | +300 | 1564 | 1548 à 1580 | +304 |
-| données JSON en fin de page | 196 | 434 | 220 | 1564 | 1580 | 1564 à 1772 | +832 | 2396 | 2368 à 2544 | +1136 |
-| styles en ligne dans le `head` | 27 | 66 | 220 | 621 | 804 | 796 à 824 | +56 | 1328 | 1312 à 1348 | +68 |
-| styles en ligne dans le `head` | 57 | 146 | 220 | 769 | 836 | 832 à 856 | +88 | 1472 | 1456 à 1484 | +212 |
-| styles en ligne dans le `head` | 97 | 252 | 220 | 981 | 1056 | 1040 à 1072 | +308 | 1692 | 1680 à 1700 | +432 |
-| styles en ligne dans le `head` | 197 | 517 | 220 | 1548 | 1572 | 1556 à 1732 | +824 | 2260 | 2240 à 2428 | +1000 |
+| page de base | 7 | 15 | 219 | 513 | 756 | 732 à 772 | +0 | 1328 | 1308 à 1340 | +0 |
+| balises en fin de page | 26 | 69 | 1179 | 725 | 928 | 912 à 960 | +172 | 1456 | 1444 à 1476 | +128 |
+| balises en fin de page | 56 | 152 | 2659 | 916 | 1016 | 996 à 1064 | +260 | 1520 | 1500 à 1584 | +192 |
+| balises en fin de page | 96 | 263 | 4659 | 1129 | 1224 | 1216 à 1268 | +468 | 1732 | 1716 à 1772 | +404 |
+| balises en fin de page | 196 | 541 | 9619 | 1675 | 1796 | 1756 à 1816 | +1040 | 2268 | 2256 à 2300 | +940 |
+| données JSON en fin de page | 27 | 58 | 220 | 730 | 928 | 912 à 940 | +172 | 1456 | 1440 à 1484 | +128 |
+| données JSON en fin de page | 57 | 125 | 220 | 908 | 992 | 972 à 1012 | +236 | 1516 | 1500 à 1564 | +188 |
+| données JSON en fin de page | 96 | 213 | 220 | 1129 | 1208 | 1196 à 1216 | +452 | 1736 | 1720 à 1752 | +408 |
+| données JSON en fin de page | 196 | 434 | 220 | 1669 | 1748 | 1740 à 1784 | +992 | 2268 | 2260 à 2296 | +940 |
+| styles en ligne dans le `head` | 27 | 66 | 220 | 729 | 924 | 916 à 952 | +168 | 1468 | 1452 à 1476 | +140 |
+| styles en ligne dans le `head` | 57 | 146 | 220 | 922 | 992 | 964 à 1000 | +236 | 1640 | 1616 à 1660 | +312 |
+| styles en ligne dans le `head` | 97 | 252 | 220 | 1126 | 1200 | 1188 à 1228 | +444 | 1848 | 1832 à 1884 | +520 |
+| styles en ligne dans le `head` | 197 | 517 | 220 | 1665 | 1740 | 1720 à 1764 | +984 | 2364 | 2356 à 2400 | +1036 |
 
 ## 9 Mbit/s et 60 ms
 
 | Où est le surplus | HTML transféré (Ko) | HTML décodé (Ko) | Éléments | HTML reçu | FCP | min à max | Écart | LCP | min à max | Écart |
 |---|---|---|---|---|---|---|---|---|---|---|
-| page de base | 7 | 15 | 219 | 208 | 304 | 288 à 336 | +0 | 392 | 388 à 444 | +0 |
-| balises en fin de page | 26 | 69 | 1179 | 221 | 312 | 308 à 340 | +8 | 396 | 384 à 424 | +4 |
-| balises en fin de page | 56 | 152 | 2659 | 245 | 324 | 312 à 356 | +20 | 396 | 388 à 444 | +4 |
-| balises en fin de page | 96 | 263 | 4659 | 300 | 340 | 324 à 392 | +36 | 420 | 412 à 468 | +28 |
-| balises en fin de page | 196 | 541 | 9619 | 408 | 456 | 436 à 548 | +152 | 636 | 616 à 716 | +244 |
-| données JSON en fin de page | 27 | 58 | 220 | 223 | 312 | 304 à 344 | +8 | 392 | 388 à 432 | +0 |
-| données JSON en fin de page | 57 | 125 | 220 | 246 | 312 | 304 à 328 | +8 | 416 | 408 à 432 | +24 |
-| données JSON en fin de page | 96 | 213 | 220 | 307 | 328 | 316 à 356 | +24 | 424 | 408 à 472 | +32 |
-| données JSON en fin de page | 196 | 434 | 220 | 408 | 436 | 408 à 508 | +132 | 644 | 628 à 716 | +252 |
-| styles en ligne dans le `head` | 27 | 66 | 220 | 218 | 308 | 300 à 328 | +4 | 396 | 384 à 404 | +4 |
-| styles en ligne dans le `head` | 57 | 146 | 220 | 246 | 312 | 304 à 332 | +8 | 436 | 408 à 440 | +44 |
-| styles en ligne dans le `head` | 97 | 252 | 220 | 303 | 332 | 320 à 336 | +28 | 480 | 464 à 492 | +88 |
-| styles en ligne dans le `head` | 197 | 517 | 220 | 406 | 440 | 420 à 516 | +136 | 592 | 568 à 672 | +200 |
+| page de base | 7 | 15 | 219 | 207 | 308 | 288 à 380 | +0 | 452 | 436 à 544 | +0 |
+| balises en fin de page | 26 | 69 | 1179 | 282 | 376 | 356 à 412 | +68 | 480 | 460 à 548 | +28 |
+| balises en fin de page | 56 | 152 | 2659 | 346 | 392 | 376 à 412 | +84 | 480 | 464 à 528 | +28 |
+| balises en fin de page | 96 | 263 | 4659 | 400 | 456 | 432 à 468 | +148 | 516 | 492 à 532 | +64 |
+| balises en fin de page | 196 | 541 | 9619 | 489 | 560 | 540 à 584 | +252 | 612 | 596 à 632 | +160 |
+| données JSON en fin de page | 27 | 58 | 220 | 277 | 376 | 360 à 404 | +68 | 492 | 476 à 516 | +40 |
+| données JSON en fin de page | 57 | 125 | 220 | 347 | 380 | 360 à 420 | +72 | 476 | 464 à 512 | +24 |
+| données JSON en fin de page | 96 | 213 | 220 | 403 | 432 | 416 à 440 | +124 | 516 | 496 à 524 | +64 |
+| données JSON en fin de page | 196 | 434 | 220 | 496 | 528 | 516 à 640 | +220 | 612 | 608 à 792 | +160 |
+| styles en ligne dans le `head` | 27 | 66 | 220 | 280 | 380 | 368 à 428 | +72 | 488 | 476 à 556 | +36 |
+| styles en ligne dans le `head` | 57 | 146 | 220 | 347 | 380 | 372 à 400 | +72 | 528 | 504 à 568 | +76 |
+| styles en ligne dans le `head` | 97 | 252 | 220 | 399 | 424 | 416 à 448 | +116 | 576 | 556 à 612 | +124 |
+| styles en ligne dans le `head` | 197 | 517 | 220 | 508 | 572 | 528 à 612 | +264 | 704 | 664 à 796 | +252 |
 
 Durées en millisecondes, médianes, depuis le début de la navigation. Écart avec la page de base.

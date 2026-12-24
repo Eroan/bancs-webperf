@@ -1,0 +1,10 @@
+SELECT option_value FROM wp_options WHERE option_name = 'option_17' LIMIT 1;
+SELECT option_value FROM wp_options WHERE option_name = 'option_1204' LIMIT 1;
+SELECT option_value FROM wp_options WHERE option_name = 'option_absente' LIMIT 1;
+SELECT ID FROM wp_posts WHERE post_type = 'post' AND post_status = 'publish' ORDER BY post_date DESC LIMIT 0, 10;
+SELECT * FROM wp_posts WHERE ID IN (49991,49992,49993,49994,49995,49996,49997,49998,49999,50000);
+SELECT post_id, meta_key, meta_value FROM wp_postmeta WHERE post_id IN (49991,49992,49993,49994,49995,49996,49997,49998,49999,50000) ORDER BY meta_id ASC;
+SELECT * FROM wp_posts WHERE ID = 1234 LIMIT 1;
+SELECT post_id, meta_key, meta_value FROM wp_postmeta WHERE post_id IN (1234) ORDER BY meta_id ASC;
+SELECT ID, post_title FROM wp_posts WHERE post_type = 'post' AND post_status = 'publish' AND post_date < '2021-01-01' ORDER BY post_date DESC LIMIT 1;
+SELECT COUNT(*) FROM wp_postmeta WHERE post_id BETWEEN 100 AND 200 AND meta_value LIKE '%abc%';

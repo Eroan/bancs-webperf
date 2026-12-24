@@ -16,7 +16,7 @@ srv() { # nom port netem
   find .tmp/www-$1 -name '*.html' | while IFS= read -r f; do sed -i '' "s/HTTPS_PORT/$2/g; s/HTTP_PORT/$(($2 + 50))/g" "$f"; done
   find .tmp/www-$1 -name "*.html" -o -name "*.css" -o -name "*.js" | xargs gzip -k6
   docker run -d --name $P-$1 -p 127.0.0.1:$2:8443 -p 127.0.0.1:$(($2 + 50)):8080 -v "$ICI/.tmp":/b:ro -v "$ICI/.tmp/www-$1":/www:ro -v "$ICI/.tmp/log-$1":/log -v "$ICI/.tmp/nginx-$1.conf":/etc/nginx/conf.d/default.conf:ro nginx:1.30.9 >/dev/null
-  docker run --rm --network container:$P-$1 --cap-add NET_ADMIN phpbanc-fpm bash -c "ethtool -K eth0 tso off gso off 2>/dev/null; tc qdisc add dev eth0 root netem $3 limit 1000; echo \"$1 : \$(tc qdisc show dev eth0 | head -1)\"" >> brut/reglages.txt; }
+  docker run --rm --network container:$P-$1 --cap-add NET_ADMIN phpbanc-fpm bash -c "ip link set dev eth0 mtu 1500; ethtool -K eth0 tso off gso off 2>/dev/null; tc qdisc add dev eth0 root netem $3 limit 1000; echo \"$1 : \$(tc qdisc show dev eth0 | head -1)\"" >> brut/reglages.txt; }
 srv lent 18820 "delay 150ms rate 1600kbit"; srv rapide 18821 "delay 60ms rate 9mbit"; sleep 3
 node mesure.mjs lent 18820 $N "$S" > brut/lent.jsonl 2> brut/lent.err & a=$!; node mesure.mjs rapide 18821 $N "$S" > brut/rapide.jsonl 2> brut/rapide.err & b=$!
 wait $a || { cat brut/lent.err; exit 1; }; wait $b || { cat brut/rapide.err; exit 1; }

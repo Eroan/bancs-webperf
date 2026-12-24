@@ -1,0 +1,4 @@
+mariadb 11.4.14-MariaDB-ubu2404 0 500000
+mariadb-ps 11.4.14-MariaDB-ubu2404 1 500000
+mysql 8.4.13 1 500000
+mysql-ps 8.4.13 0 500000

@@ -235,6 +235,12 @@ qui en tire chaque chiffre.
 | [`preconnect-webkit/`](preconnect-webkit/) | `preconnect` collé devant un script du même tiers sous WebKit : en clair, HTTP/1.1 et HTTP/2 |
 | [`wordpress-cache-objet-par-page/`](wordpress-cache-objet-par-page/) | Redis page par page sur WooCommerce : 200 et 10 000 produits, cache vide, base à 1 ms, débit |
 | [`wordpress-front-reglages-cout/`](wordpress-front-reglages-cout/) | Emojis, styles globaux, jQuery Migrate, `comment-reply`, `styles_inline_size_limit` : octets et premier affichage de chaque retrait |
+| [`cache-visites-suivantes/`](cache-visites-suivantes/) | Six politiques de cache des fichiers statiques : page suivante, retour, rechargement ; requêtes envoyées par Chrome, Firefox et WebKit |
+| [`images-decodage-appareil-lent/`](images-decodage-appareil-lent/) | JPEG, WebP, AVIF et JPEG XL à note égale : durée de décodage, cœurs économes compris, et débit où le décodage reprend le gain |
+| [`effets-visuels-defilement/`](effets-visuels-defilement/) | Ombres, flous, masques et `backdrop-filter` pendant un défilement : processeur par image, avec et sans carte graphique |
+| [`tls-certificat-et-reprise/`](tls-certificat-et-reprise/) | Certificat RSA ou ECDSA, TLS 1.2 ou 1.3, reprise et 0-RTT : processeur du serveur, octets et délai |
+| [`mysql-mariadb-journal-lent-cout/`](mysql-mariadb-journal-lent-cout/) | Journal des requêtes lentes selon le seuil, journal général et `performance_schema` : débit perdu et volume écrit |
+| [`mysql-mariadb-export-pendant-le-trafic/`](mysql-mariadb-export-pendant-le-trafic/) | Export de la base sous trafic : options d’usine, `--single-transaction`, gzip, zstd, `mariadb-backup` |
 
 ## Principes communs
 
@@ -247,6 +253,10 @@ qui en tire chaque chiffre.
 - Rien ne sort de la machine : les appels de mesure vers des tiers sont interceptés.
 - Code tiers non redistribuable (balises Google, Meta) : jamais dans le dépôt ; un script le
   récupère et compare son empreinte à celle de la série de référence.
+
+## Réseau simulé : taille des paquets
+
+Les conteneurs de Docker Desktop échangent d'usine des paquets de 65 535 octets au lieu de 1 500. Le démarrage lent de TCP n'y est pas reproduit : un surplus de poids paraît moins cher qu'il ne l'est, surtout sur le réseau rapide. Constaté le 24 décembre 2026 ; les bancs dont le `run.sh` pose `mtu 1500` sont corrigés. Joués avant ce constat, et pas encore rejoués, donc à lire pour le sens des écarts et non pour leur taille : `css-critique-plusieurs-pages`, `css-import-chaine`, `early-hints-temps-serveur`, `head-ordre-capo`, `head-ordre-capo-navigateurs`, `icones-svg-methodes`, `images-lazy-combien`, `images-sizes-faux`, `navigation-prefetch-prerender`, `nginx-http2-priority`, `polices-prechargees-nombre`, `preconnect-reseaux`, `preconnect-webkit`, `priorites-serveurs-chrome`, `redirections-chaines`, `redis-serialisation-compression`, `script-tiers-emplacement`, `tiers-nombre-et-poids`, `video-fond-premier-ecran`, `woocommerce-base-distante`, `wordpress-appels-http-sortants`, `wordpress-cache-objet-par-page`, `wordpress-front-reglages-cout`, `wordpress-import-redis-suspension`, `wordpress-options-autochargees-reseau`, `wordpress-wp-query-cout`.
 
 ## Licence
 

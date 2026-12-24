@@ -1,0 +1,298 @@
+{
+ "grande": {
+  "jpeg": {
+   "q": 67,
+   "note": 69.7,
+   "octets": 213866
+  },
+  "jpeg-progressif": {
+   "q": 67,
+   "note": 69.7,
+   "octets": 209767
+  },
+  "webp": {
+   "q": 77,
+   "note": 69.6,
+   "octets": 189382
+  },
+  "avif": {
+   "q": 56,
+   "note": 69.6,
+   "octets": 137846
+  },
+  "avif-10-bits": {
+   "q": 56,
+   "note": 70.2,
+   "octets": 138047
+  },
+  "jxl": {
+   "q": 72,
+   "note": 70.3,
+   "octets": 167974
+  }
+ },
+ "k1": {
+  "jpeg": {
+   "q": 68,
+   "note": 70.0,
+   "octets": 79191
+  },
+  "webp": {
+   "q": 68,
+   "note": 69.6,
+   "octets": 66360
+  },
+  "avif": {
+   "q": 60,
+   "note": 70.6,
+   "octets": 59818
+  },
+  "jxl": {
+   "q": 74,
+   "note": 69.8,
+   "octets": 65252
+  }
+ },
+ "k2": {
+  "jpeg": {
+   "q": 76,
+   "note": 70.3,
+   "octets": 54378
+  },
+  "webp": {
+   "q": 83,
+   "note": 68.6,
+   "octets": 46992
+  },
+  "avif": {
+   "q": 60,
+   "note": 69.6,
+   "octets": 39288
+  },
+  "jxl": {
+   "q": 73,
+   "note": 70.4,
+   "octets": 38763
+  }
+ },
+ "k3": {
+  "jpeg": {
+   "q": 67,
+   "note": 69.9,
+   "octets": 37363
+  },
+  "webp": {
+   "q": 78,
+   "note": 70.2,
+   "octets": 27516
+  },
+  "avif": {
+   "q": 54,
+   "note": 70.3,
+   "octets": 21367
+  },
+  "jxl": {
+   "q": 69,
+   "note": 70.0,
+   "octets": 27582
+  }
+ },
+ "k5": {
+  "jpeg": {
+   "q": 63,
+   "note": 69.8,
+   "octets": 81132
+  },
+  "webp": {
+   "q": 63,
+   "note": 70.0,
+   "octets": 66690
+  },
+  "avif": {
+   "q": 56,
+   "note": 69.9,
+   "octets": 54665
+  },
+  "jxl": {
+   "q": 69,
+   "note": 69.7,
+   "octets": 65004
+  }
+ },
+ "k7": {
+  "jpeg": {
+   "q": 60,
+   "note": 69.8,
+   "octets": 40993
+  },
+  "webp": {
+   "q": 68,
+   "note": 69.7,
+   "octets": 28440
+  },
+  "avif": {
+   "q": 52,
+   "note": 70.6,
+   "octets": 22575
+  },
+  "jxl": {
+   "q": 58,
+   "note": 70.0,
+   "octets": 28366
+  }
+ },
+ "k8": {
+  "jpeg": {
+   "q": 64,
+   "note": 69.8,
+   "octets": 82058
+  },
+  "webp": {
+   "q": 63,
+   "note": 69.8,
+   "octets": 69290
+  },
+  "avif": {
+   "q": 58,
+   "note": 69.9,
+   "octets": 54704
+  },
+  "jxl": {
+   "q": 71,
+   "note": 69.9,
+   "octets": 65307
+  }
+ },
+ "k12": {
+  "jpeg": {
+   "q": 67,
+   "note": 69.6,
+   "octets": 39708
+  },
+  "webp": {
+   "q": 80,
+   "note": 70.0,
+   "octets": 34766
+  },
+  "avif": {
+   "q": 56,
+   "note": 70.1,
+   "octets": 27151
+  },
+  "jxl": {
+   "q": 71,
+   "note": 69.7,
+   "octets": 29727
+  }
+ },
+ "k13": {
+  "jpeg": {
+   "q": 70,
+   "note": 70.1,
+   "octets": 102045
+  },
+  "webp": {
+   "q": 66,
+   "note": 69.9,
+   "octets": 93302
+  },
+  "avif": {
+   "q": 59,
+   "note": 69.4,
+   "octets": 78116
+  },
+  "jxl": {
+   "q": 77,
+   "note": 70.0,
+   "octets": 86869
+  }
+ },
+ "k15": {
+  "jpeg": {
+   "q": 76,
+   "note": 69.9,
+   "octets": 52520
+  },
+  "webp": {
+   "q": 80,
+   "note": 69.6,
+   "octets": 39068
+  },
+  "avif": {
+   "q": 58,
+   "note": 70.0,
+   "octets": 30138
+  },
+  "jxl": {
+   "q": 72,
+   "note": 70.1,
+   "octets": 31371
+  }
+ },
+ "k16": {
+  "jpeg": {
+   "q": 68,
+   "note": 70.0,
+   "octets": 47908
+  },
+  "webp": {
+   "q": 80,
+   "note": 71.1,
+   "octets": 46680
+  },
+  "avif": {
+   "q": 58,
+   "note": 70.1,
+   "octets": 35101
+  },
+  "jxl": {
+   "q": 74,
+   "note": 70.2,
+   "octets": 37220
+  }
+ },
+ "k20": {
+  "jpeg": {
+   "q": 62,
+   "note": 69.9,
+   "octets": 34228
+  },
+  "webp": {
+   "q": 76,
+   "note": 69.6,
+   "octets": 27588
+  },
+  "avif": {
+   "q": 54,
+   "note": 70.3,
+   "octets": 21116
+  },
+  "jxl": {
+   "q": 69,
+   "note": 70.0,
+   "octets": 26330
+  }
+ },
+ "k23": {
+  "jpeg": {
+   "q": 61,
+   "note": 70.0,
+   "octets": 31098
+  },
+  "webp": {
+   "q": 78,
+   "note": 70.1,
+   "octets": 25386
+  },
+  "avif": {
+   "q": 52,
+   "note": 70.7,
+   "octets": 17915
+  },
+  "jxl": {
+   "q": 60,
+   "note": 70.2,
+   "octets": 19098
+  }
+ }
+}

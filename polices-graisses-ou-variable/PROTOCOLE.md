@@ -15,3 +15,7 @@ Attentes : Un passage pilote a servi à régler le banc ; ces attentes ont été
 `familles.sh` relève en plus le poids des fichiers de douze familles courantes de Fontsource (jeu latin, en-tête `content-length` lu sur jsDelivr, aucun fichier gardé), car le rapport entre variable et graisse seule change d'une famille à l'autre.
 
 Limites : une seule famille jouée dans le navigateur, au jeu de caractères réduit. Chrome seul.
+
+## Série rejouée le 24 décembre 2026
+
+La première série passait par des paquets de 65 535 octets, MTU d'usine des conteneurs de Docker Desktop : le démarrage lent de TCP n'y était pas reproduit, et une perte emportait un paquet énorme. `run.sh` ramène le MTU à 1 500 ; les résultats de ce dossier viennent de la série rejouée. La première reste lisible au commit `294b1c652882310e29f8ffd929ccad7b95d5ebac`.

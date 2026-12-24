@@ -1,6 +1,6 @@
 # Résultats : icônes et police en base64 dans la feuille de style
 
-Fichier produit par `synthese.py`. chrome 159.0.8154.113 ; nginx 1.30.9 ; sonde lent : 479 ms ligne libre ; sonde rapide : 198 ms ligne libre.
+Fichier produit par `synthese.py`. chrome 159.0.8154.113 ; nginx 1.30.9 ; sonde lent : 488 ms ligne libre ; sonde rapide : 211 ms ligne libre.
 
 ## Témoins
 
@@ -10,52 +10,52 @@ Fichier produit par `synthese.py`. chrome 159.0.8154.113 ; nginx 1.30.9 ; sonde 
 
 | Livraison | Feuille transférée (Ko) | Feuille reçue | FCP | min à max | Écart avec le témoin | Tout affiché | min à max |
 |---|---|---|---|---|---|---|---|
-| ni icône ni police | 15,1 | 733 | 752 | 740 à 784 | +0 | 752 | 740 à 784 |
-| une icône de 2 Ko, embarquée | 17,8 | 742 | 768 | 756 à 788 | +16 | 768 | 756 à 788 |
-| une icône de 2 Ko, en fichier | 15,1 | 733 | 752 | 732 à 780 | +0 | 911 | 894 à 930 |
-| cinq icônes de 2 Ko, embarquées | 26,2 | 789 | 816 | 804 à 832 | +64 | 816 | 804 à 832 |
-| cinq icônes de 2 Ko, en fichiers | 15,1 | 734 | 752 | 736 à 804 | +0 | 961 | 953 à 975 |
-| cinq icônes de 10 Ko, embarquées | 66,1 | 992 | 1028 | 1000 à 1056 | +276 | 1028 | 1000 à 1056 |
-| cinq icônes de 10 Ko, en fichiers | 15,1 | 734 | 756 | 736 à 764 | +4 | 1168 | 1153 à 1179 |
-| cinq icônes de 20 Ko, embarquées | 118,4 | 1272 | 1300 | 1284 à 1328 | +548 | 1300 | 1284 à 1328 |
-| cinq icônes de 20 Ko, en fichiers | 15,1 | 736 | 756 | 740 à 780 | +4 | 1436 | 1421 à 1443 |
-| police de 24 Ko, embarquée | 40,5 | 873 | 900 | 884 à 912 | +148 | 900 | 884 à 912 |
-| police de 24 Ko, en fichier | 15,2 | 736 | 764 | 744 à 856 | +12 | 1035 | 1020 à 1132 |
-| police de 24 Ko, en fichier préchargé | 15,2 | 731 | 852 | 832 à 860 | +100 | 859 | 845 à 871 |
+| ni icône ni police | 15,1 | 740 | 764 | 748 à 876 | +0 | 764 | 748 à 876 |
+| une icône de 2 Ko, embarquée | 17,8 | 837 | 860 | 780 à 888 | +96 | 860 | 780 à 888 |
+| une icône de 2 Ko, en fichier | 15,1 | 833 | 852 | 748 à 876 | +88 | 1007 | 907 à 1017 |
+| cinq icônes de 2 Ko, embarquées | 26,2 | 882 | 912 | 892 à 936 | +148 | 912 | 892 à 936 |
+| cinq icônes de 2 Ko, en fichiers | 15,1 | 830 | 848 | 756 à 896 | +84 | 1055 | 956 à 1095 |
+| cinq icônes de 10 Ko, embarquées | 66,1 | 1086 | 1116 | 1096 à 1148 | +352 | 1116 | 1096 à 1148 |
+| cinq icônes de 10 Ko, en fichiers | 15,1 | 831 | 856 | 736 à 868 | +92 | 1282 | 1189 à 1306 |
+| cinq icônes de 20 Ko, embarquées | 118,4 | 1405 | 1424 | 1384 à 1448 | +660 | 1424 | 1384 à 1448 |
+| cinq icônes de 20 Ko, en fichiers | 15,1 | 827 | 852 | 752 à 888 | +88 | 1566 | 1454 à 1596 |
+| police de 24 Ko, embarquée | 40,5 | 969 | 1000 | 960 à 1016 | +236 | 1000 | 960 à 1016 |
+| police de 24 Ko, en fichier | 15,2 | 832 | 856 | 752 à 868 | +92 | 1133 | 1035 à 1145 |
+| police de 24 Ko, en fichier préchargé | 15,2 | 834 | 952 | 840 à 964 | +188 | 952 | 928 à 966 |
 
 | Contenu | FCP, embarqué moins fichiers | Tout affiché, embarqué moins fichiers |
 |---|---|---|
-| 2 Ko d’icônes | +16 | -143 |
-| 10 Ko d’icônes | +64 | -145 |
-| 50 Ko d’icônes | +272 | -140 |
-| 100 Ko d’icônes | +544 | -136 |
-| police, face au fichier simple | +136 | -135 |
-| police, face au fichier préchargé | +48 | +41 |
+| 2 Ko d’icônes | +8 | -147 |
+| 10 Ko d’icônes | +64 | -143 |
+| 50 Ko d’icônes | +260 | -166 |
+| 100 Ko d’icônes | +572 | -142 |
+| police, face au fichier simple | +144 | -133 |
+| police, face au fichier préchargé | +48 | +48 |
 
 ## 9 Mbit/s et 60 ms
 
 | Livraison | Feuille transférée (Ko) | Feuille reçue | FCP | min à max | Écart avec le témoin | Tout affiché | min à max |
 |---|---|---|---|---|---|---|---|
-| ni icône ni police | 15,1 | 284 | 312 | 296 à 344 | +0 | 312 | 296 à 344 |
-| une icône de 2 Ko, embarquée | 17,8 | 292 | 308 | 292 à 332 | -4 | 308 | 292 à 332 |
-| une icône de 2 Ko, en fichier | 15,1 | 292 | 312 | 288 à 332 | +0 | 370 | 358 à 398 |
-| cinq icônes de 2 Ko, embarquées | 26,2 | 291 | 312 | 300 à 332 | +0 | 312 | 300 à 332 |
-| cinq icônes de 2 Ko, en fichiers | 15,1 | 287 | 312 | 292 à 356 | +0 | 373 | 364 à 401 |
-| cinq icônes de 10 Ko, embarquées | 66,1 | 329 | 352 | 332 à 416 | +40 | 352 | 332 à 416 |
-| cinq icônes de 10 Ko, en fichiers | 15,1 | 286 | 304 | 288 à 312 | -8 | 411 | 392 à 423 |
-| cinq icônes de 20 Ko, embarquées | 118,4 | 401 | 424 | 404 à 460 | +112 | 424 | 404 à 460 |
-| cinq icônes de 20 Ko, en fichiers | 15,1 | 286 | 312 | 292 à 328 | +0 | 460 | 450 à 481 |
-| police de 24 Ko, embarquée | 40,5 | 310 | 340 | 316 à 360 | +28 | 340 | 316 à 360 |
-| police de 24 Ko, en fichier | 15,2 | 287 | 312 | 296 à 328 | +0 | 389 | 380 à 395 |
-| police de 24 Ko, en fichier préchargé | 15,2 | 283 | 328 | 304 à 328 | +16 | 328 | 304 à 328 |
+| ni icône ni police | 15,1 | 327 | 344 | 284 à 364 | +0 | 344 | 284 à 364 |
+| une icône de 2 Ko, embarquée | 17,8 | 342 | 364 | 292 à 384 | +20 | 364 | 292 à 384 |
+| une icône de 2 Ko, en fichier | 15,1 | 348 | 364 | 344 à 380 | +20 | 417 | 389 à 432 |
+| cinq icônes de 2 Ko, embarquées | 26,2 | 344 | 368 | 360 à 420 | +24 | 368 | 360 à 420 |
+| cinq icônes de 2 Ko, en fichiers | 15,1 | 328 | 344 | 292 à 376 | +0 | 403 | 351 à 435 |
+| cinq icônes de 10 Ko, embarquées | 66,1 | 431 | 460 | 420 à 508 | +116 | 460 | 420 à 508 |
+| cinq icônes de 10 Ko, en fichiers | 15,1 | 346 | 364 | 304 à 388 | +20 | 497 | 436 à 546 |
+| cinq icônes de 20 Ko, embarquées | 118,4 | 478 | 512 | 472 à 528 | +168 | 512 | 472 à 528 |
+| cinq icônes de 20 Ko, en fichiers | 15,1 | 343 | 360 | 288 à 388 | +16 | 561 | 486 à 571 |
+| police de 24 Ko, embarquée | 40,5 | 355 | 388 | 376 à 428 | +44 | 388 | 376 à 428 |
+| police de 24 Ko, en fichier | 15,2 | 340 | 360 | 344 à 380 | +16 | 440 | 421 à 456 |
+| police de 24 Ko, en fichier préchargé | 15,2 | 337 | 380 | 368 à 396 | +36 | 380 | 368 à 396 |
 
 | Contenu | FCP, embarqué moins fichiers | Tout affiché, embarqué moins fichiers |
 |---|---|---|
-| 2 Ko d’icônes | -4 | -62 |
-| 10 Ko d’icônes | +0 | -61 |
-| 50 Ko d’icônes | +48 | -59 |
-| 100 Ko d’icônes | +112 | -36 |
-| police, face au fichier simple | +28 | -49 |
-| police, face au fichier préchargé | +12 | +12 |
+| 2 Ko d’icônes | +0 | -53 |
+| 10 Ko d’icônes | +24 | -35 |
+| 50 Ko d’icônes | +96 | -37 |
+| 100 Ko d’icônes | +152 | -49 |
+| police, face au fichier simple | +28 | -52 |
+| police, face au fichier préchargé | +8 | +8 |
 
 Durées en millisecondes, médianes, depuis le début de la navigation. « Tout affiché » : le plus tardif du premier affichage, de la dernière icône reçue et de la police reçue.

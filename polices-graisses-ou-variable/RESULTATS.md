@@ -8,41 +8,41 @@ Poids : une graisse 13,7 à 14,3 Ko, variable 200-800 24,8 Ko (soit 1,76 graisse
 
 | Graisses employées | Forme | Polices (Ko) | Premier affichage (ms) | Dernier fichier de police reçu (ms) | LCP (ms) |
 |---|---|---|---|---|---|
-| 1 | fichiers par graisse | 14,2 | 820 | 799 | 1 332 |
-| 1 | variable | 24,8 | 848 | 849 | 1 384 |
-| 2 | fichiers par graisse | 28,4 | 824 | 1 404 | 1 328 |
-| 2 | fichiers par graisse, tous préchargés | 28,4 | 856 | 874 | 1 408 |
-| 2 | variable | 24,8 | 852 | 854 | 1 384 |
-| 2 | variable réduit 400-700 | 23,3 | 852 | 850 | 1 384 |
-| 3 | fichiers par graisse | 42,6 | 820 | 1 471 | 1 336 |
-| 3 | fichiers par graisse, tous préchargés | 42,6 | 852 | 945 | 1 484 |
-| 3 | variable | 24,8 | 852 | 853 | 1 384 |
-| 4 | fichiers par graisse | 56,7 | 824 | 1 541 | 1 340 |
-| 4 | fichiers par graisse, tous préchargés | 56,7 | 848 | 1 017 | 1 552 |
-| 4 | variable | 24,8 | 856 | 856 | 1 388 |
-| 4 | variable réduit 400-700 | 23,3 | 852 | 842 | 1 380 |
-| 6 | fichiers par graisse | 84,5 | 832 | 1 688 | 1 332 |
-| 6 | variable | 24,8 | 856 | 858 | 1 392 |
+| 1 | fichiers par graisse | 14,2 | 920 | 904 | 1 468 |
+| 1 | variable | 24,8 | 956 | 969 | 1 524 |
+| 2 | fichiers par graisse | 28,4 | 916 | 1 527 | 1 468 |
+| 2 | fichiers par graisse, tous préchargés | 28,4 | 936 | 994 | 1 536 |
+| 2 | variable | 24,8 | 944 | 962 | 1 524 |
+| 2 | variable réduit 400-700 | 23,3 | 956 | 953 | 1 520 |
+| 3 | fichiers par graisse | 42,5 | 860 | 1 583 | 1 452 |
+| 3 | fichiers par graisse, tous préchargés | 42,5 | 956 | 1 073 | 1 620 |
+| 3 | variable | 24,8 | 876 | 966 | 1 516 |
+| 4 | fichiers par graisse | 56,7 | 920 | 1 683 | 1 484 |
+| 4 | fichiers par graisse, tous préchargés | 56,7 | 948 | 1 144 | 1 684 |
+| 4 | variable | 24,8 | 964 | 972 | 1 532 |
+| 4 | variable réduit 400-700 | 23,3 | 960 | 952 | 1 520 |
+| 6 | fichiers par graisse | 84,5 | 936 | 1 838 | 1 480 |
+| 6 | variable | 24,8 | 952 | 970 | 1 524 |
 
 ## Réseau rapide (9 Mbit/s, 60 ms)
 
 | Graisses employées | Forme | Polices (Ko) | Premier affichage (ms) | Dernier fichier de police reçu (ms) | LCP (ms) |
 |---|---|---|---|---|---|
-| 1 | fichiers par graisse | 14,2 | 316 | 297 | 420 |
-| 1 | variable | 24,8 | 316 | 304 | 432 |
-| 2 | fichiers par graisse | 28,4 | 312 | 422 | 420 |
-| 2 | fichiers par graisse, tous préchargés | 28,4 | 324 | 311 | 432 |
-| 2 | variable | 24,8 | 328 | 307 | 436 |
-| 2 | variable réduit 400-700 | 23,3 | 324 | 309 | 448 |
-| 3 | fichiers par graisse | 42,6 | 316 | 441 | 428 |
-| 3 | fichiers par graisse, tous préchargés | 42,6 | 340 | 326 | 452 |
-| 3 | variable | 24,8 | 328 | 309 | 448 |
-| 4 | fichiers par graisse | 56,7 | 312 | 476 | 424 |
-| 4 | fichiers par graisse, tous préchargés | 56,7 | 348 | 335 | 480 |
-| 4 | variable | 24,8 | 312 | 302 | 440 |
-| 4 | variable réduit 400-700 | 23,3 | 324 | 307 | 444 |
-| 6 | fichiers par graisse | 84,5 | 312 | 509 | 420 |
-| 6 | variable | 24,8 | 328 | 311 | 444 |
+| 1 | fichiers par graisse | 14,2 | 380 | 353 | 516 |
+| 1 | variable | 24,8 | 380 | 362 | 512 |
+| 2 | fichiers par graisse | 28,4 | 372 | 503 | 508 |
+| 2 | fichiers par graisse, tous préchargés | 28,4 | 380 | 358 | 492 |
+| 2 | variable | 24,8 | 388 | 365 | 516 |
+| 2 | variable réduit 400-700 | 23,3 | 376 | 354 | 492 |
+| 3 | fichiers par graisse | 42,5 | 376 | 529 | 508 |
+| 3 | fichiers par graisse, tous préchargés | 42,5 | 448 | 418 | 544 |
+| 3 | variable | 24,8 | 384 | 359 | 516 |
+| 4 | fichiers par graisse | 56,7 | 376 | 538 | 512 |
+| 4 | fichiers par graisse, tous préchargés | 56,7 | 448 | 435 | 556 |
+| 4 | variable | 24,8 | 388 | 366 | 520 |
+| 4 | variable réduit 400-700 | 23,3 | 376 | 352 | 504 |
+| 6 | fichiers par graisse | 84,5 | 376 | 566 | 508 |
+| 6 | variable | 24,8 | 380 | 353 | 508 |
 
 ## Douze familles de Fontsource, jeu latin (relevé du 2026-12-24)
 
