@@ -12,5 +12,5 @@ i=0; until docker run --rm --network $P-net phpbanc-fpm php -r 'mysqli_report(0)
 p $P-net prepare $P-db | tee brut/tailles.txt
 { docker exec $P-db mariadb --version; docker run --rm phpbanc-fpm php -r 'echo "PHP ", PHP_VERSION, " ; phpredis ", phpversion("redis"), " ; igbinary ", phpversion("igbinary"), " ; Redis 8.10.2\n";'; } > brut/versions.txt
 p container:$P-db local 127.0.0.1 > brut/mesures.tsv
-docker run --rm --cap-add NET_ADMIN --network container:$P-db phpbanc-fpm bash -c 'ethtool -K eth0 tso off gso off 2>/dev/null; tc qdisc add dev eth0 root netem delay 500us rate 1gbit limit 20000; tc qdisc show dev eth0 | head -1' > brut/reglages.txt
+docker run --rm --cap-add NET_ADMIN --network container:$P-db phpbanc-fpm bash -c 'ip link set dev eth0 mtu 1500; ethtool -K eth0 tso off gso off 2>/dev/null; tc qdisc add dev eth0 root netem delay 500us rate 1gbit limit 20000; tc qdisc show dev eth0 | head -1' > brut/reglages.txt
 p $P-net distant $P-db >> brut/mesures.tsv; wc -l brut/mesures.tsv

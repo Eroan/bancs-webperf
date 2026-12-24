@@ -23,5 +23,5 @@ x sh -c 'mkdir -p /var/www/html/wp-content/mu-plugins; cp /b/mu.php /var/www/htm
 : > brut/catalogue.txt; for v in avec sans; do docker restart $P-$v >/dev/null; done; sleep 3
 serie() { docker exec $P-redis redis-cli flushall >/dev/null; docker run --rm --network $P-net -v "$ICI/mesure.php":/m.php:ro -v "$ICI/brut":/r --entrypoint php banc-wp-redis:7.1 -d memory_limit=512M /m.php $1 $N; docker exec $P-redis redis-cli info memory | grep '^used_memory_human' | sed "s/^/$1 /" >> brut/catalogue.txt; }
 serie 200 > brut/mesures.tsv; wp eval-file /b/multiplie.php 1 49 >> brut/catalogue.txt; serie 10000 >> brut/mesures.tsv
-docker run --rm --network container:$P-db --cap-add NET_ADMIN phpbanc-fpm bash -c "tc qdisc add dev eth0 root netem delay 1ms; tc qdisc show dev eth0 | head -1" > brut/reglages.txt; serie 10000-distante >> brut/mesures.tsv
+docker run --rm --network container:$P-db --cap-add NET_ADMIN phpbanc-fpm bash -c "ip link set dev eth0 mtu 1500; tc qdisc add dev eth0 root netem delay 1ms; tc qdisc show dev eth0 | head -1" > brut/reglages.txt; serie 10000-distante >> brut/mesures.tsv
 cat brut/catalogue.txt; wc -l brut/mesures.tsv

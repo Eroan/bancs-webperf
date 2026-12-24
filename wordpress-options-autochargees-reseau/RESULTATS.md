@@ -5,7 +5,7 @@ Fichier produit par `synthese.py`. mariadb from 11.4.14-MariaDB, client 15.2 for
 ## Témoins
 
 - 960 lectures, 40 par case ; même nombre d'options rendu par les trois sources à chaque taille : oui.
-- Lien distant : qdisc netem 803e:, 0,5 ms et 1 Gbit/s posés côté serveur.
+- Lien distant : qdisc netem 8200:, 0,5 ms et 1 Gbit/s posés côté serveur.
 
 ## Jeux
 
@@ -18,16 +18,16 @@ Fichier produit par `synthese.py`. mariadb from 11.4.14-MariaDB, client 15.2 for
 
 | Options | Base, locale | Redis, local | Redis igbinary, local | Base, distante | Redis, distant | Redis igbinary, distant |
 |---|---|---|---|---|---|---|
-| 100 Ko | 0,21 | 0,09 | 0,11 | 2,23 | 1,97 | 1,89 |
-| 800 Ko | 0,51 | 0,23 | 0,25 | 8,44 | 8,10 | 8,15 |
-| 3000 Ko | 1,51 | 0,79 | 0,72 | 27,5 | 27,5 | 27,0 |
-| 10000 Ko | 4,68 | 2,14 | 2,13 | 89,4 | 88,5 | 88,0 |
+| 100 Ko | 0,20 | 0,09 | 0,10 | 2,63 | 2,09 | 2,24 |
+| 800 Ko | 0,48 | 0,23 | 0,25 | 8,47 | 8,29 | 8,30 |
+| 3000 Ko | 1,47 | 0,70 | 0,69 | 27,7 | 27,9 | 27,3 |
+| 10000 Ko | 4,47 | 1,97 | 2,02 | 89,2 | 88,7 | 88,4 |
 
 ## Surcoût du réseau, distant moins local (ms)
 
 | Options | Base | Redis |
 |---|---|---|
-| 100 Ko | 2,02 | 1,88 |
-| 800 Ko | 7,93 | 7,87 |
-| 3000 Ko | 26,0 | 26,7 |
-| 10000 Ko | 84,7 | 86,4 |
+| 100 Ko | 2,43 | 2,00 |
+| 800 Ko | 7,99 | 8,07 |
+| 3000 Ko | 26,2 | 27,2 |
+| 10000 Ko | 84,8 | 86,8 |

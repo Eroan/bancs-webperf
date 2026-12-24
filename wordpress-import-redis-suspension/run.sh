@@ -20,7 +20,7 @@ wp config set WP_REDIS_HOST $P-redis >/dev/null; wp plugin install redis-cache -
 commandes() { docker exec $P-redis redis-cli info stats | tr -d '\r' | awk -F: '/total_commands_processed/ {print $2}'; }
 : > brut/mesures.tsv
 for reseau in local distant; do
-  [ $reseau = local ] || docker run --rm --cap-add NET_ADMIN --network container:$P-redis phpbanc-fpm bash -c 'tc qdisc add dev eth0 root netem delay 500us limit 20000; tc qdisc show dev eth0 | head -1' | tee brut/reglages.txt
+  [ $reseau = local ] || docker run --rm --cap-add NET_ADMIN --network container:$P-redis phpbanc-fpm bash -c 'ip link set dev eth0 mtu 1500; tc qdisc add dev eth0 root netem delay 500us limit 20000; tc qdisc show dev eth0 | head -1' | tee brut/reglages.txt
   for k in $(seq 0 $N); do for mode in $(printf '%s\n' rien ajouts comptes ajouts+comptes tout sans-redis | if [ $((k%2)) = 0 ]; then cat; else sed -n '1!G;h;$p'; fi); do
     wp eval '$GLOBALS["wpdb"]->query("DELETE p, m FROM wp_posts p LEFT JOIN wp_postmeta m ON m.post_id = p.ID WHERE p.post_title LIKE \"Import%\""); $GLOBALS["wpdb"]->query("DELETE FROM wp_term_relationships WHERE object_id NOT IN (SELECT ID FROM wp_posts)"); wp_cache_flush(); wp_update_term_count_now(array(get_term_by("slug","import","category")->term_id),"category");'
     avant=$(wp eval-file /b/lit.php); a=$(commandes)

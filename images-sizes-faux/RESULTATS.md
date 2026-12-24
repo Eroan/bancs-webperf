@@ -12,10 +12,10 @@ Largeur nécessaire : 531 pixels.
 
 | `sizes` | Fichier choisi, quatre premières | Fichier choisi, huit suivantes | Poids au `load` (Ko) | Poids des douze (Ko) | LCP (ms) | min à max | `load` (ms) |
 |---|---|---|---|---|---|---|---|
-| `sizes` juste | 600 | 600 | 196 | 587 | 920 | 904 à 952 | 1837 |
-| `sizes` absent | 1200 | 1200 | 527 | 1581 | 1372 | 1360 à 1444 | 4701 |
-| `sizes` par défaut de WordPress, sans `auto` | 1200 | 1200 | 527 | 1581 | 1380 | 1364 à 1444 | 4092 |
-| le même, `auto` sur les images en `loading="lazy"` | 1200 | 600 | 527 | 918 | 1380 | 1360 à 1464 | 4057 |
+| `sizes` juste | 600 | 600 | 244 | 587 | 1036 | 1016 à 1064 | 1808 |
+| `sizes` absent | 1200 | 1200 | 527 | 1581 | 1472 | 1464 à 1532 | 3596 |
+| `sizes` par défaut de WordPress, sans `auto` | 1200 | 1200 | 527 | 1581 | 1468 | 1456 à 1500 | 3592 |
+| le même, `auto` sur les images en `loading="lazy"` | 1200 | 600 | 576 | 918 | 1480 | 1456 à 1540 | 3596 |
 
 ## Ordinateur de 1 440 px, densité 1, 9 Mbit/s et 60 ms
 
@@ -23,7 +23,7 @@ Largeur nécessaire : 291 pixels.
 
 | `sizes` | Fichier choisi, quatre premières | Fichier choisi, huit suivantes | Poids au `load` (Ko) | Poids des douze (Ko) | LCP (ms) | min à max | `load` (ms) |
 |---|---|---|---|---|---|---|---|
-| `sizes` juste | 300 | 300 | 236 | 236 | 324 | 288 à 376 | 342 |
-| `sizes` absent | 1600 | 1600 | 1059 | 2541 | 504 | 488 à 592 | 1736 |
-| `sizes` par défaut de WordPress, sans `auto` | 1600 | 1600 | 1059 | 2541 | 540 | 488 à 672 | 1736 |
-| le même, `auto` sur les images en `loading="lazy"` | 1600 | 300 | 1004 | 1004 | 516 | 508 à 596 | 1757 |
+| `sizes` juste | 300 | 300 | 236 | 236 | 356 | 340 à 396 | 432 |
+| `sizes` absent | 1600 | 1600 | 1059 | 2541 | 576 | 564 à 628 | 1169 |
+| `sizes` par défaut de WordPress, sans `auto` | 1600 | 1600 | 1059 | 2541 | 576 | 568 à 604 | 1172 |
+| le même, `auto` sur les images en `loading="lazy"` | 1600 | 300 | 1004 | 1004 | 572 | 564 à 612 | 1168 |

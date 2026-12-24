@@ -23,6 +23,14 @@ for r, t in (('lent', 'Réseau lent (1,6 Mbit/s, 150 ms)'), ('rapide', 'Réseau 
     for g, C in G:
         w(f'### {g}\n'); b = med(D[r]['0-0-tard' if 'insérée' in g else '0-0'], 'lcp')
         tab(['Tiers', 'Premier affichage (ms)', 'LCP (ms)', 'Écart de LCP', 'Scripts maison exécutés (ms)', '`load` (ms)', 'Tâches longues, au-delà de 50 ms (ms)', 'Visites au LCP retardé de plus de 10 %'], [[nom(c), n(med(L, 'fcp')), n(med(L, 'lcp')), f"{(med(L, 'lcp') / b - 1) * 100:+.0f} %", n(med(L, 'dcl')), n(med(L, 'load')), n(med(L, 'longues')), f"{sum(x['lcp'] > b * 1.1 for x in L)} sur {len(L)}"] for c, L in ((c, D[r][c]) for c in C)])
+w('## Contre-épreuve : file du réseau de 100 paquets au lieu de 1 000\n'); w('Mêmes pages, Chrome seul ; écart de LCP avec la page sans tiers de la même série.\n')
+F = {(x, r): defaultdict(list) for x in ('', 'file100-') for r in ('lent', 'rapide')}
+for (x, r), d in F.items():
+    for l in lire(f'{x}{r}.jsonl').splitlines(): j = json.loads(l); d[j['cas']].append(j)
+def ecart(x, r, c):
+    L = F[x, r][c]; b = med(F[x, r]['0-0-tard' if c.endswith('tard') else '0-0'], 'lcp'); return f"{n(med(L, 'lcp'))} ({(med(L, 'lcp') / b - 1) * 100:+.0f} %, {sum(j['lcp'] > b * 1.1 for j in L)} sur {len(L)})"
+tab(['Tiers', 'Lent, file de 1 000 (ms)', 'Lent, file de 100 (ms)', 'Rapide, file de 1 000 (ms)', 'Rapide, file de 100 (ms)'], [[nom(c) + (', photo insérée par script' if c.endswith('tard') else '')] + [ecart(x, r, c) for r in ('lent', 'rapide') for x in ('', 'file100-')] for c in ('0-0', '500-1', '500-5', '500-10', '2000-10', '0-0-tard', '500-10-tard', '2000-10-tard')])
+w('Entre parenthèses : écart, puis visites au LCP retardé de plus de 10 %.\n')
 w('## Les trois moteurs, chacun face à sa page sans tiers\n'); M = defaultdict(list)
 for r in ('lent', 'rapide'):
     for l in lire(f'moteurs-{r}.jsonl').splitlines(): x = json.loads(l); M[r, x['moteur'], x['cas']].append(x)

@@ -1,25 +1,25 @@
-page sans appel, serveur libre	301	0.028142
-page qui interroge le service muet	200	5.069064
-page qui interroge le service muet	200	5.065167
-page qui interroge le service muet	200	5.063947
-page qui interroge le service muet	200	5.067010
-page qui interroge le service muet	200	5.067865
-page sans appel, pendant ces cinq attentes	301	4.560212
-page sans appel, serveur libre	301	0.022990
-page qui interroge le service muet	200	5.048073
-page qui interroge le service muet	200	5.048157
-page qui interroge le service muet	200	5.050292
-page qui interroge le service muet	200	5.053885
-page qui interroge le service muet	200	5.060216
-page sans appel, pendant ces cinq attentes	301	4.618252
-page sans appel, serveur libre	301	0.041556
-page qui interroge le service muet	200	5.024158
-page qui interroge le service muet	200	5.034569
-page qui interroge le service muet	200	5.021242
-page qui interroge le service muet	200	5.025655
-page qui interroge le service muet	200	5.029584
-page sans appel, pendant ces cinq attentes	301	4.538047
-échec gardé 5 minutes, première page	200	5.036093
-échec gardé 5 minutes, pages suivantes	200	0.040136
-échec gardé 5 minutes, pages suivantes	200	0.049747
-échec gardé 5 minutes, pages suivantes	200	0.023688
+page sans appel, serveur libre	301	0.008742
+page qui interroge le service muet	200	5.016850
+page qui interroge le service muet	200	5.017586
+page qui interroge le service muet	200	5.017735
+page qui interroge le service muet	200	5.017486
+page qui interroge le service muet	200	5.015753
+page sans appel, pendant ces cinq attentes	301	4.464980
+page sans appel, serveur libre	301	0.008115
+page qui interroge le service muet	200	5.021071
+page qui interroge le service muet	200	5.022697
+page qui interroge le service muet	200	5.023088
+page qui interroge le service muet	200	5.029428
+page qui interroge le service muet	200	5.030420
+page sans appel, pendant ces cinq attentes	301	4.501941
+page sans appel, serveur libre	301	0.005981
+page qui interroge le service muet	200	5.014393
+page qui interroge le service muet	200	5.020020
+page qui interroge le service muet	200	5.014382
+page qui interroge le service muet	200	5.017349
+page qui interroge le service muet	200	5.019985
+page sans appel, pendant ces cinq attentes	301	4.470260
+échec gardé 5 minutes, première page	200	5.017688
+échec gardé 5 minutes, pages suivantes	200	0.009747
+échec gardé 5 minutes, pages suivantes	200	0.007508
+échec gardé 5 minutes, pages suivantes	200	0.006627

@@ -1,6 +1,6 @@
-chrome lent : qdisc netem 8145: root refcnt 11 limit 1000 delay 150ms rate 1600Kbit seed 5159886567863602600
-chrome rapide : qdisc netem 8146: root refcnt 11 limit 1000 delay 60ms rate 9Mbit seed 6823600118210490155
-firefox lent : qdisc netem 8147: root refcnt 11 limit 1000 delay 150ms rate 1600Kbit seed 17355855475710517035
-firefox rapide : qdisc netem 8148: root refcnt 11 limit 1000 delay 60ms rate 9Mbit seed 10292046194137344993
-webkit lent : qdisc netem 8149: root refcnt 11 limit 1000 delay 150ms rate 1600Kbit seed 778264200959731621
-webkit rapide : qdisc netem 814a: root refcnt 11 limit 1000 delay 60ms rate 9Mbit seed 5210773079318260782
+chrome lent : mtu 1500, qdisc netem 81ee: root refcnt 11 limit 1000 delay 150ms rate 1600Kbit seed 13607500806117115841
+chrome rapide : mtu 1500, qdisc netem 81ef: root refcnt 11 limit 1000 delay 60ms rate 9Mbit seed 7655813545918333680
+firefox lent : mtu 1500, qdisc netem 81f0: root refcnt 11 limit 1000 delay 150ms rate 1600Kbit seed 56756969953705804
+firefox rapide : mtu 1500, qdisc netem 81f1: root refcnt 11 limit 1000 delay 60ms rate 9Mbit seed 4773061451646121758
+webkit lent : mtu 1500, qdisc netem 81f2: root refcnt 11 limit 1000 delay 150ms rate 1600Kbit seed 5727759582168883184
+webkit rapide : mtu 1500, qdisc netem 81f3: root refcnt 11 limit 1000 delay 60ms rate 9Mbit seed 886053081136320664

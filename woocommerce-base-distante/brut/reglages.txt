@@ -1,14 +1,14 @@
 wcdist-db 0 us : qdisc noqueue 0: root refcnt 2 
-0	base	0.016
+0	base	0.017
 wcdist-redis 0 us : qdisc noqueue 0: root refcnt 2 
 wcdist-redis 0 us : qdisc noqueue 0: root refcnt 2 
-wcdist-db 500 us : qdisc netem 806f: root refcnt 11 limit 20000 delay 500us seed 14398300837278182792
-500	base	0.754
+wcdist-db 500 us : qdisc netem 8202: root refcnt 11 limit 20000 delay 500us seed 10763968970247550835
+500	base	0.889
 wcdist-redis 0 us : qdisc noqueue 0: root refcnt 2 
 wcdist-redis 0 us : qdisc noqueue 0: root refcnt 2 
-wcdist-redis 500 us : qdisc netem 8070: root refcnt 11 limit 20000 delay 500us seed 10425952596163316715
-wcdist-db 1500 us : qdisc netem 8071: root refcnt 11 limit 20000 delay 1.5ms seed 5525230979824057614
-1500	base	1.992
+wcdist-redis 500 us : qdisc netem 8203: root refcnt 11 limit 20000 delay 500us seed 17318407484703503989
+wcdist-db 1500 us : qdisc netem 8204: root refcnt 11 limit 20000 delay 1.5ms seed 6788795537981441269
+1500	base	2.001
 wcdist-redis 0 us : qdisc noqueue 0: root refcnt 2 
 wcdist-redis 0 us : qdisc noqueue 0: root refcnt 2 
-wcdist-redis 1500 us : qdisc netem 8072: root refcnt 11 limit 20000 delay 1.5ms seed 1099188184600473102
+wcdist-redis 1500 us : qdisc netem 8205: root refcnt 11 limit 20000 delay 1.5ms seed 7669000876799963782

@@ -23,6 +23,6 @@ fi
 docker run -d --name $P-redis --network $P-net redis:8.10.2 redis-server --save '' >/dev/null; sleep 1
 docker run --rm phpbanc-fpm php -r 'echo "PHP ", PHP_VERSION, " ; phpredis ", phpversion("redis"), " ; igbinary ", phpversion("igbinary"), " ; Redis 8.10.2\n";' > brut/versions2.txt
 docker run --rm --network container:$P-redis -v "$ICI":/b:ro phpbanc-fpm php -d memory_limit=1G /b/mesure.php 127.0.0.1 local "$N" > brut/mesures.tsv 2> brut/classes.txt
-docker run --rm --cap-add NET_ADMIN --network container:$P-redis phpbanc-fpm tc qdisc add dev eth0 root netem delay 500us limit 10000
+docker run --rm --cap-add NET_ADMIN --network container:$P-redis phpbanc-fpm sh -c 'ip link set dev eth0 mtu 1500; tc qdisc add dev eth0 root netem delay 500us limit 10000'
 docker run --rm --network $P-net -v "$ICI":/b:ro phpbanc-fpm php -d memory_limit=1G /b/mesure.php $P-redis distant 3 >> brut/mesures.tsv 2>> brut/classes.txt
 wc -l brut/mesures.tsv; cat brut/classes.txt

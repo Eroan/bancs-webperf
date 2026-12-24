@@ -21,3 +21,11 @@ Une seule balise, sans cascade d'autres scripts. nginx stable n'applique pas les
 ## Rejouer
 
 `ln -s <dossier d'un banc avec Playwright>/node_modules node_modules ; IMAGE=photo.jpg bash run.sh 7 && python3 synthese.py`
+
+## Série rejouée le 24 décembre 2026
+
+La première série passait par des paquets de 65 535 octets, MTU d'usine des conteneurs de Docker Desktop : le démarrage lent de TCP n'y était pas reproduit. `run.sh` ramène le MTU à 1 500 ; les résultats de ce dossier viennent de la série rejouée. La première reste lisible au commit `ecf8bb2e01c257b92963b3897e0113d72ec14190`.
+
+Onze passages au lieu de sept. Un premier rejeu a été écarté : d'autres programmes occupaient le poste.
+
+Critère changé pour la page suivante. Le premier (premier affichage à plus de 50 ms du plus lent des chargements sans script tiers) comptait des visites où le script s'exécute après `load`, donc sans pouvoir retarder quoi que ce soit : le HTML de 27 Ko dépasse la fenêtre de départ, et Linux ramène la fenêtre d'une connexion inactive à cette valeur, si bien qu'une partie des secondes pages prend un aller-retour de plus (explication la plus probable, la fenêtre n'ayant pas été relevée ici). Le tableau compte désormais les visites où le script a fini son travail avant le premier affichage.

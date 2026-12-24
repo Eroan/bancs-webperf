@@ -23,3 +23,7 @@ Connexion déjà ouverte : son ouverture n'est pas comptée. Aucune compression 
 ## Rejouer
 
 `bash run.sh 40 && python3 synthese.py`
+
+## Série rejouée le 24 décembre 2026
+
+La première série passait par des paquets de 65 535 octets, MTU d'usine des conteneurs de Docker Desktop : le démarrage lent de TCP n'y était pas reproduit. `run.sh` ramène le MTU à 1 500 ; les résultats de ce dossier viennent de la série rejouée. La première reste lisible au commit `ecf8bb2e01c257b92963b3897e0113d72ec14190`.

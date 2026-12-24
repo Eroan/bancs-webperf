@@ -18,6 +18,6 @@ if [ "${1:-tout}" != latence ]; then wp eval-file /b/requetes.php > brut/requete
 : > brut/latence.tsv; : > brut/page.tsv
 lat() { docker run --rm --network "$2" -v $P-sock:/run/mysqld -v "$ICI":/b:ro phpbanc-fpm php /b/latence.php "$1" "$3" | tee -a brut/latence.tsv; }
 lat 'socket Unix' container:$P-db /run/mysqld/mysqld.sock; lat 'TCP, 127.0.0.1' container:$P-db 127.0.0.1
-delai() { docker run --rm --cap-add NET_ADMIN --network container:$P-db phpbanc-fpm sh -c "tc qdisc del dev eth0 root 2>/dev/null; [ $1 = 0 ] || tc qdisc add dev eth0 root netem delay ${1}ms limit 10000"; }
+delai() { docker run --rm --cap-add NET_ADMIN --network container:$P-db phpbanc-fpm sh -c "ip link set dev eth0 mtu 1500; tc qdisc del dev eth0 root 2>/dev/null; [ $1 = 0 ] || tc qdisc add dev eth0 root netem delay ${1}ms limit 10000"; }
 for d in 0 0.5 1 2; do delai $d; lat "TCP, autre hôte, + $d ms" $P-net $P-db
   docker exec $P-web bash -c "curl -s http://localhost/ -H 'Host: $P-web' >/dev/null; for i in \$(seq 20); do curl -s -o /tmp/p -w '%{http_code}\t%{time_starttransfer}\t' -H 'Host: $P-web' http://localhost/; grep -o 'requetes=[0-9]*' /tmp/p; done" | sed "s/^/$d	/" >> brut/page.tsv; done; tail -1 brut/page.tsv

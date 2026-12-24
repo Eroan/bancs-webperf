@@ -11,7 +11,7 @@ cp nginx.conf .tmp/nginx.conf; : > brut/reglages.txt; rm -f brut/*.jsonl
 srv() { # nom port réseau
   docker run -d --name $P-$1 -p 127.0.0.1:$2:8443 -v "$ICI/.tmp":/b:ro -v "$ICI/.tmp/nginx.conf":/etc/nginx/conf.d/default.conf:ro nginx:1.30.9 >/dev/null
   :
-  docker run --rm --network container:$P-$1 --cap-add NET_ADMIN phpbanc-fpm bash -c "ethtool -K eth0 tso off gso off 2>/dev/null; tc qdisc add dev eth0 root netem $3 limit 1000; echo \"$1 : \$(tc qdisc show dev eth0 | head -1)\"" >> brut/reglages.txt; }
+  docker run --rm --network container:$P-$1 --cap-add NET_ADMIN phpbanc-fpm bash -c "ip link set dev eth0 mtu 1500; ethtool -K eth0 tso off gso off 2>/dev/null; tc qdisc add dev eth0 root netem $3 limit 1000; echo \"$1 : mtu \$(cat /sys/class/net/eth0/mtu), \$(tc qdisc show dev eth0 | head -1)\"" >> brut/reglages.txt; }
 srv lent 18590 "delay 150ms rate 1600kbit"; srv rapide 18591 "delay 60ms rate 9mbit"; srv lentb 18592 "delay 150ms rate 1600kbit"; srv rapideb 18593 "delay 60ms rate 9mbit"; sleep 1
 node mesure.mjs lent 18590 18592 $N "$S" > brut/lent.jsonl 2> brut/lent.err & node mesure.mjs rapide 18591 18593 $N "$S" > brut/rapide.jsonl 2> brut/rapide.err & wait
 { docker exec $P-lent nginx -v; cat brut/*.err; } 2>&1 | sort -u | tee brut/versions.txt; rm -f brut/*.err; wc -l brut/*.jsonl

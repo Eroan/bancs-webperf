@@ -1,6 +1,6 @@
-socket Unix	19		56		26
-TCP, 127.0.0.1	23	26	102	2733	28
-TCP, autre hôte, + 0 ms	22	27	221	3104	32
-TCP, autre hôte, + 0.5 ms	782	842	3315	7693	1559
-TCP, autre hôte, + 1 ms	1522	1838	4449	9020	2996
-TCP, autre hôte, + 2 ms	2657	2793	8460	13421	5170
+socket Unix	22		56		29
+TCP, 127.0.0.1	20	22	83	2521	28
+TCP, autre hôte, + 0 ms	26	25	166	2644	29
+TCP, autre hôte, + 0.5 ms	877	968	3193	7249	1781
+TCP, autre hôte, + 1 ms	1743	1852	5915	10992	2998
+TCP, autre hôte, + 2 ms	2845	2879	8338	15457	5528

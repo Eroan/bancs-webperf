@@ -1,1 +1,1 @@
-qdisc netem 8163: root refcnt 11 limit 1000 delay 150ms rate 1600Kbit seed 6738344551532197624
+mtu 1500, qdisc netem 81f6: root refcnt 11 limit 1000 delay 150ms rate 1600Kbit seed 8630571960727838914

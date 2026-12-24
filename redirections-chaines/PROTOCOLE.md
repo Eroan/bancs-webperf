@@ -15,3 +15,7 @@ Attentes : Un passage pilote a servi à régler le banc ; ces attentes ont été
 Constat contraire à l'attente 3 : la feuille redirigée retarde le premier affichage de plus que son aller-retour, parce que la photo passe alors devant elle sur la ligne.
 
 Limites : pas de résolution DNS (elle s'ajoute à chaque nouveau nom), serveur sans temps de calcul (une redirection rendue par PHP ajoute le sien), Chrome seul.
+
+## Série rejouée le 24 décembre 2026
+
+La première série passait par des paquets de 65 535 octets, MTU d'usine des conteneurs de Docker Desktop : le démarrage lent de TCP n'y était pas reproduit. `run.sh` ramène le MTU à 1 500 ; les résultats de ce dossier viennent de la série rejouée. La première reste lisible au commit `ecf8bb2e01c257b92963b3897e0113d72ec14190`.

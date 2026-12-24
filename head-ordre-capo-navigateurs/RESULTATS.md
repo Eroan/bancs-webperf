@@ -10,48 +10,48 @@ Fichier produit par `synthese.py`. chrome 159.0.8154.113 ; firefox 159.0 ; nginx
 
 | Ordre | Chrome : premier affichage | min à max | titre | photo reçue | Firefox : premier affichage | min à max | titre | photo reçue | WebKit : premier affichage | min à max | titre | photo reçue |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
-| CAPO | 1568 | 1548 à 1580 | 507 | 1192 | 1023 | 1011 à 1042 | 521 | 2336 | 1578 | 1556 à 1591 | 522 | 1201 |
-| CAPO, photo et script `async` après les feuilles | 988 | 964 à 992 | 508 | 1506 | 890 | 882 à 911 | 517 | 2318 | 902 | 880 à 933 | 528 | 1539 |
-| ordre courant d’un CMS | 984 | 976 à 1000 | 510 | 1502 | 891 | 880 à 918 | 515 | 2387 | 871 | 861 à 898 | 513 | 2356 |
-| ordre exactement inverse | 1528 | 1524 à 1568 | 1508 | 1771 | 1542 | 1522 à 1589 | 1534 | 2190 | 1533 | 1518 à 1562 | 1527 | 2183 |
-| CAPO, 30 Ko de JSON-LD à la fin du `head` | 1728 | 1712 à 1736 | 569 | 1707 | 1102 | 1071 à 1127 | 585 | 2250 | 1752 | 1740 à 1769 | 573 | 1729 |
-| CAPO, les mêmes 30 Ko en haut | 1816 | 1800 à 1832 | 654 | 1347 | 2043 | 1760 à 2065 | 657 | 2021 | 1842 | 1819 à 1864 | 659 | 1357 |
+| CAPO | 1624 | 1612 à 1636 | 503 | 1267 | 1093 | 1082 à 1170 | 514 | 2161 | 1626 | 1612 à 1636 | 514 | 1282 |
+| CAPO, photo et script `async` après les feuilles | 1044 | 1024 à 1072 | 501 | 1465 | 953 | 940 à 964 | 515 | 2153 | 943 | 934 à 981 | 518 | 1480 |
+| ordre courant d’un CMS | 1052 | 1036 à 1068 | 511 | 1478 | 954 | 938 à 982 | 515 | 2155 | 940 | 930 à 963 | 517 | 2018 |
+| ordre exactement inverse | 1344 | 1328 à 1360 | 1322 | 1875 | 1494 | 1474 à 1543 | 1482 | 2164 | 1479 | 1468 à 1498 | 1470 | 2150 |
+| CAPO, 30 Ko de JSON-LD à la fin du `head` | 1748 | 1732 à 1816 | 680 | 1391 | 1213 | 1191 à 1274 | 690 | 2272 | 1736 | 1729 à 1748 | 689 | 1393 |
+| CAPO, les mêmes 30 Ko en haut | 1848 | 1828 à 1876 | 772 | 1485 | 1826 | 1814 à 1850 | 766 | 1602 | 1835 | 1829 à 1846 | 776 | 1480 |
 
 ## Ordres complets, 9 Mbit/s et 60 ms
 
 | Ordre | Chrome : premier affichage | min à max | titre | photo reçue | Firefox : premier affichage | min à max | titre | photo reçue | WebKit : premier affichage | min à max | titre | photo reçue |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
-| CAPO | 488 | 480 à 512 | 220 | 388 | 354 | 338 à 379 | 215 | 636 | 480 | 460 à 598 | 205 | 361 |
-| CAPO, photo et script `async` après les feuilles | 424 | 412 à 444 | 205 | 446 | 323 | 319 à 331 | 204 | 670 | 316 | 314 à 335 | 209 | 440 |
-| ordre courant d’un CMS | 432 | 420 à 444 | 212 | 440 | 336 | 316 à 347 | 205 | 672 | 323 | 306 à 354 | 207 | 684 |
-| ordre exactement inverse | 460 | 448 à 476 | 445 | 551 | 471 | 453 à 513 | 453 | 605 | 467 | 462 à 489 | 461 | 596 |
-| CAPO, 30 Ko de JSON-LD à la fin du `head` | 500 | 488 à 512 | 216 | 387 | 371 | 363 à 390 | 223 | 551 | 529 | 486 à 544 | 236 | 407 |
-| CAPO, les mêmes 30 Ko en haut | 520 | 508 à 528 | 232 | 400 | 517 | 401 à 586 | 236 | 507 | 535 | 488 à 618 | 229 | 402 |
+| CAPO | 528 | 520 à 532 | 205 | 430 | 410 | 381 à 483 | 212 | 598 | 505 | 494 à 525 | 211 | 436 |
+| CAPO, photo et script `async` après les feuilles | 468 | 456 à 476 | 206 | 468 | 376 | 369 à 390 | 209 | 601 | 364 | 355 à 383 | 207 | 475 |
+| ordre courant d’un CMS | 472 | 452 à 492 | 210 | 474 | 372 | 361 à 378 | 209 | 598 | 355 | 344 à 369 | 205 | 566 |
+| ordre exactement inverse | 468 | 448 à 488 | 447 | 542 | 506 | 486 à 514 | 486 | 599 | 481 | 478 à 527 | 475 | 594 |
+| CAPO, 30 Ko de JSON-LD à la fin du `head` | 568 | 552 à 644 | 273 | 463 | 435 | 425 à 470 | 280 | 609 | 526 | 506 à 546 | 282 | 460 |
+| CAPO, les mêmes 30 Ko en haut | 560 | 552 à 648 | 284 | 466 | 547 | 527 à 552 | 288 | 475 | 536 | 521 à 551 | 289 | 467 |
 
 ## Ordres avec un script tiers synchrone de 600 ms, 1,6 Mbit/s et 150 ms
 
 | Ordre | Chrome : premier affichage | min à max | titre | photo reçue | Firefox : premier affichage | min à max | titre | photo reçue | WebKit : premier affichage | min à max | titre | photo reçue |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
-| CAPO | 2084 | 2060 à 2284 | 509 | 1459 | 2008 | 1975 à 2038 | 517 | 1871 | 2815 | 2798 à 2826 | 525 | 1863 |
-| ordre courant d’un CMS | 2076 | 1968 à 2356 | 516 | 1462 | 2040 | 1988 à 2686 | 519 | 2000 | 2025 | 2017 à 2032 | 516 | 2009 |
-| ordre exactement inverse | 2296 | 2036 à 2500 | 2274 | 1715 | 2325 | 2023 à 2675 | 2309 | 2006 | 2320 | 2019 à 2341 | 2304 | 2024 |
+| CAPO | 1616 | 1584 à 1644 | 506 | 1531 | 1897 | 1806 à 1989 | 512 | 1950 | 2289 | 2246 à 2313 | 504 | 1942 |
+| ordre courant d’un CMS | 1844 | 1644 à 1876 | 504 | 1541 | 1979 | 1963 à 1990 | 513 | 1960 | 1968 | 1962 à 1980 | 516 | 1950 |
+| ordre exactement inverse | 1840 | 1820 à 1880 | 1819 | 1815 | 1986 | 1961 à 2004 | 1967 | 1964 | 1966 | 1951 à 1993 | 1955 | 1944 |
 
 ## Ordres avec un script tiers synchrone de 600 ms, 9 Mbit/s et 60 ms
 
 | Ordre | Chrome : premier affichage | min à max | titre | photo reçue | Firefox : premier affichage | min à max | titre | photo reçue | WebKit : premier affichage | min à max | titre | photo reçue |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
-| CAPO | 1080 | 1056 à 1096 | 212 | 451 | 1066 | 1054 à 1202 | 206 | 514 | 1285 | 1249 à 1314 | 212 | 517 |
-| ordre courant d’un CMS | 1076 | 1048 à 1144 | 206 | 448 | 1094 | 1070 à 1244 | 208 | 562 | 1086 | 1052 à 1146 | 216 | 574 |
-| ordre exactement inverse | 1140 | 1060 à 1240 | 1116 | 475 | 1141 | 1059 à 1199 | 1128 | 574 | 1144 | 1057 à 1177 | 1134 | 621 |
+| CAPO | 1024 | 1012 à 1048 | 203 | 481 | 1052 | 1029 à 1085 | 208 | 565 | 1243 | 1196 à 1355 | 207 | 566 |
+| ordre courant d’un CMS | 1068 | 1060 à 1088 | 208 | 480 | 1070 | 1047 à 1090 | 207 | 558 | 1086 | 1049 à 1163 | 217 | 560 |
+| ordre exactement inverse | 1084 | 1056 à 1200 | 1062 | 533 | 1068 | 1056 à 1090 | 1051 | 558 | 1066 | 1055 à 1083 | 1059 | 557 |
 
 ## Un blocage par page, 1,6 Mbit/s et 150 ms
 
 | Blocage | Mesure | Chrome, bon ordre | mauvais ordre | écart | Firefox, bon ordre | mauvais ordre | écart | WebKit, bon ordre | mauvais ordre | écart |
 |---|---|---|---|---|---|---|---|---|---|---|
-| titre après un script synchrone de 1 s | titre lu | 493 | 1670 | +1177 | 504 | 1690 | +1186 | 504 | 1676 | +1172 |
-| script injecteur après une feuille de 1 s | script injecté demandé | 499 | 1674 | +1175 | 509 | 1684 | +1175 | 500 | 1680 | +1180 |
-| script injecteur après une feuille de 1 s | premier affichage | 1684 | 1696 | +12 | 1699 | 1696 | -3 | 1687 | 1683 | -4 |
-| `meta charset` après 1 024 octets | premier affichage | 732 | 732 | +0 | 743 | 740 | -3 | 735 | 740 | +5 |
+| titre après un script synchrone de 1 s | titre lu | 494 | 1663 | +1169 | 508 | 1673 | +1165 | 505 | 1668 | +1163 |
+| script injecteur après une feuille de 1 s | script injecté demandé | 495 | 1660 | +1165 | 508 | 1677 | +1169 | 503 | 1680 | +1177 |
+| script injecteur après une feuille de 1 s | premier affichage | 1696 | 1684 | -12 | 1694 | 1691 | -3 | 1679 | 1684 | +5 |
+| `meta charset` après 1 024 octets | premier affichage | 724 | 748 | +24 | 738 | 733 | -5 | 719 | 722 | +3 |
 | `meta charset` après 1 024 octets | demandes du document | 1 | 1 | +0 | 1 | 1 | +0 | 1 | 1 | +0 |
 
 Texte accentué lu juste dans les pages « codage » : 42 visites sur 42.
@@ -65,22 +65,22 @@ Texte accentué lu juste dans les pages « codage » : 42 visites sur 42.
 
 | Balise placée après le script | Chrome, sans script bloquant | derrière le script | derrière, avec une CSP en `<meta>` | Firefox, sans script bloquant | derrière le script | derrière, avec une CSP en `<meta>` | WebKit, sans script bloquant | derrière le script | derrière, avec une CSP en `<meta>` |
 |---|---|---|---|---|---|---|---|---|---|
-| `<script async>` | 177 | 182 | 1345 | 189 | 191 | 193 | 181 | 181 | 183 |
-| `@import` dans un `<style>` | 177 | 182 | 1345 | 189 | 191 | 194 | 181 | 182 | 183 |
-| feuille de style | 177 | 182 | 1345 | 189 | 192 | 194 | 181 | 182 | 185 |
-| `preload` de police | 177 | 182 | 1345 | 189 | 192 | 194 | 182 | 182 | 185 |
-| `preload` d’image | 179 | 648 | 1345 | 189 | 193 | 197 | 480 | 648 | 648 |
-| `modulepreload` | 177 | 186 | 1345 | 189 | 193 | 195 | 183 | 1354 | 1353 |
-| `<script defer>` | 179 | 886 | 1347 | 189 | 193 | 196 | 183 | 182 | 185 |
-| image du corps, `fetchpriority="high"` | 177 | 186 | 1347 | 189 | 193 | 196 | 183 | 182 | 185 |
+| `<script async>` | 176 | 178 | 1342 | 188 | 188 | 189 | 179 | 180 | 180 |
+| `@import` dans un `<style>` | 176 | 178 | 1342 | 188 | 189 | 190 | 179 | 181 | 182 |
+| feuille de style | 176 | 178 | 1342 | 189 | 189 | 190 | 180 | 181 | 182 |
+| `preload` de police | 176 | 178 | 1343 | 189 | 189 | 190 | 180 | 181 | 182 |
+| `preload` d’image | 176 | 720 | 1343 | 190 | 192 | 192 | 553 | 708 | 709 |
+| `modulepreload` | 176 | 180 | 1343 | 189 | 189 | 191 | 181 | 1345 | 1351 |
+| `<script defer>` | 176 | 943 | 1343 | 189 | 189 | 191 | 183 | 182 | 183 |
+| image du corps, `fetchpriority="high"` | 176 | 180 | 1343 | 189 | 189 | 191 | 183 | 182 | 183 |
 
 ## `preconnect` et script synchrone de 1 s, serveurs locaux sans bridage
 
 | Page | Chrome : connexion ouverte à | Firefox | WebKit |
 |---|---|---|---|
-| `preconnect` seul | 10 (5 sur 5) | 15 (5 sur 5) | 17 (5 sur 5) |
-| `preconnect` avant le script | 11 (5 sur 5) | 15 (5 sur 5) | 16 (5 sur 5) |
-| `preconnect` après le script | 11 (5 sur 5) | 15 (5 sur 5) | 1028 (5 sur 5) |
+| `preconnect` seul | 11 (5 sur 5) | 14 (5 sur 5) | 11 (5 sur 5) |
+| `preconnect` avant le script | 9 (5 sur 5) | 16 (5 sur 5) | 18 (5 sur 5) |
+| `preconnect` après le script | 10 (5 sur 5) | 15 (5 sur 5) | 1019 (5 sur 5) |
 | script seul, témoin sans `preconnect` | aucune connexion | aucune connexion | aucune connexion |
 
 ## `preconnect` vers le tiers dont le script est déjà dans le `head`, 1,6 Mbit/s et 150 ms, série complémentaire
@@ -89,10 +89,10 @@ Texte accentué lu juste dans les pages « codage » : 42 visites sur 42.
 
 | Ordre | Chrome : script tiers reçu | premier affichage | min à max | Firefox : script tiers reçu | premier affichage | min à max | WebKit : script tiers reçu | premier affichage | min à max |
 |---|---|---|---|---|---|---|---|---|---|
-| CAPO, `preconnect` en tête | 2073 | 2096 | 1960 à 2140 | 2010 | 2020 | 1958 à 2662 | 2797 | 2820 | 2786 à 2847 |
-| CAPO, sans `preconnect` | 2059 | 2088 | 2068 à 2136 | 2013 | 2034 | 1979 à 2061 | 1976 | 1996 | 1970 à 2294 |
-| CMS, `preconnect` en tête | 2066 | 2084 | 2052 à 2356 | 1994 | 2018 | 1984 à 2055 | 2794 | 2810 | 2795 à 2833 |
-| CMS, `preconnect` après le script | 2060 | 2072 | 1976 à 2264 | 2018 | 2044 | 1999 à 2657 | 2013 | 2028 | 2011 à 2313 |
-| CMS, sans `preconnect` | 2062 | 2080 | 1984 à 2096 | 2014 | 2037 | 1999 à 2045 | 2009 | 2016 | 1970 à 2326 |
+| CAPO, `preconnect` en tête | 1622 | 1640 | 1592 à 1888 | 1853 | 1874 | 1815 à 2005 | 2289 | 2303 | 2193 à 2668 |
+| CAPO, sans `preconnect` | 1583 | 1604 | 1596 à 1856 | 1856 | 1877 | 1792 à 1982 | 1854 | 1874 | 1854 à 1979 |
+| CMS, `preconnect` en tête | 1695 | 1720 | 1616 à 1896 | 1969 | 1995 | 1922 à 2003 | 2289 | 2334 | 2253 à 2698 |
+| CMS, `preconnect` après le script | 1690 | 1716 | 1612 à 1900 | 1955 | 1976 | 1945 à 2021 | 1947 | 1962 | 1920 à 2015 |
+| CMS, sans `preconnect` | 1839 | 1860 | 1604 à 1908 | 1951 | 1970 | 1956 à 2025 | 1956 | 1968 | 1958 à 2000 |
 
 Durées en millisecondes, médianes. Premier affichage, titre, script injecté et photo : depuis le début de la navigation. Tableaux de découverte et de `preconnect` : instant vu par le serveur, depuis l’arrivée de la demande du document.

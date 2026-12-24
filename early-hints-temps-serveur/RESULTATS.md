@@ -11,40 +11,40 @@ Fichier produit par `synthese.py`. chrome 159.0.8154.113 ; nginx 1.30.9.
 
 | Temps de serveur | Annonce | Premier octet | Début de la réponse finale | Feuille reçue | FCP | LCP | LCP, min à max | Police reçue |
 |---|---|---|---|---|---|---|---|---|
-| 50 | aucune annonce | 533 | 533 | 805 | 824 | 1372 | 1364 à 1380 | 1501 |
-| 50 | `Link` sur la réponse finale : feuille, police, image | 536 | 536 | 803 | 924 | 1512 | 1504 à 1520 | 942 |
-| 50 | 103 : feuille | 476 | 534 | 741 | 760 | 1308 | 1296 à 1324 | 1436 |
-| 50 | 103 : feuille et image | 475 | 530 | 740 | 764 | 1308 | 1300 à 1316 | 1436 |
-| 50 | 103 : feuille, police et image | 476 | 533 | 741 | 860 | 1448 | 1436 à 1480 | 877 |
-| 300 | aucune annonce | 783 | 783 | 1056 | 1072 | 1624 | 1616 à 1636 | 1749 |
-| 300 | `Link` sur la réponse finale : feuille, police, image | 784 | 784 | 1060 | 1192 | 1764 | 1752 à 1772 | 1199 |
-| 300 | 103 : feuille | 478 | 783 | 789 | 816 | 1512 | 1504 à 1536 | 1642 |
-| 300 | 103 : feuille et image | 481 | 1307 | 1313 | 1340 | 1340 | 1332 à 1356 | 1615 |
-| 300 | 103 : feuille, police et image | 478 | 1435 | 1445 | 1472 | 1472 | 1460 à 1624 | 1445 |
-| 1000 | aucune annonce | 1485 | 1485 | 1757 | 1784 | 2324 | 2320 à 2344 | 2453 |
-| 1000 | `Link` sur la réponse finale : feuille, police, image | 1486 | 1486 | 1757 | 1776 | 2468 | 2448 à 2492 | 1895 |
-| 1000 | 103 : feuille | 474 | 1480 | 1490 | 1516 | 2208 | 2204 à 2216 | 2343 |
-| 1000 | 103 : feuille et image | 474 | 1480 | 1488 | 1516 | 1516 | 1504 à 1660 | 1793 |
-| 1000 | 103 : feuille, police et image | 477 | 1485 | 1493 | 1524 | 1524 | 1504 à 1540 | 1493 |
+| 50 | aucune annonce | 533 | 533 | 906 | 920 | 1508 | 1504 à 1524 | 1635 |
+| 50 | `Link` sur la réponse finale : feuille, police, image | 534 | 534 | 906 | 1032 | 1644 | 1640 à 1656 | 1060 |
+| 50 | 103 : feuille | 478 | 534 | 825 | 844 | 1412 | 1400 à 1436 | 1545 |
+| 50 | 103 : feuille et image | 477 | 538 | 833 | 856 | 1424 | 1416 à 1560 | 1558 |
+| 50 | 103 : feuille, police et image | 479 | 533 | 837 | 948 | 1564 | 1532 à 1580 | 989 |
+| 300 | aucune annonce | 785 | 785 | 1163 | 1192 | 1760 | 1756 à 1780 | 1889 |
+| 300 | `Link` sur la réponse finale : feuille, police, image | 783 | 783 | 1160 | 1280 | 1900 | 1892 à 1928 | 1310 |
+| 300 | 103 : feuille | 476 | 836 | 846 | 876 | 1592 | 1584 à 1600 | 1723 |
+| 300 | 103 : feuille et image | 477 | 1435 | 1438 | 1460 | 1460 | 1456 à 1500 | 1745 |
+| 300 | 103 : feuille, police et image | 476 | 1575 | 1580 | 1608 | 1608 | 1592 à 1632 | 1581 |
+| 1000 | aucune annonce | 1483 | 1483 | 1858 | 1892 | 2464 | 2452 à 2496 | 2589 |
+| 1000 | `Link` sur la réponse finale : feuille, police, image | 1483 | 1483 | 1855 | 1872 | 2596 | 2588 à 2616 | 2010 |
+| 1000 | 103 : feuille | 476 | 1485 | 1496 | 1524 | 2332 | 2312 à 2348 | 2457 |
+| 1000 | 103 : feuille et image | 477 | 1484 | 1488 | 1512 | 1512 | 1504 à 1524 | 1795 |
+| 1000 | 103 : feuille, police et image | 474 | 1575 | 1581 | 1608 | 1608 | 1592 à 1628 | 1581 |
 
 ## 9 Mbit/s et 60 ms
 
 | Temps de serveur | Annonce | Premier octet | Début de la réponse finale | Feuille reçue | FCP | LCP | LCP, min à max | Police reçue |
 |---|---|---|---|---|---|---|---|---|
-| 50 | aucune annonce | 251 | 251 | 344 | 372 | 460 | 448 à 472 | 472 |
-| 50 | `Link` sur la réponse finale : feuille, police, image | 246 | 246 | 341 | 380 | 508 | 492 à 528 | 364 |
-| 50 | 103 : feuille | 192 | 247 | 277 | 304 | 424 | 412 à 488 | 441 |
-| 50 | 103 : feuille et image | 193 | 251 | 277 | 296 | 396 | 392 à 404 | 415 |
-| 50 | 103 : feuille, police et image | 192 | 247 | 276 | 328 | 432 | 424 à 448 | 301 |
-| 300 | aucune annonce | 506 | 506 | 594 | 620 | 708 | 696 à 724 | 720 |
-| 300 | `Link` sur la réponse finale : feuille, police, image | 504 | 504 | 592 | 644 | 760 | 748 à 776 | 617 |
-| 300 | 103 : feuille | 196 | 501 | 504 | 524 | 676 | 672 à 688 | 693 |
-| 300 | 103 : feuille et image | 194 | 501 | 506 | 540 | 540 | 524 à 548 | 611 |
-| 300 | 103 : feuille, police et image | 195 | 502 | 506 | 528 | 528 | 524 à 544 | 506 |
-| 1000 | aucune annonce | 1203 | 1203 | 1296 | 1320 | 1408 | 1396 à 1416 | 1423 |
-| 1000 | `Link` sur la réponse finale : feuille, police, image | 1200 | 1200 | 1295 | 1344 | 1468 | 1456 à 1476 | 1322 |
-| 1000 | 103 : feuille | 196 | 1204 | 1215 | 1244 | 1388 | 1372 à 1400 | 1403 |
-| 1000 | 103 : feuille et image | 195 | 1198 | 1207 | 1244 | 1244 | 1224 à 1276 | 1309 |
-| 1000 | 103 : feuille, police et image | 194 | 1204 | 1213 | 1244 | 1244 | 1220 à 1256 | 1213 |
+| 50 | aucune annonce | 251 | 251 | 392 | 412 | 560 | 536 à 588 | 566 |
+| 50 | `Link` sur la réponse finale : feuille, police, image | 247 | 247 | 388 | 464 | 572 | 568 à 580 | 453 |
+| 50 | 103 : feuille | 195 | 254 | 329 | 348 | 492 | 468 à 500 | 507 |
+| 50 | 103 : feuille et image | 194 | 252 | 330 | 348 | 492 | 464 à 536 | 505 |
+| 50 | 103 : feuille, police et image | 196 | 248 | 330 | 404 | 508 | 500 à 536 | 389 |
+| 300 | aucune annonce | 499 | 499 | 645 | 664 | 808 | 792 à 824 | 821 |
+| 300 | `Link` sur la réponse finale : feuille, police, image | 505 | 505 | 648 | 736 | 840 | 840 à 912 | 715 |
+| 300 | 103 : feuille | 195 | 498 | 504 | 524 | 720 | 704 à 728 | 732 |
+| 300 | 103 : feuille et image | 208 | 513 | 517 | 544 | 544 | 528 à 592 | 620 |
+| 300 | 103 : feuille, police et image | 203 | 522 | 531 | 556 | 556 | 524 à 572 | 531 |
+| 1000 | aucune annonce | 1197 | 1197 | 1343 | 1364 | 1504 | 1496 à 1528 | 1519 |
+| 1000 | `Link` sur la réponse finale : feuille, police, image | 1201 | 1201 | 1348 | 1440 | 1540 | 1520 à 1560 | 1411 |
+| 1000 | 103 : feuille | 197 | 1202 | 1208 | 1228 | 1492 | 1464 à 1516 | 1499 |
+| 1000 | 103 : feuille et image | 196 | 1205 | 1228 | 1252 | 1252 | 1224 à 1296 | 1325 |
+| 1000 | 103 : feuille, police et image | 196 | 1201 | 1210 | 1240 | 1240 | 1228 à 1304 | 1210 |
 
 Durées en millisecondes, médianes, depuis le début de la navigation.

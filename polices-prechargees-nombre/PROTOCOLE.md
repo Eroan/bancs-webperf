@@ -27,3 +27,9 @@ Serveur nginx seul : un CDN qui ordonne les réponses selon la priorité demand�
 ## Rejouer
 
 `POLICE=<fichier.woff2> IMAGE=<image.jpg> bash run.sh 7 && python3 synthese.py`
+
+## Série rejouée le 24 décembre 2026
+
+La première série passait par des paquets de 65 535 octets, MTU d'usine des conteneurs de Docker Desktop : le démarrage lent de TCP n'y était pas reproduit. `run.sh` ramène le MTU à 1 500 ; les résultats de ce dossier viennent de la série rejouée. La première reste lisible au commit `ecf8bb2e01c257b92963b3897e0113d72ec14190`.
+
+Ce que le rejeu change : trois polices avant la feuille coûtent 0,4 s de premier affichage sur le réseau lent, et non 0,7.

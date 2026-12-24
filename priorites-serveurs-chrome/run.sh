@@ -12,7 +12,7 @@ for v in "h1 h2" "h1 h2 h3"; do printf '{\n admin off\n auto_https disable_redir
 : > brut/reglages.txt; rm -f brut/*.jsonl
 srv() { # nom port image conf cible réseau
   docker run -d --name $P-$1 -p 127.0.0.1:$2:8443/tcp -p 127.0.0.1:$2:8443/udp -v "$ICI/.tmp":/b:ro -v "$ICI/.tmp/$4":$5:ro $3 >/dev/null
-  docker run --rm --network container:$P-$1 --cap-add NET_ADMIN phpbanc-fpm bash -c "ethtool -K eth0 tso off gso off 2>/dev/null; tc qdisc add dev eth0 root netem $6 limit 1000; echo \"$1 : \$(tc qdisc show dev eth0 | head -1)\"" >> brut/reglages.txt; }
+  docker run --rm --network container:$P-$1 --cap-add NET_ADMIN phpbanc-fpm bash -c "ip link set dev eth0 mtu 1500; ethtool -K eth0 tso off gso off 2>/dev/null; tc qdisc add dev eth0 root netem $6 limit 1000; echo \"$1 : mtu \$(cat /sys/class/net/eth0/mtu), \$(tc qdisc show dev eth0 | head -1)\"" >> brut/reglages.txt; }
 p=18530; NG=/etc/nginx/conf.d/default.conf; CD=/etc/caddy/Caddyfile
 for x in "lent delay 150ms rate 1600kbit" "rapide delay 60ms rate 9mbit"; do r=${x%% *}; q=${x#* }
   srv $r-n130 $((p + 1)) nginx:1.30.9 nginx.conf $NG "$q"; srv $r-n131 $((p + 2)) nginx:1.31.11 nginx.conf $NG "$q"; srv $r-c2 $((p + 3)) caddy:2.11.7 caddy-h2 $CD "$q"; srv $r-c3 $((p + 4)) caddy:2.11.7 caddy-h3 $CD "$q"

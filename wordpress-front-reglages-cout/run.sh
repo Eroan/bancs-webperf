@@ -21,7 +21,7 @@ docker exec $P-php sh -c 'printf "RewriteEngine On\nRewriteBase /\nRewriteCond %
 { echo "WordPress $(wp core version)"; for t in twentytwentyone twentytwentyfive; do echo "$t $(wp theme get $t --field=version)"; done; docker exec $P-php php -r 'echo "PHP ", PHP_VERSION, "\n";'; } | tee brut/versions.txt
 : > brut/reglages.txt; rm -f brut/*.jsonl
 srv() { docker run -d --name $P-$1 --network $P-net -p 127.0.0.1:$2:8443 -v "$ICI/.tmp":/b:ro -v "$ICI/.tmp/nginx.conf":/etc/nginx/conf.d/default.conf:ro nginx:1.30.9 >/dev/null
-  docker run --rm --network container:$P-$1 --cap-add NET_ADMIN phpbanc-fpm bash -c "ethtool -K eth0 tso off gso off 2>/dev/null; tc qdisc add dev eth0 root netem $3 limit 1000; echo \"$1 : \$(tc qdisc show dev eth0 | head -1)\"" >> brut/reglages.txt; }
+  docker run --rm --network container:$P-$1 --cap-add NET_ADMIN phpbanc-fpm bash -c "ip link set dev eth0 mtu 1500; ethtool -K eth0 tso off gso off 2>/dev/null; tc qdisc add dev eth0 root netem $3 limit 1000; echo \"$1 : mtu \$(cat /sys/class/net/eth0/mtu), \$(tc qdisc show dev eth0 | head -1)\"" >> brut/reglages.txt; }
 srv lent $H "delay 150ms rate 1600kbit"; srv rapide $((H + 1)) "delay 60ms rate 9mbit"; sleep 3
 node mesure.mjs lent $H $N "$S" > brut/lent.jsonl 2> .tmp/lent.err & a=$!; node mesure.mjs rapide $((H + 1)) $N "$S" > brut/rapide.jsonl 2> .tmp/rapide.err & b=$!
 wait $a || { cat .tmp/lent.err; exit 1; }; wait $b || { cat .tmp/rapide.err; exit 1; }

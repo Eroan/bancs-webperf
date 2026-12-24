@@ -26,5 +26,5 @@ c 'échec gardé 5 minutes, première page' '?m=echec-garde' >> brut/pages.tsv; 
 wait $L; sleep 3; echo "traitements terminés côté service : $(docker exec $P-api sh -c 'wc -l < /tmp/finis')" | tee brut/finis.txt
 # appels courts : seuls sur la machine, une fois les attentes finies
 wp eval-file /b/appels.php 0 courts > brut/courts.tsv
-docker exec $P-api tc qdisc add dev eth0 root netem delay 20ms limit 10000; wp eval-file /b/appels.php 20 courts >> brut/courts.tsv
+docker exec $P-api sh -c 'ip link set dev eth0 mtu 1500; tc qdisc add dev eth0 root netem delay 20ms limit 10000'; wp eval-file /b/appels.php 20 courts >> brut/courts.tsv
 cat brut/pages.tsv

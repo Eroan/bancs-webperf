@@ -23,3 +23,7 @@ Sans DNS, le gain de `preconnect` est un minimum : une vraie origine y ajoute la
 ## Rejouer
 
 `ln -s <dossier d'un banc avec Playwright>/node_modules node_modules ; IMAGE=photo.jpg POLICE=police.woff2 bash run.sh 7 && python3 synthese.py`
+
+## Série rejouée le 24 décembre 2026
+
+La première série passait par des paquets de 65 535 octets, MTU d'usine des conteneurs de Docker Desktop : le démarrage lent de TCP n'y était pas reproduit. `run.sh` ramène le MTU à 1 500 ; les résultats de ce dossier viennent de la série rejouée. La première reste lisible au commit `ecf8bb2e01c257b92963b3897e0113d72ec14190`.

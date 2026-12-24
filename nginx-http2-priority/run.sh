@@ -10,7 +10,7 @@ serveur() {
   docker run -d --name "$N-srv" --network "$N" --network-alias srv --cap-add NET_ADMIN -v "$B":/b:ro -v "$B/site.conf":/etc/nginx/conf.d/default.conf:ro "nginx:$V" >/dev/null
   docker run -d --name "$N-curl" --network "$N" -v "$B":/b:ro debian:trixie sleep 1800 >/dev/null
   docker run -d --name "$N-node" --network "$N" -v "$B":/b:ro node:24-slim sleep 1800 >/dev/null
-  docker exec "$N-srv" sh -c 'apt-get update -qq >/dev/null 2>&1; apt-get install -y -qq iproute2 >/dev/null 2>&1; tc qdisc add dev eth0 root netem rate 80mbit'
+  docker exec "$N-srv" sh -c 'apt-get update -qq >/dev/null 2>&1; apt-get install -y -qq iproute2 >/dev/null 2>&1; ip link set dev eth0 mtu 1500; tc qdisc add dev eth0 root netem rate 80mbit'
   docker exec "$N-curl" sh -c 'apt-get update -qq >/dev/null 2>&1; apt-get install -y -qq curl >/dev/null 2>&1'
   { echo "# $(docker exec "$N-srv" nginx -v 2>&1) ; $(docker exec "$N-srv" tc qdisc show dev eth0 | head -1) ; $(docker exec "$N-curl" curl -V | head -1 | cut -d' ' -f1-2) ; node $(docker exec "$N-node" node -v) ; témoin $(docker exec "$N-curl" curl -sk --http2 https://srv/__banc)"
     for cas in "u=5|u=1" "u=1|u=5" "u=3|u=3"; do a="${cas%%|*}"; b="${cas##*|}"

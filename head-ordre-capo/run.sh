@@ -10,7 +10,7 @@ S=$(openssl x509 -in .tmp/c.pem -pubkey -noout | openssl pkey -pubin -outform de
 cp nginx.conf .tmp/nginx.conf; cp Caddyfile .tmp/Caddyfile; : > brut/reglages.txt; rm -f brut/*.jsonl
 srv() { # nom port réseau
   docker run -d --name $P-$1 -p 127.0.0.1:$2:8443/tcp -p 127.0.0.1:$2:8443/udp -v "$ICI/.tmp":/b:ro -v "$ICI/.tmp/$5":$6:ro $4 >/dev/null
-  docker run --rm --network container:$P-$1 --cap-add NET_ADMIN phpbanc-fpm bash -c "ethtool -K eth0 tso off gso off 2>/dev/null; tc qdisc add dev eth0 root netem $3 limit 1000; echo \"$1 : \$(tc qdisc show dev eth0 | head -1)\"" >> brut/reglages.txt; }
+  docker run --rm --network container:$P-$1 --cap-add NET_ADMIN phpbanc-fpm bash -c "ip link set dev eth0 mtu 1500; ethtool -K eth0 tso off gso off 2>/dev/null; tc qdisc add dev eth0 root netem $3 limit 1000; echo \"$1 : mtu \$(cat /sys/class/net/eth0/mtu), \$(tc qdisc show dev eth0 | head -1)\"" >> brut/reglages.txt; }
 NG="nginx:1.30.9 nginx.conf /etc/nginx/conf.d/default.conf"; CD="caddy:2.11.7 Caddyfile /etc/caddy/Caddyfile"; L="delay 150ms rate 1600kbit"; R="delay 60ms rate 9mbit"
 srv lent 18620 "$L" $NG; srv rapide 18621 "$R" $NG; srv lentb 18622 "$L" $CD; srv rapideb 18623 "$R" $CD; sleep 3
 node mesure.mjs lent 18620 18622 $N "$S" > brut/lent.jsonl 2> brut/lent.err & node mesure.mjs rapide 18621 18623 $N "$S" > brut/rapide.jsonl 2> brut/rapide.err & wait

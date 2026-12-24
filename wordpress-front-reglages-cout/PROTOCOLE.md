@@ -18,3 +18,9 @@ Constat contraire à l'attente 2 : jQuery Migrate non plus ne déplace pas le pr
 Témoin de cache : une réponse par visite n'est pas un `HIT`. Rejoué sur une copie du banc qui imprime l'adresse : c'est l'avatar du commentaire d'exemple, demandé à Gravatar, donc seul appel qui sort de la machine. Il est en bas de page et n'entre pas dans les octets comptés.
 
 Limites : un seul article, sans extension ; HTML servi du cache ; Chrome seul.
+
+## Série rejouée le 24 décembre 2026
+
+La première série passait par des paquets de 65 535 octets, MTU d'usine des conteneurs de Docker Desktop : le démarrage lent de TCP n'y était pas reproduit. `run.sh` ramène le MTU à 1 500 ; les résultats de ce dossier viennent de la série rejouée. La première reste lisible au commit `ecf8bb2e01c257b92963b3897e0113d72ec14190`.
+
+Le rejeu ne déplace presque rien : le HTML, de 8 à 16 Ko, remplit déjà à peu près le premier envoi, et la feuille de style part dans une fenêtre élargie (explication la plus probable).

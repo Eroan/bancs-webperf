@@ -1,27 +1,27 @@
-0	réponse en 3 s, réglages d'usine	3023.289	200
-0	réponse en 3 s, réglages d'usine	3015.817	200
-0	réponse en 3 s, réglages d'usine	3008.913	200
-0	réponse en 3 s, blocking => false	3009.807	
-0	réponse en 3 s, blocking => false	3008.808	
-0	réponse en 3 s, blocking => false	3025.392	
-0	réponse en 3 s, blocking => false, timeout => 0.01	1002.215	
-0	réponse en 3 s, blocking => false, timeout => 0.01	1003.293	
-0	réponse en 3 s, blocking => false, timeout => 0.01	1003.282	
-0	réponse en 3 s, timeout => 0.5	1003.237	cURL error 28: Operation timed out after 1001 milliseconds with 0 bytes received
-0	réponse en 3 s, timeout => 0.5	1002.588	cURL error 28: Operation timed out after 1001 milliseconds with 0 bytes received
-0	réponse en 3 s, timeout => 0.5	1003.420	cURL error 28: Operation timed out after 1002 milliseconds with 0 bytes received
-0	serveur qui accepte et ne répond pas, réglages d'usine	5002.797	cURL error 28: Operation timed out after 5001 milliseconds with 0 bytes received
-0	serveur qui accepte et ne répond pas, réglages d'usine	5003.980	cURL error 28: Operation timed out after 5001 milliseconds with 0 bytes received
-0	serveur qui accepte et ne répond pas, réglages d'usine	5009.175	cURL error 28: Operation timed out after 5006 milliseconds with 0 bytes received
-0	serveur qui accepte et ne répond pas, timeout => 2	2009.035	cURL error 28: Operation timed out after 2006 milliseconds with 0 bytes received
-0	serveur qui accepte et ne répond pas, timeout => 2	2007.924	cURL error 28: Operation timed out after 2006 milliseconds with 0 bytes received
-0	serveur qui accepte et ne répond pas, timeout => 2	2005.797	cURL error 28: Operation timed out after 2005 milliseconds with 0 bytes received
-0	connexion sans réponse, réglages d'usine	5006.116	cURL error 28: Connection timed out after 5005 milliseconds
-0	connexion sans réponse, réglages d'usine	5007.468	cURL error 28: Connection timed out after 5005 milliseconds
-0	connexion sans réponse, réglages d'usine	5003.261	cURL error 28: Connection timed out after 5002 milliseconds
-0	connexion refusée	2.567	cURL error 7: Failed to connect to banc-api:81 after 2 ms: Could not connect to server
-0	connexion refusée	1.167	cURL error 7: Failed to connect to banc-api:81 after 0 ms: Could not connect to server
-0	connexion refusée	1.405	cURL error 7: Failed to connect to banc-api:81 after 0 ms: Could not connect to server
-0	nom inconnu	11.379	cURL error 6: Could not resolve host: inconnu.example.test (Domain name not found)
-0	nom inconnu	5.754	cURL error 6: Could not resolve host: inconnu.example.test (Domain name not found)
-0	nom inconnu	12.656	cURL error 6: Could not resolve host: inconnu.example.test (Domain name not found)
+0	réponse en 3 s, réglages d'usine	3021.778	200
+0	réponse en 3 s, réglages d'usine	3016.747	200
+0	réponse en 3 s, réglages d'usine	3016.579	200
+0	réponse en 3 s, blocking => false	3012.337	
+0	réponse en 3 s, blocking => false	3021.740	
+0	réponse en 3 s, blocking => false	3009.383	
+0	réponse en 3 s, blocking => false, timeout => 0.01	1004.847	
+0	réponse en 3 s, blocking => false, timeout => 0.01	1012.837	
+0	réponse en 3 s, blocking => false, timeout => 0.01	1004.350	
+0	réponse en 3 s, timeout => 0.5	1005.151	cURL error 28: Operation timed out after 1004 milliseconds with 0 bytes received
+0	réponse en 3 s, timeout => 0.5	1003.312	cURL error 28: Operation timed out after 1002 milliseconds with 0 bytes received
+0	réponse en 3 s, timeout => 0.5	1011.831	cURL error 28: Operation timed out after 1010 milliseconds with 0 bytes received
+0	serveur qui accepte et ne répond pas, réglages d'usine	5004.830	cURL error 28: Operation timed out after 5003 milliseconds with 0 bytes received
+0	serveur qui accepte et ne répond pas, réglages d'usine	5006.770	cURL error 28: Operation timed out after 5005 milliseconds with 0 bytes received
+0	serveur qui accepte et ne répond pas, réglages d'usine	5009.648	cURL error 28: Operation timed out after 5008 milliseconds with 0 bytes received
+0	serveur qui accepte et ne répond pas, timeout => 2	2009.385	cURL error 28: Operation timed out after 2007 milliseconds with 0 bytes received
+0	serveur qui accepte et ne répond pas, timeout => 2	2005.862	cURL error 28: Operation timed out after 2003 milliseconds with 0 bytes received
+0	serveur qui accepte et ne répond pas, timeout => 2	2003.761	cURL error 28: Operation timed out after 2002 milliseconds with 0 bytes received
+0	connexion sans réponse, réglages d'usine	5006.483	cURL error 28: Connection timed out after 5005 milliseconds
+0	connexion sans réponse, réglages d'usine	5006.147	cURL error 28: Connection timed out after 5005 milliseconds
+0	connexion sans réponse, réglages d'usine	5003.309	cURL error 28: Connection timed out after 5002 milliseconds
+0	connexion refusée	2.559	cURL error 7: Failed to connect to banc-api:81 after 1 ms: Could not connect to server
+0	connexion refusée	1.470	cURL error 7: Failed to connect to banc-api:81 after 1 ms: Could not connect to server
+0	connexion refusée	1.150	cURL error 7: Failed to connect to banc-api:81 after 0 ms: Could not connect to server
+0	nom inconnu	26.849	cURL error 6: Could not resolve host: inconnu.example.test (Domain name not found)
+0	nom inconnu	6.117	cURL error 6: Could not resolve host: inconnu.example.test (Domain name not found)
+0	nom inconnu	4.724	cURL error 6: Could not resolve host: inconnu.example.test (Domain name not found)

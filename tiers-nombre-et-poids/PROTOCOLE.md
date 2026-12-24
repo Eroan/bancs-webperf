@@ -17,3 +17,11 @@ Attentes : Un passage pilote a servi à régler le banc ; ces attentes ont été
 5. Le calcul des tiers retarde le LCP quand ils arrivent avant l'image.
 
 Limites : pas de résolution DNS, un seul goulot commun à tous les domaines, scripts de tailles égales, processeur non ralenti.
+
+## Série rejouée le 24 décembre 2026
+
+La première série passait par des paquets de 65 535 octets, MTU d'usine des conteneurs de Docker Desktop : le démarrage lent de TCP n'y était pas reproduit. `run.sh` ramène le MTU à 1 500 ; les résultats de ce dossier viennent de la série rejouée. La première reste lisible au commit `ecf8bb2e01c257b92963b3897e0113d72ec14190`.
+
+Ce que le rejeu change : la conclusion s'inverse. Les attentes 1 et 3 sont démenties : à partir de dix domaines, le LCP d'une photo écrite dans le HTML recule d'un tiers sur le réseau lent, à tout poids. L'attente 4 aussi pour Firefox et WebKit, qui la reçoivent 0,6 s plus tard. Sept visites dans les trois moteurs, au lieu de cinq.
+
+Contre-épreuve ajoutée après la série, pour écarter un effet de la file simulée (1 000 paquets, plus profonde que beaucoup de liaisons) : mêmes pages avec une file de 100 paquets, `FILE=100 CAS='0-0 500-1 500-5 500-10 2000-10 0-0-tard 500-10-tard 2000-10-tard' bash run.sh 7`, fichiers `brut/file100-*`. Lecture : un retard dû à la file simulée aurait disparu ; il se maintient.
