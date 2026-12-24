@@ -25,7 +25,7 @@ Limites : pas de résolution DNS, un seul goulot commun à tous les domaines, sc
 Lecture :
 
 1. Le retard apparaît bien entre quatre et six domaines, mais ne plafonne pas avant dix : il grandit avec chacun.
-2. Le gestionnaire ne coûte rien au LCP, même sur le réseau lent : l'attente était trop prudente.
+2. Dans Chrome, le gestionnaire ne coûte rien au LCP, même sur le réseau lent. Dans Firefox et WebKit, il coûte 178 et 58 ms sur le réseau lent, et deux domaines retardent déjà la photo (182 et 125 ms) : le seuil de quatre à six domaines vaut pour Chrome.
 3. Confirmée pour `low`, `defer`, le domaine unique et l'insertion après `load` ; le domaine du site coûte moins cher que prévu.
 4. Confirmée : premier affichage retardé de 968 ms sur le réseau lent (déduit), 304 sur le rapide.
 
