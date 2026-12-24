@@ -1,0 +1,15 @@
+<?php /* wp eval-file : 200 produits par l'API (160 simples, 40 variables à quatre tailles dont une épuisée), trois attributs globaux, quatre catégories */
+WC_Install::install(); WC_Install::newly_installed(); update_option( 'woocommerce_coming_soon', 'no' ); update_option( 'woocommerce_default_country', 'FR' ); update_option( 'woocommerce_currency', 'EUR' ); mt_srand( 5 );
+$A = array( 'couleur' => 12, 'matiere' => 8, 'taille' => 4 ); $T = array();
+foreach ( $A as $nom => $n ) { wc_create_attribute( array( 'name' => ucfirst( $nom ), 'slug' => $nom ) ); register_taxonomy( "pa_$nom", array( 'product' ) ); for ( $i = 0; $i < $n; $i++ ) $T[ $nom ][] = wp_insert_term( "$nom $i", "pa_$nom", array( 'slug' => "$nom-$i" ) )['term_id']; }
+delete_transient( 'wc_attribute_taxonomies' ); WC_Cache_Helper::invalidate_cache_group( 'woocommerce-attributes' );
+$cat = array(); foreach ( array( 'Vestes', 'Pantalons', 'Chaussures', 'Sacs' ) as $n ) $cat[] = wp_insert_term( $n, 'product_cat' )['term_id'];
+$attr = function ( $nom, $termes, $var = false ) { $a = new WC_Product_Attribute(); $a->set_id( wc_attribute_taxonomy_id_by_name( "pa_$nom" ) ); $a->set_name( "pa_$nom" ); $a->set_options( $termes ); $a->set_visible( true ); $a->set_variation( $var ); return $a; };
+for ( $i = 1; $i <= 200; $i++ ) {
+	$variable = 0 === $i % 5; $p = $variable ? new WC_Product_Variable() : new WC_Product_Simple(); $p->set_name( "Produit $i" ); $p->set_description( str_repeat( "Description du produit $i, coton et lin. ", 20 ) ); $p->set_category_ids( array( $cat[ $i % 4 ] ) );
+	$at = array( $attr( 'couleur', array( $T['couleur'][ mt_rand( 0, 11 ) ] ) ), $attr( 'matiere', array( $T['matiere'][ mt_rand( 0, 7 ) ] ) ) ); if ( $variable ) $at[] = $attr( 'taille', $T['taille'], true ); $p->set_attributes( $at );
+	if ( ! $variable ) { $p->set_regular_price( mt_rand( 10, 300 ) ); $p->set_sku( "SKU$i" ); $p->set_stock_status( 0 === $i % 9 ? 'outofstock' : 'instock' ); $p->save(); continue; }
+	$id = $p->save(); for ( $k = 0; $k < 4; $k++ ) { $v = new WC_Product_Variation(); $v->set_parent_id( $id ); $v->set_attributes( array( 'pa_taille' => "taille-$k" ) ); $v->set_regular_price( mt_rand( 10, 300 ) ); $v->set_stock_status( 3 === $k ? 'outofstock' : 'instock' ); $v->save(); } WC_Product_Variable::sync( $id ); }
+update_option( 'widget_woocommerce_layered_nav', array( 2 => array( 'title' => 'Couleur', 'attribute' => 'couleur', 'display_type' => 'list', 'query_type' => 'or' ), 3 => array( 'title' => 'Matiere', 'attribute' => 'matiere', 'display_type' => 'list', 'query_type' => 'or' ), 4 => array( 'title' => 'Taille', 'attribute' => 'taille', 'display_type' => 'list', 'query_type' => 'or' ), '_multiwidget' => 1 ) );
+update_option( 'widget_woocommerce_price_filter', array( 2 => array( 'title' => 'Prix' ), '_multiwidget' => 1 ) ); update_option( 'sidebars_widgets', array( 'wp_inactive_widgets' => array(), 'sidebar-1' => array( 'woocommerce_layered_nav-2', 'woocommerce_layered_nav-3', 'woocommerce_layered_nav-4', 'woocommerce_price_filter-2' ), 'array_version' => 3 ) );
+update_option( 'woocommerce_hide_out_of_stock_items', 'no' );

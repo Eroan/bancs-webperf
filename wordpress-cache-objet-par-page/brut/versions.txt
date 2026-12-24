@@ -1,0 +1,7 @@
+WordPress 7.2
+WooCommerce 11.4.1
+Redis Object Cache 3.1.2
+PHP 8.4.26
+phpredis 6.3.0
+Redis 8.10.2
+MariaDB 11.4.14

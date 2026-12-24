@@ -1,0 +1,6 @@
+WordPress 7.2
+twentytwentyone 2.9
+twentytwentyfive 1.6
+PHP 8.4.29
+chrome 159.0.8154.113
+nginx version: nginx/1.30.9

@@ -229,6 +229,12 @@ qui en tire chaque chiffre.
 | [`images-lazy-combien/`](images-lazy-combien/) | Vingt-quatre vignettes directes, en `loading="lazy"` ou par script : LCP, octets, cases vides pendant le défilement |
 | [`wordpress-francais-cout/`](wordpress-francais-cout/) | WordPress et WooCommerce en anglais, en français `.l10n.php` et `.mo`, tampon de chaînes d’OPcache de 8 ou 32 Mo |
 | [`woocommerce-index-mysql-for-speed/`](woocommerce-index-mysql-for-speed/) | Index WP MySQL For Speed sur 10 000 produits et 20 000 annonces : pages, requêtes sur les champs, écritures, retour à l’origine |
+| [`redirections-chaines/`](redirections-chaines/) | Une, deux, trois redirections, domaine nu vers `www`, HTTP vers HTTPS, JavaScript, `meta refresh`, feuille et photo redirigées : premier affichage et LCP |
+| [`tiers-nombre-et-poids/`](tiers-nombre-et-poids/) | Scripts tiers `async` de 0 à 2 Mo, de 1 à 30 domaines, avec ou sans calcul : premier affichage, LCP, `load`, dans Chrome, Firefox et WebKit |
+| [`polices-graisses-ou-variable/`](polices-graisses-ou-variable/) | Un fichier par graisse ou une police variable, de 1 à 6 graisses : octets et délai ; poids relevés sur douze familles |
+| [`preconnect-webkit/`](preconnect-webkit/) | `preconnect` collé devant un script du même tiers sous WebKit : en clair, HTTP/1.1 et HTTP/2 |
+| [`wordpress-cache-objet-par-page/`](wordpress-cache-objet-par-page/) | Redis page par page sur WooCommerce : 200 et 10 000 produits, cache vide, base à 1 ms, débit |
+| [`wordpress-front-reglages-cout/`](wordpress-front-reglages-cout/) | Emojis, styles globaux, jQuery Migrate, `comment-reply`, `styles_inline_size_limit` : octets et premier affichage de chaque retrait |
 
 ## Principes communs
 

@@ -1,0 +1,1686 @@
+200	sans	article	24.21	59	0	200	0	53601	0
+200	avec	article	21.25	12	1	200	0	53761	77
+200	avec	boutique	29.54	13	1	200	16	87707	186
+200	sans	boutique	29.48	76	0	200	16	87547	0
+200	avec	boutique filtrée	30.20	13	1	200	15	84585	175
+200	sans	boutique filtrée	29.26	77	0	200	15	84425	0
+200	avec	fiche produit	32.48	30	1	200	3	69289	311
+200	sans	fiche produit	31.21	95	0	200	3	69391	0
+200	sans	panier	31.74	85	0	200	0	282168	0
+200	avec	panier	32.93	21	1	200	0	282328	162
+200	avec	mon compte, connecté	22.89	16	1	200	0	68563	89
+200	sans	mon compte, connecté	22.93	67	0	200	0	68080	0
+200	sans	administration : liste des produits	58.29	145	0	200	21	429248	0
+200	avec	administration : liste des produits	57.27	40	1	200	21	429570	217
+200	avec	administration : modifier un article	93.53	40	1	200	1	997438	141
+200	sans	administration : modifier un article	93.98	150	0	200	1	997116	0
+200	sans	article	24.99	59	0	200	0	53601	0
+200	avec	article	25.73	16	1	200	0	53761	81
+200	avec	boutique	30.97	18	1	200	16	87707	190
+200	sans	boutique	30.23	76	0	200	16	87547	0
+200	avec	boutique filtrée	30.18	16	1	200	15	84585	177
+200	sans	boutique filtrée	29.51	77	0	200	15	84425	0
+200	avec	fiche produit	31.14	26	1	200	3	69290	275
+200	sans	fiche produit	26.31	83	0	200	3	68881	0
+200	avec	panier	33.85	16	1	200	0	282328	157
+200	sans	panier	33.69	85	0	200	0	282168	0
+200	avec	mon compte, connecté	25.03	16	1	200	0	68563	89
+200	sans	mon compte, connecté	23.50	67	0	200	0	68080	0
+200	avec	administration : liste des produits	57.01	31	1	200	21	429570	208
+200	sans	administration : liste des produits	54.96	145	0	200	21	429248	0
+200	avec	administration : modifier un article	93.30	31	1	200	1	997438	130
+200	sans	administration : modifier un article	94.52	156	0	200	1	997116	0
+200	sans	article	21.14	59	0	200	0	53601	0
+200	avec	article	22.56	12	1	200	0	53761	77
+200	avec	boutique	29.76	13	1	200	16	87707	186
+200	sans	boutique	30.32	76	0	200	16	87547	0
+200	sans	boutique filtrée	31.40	77	0	200	15	84425	0
+200	avec	boutique filtrée	33.79	13	1	200	15	84585	175
+200	sans	fiche produit	27.03	83	0	200	3	68735	0
+200	avec	fiche produit	26.22	14	1	200	3	69032	173
+200	sans	panier	32.07	85	0	200	0	282168	0
+200	avec	panier	31.97	13	1	200	0	282328	154
+200	avec	mon compte, connecté	22.15	14	1	200	0	68563	87
+200	sans	mon compte, connecté	23.88	67	0	200	0	68080	0
+200	avec	administration : liste des produits	55.01	29	1	200	21	429570	207
+200	sans	administration : liste des produits	55.73	145	0	200	21	429248	0
+200	avec	administration : modifier un article	91.16	24	1	200	1	997438	120
+200	sans	administration : modifier un article	90.95	150	0	200	1	997116	0
+200	avec	article	22.38	12	1	200	0	53761	77
+200	sans	article	23.23	59	0	200	0	53601	0
+200	avec	boutique	32.88	13	1	200	16	87707	186
+200	sans	boutique	30.87	76	0	200	16	87547	0
+200	avec	boutique filtrée	29.57	13	1	200	15	84585	175
+200	sans	boutique filtrée	28.89	77	0	200	15	84425	0
+200	sans	fiche produit	25.82	84	0	200	3	68987	0
+200	avec	fiche produit	26.41	14	1	200	3	69290	191
+200	sans	panier	31.70	85	0	200	0	282168	0
+200	avec	panier	31.77	13	1	200	0	282328	154
+200	avec	mon compte, connecté	22.70	14	1	200	0	68563	87
+200	sans	mon compte, connecté	23.54	67	0	200	0	68080	0
+200	sans	administration : liste des produits	53.88	145	0	200	21	429248	0
+200	avec	administration : liste des produits	56.29	29	1	200	21	429570	207
+200	avec	administration : modifier un article	91.21	28	1	200	1	997438	129
+200	sans	administration : modifier un article	99.24	150	0	200	1	997116	0
+200	sans	article	21.73	59	0	200	0	53601	0
+200	avec	article	22.09	16	1	200	0	53761	81
+200	avec	boutique	30.45	15	1	200	16	87707	187
+200	sans	boutique	28.98	76	0	200	16	87547	0
+200	sans	boutique filtrée	28.80	77	0	200	15	84425	0
+200	avec	boutique filtrée	30.78	15	1	200	15	84585	176
+200	avec	fiche produit	26.32	20	1	200	3	69022	190
+200	sans	fiche produit	26.84	85	0	200	3	69390	0
+200	avec	panier	31.96	16	1	200	0	282328	157
+200	sans	panier	32.26	85	0	200	0	282168	0
+200	sans	mon compte, connecté	22.54	67	0	200	0	68080	0
+200	avec	mon compte, connecté	23.39	16	1	200	0	68563	89
+200	avec	administration : liste des produits	54.59	31	1	200	21	429570	208
+200	sans	administration : liste des produits	56.69	145	0	200	21	429248	0
+200	avec	administration : modifier un article	94.30	31	1	200	1	997438	130
+200	sans	administration : modifier un article	93.12	150	0	200	1	997116	0
+200	sans	article	21.11	59	0	200	0	53601	0
+200	avec	article	21.38	12	1	200	0	53761	77
+200	sans	boutique	30.25	76	0	200	16	87547	0
+200	avec	boutique	29.63	13	1	200	16	87707	186
+200	sans	boutique filtrée	29.06	77	0	200	15	84425	0
+200	avec	boutique filtrée	29.01	13	1	200	15	84585	175
+200	avec	fiche produit	26.40	14	1	200	3	69032	189
+200	sans	fiche produit	28.08	94	0	200	3	69134	0
+200	sans	panier	31.94	85	0	200	0	282168	0
+200	avec	panier	32.27	13	1	200	0	282328	154
+200	avec	mon compte, connecté	22.89	14	1	200	0	68563	87
+200	sans	mon compte, connecté	22.72	67	0	200	0	68080	0
+200	avec	administration : liste des produits	59.59	29	1	200	21	429570	207
+200	sans	administration : liste des produits	65.37	145	0	200	21	429248	0
+200	sans	administration : modifier un article	97.32	156	0	200	1	997116	0
+200	avec	administration : modifier un article	91.28	24	1	200	1	997438	120
+200	sans	article	21.36	59	0	200	0	53601	0
+200	avec	article	21.51	12	1	200	0	53761	77
+200	sans	boutique	29.09	76	0	200	16	87547	0
+200	avec	boutique	30.48	13	1	200	16	87707	186
+200	avec	boutique filtrée	29.21	13	1	200	15	84585	175
+200	sans	boutique filtrée	29.70	77	0	200	15	84425	0
+200	sans	fiche produit	25.78	79	0	200	3	68862	0
+200	avec	fiche produit	26.96	17	1	200	3	69289	191
+200	avec	panier	31.04	13	1	200	0	282328	154
+200	sans	panier	31.56	85	0	200	0	282168	0
+200	avec	mon compte, connecté	25.86	14	1	200	0	68563	87
+200	sans	mon compte, connecté	23.52	67	0	200	0	68080	0
+200	sans	administration : liste des produits	56.93	145	0	200	21	429248	0
+200	avec	administration : liste des produits	56.21	29	1	200	21	429570	207
+200	sans	administration : modifier un article	93.71	156	0	200	1	997116	0
+200	avec	administration : modifier un article	93.19	24	1	200	1	997438	120
+200	avec	article	21.05	12	1	200	0	53761	77
+200	sans	article	21.46	59	0	200	0	53601	0
+200	avec	boutique	29.97	13	1	200	16	87707	186
+200	sans	boutique	29.11	76	0	200	16	87547	0
+200	sans	boutique filtrée	28.62	77	0	200	15	84425	0
+200	avec	boutique filtrée	29.59	13	1	200	15	84585	175
+200	sans	fiche produit	27.23	79	0	200	3	68867	0
+200	avec	fiche produit	28.07	14	1	200	3	69546	193
+200	sans	panier	33.32	85	0	200	0	282168	0
+200	avec	panier	33.95	13	1	200	0	282328	154
+200	sans	mon compte, connecté	28.50	67	0	200	0	68080	0
+200	avec	mon compte, connecté	27.44	14	1	200	0	68563	87
+200	sans	administration : liste des produits	68.80	145	0	200	21	429248	0
+200	avec	administration : liste des produits	55.89	29	1	200	21	429570	207
+200	sans	administration : modifier un article	96.25	150	0	200	1	997116	0
+200	avec	administration : modifier un article	92.74	24	1	200	1	997438	120
+200	avec	article	20.98	12	1	200	0	53761	77
+200	sans	article	21.37	59	0	200	0	53601	0
+200	avec	boutique	30.58	13	1	200	16	87707	186
+200	sans	boutique	30.88	76	0	200	16	87547	0
+200	avec	boutique filtrée	31.58	13	1	200	15	84585	175
+200	sans	boutique filtrée	33.55	77	0	200	15	84425	0
+200	avec	fiche produit	25.64	14	1	200	3	69025	157
+200	sans	fiche produit	26.68	84	0	200	3	68991	0
+200	avec	panier	32.66	13	1	200	0	282328	154
+200	sans	panier	32.83	85	0	200	0	282168	0
+200	avec	mon compte, connecté	23.47	14	1	200	0	68563	87
+200	sans	mon compte, connecté	22.88	67	0	200	0	68080	0
+200	sans	administration : liste des produits	54.24	145	0	200	21	429248	0
+200	avec	administration : liste des produits	54.99	29	1	200	21	429570	207
+200	avec	administration : modifier un article	93.89	28	1	200	1	997438	129
+200	sans	administration : modifier un article	96.00	150	0	200	1	997116	0
+200	sans	article	22.42	59	0	200	0	53601	0
+200	avec	article	22.30	16	1	200	0	53761	81
+200	avec	boutique	30.32	15	1	200	16	87707	187
+200	sans	boutique	29.27	76	0	200	16	87547	0
+200	avec	boutique filtrée	31.28	15	1	200	15	84585	176
+200	sans	boutique filtrée	32.70	77	0	200	15	84425	0
+200	avec	fiche produit	27.95	17	1	200	3	69294	195
+200	sans	fiche produit	25.88	83	0	200	3	68735	0
+200	sans	panier	32.11	85	0	200	0	282168	0
+200	avec	panier	33.05	16	1	200	0	282328	157
+200	avec	mon compte, connecté	23.15	16	1	200	0	68563	89
+200	sans	mon compte, connecté	22.28	67	0	200	0	68080	0
+200	avec	administration : liste des produits	55.03	31	1	200	21	429570	208
+200	sans	administration : liste des produits	55.93	145	0	200	21	429248	0
+200	avec	administration : modifier un article	95.68	38	1	200	1	997438	139
+200	sans	administration : modifier un article	94.91	150	0	200	1	997116	0
+200	avec	article	22.15	16	1	200	0	53761	81
+200	sans	article	21.39	59	0	200	0	53601	0
+200	sans	boutique	28.59	76	0	200	16	87547	0
+200	avec	boutique	30.35	15	1	200	16	87707	187
+200	avec	boutique filtrée	29.72	15	1	200	15	84585	176
+200	sans	boutique filtrée	28.69	77	0	200	15	84425	0
+200	sans	fiche produit	24.84	79	0	200	3	68866	0
+200	avec	fiche produit	27.70	20	1	200	3	68898	207
+200	sans	panier	33.33	85	0	200	0	282168	0
+200	avec	panier	32.48	16	1	200	0	282328	157
+200	sans	mon compte, connecté	25.64	67	0	200	0	68080	0
+200	avec	mon compte, connecté	26.22	16	1	200	0	68563	89
+200	sans	administration : liste des produits	58.22	145	0	200	21	429248	0
+200	avec	administration : liste des produits	56.05	31	1	200	21	429570	208
+200	avec	administration : modifier un article	94.50	31	1	200	1	997438	130
+200	sans	administration : modifier un article	92.37	150	0	200	1	997116	0
+200	sans	article	21.23	59	0	200	0	53601	0
+200	avec	article	21.22	12	1	200	0	53761	77
+200	sans	boutique	29.32	76	0	200	16	87547	0
+200	avec	boutique	29.93	13	1	200	16	87707	186
+200	avec	boutique filtrée	28.46	13	1	200	15	84585	175
+200	sans	boutique filtrée	28.83	77	0	200	15	84425	0
+200	sans	fiche produit	25.03	80	0	200	3	69124	0
+200	avec	fiche produit	27.02	14	1	200	3	69043	188
+200	avec	panier	35.38	13	1	200	0	282328	154
+200	sans	panier	33.89	85	0	200	0	282168	0
+200	sans	mon compte, connecté	23.14	67	0	200	0	68080	0
+200	avec	mon compte, connecté	23.79	14	1	200	0	68563	87
+200	sans	administration : liste des produits	54.27	145	0	200	21	429248	0
+200	avec	administration : liste des produits	57.29	29	1	200	21	429570	207
+200	avec	administration : modifier un article	92.75	28	1	200	1	997438	129
+200	sans	administration : modifier un article	90.86	150	0	200	1	997116	0
+200	avec	article	21.97	16	1	200	0	53761	81
+200	sans	article	21.11	59	0	200	0	53601	0
+200	sans	boutique	28.70	76	0	200	16	87547	0
+200	avec	boutique	31.64	15	1	200	16	87707	187
+200	avec	boutique filtrée	32.51	15	1	200	15	84585	176
+200	sans	boutique filtrée	30.63	77	0	200	15	84425	0
+200	avec	fiche produit	27.96	17	1	200	3	68884	177
+200	sans	fiche produit	26.62	82	0	200	3	68739	0
+200	avec	panier	32.43	16	1	200	0	282328	157
+200	sans	panier	32.43	85	0	200	0	282168	0
+200	avec	mon compte, connecté	23.42	16	1	200	0	68563	89
+200	sans	mon compte, connecté	22.11	67	0	200	0	68080	0
+200	sans	administration : liste des produits	54.32	145	0	200	21	429248	0
+200	avec	administration : liste des produits	56.29	31	1	200	21	429570	208
+200	avec	administration : modifier un article	91.99	31	1	200	1	997438	130
+200	sans	administration : modifier un article	93.79	156	0	200	1	997116	0
+200	avec	article	23.02	12	1	200	0	53761	77
+200	sans	article	24.41	59	0	200	0	53601	0
+200	sans	boutique	29.52	76	0	200	16	87547	0
+200	avec	boutique	30.24	13	1	200	16	87707	186
+200	avec	boutique filtrée	28.77	13	1	200	15	84585	175
+200	sans	boutique filtrée	28.86	77	0	200	15	84425	0
+200	avec	fiche produit	25.97	14	1	200	3	69028	188
+200	sans	fiche produit	25.68	79	0	200	3	68733	0
+200	avec	panier	31.78	13	1	200	0	282328	154
+200	sans	panier	31.33	85	0	200	0	282168	0
+200	avec	mon compte, connecté	23.30	14	1	200	0	68563	87
+200	sans	mon compte, connecté	22.25	67	0	200	0	68080	0
+200	sans	administration : liste des produits	57.29	145	0	200	21	429248	0
+200	avec	administration : liste des produits	63.58	29	1	200	21	429570	207
+200	sans	administration : modifier un article	100.71	150	0	200	1	997116	0
+200	avec	administration : modifier un article	94.61	24	1	200	1	997438	120
+200	avec	article	22.70	12	1	200	0	53761	77
+200	sans	article	21.74	59	0	200	0	53601	0
+200	sans	boutique	28.89	76	0	200	16	87547	0
+200	avec	boutique	30.45	13	1	200	16	87707	186
+200	sans	boutique filtrée	29.02	77	0	200	15	84425	0
+200	avec	boutique filtrée	29.61	13	1	200	15	84585	175
+200	avec	fiche produit	25.68	14	1	200	3	69293	190
+200	sans	fiche produit	26.28	84	0	200	3	68987	0
+200	sans	panier	30.87	85	0	200	0	282168	0
+200	avec	panier	31.41	13	1	200	0	282328	154
+200	avec	mon compte, connecté	22.84	14	1	200	0	68563	87
+200	sans	mon compte, connecté	22.43	67	0	200	0	68080	0
+200	avec	administration : liste des produits	55.33	29	1	200	21	429570	207
+200	sans	administration : liste des produits	59.86	145	0	200	21	429248	0
+200	sans	administration : modifier un article	94.62	156	0	200	1	997116	0
+200	avec	administration : modifier un article	91.26	24	1	200	1	997438	120
+200	avec	article	21.20	12	1	200	0	53761	77
+200	sans	article	21.38	59	0	200	0	53601	0
+200	sans	boutique	28.45	76	0	200	16	87547	0
+200	avec	boutique	29.97	13	1	200	16	87707	186
+200	sans	boutique filtrée	29.11	77	0	200	15	84425	0
+200	avec	boutique filtrée	29.46	13	1	200	15	84585	175
+200	sans	fiche produit	25.74	83	0	200	3	68740	0
+200	avec	fiche produit	25.95	14	1	200	3	69288	175
+200	avec	panier	32.24	13	1	200	0	282328	154
+200	sans	panier	33.66	85	0	200	0	282168	0
+200	avec	mon compte, connecté	26.19	14	1	200	0	68563	87
+200	sans	mon compte, connecté	25.19	67	0	200	0	68080	0
+200	sans	administration : liste des produits	56.47	145	0	200	21	429248	0
+200	avec	administration : liste des produits	54.35	29	1	200	21	429570	207
+200	sans	administration : modifier un article	92.64	150	0	200	1	997116	0
+200	avec	administration : modifier un article	89.91	24	1	200	1	997438	120
+200	sans	article	21.45	59	0	200	0	53601	0
+200	avec	article	21.32	12	1	200	0	53761	77
+200	avec	boutique	31.01	13	1	200	16	87707	186
+200	sans	boutique	29.27	76	0	200	16	87547	0
+200	sans	boutique filtrée	27.99	77	0	200	15	84425	0
+200	avec	boutique filtrée	29.21	13	1	200	15	84585	175
+200	sans	fiche produit	26.63	79	0	200	3	68871	0
+200	avec	fiche produit	28.18	14	1	200	3	69285	191
+200	sans	panier	33.79	85	0	200	0	282168	0
+200	avec	panier	33.91	13	1	200	0	282328	154
+200	sans	mon compte, connecté	22.38	67	0	200	0	68080	0
+200	avec	mon compte, connecté	22.64	14	1	200	0	68563	87
+200	sans	administration : liste des produits	54.21	145	0	200	21	429248	0
+200	avec	administration : liste des produits	56.70	29	1	200	21	429570	207
+200	sans	administration : modifier un article	92.84	156	0	200	1	997116	0
+200	avec	administration : modifier un article	90.22	24	1	200	1	997438	120
+200	sans	article	21.03	59	0	200	0	53601	0
+200	avec	article	20.84	12	1	200	0	53761	77
+200	sans	boutique	28.96	76	0	200	16	87547	0
+200	avec	boutique	32.05	13	1	200	16	87707	186
+200	avec	boutique filtrée	30.87	13	1	200	15	84585	175
+200	sans	boutique filtrée	31.23	77	0	200	15	84425	0
+200	sans	fiche produit	26.07	83	0	200	3	69134	0
+200	avec	fiche produit	26.98	14	1	200	3	69289	191
+200	sans	panier	31.87	85	0	200	0	282168	0
+200	avec	panier	32.35	13	1	200	0	282328	154
+200	sans	mon compte, connecté	23.06	67	0	200	0	68080	0
+200	avec	mon compte, connecté	22.96	14	1	200	0	68563	87
+200	sans	administration : liste des produits	54.78	145	0	200	21	429248	0
+200	avec	administration : liste des produits	56.80	29	1	200	21	429570	207
+200	avec	administration : modifier un article	90.65	28	1	200	1	997438	129
+200	sans	administration : modifier un article	93.03	150	0	200	1	997116	0
+200	sans	article	22.64	59	0	200	0	53601	0
+200	avec	article	23.19	16	1	200	0	53761	81
+200	sans	boutique	29.92	76	0	200	16	87547	0
+200	avec	boutique	30.60	15	1	200	16	87707	187
+200	avec	boutique filtrée	29.18	15	1	200	15	84585	176
+200	sans	boutique filtrée	28.72	77	0	200	15	84425	0
+200	avec	fiche produit	26.95	17	1	200	3	68748	193
+200	sans	fiche produit	26.40	85	0	200	3	69386	0
+200	avec	panier	32.94	16	1	200	0	282328	157
+200	sans	panier	32.16	85	0	200	0	282168	0
+200	avec	mon compte, connecté	23.88	16	1	200	0	68563	89
+200	sans	mon compte, connecté	22.76	67	0	200	0	68080	0
+200	sans	administration : liste des produits	54.01	145	0	200	21	429248	0
+200	avec	administration : liste des produits	54.69	31	1	200	21	429570	208
+200	sans	administration : modifier un article	94.40	150	0	200	1	997116	0
+200	avec	administration : modifier un article	95.38	31	1	200	1	997438	130
+200	sans	article	22.78	59	0	200	0	53601	0
+200	avec	article	22.39	12	1	200	0	53761	77
+200	sans	boutique	31.13	76	0	200	16	87547	0
+200	avec	boutique	31.55	13	1	200	16	87707	186
+200	avec	boutique filtrée	30.66	13	1	200	15	84585	175
+200	sans	boutique filtrée	30.87	77	0	200	15	84425	0
+200	sans	fiche produit	26.71	80	0	200	3	69128	0
+200	avec	fiche produit	28.43	14	1	200	3	69294	191
+200	sans	panier	33.94	85	0	200	0	282168	0
+200	avec	panier	33.41	13	1	200	0	282328	154
+200	avec	mon compte, connecté	23.23	14	1	200	0	68563	87
+200	sans	mon compte, connecté	23.51	67	0	200	0	68080	0
+200	avec	administration : liste des produits	57.48	29	1	200	21	429570	207
+200	sans	administration : liste des produits	61.80	145	0	200	21	429248	0
+200	avec	administration : modifier un article	95.58	28	1	200	1	997438	129
+200	sans	administration : modifier un article	92.98	150	0	200	1	997116	0
+200	avec	article	22.32	16	1	200	0	53761	81
+200	sans	article	21.85	59	0	200	0	53601	0
+200	avec	boutique	30.84	15	1	200	16	87707	187
+200	sans	boutique	31.09	76	0	200	16	87547	0
+200	sans	boutique filtrée	34.15	77	0	200	15	84425	0
+200	avec	boutique filtrée	37.66	15	1	200	15	84585	176
+200	avec	fiche produit	29.22	17	1	200	3	69031	177
+200	sans	fiche produit	28.02	83	0	200	3	68730	0
+200	avec	panier	34.28	16	1	200	0	282328	157
+200	sans	panier	34.23	85	0	200	0	282168	0
+200	avec	mon compte, connecté	25.30	16	1	200	0	68563	89
+200	sans	mon compte, connecté	24.43	67	0	200	0	68080	0
+200	avec	administration : liste des produits	57.43	31	1	200	21	429570	208
+200	sans	administration : liste des produits	67.43	145	0	200	21	429248	0
+200	sans	administration : modifier un article	98.38	156	0	200	1	997116	0
+200	avec	administration : modifier un article	98.78	34	1	200	1	997438	130
+200	sans	article	21.34	59	0	200	0	53601	0
+200	avec	article	21.56	12	1	200	0	53761	77
+200	sans	boutique	29.80	76	0	200	16	87547	0
+200	avec	boutique	30.90	13	1	200	16	87707	186
+200	avec	boutique filtrée	38.50	13	1	200	15	84585	175
+200	sans	boutique filtrée	32.31	77	0	200	15	84425	0
+200	avec	fiche produit	28.23	14	1	200	3	69032	188
+200	sans	fiche produit	26.60	80	0	200	3	69127	0
+200	avec	panier	34.02	13	1	200	0	282328	154
+200	sans	panier	34.19	85	0	200	0	282168	0
+200	avec	mon compte, connecté	33.91	14	1	200	0	68563	87
+200	sans	mon compte, connecté	32.48	67	0	200	0	68080	0
+200	sans	administration : liste des produits	62.65	145	0	200	21	429248	0
+200	avec	administration : liste des produits	55.47	29	1	200	21	429570	207
+200	sans	administration : modifier un article	106.38	150	0	200	1	997116	0
+200	avec	administration : modifier un article	94.42	24	1	200	1	997438	120
+200	sans	article	21.66	59	0	200	0	53601	0
+200	avec	article	21.59	12	1	200	0	53761	77
+200	sans	boutique	29.40	76	0	200	16	87547	0
+200	avec	boutique	33.11	13	1	200	16	87707	186
+200	avec	boutique filtrée	31.51	13	1	200	15	84585	175
+200	sans	boutique filtrée	33.63	77	0	200	15	84425	0
+200	avec	fiche produit	28.60	14	1	200	3	69279	177
+200	sans	fiche produit	27.26	84	0	200	3	68996	0
+200	avec	panier	32.03	13	1	200	0	282328	154
+200	sans	panier	31.93	85	0	200	0	282168	0
+200	sans	mon compte, connecté	21.91	67	0	200	0	68080	0
+200	avec	mon compte, connecté	25.39	14	1	200	0	68563	87
+200	avec	administration : liste des produits	53.82	29	1	200	21	429570	207
+200	sans	administration : liste des produits	54.57	145	0	200	21	429248	0
+200	sans	administration : modifier un article	91.68	156	0	200	1	997116	0
+200	avec	administration : modifier un article	90.81	24	1	200	1	997438	120
+200	sans	article	22.80	59	0	200	0	53601	0
+200	avec	article	23.34	12	1	200	0	53761	77
+200	avec	boutique	31.95	13	1	200	16	87707	186
+200	sans	boutique	29.84	76	0	200	16	87547	0
+200	sans	boutique filtrée	27.96	77	0	200	15	84425	0
+200	avec	boutique filtrée	29.82	13	1	200	15	84585	175
+200	sans	fiche produit	25.61	79	0	200	3	68876	0
+200	avec	fiche produit	27.93	14	1	200	3	69026	173
+200	sans	panier	31.78	85	0	200	0	282168	0
+200	avec	panier	32.21	13	1	200	0	282328	154
+200	avec	mon compte, connecté	22.39	14	1	200	0	68563	87
+200	sans	mon compte, connecté	22.80	67	0	200	0	68080	0
+200	avec	administration : liste des produits	55.27	29	1	200	21	429570	207
+200	sans	administration : liste des produits	54.16	145	0	200	21	429248	0
+200	avec	administration : modifier un article	92.77	28	1	200	1	997438	129
+200	sans	administration : modifier un article	94.79	150	0	200	1	997116	0
+200	avec	article	21.94	16	1	200	0	53761	81
+200	sans	article	21.35	59	0	200	0	53601	0
+200	sans	boutique	29.02	76	0	200	16	87547	0
+200	avec	boutique	33.44	15	1	200	16	87707	187
+200	sans	boutique filtrée	28.75	77	0	200	15	84425	0
+200	avec	boutique filtrée	30.31	15	1	200	15	84585	176
+200	avec	fiche produit	26.80	17	1	200	3	69033	192
+200	sans	fiche produit	26.49	84	0	200	3	68987	0
+200	sans	panier	31.64	85	0	200	0	282168	0
+200	avec	panier	32.21	16	1	200	0	282328	157
+200	sans	mon compte, connecté	22.27	67	0	200	0	68080	0
+200	avec	mon compte, connecté	22.92	16	1	200	0	68563	89
+200	sans	administration : liste des produits	55.21	145	0	200	21	429248	0
+200	avec	administration : liste des produits	57.93	31	1	200	21	429570	208
+200	sans	administration : modifier un article	94.88	150	0	200	1	997116	0
+200	avec	administration : modifier un article	90.50	31	1	200	1	997438	130
+200	sans	article	21.48	59	0	200	0	53601	0
+200	avec	article	21.05	12	1	200	0	53761	77
+200	sans	boutique	29.25	76	0	200	16	87547	0
+200	avec	boutique	30.11	13	1	200	16	87707	186
+200	avec	boutique filtrée	28.34	13	1	200	15	84585	175
+200	sans	boutique filtrée	29.03	77	0	200	15	84425	0
+200	sans	fiche produit	25.53	83	0	200	3	68872	0
+200	avec	fiche produit	27.02	14	1	200	3	69037	187
+200	avec	panier	30.92	13	1	200	0	282328	154
+200	sans	panier	33.64	85	0	200	0	282168	0
+200	avec	mon compte, connecté	26.13	14	1	200	0	68563	87
+200	sans	mon compte, connecté	24.02	67	0	200	0	68080	0
+200	avec	administration : liste des produits	54.86	29	1	200	21	429570	207
+200	sans	administration : liste des produits	56.08	145	0	200	21	429248	0
+200	sans	administration : modifier un article	91.85	156	0	200	1	997116	0
+200	avec	administration : modifier un article	98.29	24	1	200	1	997438	120
+200	avec	article	21.38	12	1	200	0	53761	77
+200	sans	article	31.46	59	0	200	0	53601	0
+200	sans	boutique	28.42	76	0	200	16	87547	0
+200	avec	boutique	30.71	13	1	200	16	87707	186
+200	sans	boutique filtrée	29.28	77	0	200	15	84425	0
+200	avec	boutique filtrée	31.68	13	1	200	15	84585	175
+200	sans	fiche produit	28.71	83	0	200	3	68877	0
+200	avec	fiche produit	28.55	14	1	200	3	69298	192
+200	avec	panier	31.25	13	1	200	0	282328	154
+200	sans	panier	32.09	85	0	200	0	282168	0
+200	sans	mon compte, connecté	22.30	67	0	200	0	68080	0
+200	avec	mon compte, connecté	22.89	14	1	200	0	68563	87
+200	avec	administration : liste des produits	54.72	29	1	200	21	429570	207
+200	sans	administration : liste des produits	54.54	145	0	200	21	429248	0
+200	sans	administration : modifier un article	90.93	150	0	200	1	997116	0
+200	avec	administration : modifier un article	91.04	28	1	200	1	997438	129
+200	sans	article	22.52	59	0	200	0	53601	0
+200	avec	article	22.62	16	1	200	0	53761	81
+200	sans	boutique	31.03	76	0	200	16	87547	0
+200	avec	boutique	33.52	15	1	200	16	87707	187
+200	avec	boutique filtrée	31.16	15	1	200	15	84585	176
+200	sans	boutique filtrée	29.35	77	0	200	15	84425	0
+200	sans	fiche produit	25.91	84	0	200	3	69135	0
+200	avec	fiche produit	27.62	17	1	200	3	69026	176
+200	sans	panier	32.26	85	0	200	0	282168	0
+200	avec	panier	33.36	16	1	200	0	282328	157
+200	avec	mon compte, connecté	23.96	16	1	200	0	68563	89
+200	sans	mon compte, connecté	22.63	67	0	200	0	68080	0
+200	sans	administration : liste des produits	54.52	145	0	200	21	429248	0
+200	avec	administration : liste des produits	57.06	31	1	200	21	429570	208
+200	sans	administration : modifier un article	103.01	150	0	200	1	997116	0
+200	avec	administration : modifier un article	108.27	31	1	200	1	997438	130
+200	sans	article	25.52	59	0	200	0	53601	0
+200	avec	article	25.53	12	1	200	0	53761	77
+200	avec	boutique	33.19	13	1	200	16	87707	186
+200	sans	boutique	30.83	76	0	200	16	87547	0
+200	avec	boutique filtrée	31.02	13	1	200	15	84585	175
+200	sans	boutique filtrée	29.46	77	0	200	15	84425	0
+200	sans	fiche produit	25.74	79	0	200	3	68875	0
+200	avec	fiche produit	27.66	14	1	200	3	69147	194
+200	sans	panier	32.09	85	0	200	0	282168	0
+200	avec	panier	32.78	13	1	200	0	282328	154
+200	avec	mon compte, connecté	23.48	14	1	200	0	68563	87
+200	sans	mon compte, connecté	22.51	67	0	200	0	68080	0
+200	avec	administration : liste des produits	54.70	29	1	200	21	429570	207
+200	sans	administration : liste des produits	55.84	145	0	200	21	429248	0
+200	avec	administration : modifier un article	95.01	28	1	200	1	997438	129
+200	sans	administration : modifier un article	95.12	150	0	200	1	997116	0
+200	avec	article	22.02	16	1	200	0	53761	81
+200	sans	article	21.38	59	0	200	0	53601	0
+200	avec	boutique	30.49	15	1	200	16	87707	187
+200	sans	boutique	30.59	76	0	200	16	87547	0
+200	sans	boutique filtrée	29.51	77	0	200	15	84425	0
+200	avec	boutique filtrée	30.65	15	1	200	15	84585	176
+200	avec	fiche produit	27.01	17	1	200	3	69141	182
+200	sans	fiche produit	27.31	84	0	200	3	69134	0
+200	sans	panier	31.53	85	0	200	0	282168	0
+200	avec	panier	36.39	16	1	200	0	282328	157
+200	sans	mon compte, connecté	28.20	67	0	200	0	68080	0
+200	avec	mon compte, connecté	30.36	16	1	200	0	68563	89
+200	sans	administration : liste des produits	59.40	145	0	200	21	429248	0
+200	avec	administration : liste des produits	58.43	31	1	200	21	429570	208
+200	avec	administration : modifier un article	96.32	31	1	200	1	997438	130
+200	sans	administration : modifier un article	93.15	150	0	200	1	997116	0
+200	vide	article	28.58	61	1	200	0	53759	-1
+200	vide	boutique	49.80	98	1	200	16	87707	-1
+200	vide	boutique filtrée	46.89	94	1	200	15	84585	-1
+200	vide	fiche produit	43.62	96	1	200	3	69554	-1
+200	vide	mon compte, connecté	30.83	65	1	200	0	68560	-1
+200	vide	administration : liste des produits	99.77	160	1	200	21	429571	-1
+200	vide	administration : modifier un article	118.75	153	1	200	1	997439	-1
+200	vide	article	29.84	61	1	200	0	53759	-1
+200	vide	boutique	50.94	98	1	200	16	87707	-1
+200	vide	boutique filtrée	47.68	94	1	200	15	84585	-1
+200	vide	fiche produit	42.19	91	1	200	3	69143	-1
+200	vide	mon compte, connecté	30.84	65	1	200	0	68560	-1
+200	vide	administration : liste des produits	82.76	160	1	200	21	429571	-1
+200	vide	administration : modifier un article	114.18	147	1	200	1	997435	-1
+200	vide	article	28.63	61	1	200	0	53759	-1
+200	vide	boutique	48.84	98	1	200	16	87707	-1
+200	vide	boutique filtrée	48.61	94	1	200	15	84585	-1
+200	vide	fiche produit	38.90	82	1	200	3	69026	-1
+200	vide	mon compte, connecté	34.73	65	1	200	0	68560	-1
+200	vide	administration : liste des produits	81.99	160	1	200	21	429571	-1
+200	vide	administration : modifier un article	113.65	153	1	200	1	997439	-1
+200	vide	article	29.35	61	1	200	0	53759	-1
+200	vide	boutique	52.35	98	1	200	16	87707	-1
+200	vide	boutique filtrée	54.50	94	1	200	15	84585	-1
+200	vide	fiche produit	42.46	91	1	200	3	69293	-1
+200	vide	mon compte, connecté	30.87	65	1	200	0	68560	-1
+200	vide	administration : liste des produits	96.97	160	1	200	21	429571	-1
+200	vide	administration : modifier un article	115.09	147	1	200	1	997435	-1
+200	vide	article	29.24	61	1	200	0	53759	-1
+200	vide	boutique	49.45	98	1	200	16	87707	-1
+200	vide	boutique filtrée	50.72	94	1	200	15	84585	-1
+200	vide	fiche produit	39.11	82	1	200	3	69031	-1
+200	vide	mon compte, connecté	32.75	65	1	200	0	68560	-1
+200	vide	administration : liste des produits	84.31	160	1	200	21	429571	-1
+200	vide	administration : modifier un article	116.01	153	1	200	1	997439	-1
+200	vide	article	29.40	61	1	200	0	53759	-1
+200	vide	boutique	49.32	98	1	200	16	87707	-1
+200	vide	boutique filtrée	47.27	94	1	200	15	84585	-1
+200	vide	fiche produit	38.58	82	1	200	3	69031	-1
+200	vide	mon compte, connecté	28.36	65	1	200	0	68560	-1
+200	vide	administration : liste des produits	84.36	160	1	200	21	429571	-1
+200	vide	administration : modifier un article	112.52	147	1	200	1	997435	-1
+200	vide	article	28.69	61	1	200	0	53759	-1
+200	vide	boutique	49.87	98	1	200	16	87707	-1
+200	vide	boutique filtrée	47.75	94	1	200	15	84585	-1
+200	vide	fiche produit	38.73	86	1	200	3	69037	-1
+200	vide	mon compte, connecté	30.81	65	1	200	0	68560	-1
+200	vide	administration : liste des produits	82.02	160	1	200	21	429571	-1
+200	vide	administration : modifier un article	115.84	147	1	200	1	997435	-1
+200	vide	article	28.86	61	1	200	0	53759	-1
+200	vide	boutique	50.65	98	1	200	16	87707	-1
+200	vide	boutique filtrée	44.85	94	1	200	15	84585	-1
+200	vide	fiche produit	39.41	86	1	200	3	69037	-1
+200	vide	mon compte, connecté	32.67	65	1	200	0	68560	-1
+200	vide	administration : liste des produits	83.44	160	1	200	21	429571	-1
+200	vide	administration : modifier un article	113.10	153	1	200	1	997439	-1
+200	vide	article	28.94	61	1	200	0	53759	-1
+200	vide	boutique	50.11	98	1	200	16	87707	-1
+200	vide	boutique filtrée	49.49	94	1	200	15	84585	-1
+200	vide	fiche produit	42.37	92	1	200	3	69549	-1
+200	vide	mon compte, connecté	31.71	65	1	200	0	68560	-1
+200	vide	administration : liste des produits	85.72	160	1	200	21	429571	-1
+200	vide	administration : modifier un article	111.59	147	1	200	1	997435	-1
+200	vide	article	28.75	61	1	200	0	53759	-1
+200	vide	boutique	49.65	98	1	200	16	87707	-1
+200	vide	boutique filtrée	47.31	94	1	200	15	84585	-1
+200	vide	fiche produit	37.89	82	1	200	3	69026	-1
+200	vide	mon compte, connecté	33.22	65	1	200	0	68560	-1
+200	vide	administration : liste des produits	82.88	160	1	200	21	429571	-1
+200	vide	administration : modifier un article	113.70	147	1	200	1	997435	-1
+200	debit-sans	boutique	137.25	0	53.0
+200	debit-avec	boutique	128.47	0	71.0
+200	debit-avec	boutique	129.49	0	71.7
+200	debit-sans	boutique	138.21	0	69.3
+200	debit-sans	fiche produit	152.21	0	63.0
+200	debit-avec	fiche produit	149.47	0	61.9
+200	debit-avec	fiche produit	148.72	0	62.8
+200	debit-sans	fiche produit	154.50	0	61.6
+200	debit-sans	administration : liste des produits	70.64	0	107.9
+200	debit-avec	administration : liste des produits	67.89	0	111.4
+200	debit-avec	administration : liste des produits	68.10	0	111.3
+200	debit-sans	administration : liste des produits	69.71	0	109.2
+10000	sans	article	23.99	59	0	200	0	53601	0
+10000	avec	article	21.18	12	1	200	0	53761	77
+10000	sans	boutique	39.93	76	0	200	16	87134	0
+10000	avec	boutique	35.20	13	1	200	16	87294	164
+10000	avec	boutique filtrée	31.07	13	1	200	16	89172	165
+10000	sans	boutique filtrée	32.65	77	0	200	16	89012	0
+10000	avec	fiche produit	31.37	22	1	200	3	69294	269
+10000	sans	fiche produit	30.55	84	0	200	3	68987	0
+10000	avec	panier	34.53	13	1	200	0	282328	154
+10000	sans	panier	33.25	85	0	200	0	282168	0
+10000	sans	mon compte, connecté	22.43	67	0	200	0	68080	0
+10000	avec	mon compte, connecté	23.51	14	1	200	0	68563	86
+10000	avec	administration : liste des produits	57.29	29	1	200	21	429588	203
+10000	sans	administration : liste des produits	58.85	145	0	200	21	429266	0
+10000	sans	administration : modifier un article	95.29	156	0	200	1	997120	0
+10000	avec	administration : modifier un article	91.73	24	1	200	1	997442	117
+10000	avec	article	21.27	12	1	200	0	53761	77
+10000	sans	article	21.70	59	0	200	0	53601	0
+10000	avec	boutique	35.50	13	1	200	16	87294	164
+10000	sans	boutique	42.00	76	0	200	16	87134	0
+10000	sans	boutique filtrée	33.90	77	0	200	16	89012	0
+10000	avec	boutique filtrée	32.25	13	1	200	16	89172	165
+10000	sans	fiche produit	31.32	94	0	200	3	69390	0
+10000	avec	fiche produit	27.47	17	1	200	3	68885	201
+10000	sans	panier	32.68	85	0	200	0	282168	0
+10000	avec	panier	32.18	13	1	200	0	282328	154
+10000	avec	mon compte, connecté	22.89	14	1	200	0	68563	86
+10000	sans	mon compte, connecté	22.81	67	0	200	0	68080	0
+10000	avec	administration : liste des produits	56.70	29	1	200	21	429588	203
+10000	sans	administration : liste des produits	58.47	145	0	200	21	429266	0
+10000	sans	administration : modifier un article	95.47	150	0	200	1	997120	0
+10000	avec	administration : modifier un article	92.81	24	1	200	1	997442	117
+10000	sans	article	23.02	59	0	200	0	53601	0
+10000	avec	article	22.81	12	1	200	0	53761	77
+10000	avec	boutique	36.22	13	1	200	16	87294	164
+10000	sans	boutique	39.35	76	0	200	16	87134	0
+10000	avec	boutique filtrée	31.66	13	1	200	16	89172	165
+10000	sans	boutique filtrée	32.31	77	0	200	16	89012	0
+10000	sans	fiche produit	28.33	84	0	200	3	68849	0
+10000	avec	fiche produit	27.58	17	1	200	3	69037	228
+10000	avec	panier	32.28	13	1	200	0	282328	154
+10000	sans	panier	32.36	85	0	200	0	282168	0
+10000	sans	mon compte, connecté	22.15	67	0	200	0	68080	0
+10000	avec	mon compte, connecté	23.32	14	1	200	0	68563	86
+10000	sans	administration : liste des produits	58.36	145	0	200	21	429266	0
+10000	avec	administration : liste des produits	55.98	29	1	200	21	429588	203
+10000	avec	administration : modifier un article	95.21	28	1	200	1	997442	126
+10000	sans	administration : modifier un article	98.85	150	0	200	1	997120	0
+10000	avec	article	22.78	16	1	200	0	53761	81
+10000	sans	article	21.81	59	0	200	0	53601	0
+10000	avec	boutique	39.82	15	1	200	16	87294	165
+10000	sans	boutique	39.29	76	0	200	16	87134	0
+10000	sans	boutique filtrée	31.13	77	0	200	16	89012	0
+10000	avec	boutique filtrée	32.24	15	1	200	16	89172	166
+10000	sans	fiche produit	30.54	94	0	200	3	69129	0
+10000	avec	fiche produit	31.65	25	1	200	3	69294	272
+10000	sans	panier	31.90	85	0	200	0	282168	0
+10000	avec	panier	33.37	16	1	200	0	282328	157
+10000	avec	mon compte, connecté	23.36	16	1	200	0	68563	88
+10000	sans	mon compte, connecté	22.91	67	0	200	0	68080	0
+10000	sans	administration : liste des produits	60.32	145	0	200	21	429266	0
+10000	avec	administration : liste des produits	62.18	31	1	200	21	429588	204
+10000	sans	administration : modifier un article	98.70	156	0	200	1	997120	0
+10000	avec	administration : modifier un article	94.20	34	1	200	1	997442	127
+10000	avec	article	21.71	12	1	200	0	53761	77
+10000	sans	article	21.33	59	0	200	0	53601	0
+10000	sans	boutique	38.41	76	0	200	16	87134	0
+10000	avec	boutique	34.81	13	1	200	16	87294	164
+10000	sans	boutique filtrée	31.47	77	0	200	16	89012	0
+10000	avec	boutique filtrée	31.08	13	1	200	16	89172	165
+10000	sans	fiche produit	28.50	83	0	200	3	68881	0
+10000	avec	fiche produit	27.65	14	1	200	3	69555	193
+10000	sans	panier	32.62	85	0	200	0	282168	0
+10000	avec	panier	35.05	13	1	200	0	282328	154
+10000	sans	mon compte, connecté	24.33	67	0	200	0	68080	0
+10000	avec	mon compte, connecté	24.38	14	1	200	0	68563	86
+10000	sans	administration : liste des produits	59.32	145	0	200	21	429266	0
+10000	avec	administration : liste des produits	56.99	29	1	200	21	429588	203
+10000	avec	administration : modifier un article	92.78	24	1	200	1	997442	117
+10000	sans	administration : modifier un article	94.07	150	0	200	1	997120	0
+10000	sans	article	21.34	59	0	200	0	53601	0
+10000	avec	article	21.71	12	1	200	0	53761	77
+10000	sans	boutique	40.33	76	0	200	16	87134	0
+10000	avec	boutique	36.15	13	1	200	16	87294	164
+10000	avec	boutique filtrée	30.67	13	1	200	16	89172	165
+10000	sans	boutique filtrée	32.10	77	0	200	16	89012	0
+10000	sans	fiche produit	31.02	83	0	200	3	68734	0
+10000	avec	fiche produit	29.52	14	1	200	3	68891	188
+10000	sans	panier	35.20	85	0	200	0	282168	0
+10000	avec	panier	32.59	13	1	200	0	282328	154
+10000	avec	mon compte, connecté	22.77	14	1	200	0	68563	86
+10000	sans	mon compte, connecté	23.07	67	0	200	0	68080	0
+10000	sans	administration : liste des produits	60.40	145	0	200	21	429266	0
+10000	avec	administration : liste des produits	55.27	29	1	200	21	429588	203
+10000	sans	administration : modifier un article	95.51	156	0	200	1	997120	0
+10000	avec	administration : modifier un article	91.26	24	1	200	1	997442	117
+10000	avec	article	22.17	12	1	200	0	53761	77
+10000	sans	article	21.60	59	0	200	0	53601	0
+10000	sans	boutique	39.27	76	0	200	16	87134	0
+10000	avec	boutique	36.71	13	1	200	16	87294	164
+10000	sans	boutique filtrée	34.29	77	0	200	16	89012	0
+10000	avec	boutique filtrée	33.22	13	1	200	16	89172	165
+10000	avec	fiche produit	26.82	14	1	200	3	69033	188
+10000	sans	fiche produit	29.44	83	0	200	3	68734	0
+10000	sans	panier	34.80	85	0	200	0	282168	0
+10000	avec	panier	33.34	13	1	200	0	282328	154
+10000	sans	mon compte, connecté	22.99	67	0	200	0	68080	0
+10000	avec	mon compte, connecté	23.18	14	1	200	0	68563	86
+10000	avec	administration : liste des produits	55.02	29	1	200	21	429588	203
+10000	sans	administration : liste des produits	57.85	145	0	200	21	429266	0
+10000	avec	administration : modifier un article	96.07	28	1	200	1	997442	126
+10000	sans	administration : modifier un article	99.54	150	0	200	1	997120	0
+10000	avec	article	25.84	16	1	200	0	53761	81
+10000	sans	article	23.15	59	0	200	0	53601	0
+10000	avec	boutique	40.62	15	1	200	16	87294	165
+10000	sans	boutique	39.81	76	0	200	16	87134	0
+10000	avec	boutique filtrée	32.80	15	1	200	16	89172	166
+10000	sans	boutique filtrée	34.07	77	0	200	16	89012	0
+10000	avec	fiche produit	34.46	17	1	200	3	69294	195
+10000	sans	fiche produit	31.82	80	0	200	3	69124	0
+10000	sans	panier	34.68	85	0	200	0	282168	0
+10000	avec	panier	33.30	16	1	200	0	282328	157
+10000	sans	mon compte, connecté	27.34	67	0	200	0	68080	0
+10000	avec	mon compte, connecté	24.23	16	1	200	0	68563	88
+10000	avec	administration : liste des produits	57.72	31	1	200	21	429588	204
+10000	sans	administration : liste des produits	73.88	145	0	200	21	429266	0
+10000	sans	administration : modifier un article	101.28	150	0	200	1	997120	0
+10000	avec	administration : modifier un article	96.84	31	1	200	1	997442	127
+10000	avec	article	21.19	12	1	200	0	53761	77
+10000	sans	article	21.56	59	0	200	0	53601	0
+10000	sans	boutique	40.56	76	0	200	16	87134	0
+10000	avec	boutique	36.47	13	1	200	16	87294	164
+10000	avec	boutique filtrée	30.80	13	1	200	16	89172	165
+10000	sans	boutique filtrée	31.28	77	0	200	16	89012	0
+10000	avec	fiche produit	27.60	14	1	200	3	69141	179
+10000	sans	fiche produit	38.65	84	0	200	3	69134	0
+10000	sans	panier	32.81	85	0	200	0	282168	0
+10000	avec	panier	35.18	13	1	200	0	282328	154
+10000	avec	mon compte, connecté	24.82	14	1	200	0	68563	86
+10000	sans	mon compte, connecté	24.46	67	0	200	0	68080	0
+10000	sans	administration : liste des produits	58.01	145	0	200	21	429266	0
+10000	avec	administration : liste des produits	55.73	29	1	200	21	429588	203
+10000	sans	administration : modifier un article	98.90	156	0	200	1	997120	0
+10000	avec	administration : modifier un article	93.92	24	1	200	1	997442	117
+10000	sans	article	21.49	59	0	200	0	53601	0
+10000	avec	article	22.79	12	1	200	0	53761	77
+10000	sans	boutique	39.40	76	0	200	16	87134	0
+10000	avec	boutique	34.77	13	1	200	16	87294	164
+10000	sans	boutique filtrée	32.47	77	0	200	16	89012	0
+10000	avec	boutique filtrée	33.43	13	1	200	16	89172	165
+10000	avec	fiche produit	31.92	22	1	200	3	69147	259
+10000	sans	fiche produit	29.45	80	0	200	3	69123	0
+10000	sans	panier	31.91	85	0	200	0	282168	0
+10000	avec	panier	32.88	13	1	200	0	282328	154
+10000	avec	mon compte, connecté	23.07	14	1	200	0	68563	86
+10000	sans	mon compte, connecté	23.14	67	0	200	0	68080	0
+10000	avec	administration : liste des produits	56.14	29	1	200	21	429588	203
+10000	sans	administration : liste des produits	59.19	145	0	200	21	429266	0
+10000	sans	administration : modifier un article	96.17	156	0	200	1	997120	0
+10000	avec	administration : modifier un article	93.76	24	1	200	1	997442	117
+10000	avec	article	22.98	12	1	200	0	53761	77
+10000	sans	article	23.39	59	0	200	0	53601	0
+10000	avec	boutique	37.07	13	1	200	16	87294	164
+10000	sans	boutique	39.83	76	0	200	16	87134	0
+10000	avec	boutique filtrée	31.93	13	1	200	16	89172	165
+10000	sans	boutique filtrée	31.70	77	0	200	16	89012	0
+10000	avec	fiche produit	27.58	17	1	200	3	68898	203
+10000	sans	fiche produit	28.66	84	0	200	3	69135	0
+10000	sans	panier	31.68	85	0	200	0	282168	0
+10000	avec	panier	32.54	13	1	200	0	282328	154
+10000	sans	mon compte, connecté	22.61	67	0	200	0	68080	0
+10000	avec	mon compte, connecté	23.10	14	1	200	0	68563	86
+10000	avec	administration : liste des produits	55.66	29	1	200	21	429588	203
+10000	sans	administration : liste des produits	58.27	145	0	200	21	429266	0
+10000	avec	administration : modifier un article	94.82	24	1	200	1	997442	117
+10000	sans	administration : modifier un article	97.25	150	0	200	1	997120	0
+10000	sans	article	21.85	59	0	200	0	53601	0
+10000	avec	article	21.36	12	1	200	0	53761	77
+10000	sans	boutique	40.69	76	0	200	16	87134	0
+10000	avec	boutique	36.31	13	1	200	16	87294	164
+10000	sans	boutique filtrée	31.94	77	0	200	16	89012	0
+10000	avec	boutique filtrée	31.37	13	1	200	16	89172	165
+10000	avec	fiche produit	26.39	14	1	200	3	69027	174
+10000	sans	fiche produit	29.36	84	0	200	3	69129	0
+10000	avec	panier	33.42	13	1	200	0	282328	154
+10000	sans	panier	33.27	85	0	200	0	282168	0
+10000	avec	mon compte, connecté	24.39	14	1	200	0	68563	86
+10000	sans	mon compte, connecté	23.22	67	0	200	0	68080	0
+10000	sans	administration : liste des produits	59.31	145	0	200	21	429266	0
+10000	avec	administration : liste des produits	56.95	29	1	200	21	429588	203
+10000	avec	administration : modifier un article	94.12	28	1	200	1	997442	126
+10000	sans	administration : modifier un article	99.59	150	0	200	1	997120	0
+10000	avec	article	22.34	16	1	200	0	53761	81
+10000	sans	article	22.23	59	0	200	0	53601	0
+10000	sans	boutique	39.27	76	0	200	16	87134	0
+10000	avec	boutique	40.95	15	1	200	16	87294	165
+10000	sans	boutique filtrée	31.70	77	0	200	16	89012	0
+10000	avec	boutique filtrée	32.13	15	1	200	16	89172	166
+10000	avec	fiche produit	28.46	17	1	200	3	69028	191
+10000	sans	fiche produit	48.82	83	0	200	3	68731	0
+10000	avec	panier	33.16	16	1	200	0	282328	157
+10000	sans	panier	32.49	85	0	200	0	282168	0
+10000	avec	mon compte, connecté	23.83	16	1	200	0	68563	88
+10000	sans	mon compte, connecté	22.64	67	0	200	0	68080	0
+10000	sans	administration : liste des produits	58.63	145	0	200	21	429266	0
+10000	avec	administration : liste des produits	61.64	31	1	200	21	429588	204
+10000	avec	administration : modifier un article	96.94	38	1	200	1	997442	136
+10000	sans	administration : modifier un article	95.32	150	0	200	1	997120	0
+10000	sans	article	21.71	59	0	200	0	53601	0
+10000	avec	article	22.58	16	1	200	0	53761	81
+10000	avec	boutique	40.03	15	1	200	16	87294	165
+10000	sans	boutique	40.41	76	0	200	16	87134	0
+10000	sans	boutique filtrée	31.92	77	0	200	16	89012	0
+10000	avec	boutique filtrée	33.14	15	1	200	16	89172	166
+10000	sans	fiche produit	29.16	85	0	200	3	69391	0
+10000	avec	fiche produit	28.95	17	1	200	3	69022	176
+10000	avec	panier	32.32	16	1	200	0	282328	157
+10000	sans	panier	33.09	85	0	200	0	282168	0
+10000	avec	mon compte, connecté	24.64	16	1	200	0	68563	88
+10000	sans	mon compte, connecté	24.16	67	0	200	0	68080	0
+10000	avec	administration : liste des produits	59.81	31	1	200	21	429588	204
+10000	sans	administration : liste des produits	57.59	145	0	200	21	429266	0
+10000	avec	administration : modifier un article	94.79	31	1	200	1	997442	127
+10000	sans	administration : modifier un article	95.69	150	0	200	1	997120	0
+10000	sans	article	21.52	59	0	200	0	53601	0
+10000	avec	article	21.84	12	1	200	0	53761	77
+10000	sans	boutique	39.26	76	0	200	16	87134	0
+10000	avec	boutique	35.18	13	1	200	16	87294	164
+10000	sans	boutique filtrée	32.52	77	0	200	16	89012	0
+10000	avec	boutique filtrée	33.59	13	1	200	16	89172	165
+10000	avec	fiche produit	28.03	14	1	200	3	68891	189
+10000	sans	fiche produit	30.42	83	0	200	3	68881	0
+10000	avec	panier	33.79	13	1	200	0	282328	154
+10000	sans	panier	34.81	85	0	200	0	282168	0
+10000	sans	mon compte, connecté	23.45	67	0	200	0	68080	0
+10000	avec	mon compte, connecté	23.48	14	1	200	0	68563	86
+10000	sans	administration : liste des produits	60.15	145	0	200	21	429266	0
+10000	avec	administration : liste des produits	56.79	29	1	200	21	429588	203
+10000	avec	administration : modifier un article	104.15	28	1	200	1	997442	126
+10000	sans	administration : modifier un article	104.05	150	0	200	1	997120	0
+10000	sans	article	23.31	59	0	200	0	53601	0
+10000	avec	article	24.58	16	1	200	0	53761	81
+10000	avec	boutique	45.04	15	1	200	16	87294	165
+10000	sans	boutique	44.08	76	0	200	16	87134	0
+10000	avec	boutique filtrée	34.64	15	1	200	16	89172	166
+10000	sans	boutique filtrée	33.10	77	0	200	16	89012	0
+10000	avec	fiche produit	31.75	17	1	200	3	69546	195
+10000	sans	fiche produit	30.82	84	0	200	3	69133	0
+10000	sans	panier	33.61	85	0	200	0	282168	0
+10000	avec	panier	34.11	16	1	200	0	282328	157
+10000	sans	mon compte, connecté	23.83	67	0	200	0	68080	0
+10000	avec	mon compte, connecté	26.67	16	1	200	0	68563	88
+10000	sans	administration : liste des produits	61.09	145	0	200	21	429266	0
+10000	avec	administration : liste des produits	58.74	31	1	200	21	429588	204
+10000	sans	administration : modifier un article	99.17	156	0	200	1	997120	0
+10000	avec	administration : modifier un article	99.59	34	1	200	1	997442	127
+10000	sans	article	23.32	59	0	200	0	53601	0
+10000	avec	article	21.61	12	1	200	0	53761	77
+10000	avec	boutique	46.80	13	1	200	16	87294	164
+10000	sans	boutique	42.49	76	0	200	16	87134	0
+10000	avec	boutique filtrée	32.03	13	1	200	16	89172	165
+10000	sans	boutique filtrée	35.06	77	0	200	16	89012	0
+10000	sans	fiche produit	29.02	84	0	200	3	69130	0
+10000	avec	fiche produit	26.80	14	1	200	3	69038	188
+10000	avec	panier	32.15	13	1	200	0	282328	154
+10000	sans	panier	32.98	85	0	200	0	282168	0
+10000	avec	mon compte, connecté	24.12	14	1	200	0	68563	86
+10000	sans	mon compte, connecté	23.55	67	0	200	0	68080	0
+10000	avec	administration : liste des produits	56.13	29	1	200	21	429588	203
+10000	sans	administration : liste des produits	60.62	145	0	200	21	429266	0
+10000	avec	administration : modifier un article	95.28	24	1	200	1	997442	117
+10000	sans	administration : modifier un article	95.75	156	0	200	1	997120	0
+10000	avec	article	23.22	12	1	200	0	53761	77
+10000	sans	article	22.82	59	0	200	0	53601	0
+10000	avec	boutique	35.29	13	1	200	16	87294	164
+10000	sans	boutique	40.44	76	0	200	16	87134	0
+10000	sans	boutique filtrée	31.96	77	0	200	16	89012	0
+10000	avec	boutique filtrée	31.35	13	1	200	16	89172	165
+10000	sans	fiche produit	28.82	80	0	200	3	69127	0
+10000	avec	fiche produit	26.58	14	1	200	3	69032	173
+10000	avec	panier	32.37	13	1	200	0	282328	154
+10000	sans	panier	32.97	85	0	200	0	282168	0
+10000	avec	mon compte, connecté	23.95	14	1	200	0	68563	86
+10000	sans	mon compte, connecté	24.26	67	0	200	0	68080	0
+10000	sans	administration : liste des produits	61.98	145	0	200	21	429266	0
+10000	avec	administration : liste des produits	55.82	29	1	200	21	429588	203
+10000	avec	administration : modifier un article	98.98	24	1	200	1	997442	117
+10000	sans	administration : modifier un article	99.61	150	0	200	1	997120	0
+10000	avec	article	22.15	12	1	200	0	53761	77
+10000	sans	article	22.13	59	0	200	0	53601	0
+10000	sans	boutique	39.82	76	0	200	16	87134	0
+10000	avec	boutique	36.09	13	1	200	16	87294	164
+10000	avec	boutique filtrée	31.06	13	1	200	16	89172	165
+10000	sans	boutique filtrée	33.14	77	0	200	16	89012	0
+10000	sans	fiche produit	30.23	83	0	200	3	68592	0
+10000	avec	fiche produit	30.23	14	1	200	3	69151	195
+10000	sans	panier	35.53	85	0	200	0	282168	0
+10000	avec	panier	33.27	13	1	200	0	282328	154
+10000	avec	mon compte, connecté	22.78	14	1	200	0	68563	86
+10000	sans	mon compte, connecté	23.69	67	0	200	0	68080	0
+10000	avec	administration : liste des produits	56.23	29	1	200	21	429588	203
+10000	sans	administration : liste des produits	59.89	145	0	200	21	429266	0
+10000	avec	administration : modifier un article	96.23	28	1	200	1	997442	126
+10000	sans	administration : modifier un article	98.50	150	0	200	1	997120	0
+10000	sans	article	23.51	59	0	200	0	53601	0
+10000	avec	article	23.69	16	1	200	0	53761	81
+10000	avec	boutique	43.98	15	1	200	16	87294	165
+10000	sans	boutique	40.15	76	0	200	16	87134	0
+10000	sans	boutique filtrée	33.37	77	0	200	16	89012	0
+10000	avec	boutique filtrée	33.19	15	1	200	16	89172	166
+10000	sans	fiche produit	29.68	84	0	200	3	69125	0
+10000	avec	fiche produit	30.12	17	1	200	3	69298	195
+10000	sans	panier	32.44	85	0	200	0	282168	0
+10000	avec	panier	32.60	16	1	200	0	282328	157
+10000	sans	mon compte, connecté	22.89	67	0	200	0	68080	0
+10000	avec	mon compte, connecté	24.57	16	1	200	0	68563	88
+10000	avec	administration : liste des produits	56.54	31	1	200	21	429588	204
+10000	sans	administration : liste des produits	57.52	145	0	200	21	429266	0
+10000	sans	administration : modifier un article	100.55	150	0	200	1	997120	0
+10000	avec	administration : modifier un article	101.09	38	1	200	1	997442	136
+10000	sans	article	22.72	59	0	200	0	53601	0
+10000	avec	article	22.09	16	1	200	0	53761	81
+10000	sans	boutique	39.15	76	0	200	16	87134	0
+10000	avec	boutique	40.92	15	1	200	16	87294	165
+10000	sans	boutique filtrée	32.80	77	0	200	16	89012	0
+10000	avec	boutique filtrée	35.77	15	1	200	16	89172	166
+10000	avec	fiche produit	29.86	17	1	200	3	69037	189
+10000	sans	fiche produit	28.54	75	0	200	3	68861	0
+10000	sans	panier	32.16	85	0	200	0	282168	0
+10000	avec	panier	33.26	16	1	200	0	282328	157
+10000	avec	mon compte, connecté	26.74	16	1	200	0	68563	88
+10000	sans	mon compte, connecté	24.29	67	0	200	0	68080	0
+10000	avec	administration : liste des produits	60.93	31	1	200	21	429588	204
+10000	sans	administration : liste des produits	60.49	145	0	200	21	429266	0
+10000	avec	administration : modifier un article	98.32	31	1	200	1	997442	127
+10000	sans	administration : modifier un article	99.53	150	0	200	1	997120	0
+10000	sans	article	21.59	59	0	200	0	53601	0
+10000	avec	article	22.40	12	1	200	0	53761	77
+10000	avec	boutique	42.68	13	1	200	16	87294	164
+10000	sans	boutique	49.05	76	0	200	16	87134	0
+10000	sans	boutique filtrée	35.79	77	0	200	16	89012	0
+10000	avec	boutique filtrée	36.54	13	1	200	16	89172	165
+10000	avec	fiche produit	35.31	14	1	200	3	69037	189
+10000	sans	fiche produit	40.04	79	0	200	3	68872	0
+10000	avec	panier	37.38	13	1	200	0	282328	154
+10000	sans	panier	39.76	85	0	200	0	282168	0
+10000	sans	mon compte, connecté	30.00	67	0	200	0	68080	0
+10000	avec	mon compte, connecté	27.13	14	1	200	0	68563	86
+10000	avec	administration : liste des produits	57.53	29	1	200	21	429588	203
+10000	sans	administration : liste des produits	62.20	145	0	200	21	429266	0
+10000	avec	administration : modifier un article	94.92	28	1	200	1	997442	126
+10000	sans	administration : modifier un article	97.73	150	0	200	1	997120	0
+10000	sans	article	23.04	59	0	200	0	53601	0
+10000	avec	article	23.58	16	1	200	0	53761	81
+10000	avec	boutique	47.68	15	1	200	16	87294	165
+10000	sans	boutique	43.69	76	0	200	16	87134	0
+10000	sans	boutique filtrée	32.99	77	0	200	16	89012	0
+10000	avec	boutique filtrée	34.06	15	1	200	16	89172	166
+10000	sans	fiche produit	29.15	83	0	200	3	68735	0
+10000	avec	fiche produit	30.18	17	1	200	3	69152	197
+10000	sans	panier	32.55	85	0	200	0	282168	0
+10000	avec	panier	33.15	16	1	200	0	282328	157
+10000	sans	mon compte, connecté	22.79	67	0	200	0	68080	0
+10000	avec	mon compte, connecté	24.24	16	1	200	0	68563	88
+10000	avec	administration : liste des produits	57.87	31	1	200	21	429588	204
+10000	sans	administration : liste des produits	57.62	145	0	200	21	429266	0
+10000	sans	administration : modifier un article	102.24	156	0	200	1	997120	0
+10000	avec	administration : modifier un article	95.50	34	1	200	1	997442	127
+10000	avec	article	21.92	12	1	200	0	53761	77
+10000	sans	article	21.87	59	0	200	0	53601	0
+10000	avec	boutique	35.36	13	1	200	16	87294	164
+10000	sans	boutique	39.48	76	0	200	16	87134	0
+10000	avec	boutique filtrée	31.69	13	1	200	16	89172	165
+10000	sans	boutique filtrée	31.98	77	0	200	16	89012	0
+10000	avec	fiche produit	27.62	14	1	200	3	69293	193
+10000	sans	fiche produit	28.34	80	0	200	3	69119	0
+10000	sans	panier	32.70	85	0	200	0	282168	0
+10000	avec	panier	33.09	13	1	200	0	282328	154
+10000	avec	mon compte, connecté	24.29	14	1	200	0	68563	86
+10000	sans	mon compte, connecté	23.17	67	0	200	0	68080	0
+10000	sans	administration : liste des produits	60.37	145	0	200	21	429266	0
+10000	avec	administration : liste des produits	58.08	29	1	200	21	429588	203
+10000	sans	administration : modifier un article	96.92	150	0	200	1	997120	0
+10000	avec	administration : modifier un article	102.78	24	1	200	1	997442	117
+10000	avec	article	21.69	12	1	200	0	53761	77
+10000	sans	article	21.95	59	0	200	0	53601	0
+10000	avec	boutique	35.65	13	1	200	16	87294	164
+10000	sans	boutique	39.64	76	0	200	16	87134	0
+10000	sans	boutique filtrée	33.02	77	0	200	16	89012	0
+10000	avec	boutique filtrée	31.30	13	1	200	16	89172	165
+10000	sans	fiche produit	31.13	84	0	200	3	68992	0
+10000	avec	fiche produit	28.61	14	1	200	3	69145	177
+10000	sans	panier	34.74	85	0	200	0	282168	0
+10000	avec	panier	33.21	13	1	200	0	282328	154
+10000	sans	mon compte, connecté	23.78	67	0	200	0	68080	0
+10000	avec	mon compte, connecté	23.54	14	1	200	0	68563	86
+10000	sans	administration : liste des produits	57.80	145	0	200	21	429266	0
+10000	avec	administration : liste des produits	55.93	29	1	200	21	429588	203
+10000	avec	administration : modifier un article	93.67	28	1	200	1	997442	126
+10000	sans	administration : modifier un article	95.28	150	0	200	1	997120	0
+10000	sans	article	21.42	59	0	200	0	53601	0
+10000	avec	article	22.05	16	1	200	0	53761	81
+10000	sans	boutique	40.10	76	0	200	16	87134	0
+10000	avec	boutique	43.15	15	1	200	16	87294	165
+10000	sans	boutique filtrée	32.74	77	0	200	16	89012	0
+10000	avec	boutique filtrée	32.44	15	1	200	16	89172	166
+10000	avec	fiche produit	29.86	17	1	200	3	69545	179
+10000	sans	fiche produit	29.36	84	0	200	3	69134	0
+10000	avec	panier	34.10	16	1	200	0	282328	157
+10000	sans	panier	32.97	85	0	200	0	282168	0
+10000	avec	mon compte, connecté	23.59	16	1	200	0	68563	88
+10000	sans	mon compte, connecté	22.85	67	0	200	0	68080	0
+10000	sans	administration : liste des produits	57.53	145	0	200	21	429266	0
+10000	avec	administration : liste des produits	59.29	31	1	200	21	429588	204
+10000	sans	administration : modifier un article	98.19	156	0	200	1	997120	0
+10000	avec	administration : modifier un article	98.96	34	1	200	1	997442	127
+10000	sans	article	22.40	59	0	200	0	53601	0
+10000	avec	article	21.54	12	1	200	0	53761	77
+10000	avec	boutique	34.37	13	1	200	16	87294	164
+10000	sans	boutique	39.83	76	0	200	16	87134	0
+10000	avec	boutique filtrée	31.17	13	1	200	16	89172	165
+10000	sans	boutique filtrée	32.72	77	0	200	16	89012	0
+10000	sans	fiche produit	28.64	83	0	200	3	68734	0
+10000	avec	fiche produit	26.29	14	1	200	3	69032	173
+10000	avec	panier	32.30	13	1	200	0	282328	154
+10000	sans	panier	32.47	85	0	200	0	282168	0
+10000	avec	mon compte, connecté	23.57	14	1	200	0	68563	86
+10000	sans	mon compte, connecté	22.93	67	0	200	0	68080	0
+10000	avec	administration : liste des produits	56.61	29	1	200	21	429588	203
+10000	sans	administration : liste des produits	60.84	145	0	200	21	429266	0
+10000	avec	administration : modifier un article	95.43	24	1	200	1	997442	117
+10000	sans	administration : modifier un article	96.58	150	0	200	1	997120	0
+10000	avec	article	21.67	12	1	200	0	53761	77
+10000	sans	article	21.68	59	0	200	0	53601	0
+10000	avec	boutique	35.00	13	1	200	16	87294	164
+10000	sans	boutique	39.41	76	0	200	16	87134	0
+10000	sans	boutique filtrée	31.86	77	0	200	16	89012	0
+10000	avec	boutique filtrée	31.40	13	1	200	16	89172	165
+10000	sans	fiche produit	35.41	83	0	200	3	68878	0
+10000	avec	fiche produit	26.51	14	1	200	3	69038	188
+10000	avec	panier	32.44	13	1	200	0	282328	154
+10000	sans	panier	34.39	85	0	200	0	282168	0
+10000	sans	mon compte, connecté	24.36	67	0	200	0	68080	0
+10000	avec	mon compte, connecté	34.69	14	1	200	0	68563	86
+10000	avec	administration : liste des produits	55.22	29	1	200	21	429588	203
+10000	sans	administration : liste des produits	58.83	145	0	200	21	429266	0
+10000	sans	administration : modifier un article	97.92	156	0	200	1	997120	0
+10000	avec	administration : modifier un article	91.42	24	1	200	1	997442	117
+10000	avec	article	21.36	12	1	200	0	53761	77
+10000	sans	article	21.75	59	0	200	0	53601	0
+10000	avec	boutique	34.72	13	1	200	16	87294	164
+10000	sans	boutique	39.55	76	0	200	16	87134	0
+10000	avec	boutique filtrée	32.56	13	1	200	16	89172	165
+10000	sans	boutique filtrée	34.86	77	0	200	16	89012	0
+10000	sans	fiche produit	29.56	80	0	200	3	68986	0
+10000	avec	fiche produit	27.34	14	1	200	3	69807	194
+10000	avec	panier	31.44	13	1	200	0	282328	154
+10000	sans	panier	32.72	85	0	200	0	282168	0
+10000	sans	mon compte, connecté	21.97	67	0	200	0	68080	0
+10000	avec	mon compte, connecté	23.97	14	1	200	0	68563	86
+10000	avec	administration : liste des produits	55.53	29	1	200	21	429588	203
+10000	sans	administration : liste des produits	59.67	145	0	200	21	429266	0
+10000	sans	administration : modifier un article	95.16	156	0	200	1	997120	0
+10000	avec	administration : modifier un article	93.02	24	1	200	1	997442	117
+10000	avec	article	21.45	12	1	200	0	53761	77
+10000	sans	article	22.71	59	0	200	0	53601	0
+10000	avec	boutique	36.78	13	1	200	16	87294	164
+10000	sans	boutique	40.90	76	0	200	16	87134	0
+10000	avec	boutique filtrée	31.45	13	1	200	16	89172	165
+10000	sans	boutique filtrée	31.65	77	0	200	16	89012	0
+10000	avec	fiche produit	26.39	14	1	200	3	69289	191
+10000	sans	fiche produit	28.85	84	0	200	3	69129	0
+10000	sans	panier	31.81	85	0	200	0	282168	0
+10000	avec	panier	32.65	13	1	200	0	282328	154
+10000	avec	mon compte, connecté	22.88	14	1	200	0	68563	86
+10000	sans	mon compte, connecté	22.92	67	0	200	0	68080	0
+10000	sans	administration : liste des produits	57.93	145	0	200	21	429266	0
+10000	avec	administration : liste des produits	63.70	29	1	200	21	429588	203
+10000	avec	administration : modifier un article	98.36	24	1	200	1	997442	117
+10000	sans	administration : modifier un article	97.64	150	0	200	1	997120	0
+10000	vide	article	29.57	61	1	200	0	53759	-1
+10000	vide	boutique	79.83	76	1	200	16	87294	-1
+10000	vide	boutique filtrée	56.46	77	1	200	16	89172	-1
+10000	vide	fiche produit	40.06	82	1	200	3	68884	-1
+10000	vide	mon compte, connecté	37.67	65	1	200	0	68560	-1
+10000	vide	administration : liste des produits	101.50	160	1	200	21	429589	-1
+10000	vide	administration : modifier un article	121.00	153	1	200	1	997443	-1
+10000	vide	article	29.29	61	1	200	0	53759	-1
+10000	vide	boutique	68.98	76	1	200	16	87294	-1
+10000	vide	boutique filtrée	62.99	77	1	200	16	89172	-1
+10000	vide	fiche produit	45.71	96	1	200	3	69542	-1
+10000	vide	mon compte, connecté	31.23	65	1	200	0	68560	-1
+10000	vide	administration : liste des produits	87.24	160	1	200	21	429589	-1
+10000	vide	administration : modifier un article	109.78	147	1	200	1	997439	-1
+10000	vide	article	30.00	61	1	200	0	53759	-1
+10000	vide	boutique	72.45	76	1	200	16	87294	-1
+10000	vide	boutique filtrée	54.87	77	1	200	16	89172	-1
+10000	vide	fiche produit	43.18	86	1	200	3	69033	-1
+10000	vide	mon compte, connecté	31.16	65	1	200	0	68560	-1
+10000	vide	administration : liste des produits	84.94	160	1	200	21	429589	-1
+10000	vide	administration : modifier un article	115.18	153	1	200	1	997443	-1
+10000	vide	article	28.64	61	1	200	0	53759	-1
+10000	vide	boutique	72.37	76	1	200	16	87294	-1
+10000	vide	boutique filtrée	63.32	77	1	200	16	89172	-1
+10000	vide	fiche produit	44.63	86	1	200	3	69028	-1
+10000	vide	mon compte, connecté	32.56	65	1	200	0	68560	-1
+10000	vide	administration : liste des produits	100.28	160	1	200	21	429589	-1
+10000	vide	administration : modifier un article	120.11	147	1	200	1	997439	-1
+10000	vide	article	28.81	61	1	200	0	53759	-1
+10000	vide	boutique	71.38	76	1	200	16	87294	-1
+10000	vide	boutique filtrée	56.70	77	1	200	16	89172	-1
+10000	vide	fiche produit	55.28	86	1	200	3	69033	-1
+10000	vide	mon compte, connecté	31.05	65	1	200	0	68560	-1
+10000	vide	administration : liste des produits	87.26	160	1	200	21	429589	-1
+10000	vide	administration : modifier un article	119.03	153	1	200	1	997443	-1
+10000	vide	article	29.10	61	1	200	0	53759	-1
+10000	vide	boutique	69.39	76	1	200	16	87294	-1
+10000	vide	boutique filtrée	55.16	77	1	200	16	89172	-1
+10000	vide	fiche produit	44.37	91	1	200	3	69294	-1
+10000	vide	mon compte, connecté	40.79	65	1	200	0	68560	-1
+10000	vide	administration : liste des produits	110.79	160	1	200	21	429589	-1
+10000	vide	administration : modifier un article	114.78	147	1	200	1	997439	-1
+10000	vide	article	29.38	61	1	200	0	53759	-1
+10000	vide	boutique	69.27	76	1	200	16	87294	-1
+10000	vide	boutique filtrée	55.36	77	1	200	16	89172	-1
+10000	vide	fiche produit	42.98	86	1	200	3	69032	-1
+10000	vide	mon compte, connecté	31.91	65	1	200	0	68560	-1
+10000	vide	administration : liste des produits	84.51	160	1	200	21	429589	-1
+10000	vide	administration : modifier un article	127.17	159	1	200	1	997443	-1
+10000	vide	article	31.40	61	1	200	0	53759	-1
+10000	vide	boutique	69.84	76	1	200	16	87294	-1
+10000	vide	boutique filtrée	55.65	77	1	200	16	89172	-1
+10000	vide	fiche produit	41.88	86	1	200	3	69037	-1
+10000	vide	mon compte, connecté	31.45	65	1	200	0	68560	-1
+10000	vide	administration : liste des produits	86.29	160	1	200	21	429589	-1
+10000	vide	administration : modifier un article	117.15	147	1	200	1	997439	-1
+10000	vide	article	29.79	61	1	200	0	53759	-1
+10000	vide	boutique	72.63	76	1	200	16	87294	-1
+10000	vide	boutique filtrée	54.69	77	1	200	16	89172	-1
+10000	vide	fiche produit	46.05	96	1	200	3	69554	-1
+10000	vide	mon compte, connecté	31.05	65	1	200	0	68560	-1
+10000	vide	administration : liste des produits	85.77	160	1	200	21	429589	-1
+10000	vide	administration : modifier un article	114.53	147	1	200	1	997439	-1
+10000	vide	article	28.37	61	1	200	0	53759	-1
+10000	vide	boutique	78.05	76	1	200	16	87294	-1
+10000	vide	boutique filtrée	53.10	77	1	200	16	89172	-1
+10000	vide	fiche produit	44.69	90	1	200	3	69293	-1
+10000	vide	mon compte, connecté	34.25	65	1	200	0	68560	-1
+10000	vide	administration : liste des produits	95.44	160	1	200	21	429589	-1
+10000	vide	administration : modifier un article	118.28	153	1	200	1	997443	-1
+10000	debit-sans	boutique	39.62	0	199.8
+10000	debit-avec	boutique	67.18	0	104.2
+10000	debit-avec	boutique	67.47	0	104.9
+10000	debit-sans	boutique	40.82	0	197.5
+10000	debit-sans	fiche produit	137.84	0	62.2
+10000	debit-avec	fiche produit	149.50	0	61.5
+10000	debit-avec	fiche produit	148.53	0	62.8
+10000	debit-sans	fiche produit	136.93	0	63.7
+10000	debit-sans	administration : liste des produits	69.83	0	108.4
+10000	debit-avec	administration : liste des produits	67.69	0	110.7
+10000	debit-avec	administration : liste des produits	68.06	0	110.7
+10000	debit-sans	administration : liste des produits	70.45	0	109.1
+10000-distante	sans	article	133.37	59	0	200	0	53601	0
+10000-distante	avec	article	62.18	16	1	200	0	53761	81
+10000-distante	avec	boutique	81.44	15	1	200	16	87294	165
+10000-distante	sans	boutique	195.48	76	0	200	16	87134	0
+10000-distante	avec	boutique filtrée	78.52	15	1	200	16	89172	166
+10000-distante	sans	boutique filtrée	184.25	77	0	200	16	89012	0
+10000-distante	sans	fiche produit	207.39	83	0	200	3	68878	0
+10000-distante	avec	fiche produit	105.07	25	1	200	3	69289	262
+10000-distante	avec	panier	77.04	16	1	200	0	282328	156
+10000-distante	sans	panier	200.14	85	0	200	0	282168	0
+10000-distante	sans	mon compte, connecté	166.78	67	0	200	0	68080	0
+10000-distante	avec	mon compte, connecté	79.86	16	1	200	0	68563	88
+10000-distante	sans	administration : liste des produits	354.10	145	0	200	21	429266	0
+10000-distante	avec	administration : liste des produits	139.60	31	1	200	21	429588	204
+10000-distante	avec	administration : modifier un article	174.00	38	1	200	1	997442	136
+10000-distante	sans	administration : modifier un article	409.31	156	0	200	1	997120	0
+10000-distante	avec	article	63.19	16	1	200	0	53761	81
+10000-distante	sans	article	140.31	59	0	200	0	53601	0
+10000-distante	sans	boutique	200.70	76	0	200	16	87134	0
+10000-distante	avec	boutique	88.23	15	1	200	16	87294	165
+10000-distante	avec	boutique filtrée	72.41	15	1	200	16	89172	166
+10000-distante	sans	boutique filtrée	183.51	77	0	200	16	89012	0
+10000-distante	sans	fiche produit	189.84	80	0	200	3	69124	0
+10000-distante	avec	fiche produit	93.87	20	1	200	3	68895	219
+10000-distante	sans	panier	211.14	85	0	200	0	282168	0
+10000-distante	avec	panier	72.73	16	1	200	0	282328	156
+10000-distante	sans	mon compte, connecté	158.17	67	0	200	0	68080	0
+10000-distante	avec	mon compte, connecté	71.16	16	1	200	0	68563	88
+10000-distante	sans	administration : liste des produits	346.14	145	0	200	21	429266	0
+10000-distante	avec	administration : liste des produits	147.20	31	1	200	21	429588	204
+10000-distante	sans	administration : modifier un article	380.84	156	0	200	1	997120	0
+10000-distante	avec	administration : modifier un article	168.66	34	1	200	1	997442	127
+10000-distante	avec	article	51.87	12	1	200	0	53761	77
+10000-distante	sans	article	127.97	59	0	200	0	53601	0
+10000-distante	avec	boutique	68.13	13	1	200	16	87294	164
+10000-distante	sans	boutique	192.56	76	0	200	16	87134	0
+10000-distante	avec	boutique filtrée	76.16	13	1	200	16	89172	165
+10000-distante	sans	boutique filtrée	189.58	77	0	200	16	89012	0
+10000-distante	sans	fiche produit	191.53	84	0	200	3	69138	0
+10000-distante	avec	fiche produit	84.86	17	1	200	3	69288	191
+10000-distante	avec	panier	75.29	13	1	200	0	282328	153
+10000-distante	sans	panier	200.27	85	0	200	0	282168	0
+10000-distante	sans	mon compte, connecté	156.54	67	0	200	0	68080	0
+10000-distante	avec	mon compte, connecté	72.49	14	1	200	0	68563	86
+10000-distante	sans	administration : liste des produits	356.05	145	0	200	21	429266	0
+10000-distante	avec	administration : liste des produits	128.03	29	1	200	21	429588	203
+10000-distante	sans	administration : modifier un article	420.09	156	0	200	1	997120	0
+10000-distante	avec	administration : modifier un article	152.16	24	1	200	1	997442	117
+10000-distante	avec	article	53.25	12	1	200	0	53761	77
+10000-distante	sans	article	139.69	59	0	200	0	53601	0
+10000-distante	avec	boutique	77.99	13	1	200	16	87294	164
+10000-distante	sans	boutique	195.42	76	0	200	16	87134	0
+10000-distante	sans	boutique filtrée	188.94	77	0	200	16	89012	0
+10000-distante	avec	boutique filtrée	78.68	13	1	200	16	89172	165
+10000-distante	sans	fiche produit	193.23	83	0	200	3	68873	0
+10000-distante	avec	fiche produit	76.66	14	1	200	3	69033	188
+10000-distante	sans	panier	204.22	85	0	200	0	282168	0
+10000-distante	avec	panier	78.82	13	1	200	0	282328	153
+10000-distante	avec	mon compte, connecté	61.34	14	1	200	0	68563	86
+10000-distante	sans	mon compte, connecté	160.00	67	0	200	0	68080	0
+10000-distante	avec	administration : liste des produits	136.22	29	1	200	21	429588	203
+10000-distante	sans	administration : liste des produits	344.88	145	0	200	21	429266	0
+10000-distante	avec	administration : modifier un article	167.07	28	1	200	1	997442	126
+10000-distante	sans	administration : modifier un article	373.27	150	0	200	1	997120	0
+10000-distante	avec	article	60.96	16	1	200	0	53761	81
+10000-distante	sans	article	134.35	59	0	200	0	53601	0
+10000-distante	avec	boutique	88.42	15	1	200	16	87294	165
+10000-distante	sans	boutique	193.21	76	0	200	16	87134	0
+10000-distante	avec	boutique filtrée	78.32	15	1	200	16	89172	166
+10000-distante	sans	boutique filtrée	180.12	77	0	200	16	89012	0
+10000-distante	sans	fiche produit	198.17	80	0	200	3	69124	0
+10000-distante	avec	fiche produit	84.11	17	1	200	3	69279	178
+10000-distante	sans	panier	195.97	85	0	200	0	282168	0
+10000-distante	avec	panier	87.69	16	1	200	0	282328	156
+10000-distante	sans	mon compte, connecté	158.47	67	0	200	0	68080	0
+10000-distante	avec	mon compte, connecté	74.41	16	1	200	0	68563	88
+10000-distante	sans	administration : liste des produits	338.43	145	0	200	21	429266	0
+10000-distante	avec	administration : liste des produits	138.26	31	1	200	21	429588	204
+10000-distante	sans	administration : modifier un article	406.77	156	0	200	1	997120	0
+10000-distante	avec	administration : modifier un article	176.72	35	1	200	1	997442	127
+10000-distante	sans	article	136.66	59	0	200	0	53601	0
+10000-distante	avec	article	55.97	12	1	200	0	53761	77
+10000-distante	sans	boutique	201.26	76	0	200	16	87134	0
+10000-distante	avec	boutique	79.64	13	1	200	16	87294	164
+10000-distante	sans	boutique filtrée	189.07	77	0	200	16	89012	0
+10000-distante	avec	boutique filtrée	76.22	13	1	200	16	89172	165
+10000-distante	sans	fiche produit	192.99	83	0	200	3	68730	0
+10000-distante	avec	fiche produit	80.48	17	1	200	3	69289	192
+10000-distante	sans	panier	209.20	85	0	200	0	282168	0
+10000-distante	avec	panier	81.15	13	1	200	0	282328	153
+10000-distante	avec	mon compte, connecté	63.00	14	1	200	0	68563	86
+10000-distante	sans	mon compte, connecté	155.86	67	0	200	0	68080	0
+10000-distante	avec	administration : liste des produits	150.84	36	1	200	21	429588	205
+10000-distante	sans	administration : liste des produits	351.25	145	0	200	21	429266	0
+10000-distante	avec	administration : modifier un article	166.69	28	1	200	1	997442	126
+10000-distante	sans	administration : modifier un article	370.43	156	0	200	1	997120	0
+10000-distante	sans	article	139.14	59	0	200	0	53601	0
+10000-distante	avec	article	65.97	16	1	200	0	53761	81
+10000-distante	sans	boutique	195.02	76	0	200	16	87134	0
+10000-distante	avec	boutique	88.17	15	1	200	16	87294	165
+10000-distante	sans	boutique filtrée	185.36	77	0	200	16	89012	0
+10000-distante	avec	boutique filtrée	78.02	15	1	200	16	89172	166
+10000-distante	sans	fiche produit	189.38	80	0	200	3	69124	0
+10000-distante	avec	fiche produit	101.00	25	1	200	3	69299	260
+10000-distante	avec	panier	79.66	16	1	200	0	282328	156
+10000-distante	sans	panier	206.66	85	0	200	0	282168	0
+10000-distante	avec	mon compte, connecté	73.53	16	1	200	0	68563	88
+10000-distante	sans	mon compte, connecté	159.89	67	0	200	0	68080	0
+10000-distante	avec	administration : liste des produits	140.84	31	1	200	21	429588	204
+10000-distante	sans	administration : liste des produits	342.71	145	0	200	21	429266	0
+10000-distante	sans	administration : modifier un article	429.58	156	0	200	1	997120	0
+10000-distante	avec	administration : modifier un article	171.92	34	1	200	1	997442	127
+10000-distante	avec	article	53.95	12	1	200	0	53761	77
+10000-distante	sans	article	136.25	59	0	200	0	53601	0
+10000-distante	sans	boutique	207.93	76	0	200	16	87134	0
+10000-distante	avec	boutique	83.26	13	1	200	16	87294	164
+10000-distante	avec	boutique filtrée	69.46	13	1	200	16	89172	165
+10000-distante	sans	boutique filtrée	187.54	77	0	200	16	89012	0
+10000-distante	sans	fiche produit	211.33	84	0	200	3	69133	0
+10000-distante	avec	fiche produit	99.79	22	1	200	3	69293	270
+10000-distante	sans	panier	212.77	85	0	200	0	282168	0
+10000-distante	avec	panier	85.03	13	1	200	0	282328	153
+10000-distante	sans	mon compte, connecté	165.17	67	0	200	0	68080	0
+10000-distante	avec	mon compte, connecté	72.93	14	1	200	0	68563	86
+10000-distante	sans	administration : liste des produits	371.69	145	0	200	21	429266	0
+10000-distante	avec	administration : liste des produits	130.06	29	1	200	21	429588	203
+10000-distante	avec	administration : modifier un article	158.77	28	1	200	1	997442	126
+10000-distante	sans	administration : modifier un article	397.73	156	0	200	1	997120	0
+10000-distante	avec	article	63.50	16	1	200	0	53761	81
+10000-distante	sans	article	139.15	59	0	200	0	53601	0
+10000-distante	avec	boutique	91.24	15	1	200	16	87294	165
+10000-distante	sans	boutique	194.24	76	0	200	16	87134	0
+10000-distante	sans	boutique filtrée	189.71	77	0	200	16	89012	0
+10000-distante	avec	boutique filtrée	82.33	15	1	200	16	89172	166
+10000-distante	sans	fiche produit	191.18	80	0	200	3	68990	0
+10000-distante	avec	fiche produit	83.65	17	1	200	3	68880	178
+10000-distante	sans	panier	206.12	85	0	200	0	282168	0
+10000-distante	avec	panier	88.46	16	1	200	0	282328	156
+10000-distante	sans	mon compte, connecté	159.00	67	0	200	0	68080	0
+10000-distante	avec	mon compte, connecté	72.33	16	1	200	0	68563	88
+10000-distante	sans	administration : liste des produits	356.79	145	0	200	21	429266	0
+10000-distante	avec	administration : liste des produits	129.72	31	1	200	21	429588	204
+10000-distante	avec	administration : modifier un article	175.57	38	1	200	1	997442	136
+10000-distante	sans	administration : modifier un article	374.59	150	0	200	1	997120	0
+10000-distante	sans	article	135.69	59	0	200	0	53601	0
+10000-distante	avec	article	63.81	16	1	200	0	53761	81
+10000-distante	avec	boutique	90.15	15	1	200	16	87294	165
+10000-distante	sans	boutique	195.13	76	0	200	16	87134	0
+10000-distante	avec	boutique filtrée	77.46	15	1	200	16	89172	166
+10000-distante	sans	boutique filtrée	186.11	77	0	200	16	89012	0
+10000-distante	sans	fiche produit	198.95	80	0	200	3	69128	0
+10000-distante	avec	fiche produit	81.12	17	1	200	3	69027	176
+10000-distante	avec	panier	79.18	16	1	200	0	282328	156
+10000-distante	sans	panier	202.57	85	0	200	0	282168	0
+10000-distante	sans	mon compte, connecté	178.84	67	0	200	0	68080	0
+10000-distante	avec	mon compte, connecté	85.12	16	1	200	0	68563	88
+10000-distante	sans	administration : liste des produits	365.98	145	0	200	21	429266	0
+10000-distante	avec	administration : liste des produits	135.24	31	1	200	21	429588	204
+10000-distante	sans	administration : modifier un article	349.86	156	0	200	1	997120	0
+10000-distante	avec	administration : modifier un article	163.18	34	1	200	1	997442	127
+10000-distante	avec	article	53.68	12	1	200	0	53761	77
+10000-distante	sans	article	146.31	59	0	200	0	53601	0
+10000-distante	avec	boutique	83.14	13	1	200	16	87294	164
+10000-distante	sans	boutique	194.36	76	0	200	16	87134	0
+10000-distante	avec	boutique filtrée	76.97	13	1	200	16	89172	165
+10000-distante	sans	boutique filtrée	186.77	77	0	200	16	89012	0
+10000-distante	sans	fiche produit	203.42	83	0	200	3	68735	0
+10000-distante	avec	fiche produit	86.95	17	1	200	3	68894	206
+10000-distante	sans	panier	212.66	85	0	200	0	282168	0
+10000-distante	avec	panier	82.05	13	1	200	0	282328	153
+10000-distante	avec	mon compte, connecté	62.29	14	1	200	0	68563	86
+10000-distante	sans	mon compte, connecté	153.89	67	0	200	0	68080	0
+10000-distante	avec	administration : liste des produits	134.15	29	1	200	21	429588	203
+10000-distante	sans	administration : liste des produits	350.03	145	0	200	21	429266	0
+10000-distante	avec	administration : modifier un article	165.54	28	1	200	1	997442	126
+10000-distante	sans	administration : modifier un article	376.39	156	0	200	1	997120	0
+10000-distante	avec	article	67.77	16	1	200	0	53761	81
+10000-distante	sans	article	142.38	59	0	200	0	53601	0
+10000-distante	sans	boutique	208.69	76	0	200	16	87134	0
+10000-distante	avec	boutique	92.38	15	1	200	16	87294	165
+10000-distante	sans	boutique filtrée	184.54	77	0	200	16	89012	0
+10000-distante	avec	boutique filtrée	79.37	15	1	200	16	89172	166
+10000-distante	sans	fiche produit	195.07	84	0	200	3	68991	0
+10000-distante	avec	fiche produit	88.25	20	1	200	3	69037	206
+10000-distante	sans	panier	201.24	85	0	200	0	282168	0
+10000-distante	avec	panier	90.55	16	1	200	0	282328	156
+10000-distante	sans	mon compte, connecté	161.85	67	0	200	0	68080	0
+10000-distante	avec	mon compte, connecté	74.03	16	1	200	0	68563	88
+10000-distante	sans	administration : liste des produits	359.22	145	0	200	21	429266	0
+10000-distante	avec	administration : liste des produits	128.49	31	1	200	21	429588	204
+10000-distante	avec	administration : modifier un article	168.81	38	1	200	1	997442	136
+10000-distante	sans	administration : modifier un article	389.35	150	0	200	1	997120	0
+10000-distante	sans	article	141.67	59	0	200	0	53601	0
+10000-distante	avec	article	68.75	16	1	200	0	53761	81
+10000-distante	sans	boutique	206.51	76	0	200	16	87134	0
+10000-distante	avec	boutique	91.51	15	1	200	16	87294	165
+10000-distante	sans	boutique filtrée	183.28	77	0	200	16	89012	0
+10000-distante	avec	boutique filtrée	83.23	15	1	200	16	89172	166
+10000-distante	avec	fiche produit	74.13	17	1	200	3	69293	179
+10000-distante	sans	fiche produit	193.84	84	0	200	3	69139	0
+10000-distante	sans	panier	217.84	85	0	200	0	282168	0
+10000-distante	avec	panier	90.35	16	1	200	0	282328	156
+10000-distante	avec	mon compte, connecté	67.07	16	1	200	0	68563	88
+10000-distante	sans	mon compte, connecté	158.76	67	0	200	0	68080	0
+10000-distante	avec	administration : liste des produits	138.25	31	1	200	21	429588	204
+10000-distante	sans	administration : liste des produits	349.97	145	0	200	21	429266	0
+10000-distante	avec	administration : modifier un article	187.40	38	1	200	1	997442	136
+10000-distante	sans	administration : modifier un article	393.71	150	0	200	1	997120	0
+10000-distante	avec	article	65.29	16	1	200	0	53761	81
+10000-distante	sans	article	142.02	59	0	200	0	53601	0
+10000-distante	avec	boutique	93.69	15	1	200	16	87294	165
+10000-distante	sans	boutique	196.03	76	0	200	16	87134	0
+10000-distante	sans	boutique filtrée	192.88	77	0	200	16	89012	0
+10000-distante	avec	boutique filtrée	83.84	15	1	200	16	89172	166
+10000-distante	sans	fiche produit	197.54	84	0	200	3	69137	0
+10000-distante	avec	fiche produit	83.84	17	1	200	3	69147	196
+10000-distante	sans	panier	210.89	85	0	200	0	282168	0
+10000-distante	avec	panier	86.08	16	1	200	0	282328	156
+10000-distante	sans	mon compte, connecté	158.35	67	0	200	0	68080	0
+10000-distante	avec	mon compte, connecté	73.38	16	1	200	0	68563	88
+10000-distante	avec	administration : liste des produits	132.71	31	1	200	21	429588	204
+10000-distante	sans	administration : liste des produits	318.04	145	0	200	21	429266	0
+10000-distante	avec	administration : modifier un article	180.12	38	1	200	1	997442	136
+10000-distante	sans	administration : modifier un article	400.96	156	0	200	1	997120	0
+10000-distante	avec	article	63.51	16	1	200	0	53761	81
+10000-distante	sans	article	138.20	59	0	200	0	53601	0
+10000-distante	avec	boutique	90.14	15	1	200	16	87294	165
+10000-distante	sans	boutique	195.26	76	0	200	16	87134	0
+10000-distante	sans	boutique filtrée	193.85	77	0	200	16	89012	0
+10000-distante	avec	boutique filtrée	80.28	15	1	200	16	89172	166
+10000-distante	avec	fiche produit	74.58	17	1	200	3	69037	190
+10000-distante	sans	fiche produit	195.14	84	0	200	3	68849	0
+10000-distante	sans	panier	221.98	85	0	200	0	282168	0
+10000-distante	avec	panier	91.52	16	1	200	0	282328	156
+10000-distante	avec	mon compte, connecté	77.17	21	1	200	0	68559	94
+10000-distante	sans	mon compte, connecté	157.40	67	0	200	0	68080	0
+10000-distante	sans	administration : liste des produits	365.71	145	0	200	21	429266	0
+10000-distante	avec	administration : liste des produits	138.47	31	1	200	21	429588	204
+10000-distante	sans	administration : modifier un article	409.75	156	0	200	1	997120	0
+10000-distante	avec	administration : modifier un article	171.83	34	1	200	1	997442	127
+10000-distante	avec	article	52.39	12	1	200	0	53761	77
+10000-distante	sans	article	135.74	59	0	200	0	53601	0
+10000-distante	avec	boutique	77.38	13	1	200	16	87294	164
+10000-distante	sans	boutique	193.27	76	0	200	16	87134	0
+10000-distante	avec	boutique filtrée	74.11	13	1	200	16	89172	165
+10000-distante	sans	boutique filtrée	186.39	77	0	200	16	89012	0
+10000-distante	avec	fiche produit	73.19	14	1	200	3	69036	188
+10000-distante	sans	fiche produit	189.20	80	0	200	3	69132	0
+10000-distante	sans	panier	224.82	85	0	200	0	282168	0
+10000-distante	avec	panier	94.84	13	1	200	0	282328	153
+10000-distante	avec	mon compte, connecté	63.08	14	1	200	0	68563	86
+10000-distante	sans	mon compte, connecté	157.31	67	0	200	0	68080	0
+10000-distante	avec	administration : liste des produits	127.66	29	1	200	21	429588	203
+10000-distante	sans	administration : liste des produits	331.20	145	0	200	21	429266	0
+10000-distante	sans	administration : modifier un article	421.78	156	0	200	1	997120	0
+10000-distante	avec	administration : modifier un article	150.00	24	1	200	1	997442	117
+10000-distante	sans	article	139.35	59	0	200	0	53601	0
+10000-distante	avec	article	58.68	12	1	200	0	53761	77
+10000-distante	avec	boutique	73.23	13	1	200	16	87294	164
+10000-distante	sans	boutique	193.15	76	0	200	16	87134	0
+10000-distante	avec	boutique filtrée	71.59	13	1	200	16	89172	165
+10000-distante	sans	boutique filtrée	188.28	77	0	200	16	89012	0
+10000-distante	avec	fiche produit	75.73	17	1	200	3	69032	202
+10000-distante	sans	fiche produit	194.69	83	0	200	3	68877	0
+10000-distante	sans	panier	220.83	85	0	200	0	282168	0
+10000-distante	avec	panier	81.26	13	1	200	0	282328	153
+10000-distante	sans	mon compte, connecté	155.17	67	0	200	0	68080	0
+10000-distante	avec	mon compte, connecté	68.49	14	1	200	0	68563	86
+10000-distante	avec	administration : liste des produits	128.59	29	1	200	21	429588	203
+10000-distante	sans	administration : liste des produits	344.05	145	0	200	21	429266	0
+10000-distante	sans	administration : modifier un article	432.85	156	0	200	1	997120	0
+10000-distante	avec	administration : modifier un article	150.59	24	1	200	1	997442	117
+10000-distante	avec	article	53.45	12	1	200	0	53761	77
+10000-distante	sans	article	135.87	59	0	200	0	53601	0
+10000-distante	sans	boutique	207.51	76	0	200	16	87134	0
+10000-distante	avec	boutique	79.06	13	1	200	16	87294	164
+10000-distante	sans	boutique filtrée	186.67	77	0	200	16	89012	0
+10000-distante	avec	boutique filtrée	77.24	13	1	200	16	89172	165
+10000-distante	avec	fiche produit	62.84	14	1	200	3	69031	173
+10000-distante	sans	fiche produit	192.16	83	0	200	3	68739	0
+10000-distante	sans	panier	222.59	85	0	200	0	282168	0
+10000-distante	avec	panier	83.04	13	1	200	0	282328	153
+10000-distante	avec	mon compte, connecté	61.37	14	1	200	0	68563	86
+10000-distante	sans	mon compte, connecté	154.93	67	0	200	0	68080	0
+10000-distante	sans	administration : liste des produits	317.39	145	0	200	21	429266	0
+10000-distante	avec	administration : liste des produits	111.85	29	1	200	21	429588	203
+10000-distante	sans	administration : modifier un article	348.46	156	0	200	1	997120	0
+10000-distante	avec	administration : modifier un article	148.07	24	1	200	1	997442	117
+10000-distante	avec	article	53.80	12	1	200	0	53761	77
+10000-distante	sans	article	136.23	59	0	200	0	53601	0
+10000-distante	sans	boutique	213.47	76	0	200	16	87134	0
+10000-distante	avec	boutique	82.38	13	1	200	16	87294	164
+10000-distante	sans	boutique filtrée	188.05	77	0	200	16	89012	0
+10000-distante	avec	boutique filtrée	74.11	13	1	200	16	89172	165
+10000-distante	avec	fiche produit	63.81	14	1	200	3	68890	188
+10000-distante	sans	fiche produit	192.38	80	0	200	3	69119	0
+10000-distante	avec	panier	86.68	13	1	200	0	282328	153
+10000-distante	sans	panier	204.01	85	0	200	0	282168	0
+10000-distante	sans	mon compte, connecté	169.86	67	0	200	0	68080	0
+10000-distante	avec	mon compte, connecté	74.50	14	1	200	0	68563	86
+10000-distante	sans	administration : liste des produits	368.40	145	0	200	21	429266	0
+10000-distante	avec	administration : liste des produits	130.58	29	1	200	21	429588	203
+10000-distante	sans	administration : modifier un article	409.76	156	0	200	1	997120	0
+10000-distante	avec	administration : modifier un article	150.20	24	1	200	1	997442	117
+10000-distante	sans	article	138.16	59	0	200	0	53601	0
+10000-distante	avec	article	62.05	12	1	200	0	53761	77
+10000-distante	avec	boutique	75.12	13	1	200	16	87294	164
+10000-distante	sans	boutique	190.32	76	0	200	16	87134	0
+10000-distante	avec	boutique filtrée	73.19	13	1	200	16	89172	165
+10000-distante	sans	boutique filtrée	184.37	77	0	200	16	89012	0
+10000-distante	sans	fiche produit	188.83	76	0	200	3	69118	0
+10000-distante	avec	fiche produit	78.40	14	1	200	3	69546	191
+10000-distante	avec	panier	71.84	13	1	200	0	282328	153
+10000-distante	sans	panier	203.72	85	0	200	0	282168	0
+10000-distante	sans	mon compte, connecté	165.95	67	0	200	0	68080	0
+10000-distante	avec	mon compte, connecté	74.48	14	1	200	0	68563	86
+10000-distante	sans	administration : liste des produits	318.57	145	0	200	21	429266	0
+10000-distante	avec	administration : liste des produits	127.21	29	1	200	21	429588	203
+10000-distante	sans	administration : modifier un article	407.11	156	0	200	1	997120	0
+10000-distante	avec	administration : modifier un article	152.48	24	1	200	1	997442	117
+10000-distante	sans	article	137.84	59	0	200	0	53601	0
+10000-distante	avec	article	59.42	12	1	200	0	53761	77
+10000-distante	avec	boutique	74.44	13	1	200	16	87294	164
+10000-distante	sans	boutique	196.31	76	0	200	16	87134	0
+10000-distante	avec	boutique filtrée	72.46	13	1	200	16	89172	165
+10000-distante	sans	boutique filtrée	186.20	77	0	200	16	89012	0
+10000-distante	avec	fiche produit	71.48	14	1	200	3	69036	188
+10000-distante	sans	fiche produit	192.98	83	0	200	3	68731	0
+10000-distante	sans	panier	221.86	85	0	200	0	282168	0
+10000-distante	avec	panier	81.22	13	1	200	0	282328	153
+10000-distante	avec	mon compte, connecté	61.31	14	1	200	0	68563	86
+10000-distante	sans	mon compte, connecté	157.88	67	0	200	0	68080	0
+10000-distante	sans	administration : liste des produits	370.56	145	0	200	21	429266	0
+10000-distante	avec	administration : liste des produits	131.08	29	1	200	21	429588	203
+10000-distante	avec	administration : modifier un article	164.46	28	1	200	1	997442	126
+10000-distante	sans	administration : modifier un article	394.29	150	0	200	1	997120	0
+10000-distante	avec	article	64.28	16	1	200	0	53761	81
+10000-distante	sans	article	140.14	59	0	200	0	53601	0
+10000-distante	sans	boutique	209.87	76	0	200	16	87134	0
+10000-distante	avec	boutique	92.99	15	1	200	16	87294	165
+10000-distante	sans	boutique filtrée	186.93	77	0	200	16	89012	0
+10000-distante	avec	boutique filtrée	82.51	15	1	200	16	89172	166
+10000-distante	sans	fiche produit	187.12	79	0	200	3	68867	0
+10000-distante	avec	fiche produit	85.65	17	1	200	3	68891	192
+10000-distante	sans	panier	205.82	85	0	200	0	282168	0
+10000-distante	avec	panier	86.16	16	1	200	0	282328	156
+10000-distante	sans	mon compte, connecté	159.23	67	0	200	0	68080	0
+10000-distante	avec	mon compte, connecté	76.13	16	1	200	0	68563	88
+10000-distante	sans	administration : liste des produits	323.02	145	0	200	21	429266	0
+10000-distante	avec	administration : liste des produits	136.38	31	1	200	21	429588	204
+10000-distante	sans	administration : modifier un article	407.00	156	0	200	1	997120	0
+10000-distante	avec	administration : modifier un article	174.54	34	1	200	1	997442	127
+10000-distante	sans	article	135.80	59	0	200	0	53601	0
+10000-distante	avec	article	61.94	12	1	200	0	53761	77
+10000-distante	sans	boutique	196.59	76	0	200	16	87134	0
+10000-distante	avec	boutique	80.05	13	1	200	16	87294	164
+10000-distante	avec	boutique filtrée	67.69	13	1	200	16	89172	165
+10000-distante	sans	boutique filtrée	183.30	77	0	200	16	89012	0
+10000-distante	avec	fiche produit	70.70	14	1	200	3	69298	192
+10000-distante	sans	fiche produit	195.98	84	0	200	3	69129	0
+10000-distante	sans	panier	222.86	85	0	200	0	282168	0
+10000-distante	avec	panier	85.05	13	1	200	0	282328	153
+10000-distante	avec	mon compte, connecté	65.27	14	1	200	0	68563	86
+10000-distante	sans	mon compte, connecté	158.53	67	0	200	0	68080	0
+10000-distante	sans	administration : liste des produits	361.22	145	0	200	21	429266	0
+10000-distante	avec	administration : liste des produits	121.27	29	1	200	21	429588	203
+10000-distante	avec	administration : modifier un article	165.80	28	1	200	1	997442	126
+10000-distante	sans	administration : modifier un article	397.92	156	0	200	1	997120	0
+10000-distante	avec	article	65.41	16	1	200	0	53761	81
+10000-distante	sans	article	144.01	59	0	200	0	53601	0
+10000-distante	avec	boutique	90.12	15	1	200	16	87294	165
+10000-distante	sans	boutique	193.35	76	0	200	16	87134	0
+10000-distante	sans	boutique filtrée	192.78	77	0	200	16	89012	0
+10000-distante	avec	boutique filtrée	84.06	15	1	200	16	89172	166
+10000-distante	sans	fiche produit	196.42	83	0	200	3	68872	0
+10000-distante	avec	fiche produit	86.79	17	1	200	3	69033	191
+10000-distante	sans	panier	205.83	85	0	200	0	282168	0
+10000-distante	avec	panier	86.36	16	1	200	0	282328	156
+10000-distante	sans	mon compte, connecté	156.73	67	0	200	0	68080	0
+10000-distante	avec	mon compte, connecté	64.11	16	1	200	0	68563	88
+10000-distante	avec	administration : liste des produits	122.89	31	1	200	21	429588	204
+10000-distante	sans	administration : liste des produits	336.25	145	0	200	21	429266	0
+10000-distante	avec	administration : modifier un article	188.52	38	1	200	1	997442	136
+10000-distante	sans	administration : modifier un article	390.58	150	0	200	1	997120	0
+10000-distante	avec	article	62.25	16	1	200	0	53761	81
+10000-distante	sans	article	140.26	59	0	200	0	53601	0
+10000-distante	sans	boutique	205.61	76	0	200	16	87134	0
+10000-distante	avec	boutique	92.49	15	1	200	16	87294	165
+10000-distante	avec	boutique filtrée	72.56	15	1	200	16	89172	166
+10000-distante	sans	boutique filtrée	184.31	77	0	200	16	89012	0
+10000-distante	sans	fiche produit	196.76	80	0	200	3	69123	0
+10000-distante	avec	fiche produit	84.58	17	1	200	3	69287	180
+10000-distante	avec	panier	77.71	16	1	200	0	282328	156
+10000-distante	sans	panier	200.96	85	0	200	0	282168	0
+10000-distante	sans	mon compte, connecté	169.78	67	0	200	0	68080	0
+10000-distante	avec	mon compte, connecté	79.53	16	1	200	0	68563	88
+10000-distante	sans	administration : liste des produits	357.68	145	0	200	21	429266	0
+10000-distante	avec	administration : liste des produits	136.52	31	1	200	21	429588	204
+10000-distante	avec	administration : modifier un article	178.48	38	1	200	1	997442	136
+10000-distante	sans	administration : modifier un article	394.10	150	0	200	1	997120	0
+10000-distante	sans	article	142.30	59	0	200	0	53601	0
+10000-distante	avec	article	70.05	16	1	200	0	53761	81
+10000-distante	sans	boutique	203.77	76	0	200	16	87134	0
+10000-distante	avec	boutique	86.84	15	1	200	16	87294	165
+10000-distante	avec	boutique filtrée	73.22	15	1	200	16	89172	166
+10000-distante	sans	boutique filtrée	187.27	77	0	200	16	89012	0
+10000-distante	sans	fiche produit	205.04	84	0	200	3	69129	0
+10000-distante	avec	fiche produit	86.08	17	1	200	3	69033	192
+10000-distante	sans	panier	210.11	85	0	200	0	282168	0
+10000-distante	avec	panier	82.65	16	1	200	0	282328	156
+10000-distante	avec	mon compte, connecté	62.77	16	1	200	0	68563	88
+10000-distante	sans	mon compte, connecté	150.56	67	0	200	0	68080	0
+10000-distante	avec	administration : liste des produits	135.98	31	1	200	21	429588	204
+10000-distante	sans	administration : liste des produits	302.13	145	0	200	21	429266	0
+10000-distante	sans	administration : modifier un article	388.86	156	0	200	1	997120	0
+10000-distante	avec	administration : modifier un article	189.65	38	1	200	1	997442	136
+10000-distante	avec	article	62.73	16	1	200	0	53761	81
+10000-distante	sans	article	139.37	59	0	200	0	53601	0
+10000-distante	sans	boutique	206.39	76	0	200	16	87134	0
+10000-distante	avec	boutique	87.61	15	1	200	16	87294	165
+10000-distante	sans	boutique filtrée	188.21	77	0	200	16	89012	0
+10000-distante	avec	boutique filtrée	80.98	15	1	200	16	89172	166
+10000-distante	avec	fiche produit	73.98	17	1	200	3	69290	195
+10000-distante	sans	fiche produit	192.39	83	0	200	3	68872	0
+10000-distante	avec	panier	85.00	16	1	200	0	282328	156
+10000-distante	sans	panier	201.30	85	0	200	0	282168	0
+10000-distante	sans	mon compte, connecté	169.87	67	0	200	0	68080	0
+10000-distante	avec	mon compte, connecté	83.07	16	1	200	0	68563	88
+10000-distante	sans	administration : liste des produits	361.81	145	0	200	21	429266	0
+10000-distante	avec	administration : liste des produits	136.51	31	1	200	21	429588	204
+10000-distante	avec	administration : modifier un article	174.30	38	1	200	1	997442	136
+10000-distante	sans	administration : modifier un article	383.36	150	0	200	1	997120	0
+10000-distante	avec	article	64.35	16	1	200	0	53761	81
+10000-distante	sans	article	142.74	59	0	200	0	53601	0
+10000-distante	sans	boutique	203.76	76	0	200	16	87134	0
+10000-distante	avec	boutique	90.51	15	1	200	16	87294	165
+10000-distante	avec	boutique filtrée	71.80	15	1	200	16	89172	166
+10000-distante	sans	boutique filtrée	187.29	77	0	200	16	89012	0
+10000-distante	avec	fiche produit	81.33	17	1	200	3	69550	197
+10000-distante	sans	fiche produit	197.13	83	0	200	3	68877	0
+10000-distante	sans	panier	204.11	85	0	200	0	282168	0
+10000-distante	avec	panier	74.22	16	1	200	0	282328	156
+10000-distante	avec	mon compte, connecté	61.86	16	1	200	0	68563	88
+10000-distante	sans	mon compte, connecté	154.84	67	0	200	0	68080	0
+10000-distante	avec	administration : liste des produits	138.50	31	1	200	21	429588	204
+10000-distante	sans	administration : liste des produits	349.40	145	0	200	21	429266	0
+10000-distante	avec	administration : modifier un article	188.37	38	1	200	1	997442	136
+10000-distante	sans	administration : modifier un article	398.82	156	0	200	1	997120	0
+10000-distante	avec	article	63.50	16	1	200	0	53761	81
+10000-distante	sans	article	143.75	59	0	200	0	53601	0
+10000-distante	sans	boutique	204.85	76	0	200	16	87134	0
+10000-distante	avec	boutique	90.30	15	1	200	16	87294	165
+10000-distante	sans	boutique filtrée	186.40	77	0	200	16	89012	0
+10000-distante	avec	boutique filtrée	84.28	15	1	200	16	89172	166
+10000-distante	avec	fiche produit	73.57	17	1	200	3	69147	197
+10000-distante	sans	fiche produit	192.24	83	0	200	3	68882	0
+10000-distante	avec	panier	85.56	16	1	200	0	282328	156
+10000-distante	sans	panier	202.31	85	0	200	0	282168	0
+10000-distante	sans	mon compte, connecté	172.67	67	0	200	0	68080	0
+10000-distante	avec	mon compte, connecté	80.19	16	1	200	0	68563	88
+10000-distante	avec	administration : liste des produits	135.48	31	1	200	21	429588	204
+10000-distante	sans	administration : liste des produits	354.19	145	0	200	21	429266	0
+10000-distante	avec	administration : modifier un article	192.26	39	1	200	1	997442	136
+10000-distante	sans	administration : modifier un article	411.64	156	0	200	1	997120	0
+10000-distante	avec	article	66.47	16	1	200	0	53761	81
+10000-distante	sans	article	141.64	59	0	200	0	53601	0
+10000-distante	avec	boutique	91.80	15	1	200	16	87294	165
+10000-distante	sans	boutique	195.88	76	0	200	16	87134	0
+10000-distante	avec	boutique filtrée	77.40	15	1	200	16	89172	166
+10000-distante	sans	boutique filtrée	186.49	77	0	200	16	89012	0
+10000-distante	sans	fiche produit	206.62	85	0	200	3	69390	0
+10000-distante	avec	fiche produit	78.52	17	1	200	3	68884	177
+10000-distante	sans	panier	192.03	85	0	200	0	282168	0
+10000-distante	avec	panier	84.01	16	1	200	0	282328	156
+10000-distante	avec	mon compte, connecté	71.87	16	1	200	0	68563	88
+10000-distante	sans	mon compte, connecté	155.52	67	0	200	0	68080	0
+10000-distante	sans	administration : liste des produits	367.30	145	0	200	21	429266	0
+10000-distante	avec	administration : liste des produits	139.64	32	1	200	21	429588	205
+10000-distante	sans	administration : modifier un article	407.96	156	0	200	1	997120	0
+10000-distante	avec	administration : modifier un article	172.72	34	1	200	1	997442	127
+10000-distante	vide	article	148.27	61	1	200	0	53759	-1
+10000-distante	vide	boutique	237.74	76	1	200	16	87294	-1
+10000-distante	vide	boutique filtrée	216.60	77	1	200	16	89172	-1
+10000-distante	vide	fiche produit	209.37	82	1	200	3	69027	-1
+10000-distante	vide	mon compte, connecté	173.88	65	1	200	0	68560	-1
+10000-distante	vide	administration : liste des produits	444.26	160	1	200	21	429589	-1
+10000-distante	vide	administration : modifier un article	442.69	153	1	200	1	997443	-1
+10000-distante	vide	article	152.29	61	1	200	0	53759	-1
+10000-distante	vide	boutique	235.88	76	1	200	16	87294	-1
+10000-distante	vide	boutique filtrée	214.78	77	1	200	16	89172	-1
+10000-distante	vide	fiche produit	206.18	82	1	200	3	69026	-1
+10000-distante	vide	mon compte, connecté	147.99	65	1	200	0	68560	-1
+10000-distante	vide	administration : liste des produits	460.85	160	1	200	21	429589	-1
+10000-distante	vide	administration : modifier un article	398.41	153	1	200	1	997443	-1
+10000-distante	vide	article	152.39	61	1	200	0	53759	-1
+10000-distante	vide	boutique	245.76	76	1	200	16	87294	-1
+10000-distante	vide	boutique filtrée	216.58	77	1	200	16	89172	-1
+10000-distante	vide	fiche produit	239.60	96	1	200	3	69404	-1
+10000-distante	vide	mon compte, connecté	179.43	65	1	200	0	68560	-1
+10000-distante	vide	administration : liste des produits	408.43	160	1	200	21	429589	-1
+10000-distante	vide	administration : modifier un article	437.25	153	1	200	1	997443	-1
+10000-distante	vide	article	150.54	61	1	200	0	53759	-1
+10000-distante	vide	boutique	240.88	76	1	200	16	87294	-1
+10000-distante	vide	boutique filtrée	215.59	77	1	200	16	89172	-1
+10000-distante	vide	fiche produit	216.60	86	1	200	3	69037	-1
+10000-distante	vide	mon compte, connecté	172.82	65	1	200	0	68560	-1
+10000-distante	vide	administration : liste des produits	440.27	160	1	200	21	429589	-1
+10000-distante	vide	administration : modifier un article	439.61	153	1	200	1	997443	-1
+10000-distante	vide	article	152.58	61	1	200	0	53759	-1
+10000-distante	vide	boutique	240.55	76	1	200	16	87294	-1
+10000-distante	vide	boutique filtrée	212.65	77	1	200	16	89172	-1
+10000-distante	vide	fiche produit	205.82	82	1	200	3	69031	-1
+10000-distante	vide	mon compte, connecté	173.69	65	1	200	0	68560	-1
+10000-distante	vide	administration : liste des produits	391.38	160	1	200	21	429589	-1
+10000-distante	vide	administration : modifier un article	445.40	153	1	200	1	997443	-1
+10000-distante	vide	article	142.15	61	1	200	0	53759	-1
+10000-distante	vide	boutique	201.24	76	1	200	16	87294	-1
+10000-distante	vide	boutique filtrée	190.12	77	1	200	16	89172	-1
+10000-distante	vide	fiche produit	226.04	87	1	200	3	69150	-1
+10000-distante	vide	mon compte, connecté	182.51	65	1	200	0	68560	-1
+10000-distante	vide	administration : liste des produits	441.48	160	1	200	21	429589	-1
+10000-distante	vide	administration : modifier un article	451.30	153	1	200	1	997443	-1
+10000-distante	vide	article	152.08	61	1	200	0	53759	-1
+10000-distante	vide	boutique	237.41	76	1	200	16	87294	-1
+10000-distante	vide	boutique filtrée	199.96	77	1	200	16	89172	-1
+10000-distante	vide	fiche produit	223.45	87	1	200	3	69287	-1
+10000-distante	vide	mon compte, connecté	171.92	65	1	200	0	68560	-1
+10000-distante	vide	administration : liste des produits	436.69	160	1	200	21	429589	-1
+10000-distante	vide	administration : modifier un article	451.44	153	1	200	1	997443	-1
+10000-distante	vide	article	155.36	61	1	200	0	53759	-1
+10000-distante	vide	boutique	246.44	76	1	200	16	87294	-1
+10000-distante	vide	boutique filtrée	218.25	77	1	200	16	89172	-1
+10000-distante	vide	fiche produit	189.77	82	1	200	3	69027	-1
+10000-distante	vide	mon compte, connecté	162.98	65	1	200	0	68560	-1
+10000-distante	vide	administration : liste des produits	423.37	160	1	200	21	429589	-1
+10000-distante	vide	administration : modifier un article	440.98	153	1	200	1	997443	-1
+10000-distante	vide	article	150.07	61	1	200	0	53759	-1
+10000-distante	vide	boutique	242.02	76	1	200	16	87294	-1
+10000-distante	vide	boutique filtrée	214.48	77	1	200	16	89172	-1
+10000-distante	vide	fiche produit	221.60	87	1	200	3	69288	-1
+10000-distante	vide	mon compte, connecté	176.87	65	1	200	0	68560	-1
+10000-distante	vide	administration : liste des produits	442.21	160	1	200	21	429589	-1
+10000-distante	vide	administration : modifier un article	438.46	153	1	200	1	997443	-1
+10000-distante	vide	article	153.29	61	1	200	0	53759	-1
+10000-distante	vide	boutique	242.62	76	1	200	16	87294	-1
+10000-distante	vide	boutique filtrée	214.67	77	1	200	16	89172	-1
+10000-distante	vide	fiche produit	214.86	86	1	200	3	69036	-1
+10000-distante	vide	mon compte, connecté	175.29	65	1	200	0	68560	-1
+10000-distante	vide	administration : liste des produits	444.72	160	1	200	21	429589	-1
+10000-distante	vide	administration : modifier un article	444.29	153	1	200	1	997443	-1
+10000-distante	debit-sans	boutique	48.41	0	158.1
+10000-distante	debit-avec	boutique	81.15	0	93.5
+10000-distante	debit-avec	boutique	93.42	0	78.5
+10000-distante	debit-sans	boutique	48.07	0	157.2
+10000-distante	debit-sans	fiche produit	51.30	0	155.8
+10000-distante	debit-avec	fiche produit	126.14	0	63.8
+10000-distante	debit-avec	fiche produit	121.07	0	65.9
+10000-distante	debit-sans	fiche produit	51.92	0	152.8
+10000-distante	debit-sans	administration : liste des produits	28.44	0	272.0
+10000-distante	debit-avec	administration : liste des produits	69.44	0	112.5
+10000-distante	debit-avec	administration : liste des produits	68.77	0	113.9
+10000-distante	debit-sans	administration : liste des produits	29.02	0	271.0
