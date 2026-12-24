@@ -1,0 +1,4 @@
+chrome 159.0.8154.113
+firefox 159.0
+nginx version: nginx/1.30.9
+webkit 27.2

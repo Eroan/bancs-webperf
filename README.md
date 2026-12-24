@@ -225,6 +225,7 @@ qui en tire chaque chiffre.
 | [`html-poids-seuils/`](html-poids-seuils/) | HTML de 7 à 197 Ko transférés, surplus en balises, en JSON ou en styles du `head` : premier affichage et LCP |
 | [`css-donnees-embarquees-seuils/`](css-donnees-embarquees-seuils/) | Icônes et police en base64 dans la feuille ou en fichiers, de 2 à 100 Ko : premier affichage et affichage complet |
 | [`head-ordre-capo/`](head-ordre-capo/) | Les mêmes balises de `head` dans huit ordres, sur nginx en HTTP/2 et Caddy en HTTP/3 : ce que vaut le taux d’inversions de CAPO |
+| [`head-ordre-capo-navigateurs/`](head-ordre-capo-navigateurs/) | Les blocages que l’ordre du `head` crée ou évite dans Chrome, Firefox et WebKit : titre, script injecté, découverte derrière un script lent, CSP en `<meta>`, `preconnect` |
 | [`images-lazy-combien/`](images-lazy-combien/) | Vingt-quatre vignettes directes, en `loading="lazy"` ou par script : LCP, octets, cases vides pendant le défilement |
 | [`wordpress-francais-cout/`](wordpress-francais-cout/) | WordPress et WooCommerce en anglais, en français `.l10n.php` et `.mo`, tampon de chaînes d’OPcache de 8 ou 32 Mo |
 | [`woocommerce-index-mysql-for-speed/`](woocommerce-index-mysql-for-speed/) | Index WP MySQL For Speed sur 10 000 produits et 20 000 annonces : pages, requêtes sur les champs, écritures, retour à l’origine |
