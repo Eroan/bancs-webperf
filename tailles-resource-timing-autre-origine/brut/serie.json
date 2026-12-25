@@ -1,0 +1,662 @@
+{
+ "date": "2026-12-25",
+ "versions": {
+  "chrome": "159.0.8154.113",
+  "firefox": "159.0",
+  "webkit": "27.2"
+ },
+ "octets": {
+  "decode": 3109,
+  "encode": 109
+ },
+ "releves": [
+  {
+   "moteur": "chrome",
+   "passage": 1,
+   "cas": "meme-origine",
+   "url": "http://localhost:8801/r/meme-origine.svg?",
+   "encode": 109,
+   "decode": 3109,
+   "transfert": 409
+  },
+  {
+   "moteur": "chrome",
+   "passage": 1,
+   "cas": "sans-en-tete",
+   "url": "http://127.0.0.1:8802/r/sans-en-tete.svg?",
+   "encode": 0,
+   "decode": 0,
+   "transfert": 0
+  },
+  {
+   "moteur": "chrome",
+   "passage": 1,
+   "cas": "tao",
+   "url": "http://127.0.0.1:8802/r/tao.svg?tao&",
+   "encode": 109,
+   "decode": 3109,
+   "transfert": 409
+  },
+  {
+   "moteur": "chrome",
+   "passage": 1,
+   "cas": "cors-sans-attribut",
+   "url": "http://127.0.0.1:8802/r/cors-sans-attribut.svg?cors",
+   "encode": 0,
+   "decode": 0,
+   "transfert": 0
+  },
+  {
+   "moteur": "chrome",
+   "passage": 1,
+   "cas": "cors-attribut",
+   "url": "http://127.0.0.1:8802/r/cors-attribut.svg?cors",
+   "encode": 0,
+   "decode": 0,
+   "transfert": 0
+  },
+  {
+   "moteur": "chrome",
+   "passage": 1,
+   "cas": "tao-cors-sans-attribut",
+   "url": "http://127.0.0.1:8802/r/tao-cors-sans-attribut.svg?tao&cors",
+   "encode": 109,
+   "decode": 3109,
+   "transfert": 409
+  },
+  {
+   "moteur": "chrome",
+   "passage": 1,
+   "cas": "tao-cors-attribut",
+   "url": "http://127.0.0.1:8802/r/tao-cors-attribut.svg?tao&cors",
+   "encode": 109,
+   "decode": 3109,
+   "transfert": 409
+  },
+  {
+   "moteur": "chrome",
+   "passage": 1,
+   "cas": "fetch-cors",
+   "url": "http://127.0.0.1:8802/r/fetch-cors.svg?cors",
+   "encode": 0,
+   "decode": 0,
+   "transfert": 0
+  },
+  {
+   "moteur": "chrome",
+   "passage": 2,
+   "cas": "meme-origine",
+   "url": "http://localhost:8801/r/meme-origine.svg?",
+   "encode": 109,
+   "decode": 3109,
+   "transfert": 409
+  },
+  {
+   "moteur": "chrome",
+   "passage": 2,
+   "cas": "sans-en-tete",
+   "url": "http://127.0.0.1:8802/r/sans-en-tete.svg?",
+   "encode": 0,
+   "decode": 0,
+   "transfert": 0
+  },
+  {
+   "moteur": "chrome",
+   "passage": 2,
+   "cas": "tao",
+   "url": "http://127.0.0.1:8802/r/tao.svg?tao&",
+   "encode": 109,
+   "decode": 3109,
+   "transfert": 409
+  },
+  {
+   "moteur": "chrome",
+   "passage": 2,
+   "cas": "cors-sans-attribut",
+   "url": "http://127.0.0.1:8802/r/cors-sans-attribut.svg?cors",
+   "encode": 0,
+   "decode": 0,
+   "transfert": 0
+  },
+  {
+   "moteur": "chrome",
+   "passage": 2,
+   "cas": "cors-attribut",
+   "url": "http://127.0.0.1:8802/r/cors-attribut.svg?cors",
+   "encode": 0,
+   "decode": 0,
+   "transfert": 0
+  },
+  {
+   "moteur": "chrome",
+   "passage": 2,
+   "cas": "tao-cors-sans-attribut",
+   "url": "http://127.0.0.1:8802/r/tao-cors-sans-attribut.svg?tao&cors",
+   "encode": 109,
+   "decode": 3109,
+   "transfert": 409
+  },
+  {
+   "moteur": "chrome",
+   "passage": 2,
+   "cas": "tao-cors-attribut",
+   "url": "http://127.0.0.1:8802/r/tao-cors-attribut.svg?tao&cors",
+   "encode": 109,
+   "decode": 3109,
+   "transfert": 409
+  },
+  {
+   "moteur": "chrome",
+   "passage": 2,
+   "cas": "fetch-cors",
+   "url": "http://127.0.0.1:8802/r/fetch-cors.svg?cors",
+   "encode": 0,
+   "decode": 0,
+   "transfert": 0
+  },
+  {
+   "moteur": "chrome",
+   "passage": 3,
+   "cas": "meme-origine",
+   "url": "http://localhost:8801/r/meme-origine.svg?",
+   "encode": 109,
+   "decode": 3109,
+   "transfert": 409
+  },
+  {
+   "moteur": "chrome",
+   "passage": 3,
+   "cas": "sans-en-tete",
+   "url": "http://127.0.0.1:8802/r/sans-en-tete.svg?",
+   "encode": 0,
+   "decode": 0,
+   "transfert": 0
+  },
+  {
+   "moteur": "chrome",
+   "passage": 3,
+   "cas": "tao",
+   "url": "http://127.0.0.1:8802/r/tao.svg?tao&",
+   "encode": 109,
+   "decode": 3109,
+   "transfert": 409
+  },
+  {
+   "moteur": "chrome",
+   "passage": 3,
+   "cas": "cors-sans-attribut",
+   "url": "http://127.0.0.1:8802/r/cors-sans-attribut.svg?cors",
+   "encode": 0,
+   "decode": 0,
+   "transfert": 0
+  },
+  {
+   "moteur": "chrome",
+   "passage": 3,
+   "cas": "cors-attribut",
+   "url": "http://127.0.0.1:8802/r/cors-attribut.svg?cors",
+   "encode": 0,
+   "decode": 0,
+   "transfert": 0
+  },
+  {
+   "moteur": "chrome",
+   "passage": 3,
+   "cas": "tao-cors-sans-attribut",
+   "url": "http://127.0.0.1:8802/r/tao-cors-sans-attribut.svg?tao&cors",
+   "encode": 109,
+   "decode": 3109,
+   "transfert": 409
+  },
+  {
+   "moteur": "chrome",
+   "passage": 3,
+   "cas": "tao-cors-attribut",
+   "url": "http://127.0.0.1:8802/r/tao-cors-attribut.svg?tao&cors",
+   "encode": 109,
+   "decode": 3109,
+   "transfert": 409
+  },
+  {
+   "moteur": "chrome",
+   "passage": 3,
+   "cas": "fetch-cors",
+   "url": "http://127.0.0.1:8802/r/fetch-cors.svg?cors",
+   "encode": 0,
+   "decode": 0,
+   "transfert": 0
+  },
+  {
+   "moteur": "firefox",
+   "passage": 1,
+   "cas": "meme-origine",
+   "url": "http://localhost:8801/r/meme-origine.svg?",
+   "encode": 109,
+   "decode": 3109,
+   "transfert": 409
+  },
+  {
+   "moteur": "firefox",
+   "passage": 1,
+   "cas": "sans-en-tete",
+   "url": "http://127.0.0.1:8802/r/sans-en-tete.svg?",
+   "encode": 0,
+   "decode": 0,
+   "transfert": 0
+  },
+  {
+   "moteur": "firefox",
+   "passage": 1,
+   "cas": "tao",
+   "url": "http://127.0.0.1:8802/r/tao.svg?tao&",
+   "encode": 0,
+   "decode": 0,
+   "transfert": 300
+  },
+  {
+   "moteur": "firefox",
+   "passage": 1,
+   "cas": "cors-sans-attribut",
+   "url": "http://127.0.0.1:8802/r/cors-sans-attribut.svg?cors",
+   "encode": 0,
+   "decode": 0,
+   "transfert": 0
+  },
+  {
+   "moteur": "firefox",
+   "passage": 1,
+   "cas": "cors-attribut",
+   "url": "http://127.0.0.1:8802/r/cors-attribut.svg?cors",
+   "encode": 109,
+   "decode": 3109,
+   "transfert": 0
+  },
+  {
+   "moteur": "firefox",
+   "passage": 1,
+   "cas": "tao-cors-sans-attribut",
+   "url": "http://127.0.0.1:8802/r/tao-cors-sans-attribut.svg?tao&cors",
+   "encode": 0,
+   "decode": 0,
+   "transfert": 300
+  },
+  {
+   "moteur": "firefox",
+   "passage": 1,
+   "cas": "tao-cors-attribut",
+   "url": "http://127.0.0.1:8802/r/tao-cors-attribut.svg?tao&cors",
+   "encode": 109,
+   "decode": 3109,
+   "transfert": 409
+  },
+  {
+   "moteur": "firefox",
+   "passage": 1,
+   "cas": "fetch-cors",
+   "url": "http://127.0.0.1:8802/r/fetch-cors.svg?cors",
+   "encode": 109,
+   "decode": 3109,
+   "transfert": 0
+  },
+  {
+   "moteur": "firefox",
+   "passage": 2,
+   "cas": "meme-origine",
+   "url": "http://localhost:8801/r/meme-origine.svg?",
+   "encode": 109,
+   "decode": 3109,
+   "transfert": 409
+  },
+  {
+   "moteur": "firefox",
+   "passage": 2,
+   "cas": "sans-en-tete",
+   "url": "http://127.0.0.1:8802/r/sans-en-tete.svg?",
+   "encode": 0,
+   "decode": 0,
+   "transfert": 0
+  },
+  {
+   "moteur": "firefox",
+   "passage": 2,
+   "cas": "tao",
+   "url": "http://127.0.0.1:8802/r/tao.svg?tao&",
+   "encode": 0,
+   "decode": 0,
+   "transfert": 300
+  },
+  {
+   "moteur": "firefox",
+   "passage": 2,
+   "cas": "cors-sans-attribut",
+   "url": "http://127.0.0.1:8802/r/cors-sans-attribut.svg?cors",
+   "encode": 0,
+   "decode": 0,
+   "transfert": 0
+  },
+  {
+   "moteur": "firefox",
+   "passage": 2,
+   "cas": "cors-attribut",
+   "url": "http://127.0.0.1:8802/r/cors-attribut.svg?cors",
+   "encode": 109,
+   "decode": 3109,
+   "transfert": 0
+  },
+  {
+   "moteur": "firefox",
+   "passage": 2,
+   "cas": "tao-cors-sans-attribut",
+   "url": "http://127.0.0.1:8802/r/tao-cors-sans-attribut.svg?tao&cors",
+   "encode": 0,
+   "decode": 0,
+   "transfert": 300
+  },
+  {
+   "moteur": "firefox",
+   "passage": 2,
+   "cas": "tao-cors-attribut",
+   "url": "http://127.0.0.1:8802/r/tao-cors-attribut.svg?tao&cors",
+   "encode": 109,
+   "decode": 3109,
+   "transfert": 409
+  },
+  {
+   "moteur": "firefox",
+   "passage": 2,
+   "cas": "fetch-cors",
+   "url": "http://127.0.0.1:8802/r/fetch-cors.svg?cors",
+   "encode": 109,
+   "decode": 3109,
+   "transfert": 0
+  },
+  {
+   "moteur": "firefox",
+   "passage": 3,
+   "cas": "meme-origine",
+   "url": "http://localhost:8801/r/meme-origine.svg?",
+   "encode": 109,
+   "decode": 3109,
+   "transfert": 409
+  },
+  {
+   "moteur": "firefox",
+   "passage": 3,
+   "cas": "sans-en-tete",
+   "url": "http://127.0.0.1:8802/r/sans-en-tete.svg?",
+   "encode": 0,
+   "decode": 0,
+   "transfert": 0
+  },
+  {
+   "moteur": "firefox",
+   "passage": 3,
+   "cas": "tao",
+   "url": "http://127.0.0.1:8802/r/tao.svg?tao&",
+   "encode": 0,
+   "decode": 0,
+   "transfert": 300
+  },
+  {
+   "moteur": "firefox",
+   "passage": 3,
+   "cas": "cors-sans-attribut",
+   "url": "http://127.0.0.1:8802/r/cors-sans-attribut.svg?cors",
+   "encode": 0,
+   "decode": 0,
+   "transfert": 0
+  },
+  {
+   "moteur": "firefox",
+   "passage": 3,
+   "cas": "cors-attribut",
+   "url": "http://127.0.0.1:8802/r/cors-attribut.svg?cors",
+   "encode": 109,
+   "decode": 3109,
+   "transfert": 0
+  },
+  {
+   "moteur": "firefox",
+   "passage": 3,
+   "cas": "tao-cors-sans-attribut",
+   "url": "http://127.0.0.1:8802/r/tao-cors-sans-attribut.svg?tao&cors",
+   "encode": 0,
+   "decode": 0,
+   "transfert": 300
+  },
+  {
+   "moteur": "firefox",
+   "passage": 3,
+   "cas": "tao-cors-attribut",
+   "url": "http://127.0.0.1:8802/r/tao-cors-attribut.svg?tao&cors",
+   "encode": 109,
+   "decode": 3109,
+   "transfert": 409
+  },
+  {
+   "moteur": "firefox",
+   "passage": 3,
+   "cas": "fetch-cors",
+   "url": "http://127.0.0.1:8802/r/fetch-cors.svg?cors",
+   "encode": 109,
+   "decode": 3109,
+   "transfert": 0
+  },
+  {
+   "moteur": "webkit",
+   "passage": 1,
+   "cas": "meme-origine",
+   "url": "http://localhost:8801/r/meme-origine.svg?",
+   "encode": 109,
+   "decode": 3109,
+   "transfert": 409
+  },
+  {
+   "moteur": "webkit",
+   "passage": 1,
+   "cas": "sans-en-tete",
+   "url": "http://127.0.0.1:8802/r/sans-en-tete.svg?",
+   "encode": 0,
+   "decode": 0,
+   "transfert": 0
+  },
+  {
+   "moteur": "webkit",
+   "passage": 1,
+   "cas": "tao",
+   "url": "http://127.0.0.1:8802/r/tao.svg?tao&",
+   "encode": 0,
+   "decode": 0,
+   "transfert": 0
+  },
+  {
+   "moteur": "webkit",
+   "passage": 1,
+   "cas": "cors-sans-attribut",
+   "url": "http://127.0.0.1:8802/r/cors-sans-attribut.svg?cors",
+   "encode": 0,
+   "decode": 0,
+   "transfert": 0
+  },
+  {
+   "moteur": "webkit",
+   "passage": 1,
+   "cas": "cors-attribut",
+   "url": "http://127.0.0.1:8802/r/cors-attribut.svg?cors",
+   "encode": 0,
+   "decode": 0,
+   "transfert": 0
+  },
+  {
+   "moteur": "webkit",
+   "passage": 1,
+   "cas": "tao-cors-sans-attribut",
+   "url": "http://127.0.0.1:8802/r/tao-cors-sans-attribut.svg?tao&cors",
+   "encode": 0,
+   "decode": 0,
+   "transfert": 0
+  },
+  {
+   "moteur": "webkit",
+   "passage": 1,
+   "cas": "tao-cors-attribut",
+   "url": "http://127.0.0.1:8802/r/tao-cors-attribut.svg?tao&cors",
+   "encode": 0,
+   "decode": 0,
+   "transfert": 0
+  },
+  {
+   "moteur": "webkit",
+   "passage": 1,
+   "cas": "fetch-cors",
+   "url": "http://127.0.0.1:8802/r/fetch-cors.svg?cors",
+   "encode": 0,
+   "decode": 0,
+   "transfert": 0
+  },
+  {
+   "moteur": "webkit",
+   "passage": 2,
+   "cas": "meme-origine",
+   "url": "http://localhost:8801/r/meme-origine.svg?",
+   "encode": 109,
+   "decode": 3109,
+   "transfert": 409
+  },
+  {
+   "moteur": "webkit",
+   "passage": 2,
+   "cas": "sans-en-tete",
+   "url": "http://127.0.0.1:8802/r/sans-en-tete.svg?",
+   "encode": 0,
+   "decode": 0,
+   "transfert": 0
+  },
+  {
+   "moteur": "webkit",
+   "passage": 2,
+   "cas": "tao",
+   "url": "http://127.0.0.1:8802/r/tao.svg?tao&",
+   "encode": 0,
+   "decode": 0,
+   "transfert": 0
+  },
+  {
+   "moteur": "webkit",
+   "passage": 2,
+   "cas": "cors-sans-attribut",
+   "url": "http://127.0.0.1:8802/r/cors-sans-attribut.svg?cors",
+   "encode": 0,
+   "decode": 0,
+   "transfert": 0
+  },
+  {
+   "moteur": "webkit",
+   "passage": 2,
+   "cas": "cors-attribut",
+   "url": "http://127.0.0.1:8802/r/cors-attribut.svg?cors",
+   "encode": 0,
+   "decode": 0,
+   "transfert": 0
+  },
+  {
+   "moteur": "webkit",
+   "passage": 2,
+   "cas": "tao-cors-sans-attribut",
+   "url": "http://127.0.0.1:8802/r/tao-cors-sans-attribut.svg?tao&cors",
+   "encode": 0,
+   "decode": 0,
+   "transfert": 0
+  },
+  {
+   "moteur": "webkit",
+   "passage": 2,
+   "cas": "tao-cors-attribut",
+   "url": "http://127.0.0.1:8802/r/tao-cors-attribut.svg?tao&cors",
+   "encode": 0,
+   "decode": 0,
+   "transfert": 0
+  },
+  {
+   "moteur": "webkit",
+   "passage": 2,
+   "cas": "fetch-cors",
+   "url": "http://127.0.0.1:8802/r/fetch-cors.svg?cors",
+   "encode": 0,
+   "decode": 0,
+   "transfert": 0
+  },
+  {
+   "moteur": "webkit",
+   "passage": 3,
+   "cas": "meme-origine",
+   "url": "http://localhost:8801/r/meme-origine.svg?",
+   "encode": 109,
+   "decode": 3109,
+   "transfert": 409
+  },
+  {
+   "moteur": "webkit",
+   "passage": 3,
+   "cas": "sans-en-tete",
+   "url": "http://127.0.0.1:8802/r/sans-en-tete.svg?",
+   "encode": 0,
+   "decode": 0,
+   "transfert": 0
+  },
+  {
+   "moteur": "webkit",
+   "passage": 3,
+   "cas": "tao",
+   "url": "http://127.0.0.1:8802/r/tao.svg?tao&",
+   "encode": 0,
+   "decode": 0,
+   "transfert": 0
+  },
+  {
+   "moteur": "webkit",
+   "passage": 3,
+   "cas": "cors-sans-attribut",
+   "url": "http://127.0.0.1:8802/r/cors-sans-attribut.svg?cors",
+   "encode": 0,
+   "decode": 0,
+   "transfert": 0
+  },
+  {
+   "moteur": "webkit",
+   "passage": 3,
+   "cas": "cors-attribut",
+   "url": "http://127.0.0.1:8802/r/cors-attribut.svg?cors",
+   "encode": 0,
+   "decode": 0,
+   "transfert": 0
+  },
+  {
+   "moteur": "webkit",
+   "passage": 3,
+   "cas": "tao-cors-sans-attribut",
+   "url": "http://127.0.0.1:8802/r/tao-cors-sans-attribut.svg?tao&cors",
+   "encode": 0,
+   "decode": 0,
+   "transfert": 0
+  },
+  {
+   "moteur": "webkit",
+   "passage": 3,
+   "cas": "tao-cors-attribut",
+   "url": "http://127.0.0.1:8802/r/tao-cors-attribut.svg?tao&cors",
+   "encode": 0,
+   "decode": 0,
+   "transfert": 0
+  },
+  {
+   "moteur": "webkit",
+   "passage": 3,
+   "cas": "fetch-cors",
+   "url": "http://127.0.0.1:8802/r/fetch-cors.svg?cors",
+   "encode": 0,
+   "decode": 0,
+   "transfert": 0
+  }
+ ]
+}

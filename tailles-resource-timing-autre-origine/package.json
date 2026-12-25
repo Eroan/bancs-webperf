@@ -1,0 +1,11 @@
+{
+  "name": "banc-tailles-resource-timing-autre-origine",
+  "version": "1.0.0",
+  "description": "Banc : encodedBodySize, decodedBodySize et transferSize d'une ressource d'une autre origine selon Timing-Allow-Origin et CORS, Chrome, Firefox, WebKit",
+  "scripts": { "banc": "bash run.sh" },
+  "license": "MIT",
+  "type": "module",
+  "repository": { "type": "git", "url": "https://github.com/Eroan/bancs-webperf.git", "directory": "tailles-resource-timing-autre-origine" },
+  "author": "Eroan Boyer (Agence Web Performance)",
+  "dependencies": { "playwright": "1.65.0" }
+}
