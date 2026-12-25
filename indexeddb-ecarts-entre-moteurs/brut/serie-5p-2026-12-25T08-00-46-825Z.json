@@ -1,0 +1,1687 @@
+{
+ "date": "2026-12-25T08:00:46.825Z",
+ "passages": 5,
+ "playwright": "1.65.0",
+ "mesures": [
+  {
+   "profil": "disque",
+   "moteur": "chrome",
+   "version": "159.0.8154.113",
+   "passage": 1,
+   "cas": "doublon-puis-valide-commit",
+   "valeur": "abort [1]"
+  },
+  {
+   "profil": "disque",
+   "moteur": "chrome",
+   "version": "159.0.8154.113",
+   "passage": 1,
+   "cas": "doublon-puis-valide-sans-commit",
+   "valeur": "abort [1]"
+  },
+  {
+   "profil": "disque",
+   "moteur": "chrome",
+   "version": "159.0.8154.113",
+   "passage": 1,
+   "cas": "valide-puis-doublon-commit",
+   "valeur": "abort [1]"
+  },
+  {
+   "profil": "disque",
+   "moteur": "chrome",
+   "version": "159.0.8154.113",
+   "passage": 1,
+   "cas": "morceau-de-blob",
+   "valeur": "taille 3, contenu 234"
+  },
+  {
+   "profil": "disque",
+   "moteur": "chrome",
+   "version": "159.0.8154.113",
+   "passage": 1,
+   "cas": "morceau-copie",
+   "valeur": "taille 3, contenu 234"
+  },
+  {
+   "profil": "disque",
+   "moteur": "chrome",
+   "version": "159.0.8154.113",
+   "passage": 1,
+   "cas": "curseur-reecriture",
+   "valeur": "1,2,3"
+  },
+  {
+   "profil": "disque",
+   "moteur": "chrome",
+   "version": "159.0.8154.113",
+   "passage": 1,
+   "cas": "curseur-ajout-en-fin",
+   "valeur": "1,2,3,4"
+  },
+  {
+   "profil": "disque",
+   "moteur": "chrome",
+   "version": "159.0.8154.113",
+   "passage": 2,
+   "cas": "doublon-puis-valide-commit",
+   "valeur": "abort [1]"
+  },
+  {
+   "profil": "disque",
+   "moteur": "chrome",
+   "version": "159.0.8154.113",
+   "passage": 2,
+   "cas": "doublon-puis-valide-sans-commit",
+   "valeur": "abort [1]"
+  },
+  {
+   "profil": "disque",
+   "moteur": "chrome",
+   "version": "159.0.8154.113",
+   "passage": 2,
+   "cas": "valide-puis-doublon-commit",
+   "valeur": "abort [1]"
+  },
+  {
+   "profil": "disque",
+   "moteur": "chrome",
+   "version": "159.0.8154.113",
+   "passage": 2,
+   "cas": "morceau-de-blob",
+   "valeur": "taille 3, contenu 234"
+  },
+  {
+   "profil": "disque",
+   "moteur": "chrome",
+   "version": "159.0.8154.113",
+   "passage": 2,
+   "cas": "morceau-copie",
+   "valeur": "taille 3, contenu 234"
+  },
+  {
+   "profil": "disque",
+   "moteur": "chrome",
+   "version": "159.0.8154.113",
+   "passage": 2,
+   "cas": "curseur-reecriture",
+   "valeur": "1,2,3"
+  },
+  {
+   "profil": "disque",
+   "moteur": "chrome",
+   "version": "159.0.8154.113",
+   "passage": 2,
+   "cas": "curseur-ajout-en-fin",
+   "valeur": "1,2,3,4"
+  },
+  {
+   "profil": "disque",
+   "moteur": "chrome",
+   "version": "159.0.8154.113",
+   "passage": 3,
+   "cas": "doublon-puis-valide-commit",
+   "valeur": "abort [1]"
+  },
+  {
+   "profil": "disque",
+   "moteur": "chrome",
+   "version": "159.0.8154.113",
+   "passage": 3,
+   "cas": "doublon-puis-valide-sans-commit",
+   "valeur": "abort [1]"
+  },
+  {
+   "profil": "disque",
+   "moteur": "chrome",
+   "version": "159.0.8154.113",
+   "passage": 3,
+   "cas": "valide-puis-doublon-commit",
+   "valeur": "abort [1]"
+  },
+  {
+   "profil": "disque",
+   "moteur": "chrome",
+   "version": "159.0.8154.113",
+   "passage": 3,
+   "cas": "morceau-de-blob",
+   "valeur": "taille 3, contenu 234"
+  },
+  {
+   "profil": "disque",
+   "moteur": "chrome",
+   "version": "159.0.8154.113",
+   "passage": 3,
+   "cas": "morceau-copie",
+   "valeur": "taille 3, contenu 234"
+  },
+  {
+   "profil": "disque",
+   "moteur": "chrome",
+   "version": "159.0.8154.113",
+   "passage": 3,
+   "cas": "curseur-reecriture",
+   "valeur": "1,2,3"
+  },
+  {
+   "profil": "disque",
+   "moteur": "chrome",
+   "version": "159.0.8154.113",
+   "passage": 3,
+   "cas": "curseur-ajout-en-fin",
+   "valeur": "1,2,3,4"
+  },
+  {
+   "profil": "disque",
+   "moteur": "chrome",
+   "version": "159.0.8154.113",
+   "passage": 4,
+   "cas": "doublon-puis-valide-commit",
+   "valeur": "abort [1]"
+  },
+  {
+   "profil": "disque",
+   "moteur": "chrome",
+   "version": "159.0.8154.113",
+   "passage": 4,
+   "cas": "doublon-puis-valide-sans-commit",
+   "valeur": "abort [1]"
+  },
+  {
+   "profil": "disque",
+   "moteur": "chrome",
+   "version": "159.0.8154.113",
+   "passage": 4,
+   "cas": "valide-puis-doublon-commit",
+   "valeur": "abort [1]"
+  },
+  {
+   "profil": "disque",
+   "moteur": "chrome",
+   "version": "159.0.8154.113",
+   "passage": 4,
+   "cas": "morceau-de-blob",
+   "valeur": "taille 3, contenu 234"
+  },
+  {
+   "profil": "disque",
+   "moteur": "chrome",
+   "version": "159.0.8154.113",
+   "passage": 4,
+   "cas": "morceau-copie",
+   "valeur": "taille 3, contenu 234"
+  },
+  {
+   "profil": "disque",
+   "moteur": "chrome",
+   "version": "159.0.8154.113",
+   "passage": 4,
+   "cas": "curseur-reecriture",
+   "valeur": "1,2,3"
+  },
+  {
+   "profil": "disque",
+   "moteur": "chrome",
+   "version": "159.0.8154.113",
+   "passage": 4,
+   "cas": "curseur-ajout-en-fin",
+   "valeur": "1,2,3,4"
+  },
+  {
+   "profil": "disque",
+   "moteur": "chrome",
+   "version": "159.0.8154.113",
+   "passage": 5,
+   "cas": "doublon-puis-valide-commit",
+   "valeur": "abort [1]"
+  },
+  {
+   "profil": "disque",
+   "moteur": "chrome",
+   "version": "159.0.8154.113",
+   "passage": 5,
+   "cas": "doublon-puis-valide-sans-commit",
+   "valeur": "abort [1]"
+  },
+  {
+   "profil": "disque",
+   "moteur": "chrome",
+   "version": "159.0.8154.113",
+   "passage": 5,
+   "cas": "valide-puis-doublon-commit",
+   "valeur": "abort [1]"
+  },
+  {
+   "profil": "disque",
+   "moteur": "chrome",
+   "version": "159.0.8154.113",
+   "passage": 5,
+   "cas": "morceau-de-blob",
+   "valeur": "taille 3, contenu 234"
+  },
+  {
+   "profil": "disque",
+   "moteur": "chrome",
+   "version": "159.0.8154.113",
+   "passage": 5,
+   "cas": "morceau-copie",
+   "valeur": "taille 3, contenu 234"
+  },
+  {
+   "profil": "disque",
+   "moteur": "chrome",
+   "version": "159.0.8154.113",
+   "passage": 5,
+   "cas": "curseur-reecriture",
+   "valeur": "1,2,3"
+  },
+  {
+   "profil": "disque",
+   "moteur": "chrome",
+   "version": "159.0.8154.113",
+   "passage": 5,
+   "cas": "curseur-ajout-en-fin",
+   "valeur": "1,2,3,4"
+  },
+  {
+   "profil": "disque",
+   "moteur": "firefox",
+   "version": "159.0",
+   "passage": 1,
+   "cas": "doublon-puis-valide-commit",
+   "valeur": "complete [1,2]"
+  },
+  {
+   "profil": "disque",
+   "moteur": "firefox",
+   "version": "159.0",
+   "passage": 1,
+   "cas": "doublon-puis-valide-sans-commit",
+   "valeur": "abort [1]"
+  },
+  {
+   "profil": "disque",
+   "moteur": "firefox",
+   "version": "159.0",
+   "passage": 1,
+   "cas": "valide-puis-doublon-commit",
+   "valeur": "abort [1]"
+  },
+  {
+   "profil": "disque",
+   "moteur": "firefox",
+   "version": "159.0",
+   "passage": 1,
+   "cas": "morceau-de-blob",
+   "valeur": "taille 3, contenu 234"
+  },
+  {
+   "profil": "disque",
+   "moteur": "firefox",
+   "version": "159.0",
+   "passage": 1,
+   "cas": "morceau-copie",
+   "valeur": "taille 3, contenu 234"
+  },
+  {
+   "profil": "disque",
+   "moteur": "firefox",
+   "version": "159.0",
+   "passage": 1,
+   "cas": "curseur-reecriture",
+   "valeur": "1,2,3"
+  },
+  {
+   "profil": "disque",
+   "moteur": "firefox",
+   "version": "159.0",
+   "passage": 1,
+   "cas": "curseur-ajout-en-fin",
+   "valeur": "1,2,3,4,5"
+  },
+  {
+   "profil": "disque",
+   "moteur": "firefox",
+   "version": "159.0",
+   "passage": 2,
+   "cas": "doublon-puis-valide-commit",
+   "valeur": "complete [1,2]"
+  },
+  {
+   "profil": "disque",
+   "moteur": "firefox",
+   "version": "159.0",
+   "passage": 2,
+   "cas": "doublon-puis-valide-sans-commit",
+   "valeur": "abort [1]"
+  },
+  {
+   "profil": "disque",
+   "moteur": "firefox",
+   "version": "159.0",
+   "passage": 2,
+   "cas": "valide-puis-doublon-commit",
+   "valeur": "abort [1]"
+  },
+  {
+   "profil": "disque",
+   "moteur": "firefox",
+   "version": "159.0",
+   "passage": 2,
+   "cas": "morceau-de-blob",
+   "valeur": "taille 3, contenu 234"
+  },
+  {
+   "profil": "disque",
+   "moteur": "firefox",
+   "version": "159.0",
+   "passage": 2,
+   "cas": "morceau-copie",
+   "valeur": "taille 3, contenu 234"
+  },
+  {
+   "profil": "disque",
+   "moteur": "firefox",
+   "version": "159.0",
+   "passage": 2,
+   "cas": "curseur-reecriture",
+   "valeur": "1,2,3"
+  },
+  {
+   "profil": "disque",
+   "moteur": "firefox",
+   "version": "159.0",
+   "passage": 2,
+   "cas": "curseur-ajout-en-fin",
+   "valeur": "1,2,3,4,5"
+  },
+  {
+   "profil": "disque",
+   "moteur": "firefox",
+   "version": "159.0",
+   "passage": 3,
+   "cas": "doublon-puis-valide-commit",
+   "valeur": "complete [1,2]"
+  },
+  {
+   "profil": "disque",
+   "moteur": "firefox",
+   "version": "159.0",
+   "passage": 3,
+   "cas": "doublon-puis-valide-sans-commit",
+   "valeur": "abort [1]"
+  },
+  {
+   "profil": "disque",
+   "moteur": "firefox",
+   "version": "159.0",
+   "passage": 3,
+   "cas": "valide-puis-doublon-commit",
+   "valeur": "abort [1]"
+  },
+  {
+   "profil": "disque",
+   "moteur": "firefox",
+   "version": "159.0",
+   "passage": 3,
+   "cas": "morceau-de-blob",
+   "valeur": "taille 3, contenu 234"
+  },
+  {
+   "profil": "disque",
+   "moteur": "firefox",
+   "version": "159.0",
+   "passage": 3,
+   "cas": "morceau-copie",
+   "valeur": "taille 3, contenu 234"
+  },
+  {
+   "profil": "disque",
+   "moteur": "firefox",
+   "version": "159.0",
+   "passage": 3,
+   "cas": "curseur-reecriture",
+   "valeur": "1,2,3"
+  },
+  {
+   "profil": "disque",
+   "moteur": "firefox",
+   "version": "159.0",
+   "passage": 3,
+   "cas": "curseur-ajout-en-fin",
+   "valeur": "1,2,3,4,5"
+  },
+  {
+   "profil": "disque",
+   "moteur": "firefox",
+   "version": "159.0",
+   "passage": 4,
+   "cas": "doublon-puis-valide-commit",
+   "valeur": "complete [1,2]"
+  },
+  {
+   "profil": "disque",
+   "moteur": "firefox",
+   "version": "159.0",
+   "passage": 4,
+   "cas": "doublon-puis-valide-sans-commit",
+   "valeur": "abort [1]"
+  },
+  {
+   "profil": "disque",
+   "moteur": "firefox",
+   "version": "159.0",
+   "passage": 4,
+   "cas": "valide-puis-doublon-commit",
+   "valeur": "abort [1]"
+  },
+  {
+   "profil": "disque",
+   "moteur": "firefox",
+   "version": "159.0",
+   "passage": 4,
+   "cas": "morceau-de-blob",
+   "valeur": "taille 3, contenu 234"
+  },
+  {
+   "profil": "disque",
+   "moteur": "firefox",
+   "version": "159.0",
+   "passage": 4,
+   "cas": "morceau-copie",
+   "valeur": "taille 3, contenu 234"
+  },
+  {
+   "profil": "disque",
+   "moteur": "firefox",
+   "version": "159.0",
+   "passage": 4,
+   "cas": "curseur-reecriture",
+   "valeur": "1,2,3"
+  },
+  {
+   "profil": "disque",
+   "moteur": "firefox",
+   "version": "159.0",
+   "passage": 4,
+   "cas": "curseur-ajout-en-fin",
+   "valeur": "1,2,3,4,5"
+  },
+  {
+   "profil": "disque",
+   "moteur": "firefox",
+   "version": "159.0",
+   "passage": 5,
+   "cas": "doublon-puis-valide-commit",
+   "valeur": "complete [1,2]"
+  },
+  {
+   "profil": "disque",
+   "moteur": "firefox",
+   "version": "159.0",
+   "passage": 5,
+   "cas": "doublon-puis-valide-sans-commit",
+   "valeur": "abort [1]"
+  },
+  {
+   "profil": "disque",
+   "moteur": "firefox",
+   "version": "159.0",
+   "passage": 5,
+   "cas": "valide-puis-doublon-commit",
+   "valeur": "abort [1]"
+  },
+  {
+   "profil": "disque",
+   "moteur": "firefox",
+   "version": "159.0",
+   "passage": 5,
+   "cas": "morceau-de-blob",
+   "valeur": "taille 3, contenu 234"
+  },
+  {
+   "profil": "disque",
+   "moteur": "firefox",
+   "version": "159.0",
+   "passage": 5,
+   "cas": "morceau-copie",
+   "valeur": "taille 3, contenu 234"
+  },
+  {
+   "profil": "disque",
+   "moteur": "firefox",
+   "version": "159.0",
+   "passage": 5,
+   "cas": "curseur-reecriture",
+   "valeur": "1,2,3"
+  },
+  {
+   "profil": "disque",
+   "moteur": "firefox",
+   "version": "159.0",
+   "passage": 5,
+   "cas": "curseur-ajout-en-fin",
+   "valeur": "1,2,3,4,5"
+  },
+  {
+   "profil": "disque",
+   "moteur": "webkit",
+   "version": "27.2",
+   "passage": 1,
+   "cas": "doublon-puis-valide-commit",
+   "valeur": "abort [1]"
+  },
+  {
+   "profil": "disque",
+   "moteur": "webkit",
+   "version": "27.2",
+   "passage": 1,
+   "cas": "doublon-puis-valide-sans-commit",
+   "valeur": "abort [1]"
+  },
+  {
+   "profil": "disque",
+   "moteur": "webkit",
+   "version": "27.2",
+   "passage": 1,
+   "cas": "valide-puis-doublon-commit",
+   "valeur": "abort [1]"
+  },
+  {
+   "profil": "disque",
+   "moteur": "webkit",
+   "version": "27.2",
+   "passage": 1,
+   "cas": "morceau-de-blob",
+   "valeur": "taille 3, contenu 0123456789"
+  },
+  {
+   "profil": "disque",
+   "moteur": "webkit",
+   "version": "27.2",
+   "passage": 1,
+   "cas": "morceau-copie",
+   "valeur": "taille 3, contenu 234"
+  },
+  {
+   "profil": "disque",
+   "moteur": "webkit",
+   "version": "27.2",
+   "passage": 1,
+   "cas": "curseur-reecriture",
+   "valeur": "1,2,3"
+  },
+  {
+   "profil": "disque",
+   "moteur": "webkit",
+   "version": "27.2",
+   "passage": 1,
+   "cas": "curseur-ajout-en-fin",
+   "valeur": "1,2,3,4,5"
+  },
+  {
+   "profil": "disque",
+   "moteur": "webkit",
+   "version": "27.2",
+   "passage": 2,
+   "cas": "doublon-puis-valide-commit",
+   "valeur": "abort [1]"
+  },
+  {
+   "profil": "disque",
+   "moteur": "webkit",
+   "version": "27.2",
+   "passage": 2,
+   "cas": "doublon-puis-valide-sans-commit",
+   "valeur": "abort [1]"
+  },
+  {
+   "profil": "disque",
+   "moteur": "webkit",
+   "version": "27.2",
+   "passage": 2,
+   "cas": "valide-puis-doublon-commit",
+   "valeur": "abort [1]"
+  },
+  {
+   "profil": "disque",
+   "moteur": "webkit",
+   "version": "27.2",
+   "passage": 2,
+   "cas": "morceau-de-blob",
+   "valeur": "taille 3, contenu 0123456789"
+  },
+  {
+   "profil": "disque",
+   "moteur": "webkit",
+   "version": "27.2",
+   "passage": 2,
+   "cas": "morceau-copie",
+   "valeur": "taille 3, contenu 234"
+  },
+  {
+   "profil": "disque",
+   "moteur": "webkit",
+   "version": "27.2",
+   "passage": 2,
+   "cas": "curseur-reecriture",
+   "valeur": "1,2,3"
+  },
+  {
+   "profil": "disque",
+   "moteur": "webkit",
+   "version": "27.2",
+   "passage": 2,
+   "cas": "curseur-ajout-en-fin",
+   "valeur": "1,2,3,4,5"
+  },
+  {
+   "profil": "disque",
+   "moteur": "webkit",
+   "version": "27.2",
+   "passage": 3,
+   "cas": "doublon-puis-valide-commit",
+   "valeur": "abort [1]"
+  },
+  {
+   "profil": "disque",
+   "moteur": "webkit",
+   "version": "27.2",
+   "passage": 3,
+   "cas": "doublon-puis-valide-sans-commit",
+   "valeur": "abort [1]"
+  },
+  {
+   "profil": "disque",
+   "moteur": "webkit",
+   "version": "27.2",
+   "passage": 3,
+   "cas": "valide-puis-doublon-commit",
+   "valeur": "abort [1]"
+  },
+  {
+   "profil": "disque",
+   "moteur": "webkit",
+   "version": "27.2",
+   "passage": 3,
+   "cas": "morceau-de-blob",
+   "valeur": "taille 3, contenu 0123456789"
+  },
+  {
+   "profil": "disque",
+   "moteur": "webkit",
+   "version": "27.2",
+   "passage": 3,
+   "cas": "morceau-copie",
+   "valeur": "taille 3, contenu 234"
+  },
+  {
+   "profil": "disque",
+   "moteur": "webkit",
+   "version": "27.2",
+   "passage": 3,
+   "cas": "curseur-reecriture",
+   "valeur": "1,2,3"
+  },
+  {
+   "profil": "disque",
+   "moteur": "webkit",
+   "version": "27.2",
+   "passage": 3,
+   "cas": "curseur-ajout-en-fin",
+   "valeur": "1,2,3,4,5"
+  },
+  {
+   "profil": "disque",
+   "moteur": "webkit",
+   "version": "27.2",
+   "passage": 4,
+   "cas": "doublon-puis-valide-commit",
+   "valeur": "abort [1]"
+  },
+  {
+   "profil": "disque",
+   "moteur": "webkit",
+   "version": "27.2",
+   "passage": 4,
+   "cas": "doublon-puis-valide-sans-commit",
+   "valeur": "abort [1]"
+  },
+  {
+   "profil": "disque",
+   "moteur": "webkit",
+   "version": "27.2",
+   "passage": 4,
+   "cas": "valide-puis-doublon-commit",
+   "valeur": "abort [1]"
+  },
+  {
+   "profil": "disque",
+   "moteur": "webkit",
+   "version": "27.2",
+   "passage": 4,
+   "cas": "morceau-de-blob",
+   "valeur": "taille 3, contenu 0123456789"
+  },
+  {
+   "profil": "disque",
+   "moteur": "webkit",
+   "version": "27.2",
+   "passage": 4,
+   "cas": "morceau-copie",
+   "valeur": "taille 3, contenu 234"
+  },
+  {
+   "profil": "disque",
+   "moteur": "webkit",
+   "version": "27.2",
+   "passage": 4,
+   "cas": "curseur-reecriture",
+   "valeur": "1,2,3"
+  },
+  {
+   "profil": "disque",
+   "moteur": "webkit",
+   "version": "27.2",
+   "passage": 4,
+   "cas": "curseur-ajout-en-fin",
+   "valeur": "1,2,3,4,5"
+  },
+  {
+   "profil": "disque",
+   "moteur": "webkit",
+   "version": "27.2",
+   "passage": 5,
+   "cas": "doublon-puis-valide-commit",
+   "valeur": "abort [1]"
+  },
+  {
+   "profil": "disque",
+   "moteur": "webkit",
+   "version": "27.2",
+   "passage": 5,
+   "cas": "doublon-puis-valide-sans-commit",
+   "valeur": "abort [1]"
+  },
+  {
+   "profil": "disque",
+   "moteur": "webkit",
+   "version": "27.2",
+   "passage": 5,
+   "cas": "valide-puis-doublon-commit",
+   "valeur": "abort [1]"
+  },
+  {
+   "profil": "disque",
+   "moteur": "webkit",
+   "version": "27.2",
+   "passage": 5,
+   "cas": "morceau-de-blob",
+   "valeur": "taille 3, contenu 0123456789"
+  },
+  {
+   "profil": "disque",
+   "moteur": "webkit",
+   "version": "27.2",
+   "passage": 5,
+   "cas": "morceau-copie",
+   "valeur": "taille 3, contenu 234"
+  },
+  {
+   "profil": "disque",
+   "moteur": "webkit",
+   "version": "27.2",
+   "passage": 5,
+   "cas": "curseur-reecriture",
+   "valeur": "1,2,3"
+  },
+  {
+   "profil": "disque",
+   "moteur": "webkit",
+   "version": "27.2",
+   "passage": 5,
+   "cas": "curseur-ajout-en-fin",
+   "valeur": "1,2,3,4,5"
+  },
+  {
+   "profil": "ordinaire",
+   "moteur": "chrome",
+   "version": "159.0.8154.113",
+   "passage": 1,
+   "cas": "doublon-puis-valide-commit",
+   "valeur": "abort [1]"
+  },
+  {
+   "profil": "ordinaire",
+   "moteur": "chrome",
+   "version": "159.0.8154.113",
+   "passage": 1,
+   "cas": "doublon-puis-valide-sans-commit",
+   "valeur": "abort [1]"
+  },
+  {
+   "profil": "ordinaire",
+   "moteur": "chrome",
+   "version": "159.0.8154.113",
+   "passage": 1,
+   "cas": "valide-puis-doublon-commit",
+   "valeur": "abort [1]"
+  },
+  {
+   "profil": "ordinaire",
+   "moteur": "chrome",
+   "version": "159.0.8154.113",
+   "passage": 1,
+   "cas": "morceau-de-blob",
+   "valeur": "taille 3, contenu 234"
+  },
+  {
+   "profil": "ordinaire",
+   "moteur": "chrome",
+   "version": "159.0.8154.113",
+   "passage": 1,
+   "cas": "morceau-copie",
+   "valeur": "taille 3, contenu 234"
+  },
+  {
+   "profil": "ordinaire",
+   "moteur": "chrome",
+   "version": "159.0.8154.113",
+   "passage": 1,
+   "cas": "curseur-reecriture",
+   "valeur": "1,2,3"
+  },
+  {
+   "profil": "ordinaire",
+   "moteur": "chrome",
+   "version": "159.0.8154.113",
+   "passage": 1,
+   "cas": "curseur-ajout-en-fin",
+   "valeur": "1,2,3,4,5"
+  },
+  {
+   "profil": "ordinaire",
+   "moteur": "chrome",
+   "version": "159.0.8154.113",
+   "passage": 2,
+   "cas": "doublon-puis-valide-commit",
+   "valeur": "abort [1]"
+  },
+  {
+   "profil": "ordinaire",
+   "moteur": "chrome",
+   "version": "159.0.8154.113",
+   "passage": 2,
+   "cas": "doublon-puis-valide-sans-commit",
+   "valeur": "abort [1]"
+  },
+  {
+   "profil": "ordinaire",
+   "moteur": "chrome",
+   "version": "159.0.8154.113",
+   "passage": 2,
+   "cas": "valide-puis-doublon-commit",
+   "valeur": "abort [1]"
+  },
+  {
+   "profil": "ordinaire",
+   "moteur": "chrome",
+   "version": "159.0.8154.113",
+   "passage": 2,
+   "cas": "morceau-de-blob",
+   "valeur": "taille 3, contenu 234"
+  },
+  {
+   "profil": "ordinaire",
+   "moteur": "chrome",
+   "version": "159.0.8154.113",
+   "passage": 2,
+   "cas": "morceau-copie",
+   "valeur": "taille 3, contenu 234"
+  },
+  {
+   "profil": "ordinaire",
+   "moteur": "chrome",
+   "version": "159.0.8154.113",
+   "passage": 2,
+   "cas": "curseur-reecriture",
+   "valeur": "1,2,3"
+  },
+  {
+   "profil": "ordinaire",
+   "moteur": "chrome",
+   "version": "159.0.8154.113",
+   "passage": 2,
+   "cas": "curseur-ajout-en-fin",
+   "valeur": "1,2,3,4,5"
+  },
+  {
+   "profil": "ordinaire",
+   "moteur": "chrome",
+   "version": "159.0.8154.113",
+   "passage": 3,
+   "cas": "doublon-puis-valide-commit",
+   "valeur": "abort [1]"
+  },
+  {
+   "profil": "ordinaire",
+   "moteur": "chrome",
+   "version": "159.0.8154.113",
+   "passage": 3,
+   "cas": "doublon-puis-valide-sans-commit",
+   "valeur": "abort [1]"
+  },
+  {
+   "profil": "ordinaire",
+   "moteur": "chrome",
+   "version": "159.0.8154.113",
+   "passage": 3,
+   "cas": "valide-puis-doublon-commit",
+   "valeur": "abort [1]"
+  },
+  {
+   "profil": "ordinaire",
+   "moteur": "chrome",
+   "version": "159.0.8154.113",
+   "passage": 3,
+   "cas": "morceau-de-blob",
+   "valeur": "taille 3, contenu 234"
+  },
+  {
+   "profil": "ordinaire",
+   "moteur": "chrome",
+   "version": "159.0.8154.113",
+   "passage": 3,
+   "cas": "morceau-copie",
+   "valeur": "taille 3, contenu 234"
+  },
+  {
+   "profil": "ordinaire",
+   "moteur": "chrome",
+   "version": "159.0.8154.113",
+   "passage": 3,
+   "cas": "curseur-reecriture",
+   "valeur": "1,2,3"
+  },
+  {
+   "profil": "ordinaire",
+   "moteur": "chrome",
+   "version": "159.0.8154.113",
+   "passage": 3,
+   "cas": "curseur-ajout-en-fin",
+   "valeur": "1,2,3,4,5"
+  },
+  {
+   "profil": "ordinaire",
+   "moteur": "chrome",
+   "version": "159.0.8154.113",
+   "passage": 4,
+   "cas": "doublon-puis-valide-commit",
+   "valeur": "abort [1]"
+  },
+  {
+   "profil": "ordinaire",
+   "moteur": "chrome",
+   "version": "159.0.8154.113",
+   "passage": 4,
+   "cas": "doublon-puis-valide-sans-commit",
+   "valeur": "abort [1]"
+  },
+  {
+   "profil": "ordinaire",
+   "moteur": "chrome",
+   "version": "159.0.8154.113",
+   "passage": 4,
+   "cas": "valide-puis-doublon-commit",
+   "valeur": "abort [1]"
+  },
+  {
+   "profil": "ordinaire",
+   "moteur": "chrome",
+   "version": "159.0.8154.113",
+   "passage": 4,
+   "cas": "morceau-de-blob",
+   "valeur": "taille 3, contenu 234"
+  },
+  {
+   "profil": "ordinaire",
+   "moteur": "chrome",
+   "version": "159.0.8154.113",
+   "passage": 4,
+   "cas": "morceau-copie",
+   "valeur": "taille 3, contenu 234"
+  },
+  {
+   "profil": "ordinaire",
+   "moteur": "chrome",
+   "version": "159.0.8154.113",
+   "passage": 4,
+   "cas": "curseur-reecriture",
+   "valeur": "1,2,3"
+  },
+  {
+   "profil": "ordinaire",
+   "moteur": "chrome",
+   "version": "159.0.8154.113",
+   "passage": 4,
+   "cas": "curseur-ajout-en-fin",
+   "valeur": "1,2,3,4,5"
+  },
+  {
+   "profil": "ordinaire",
+   "moteur": "chrome",
+   "version": "159.0.8154.113",
+   "passage": 5,
+   "cas": "doublon-puis-valide-commit",
+   "valeur": "abort [1]"
+  },
+  {
+   "profil": "ordinaire",
+   "moteur": "chrome",
+   "version": "159.0.8154.113",
+   "passage": 5,
+   "cas": "doublon-puis-valide-sans-commit",
+   "valeur": "abort [1]"
+  },
+  {
+   "profil": "ordinaire",
+   "moteur": "chrome",
+   "version": "159.0.8154.113",
+   "passage": 5,
+   "cas": "valide-puis-doublon-commit",
+   "valeur": "abort [1]"
+  },
+  {
+   "profil": "ordinaire",
+   "moteur": "chrome",
+   "version": "159.0.8154.113",
+   "passage": 5,
+   "cas": "morceau-de-blob",
+   "valeur": "taille 3, contenu 234"
+  },
+  {
+   "profil": "ordinaire",
+   "moteur": "chrome",
+   "version": "159.0.8154.113",
+   "passage": 5,
+   "cas": "morceau-copie",
+   "valeur": "taille 3, contenu 234"
+  },
+  {
+   "profil": "ordinaire",
+   "moteur": "chrome",
+   "version": "159.0.8154.113",
+   "passage": 5,
+   "cas": "curseur-reecriture",
+   "valeur": "1,2,3"
+  },
+  {
+   "profil": "ordinaire",
+   "moteur": "chrome",
+   "version": "159.0.8154.113",
+   "passage": 5,
+   "cas": "curseur-ajout-en-fin",
+   "valeur": "1,2,3,4,5"
+  },
+  {
+   "profil": "ordinaire",
+   "moteur": "firefox",
+   "version": "159.0",
+   "passage": 1,
+   "cas": "doublon-puis-valide-commit",
+   "valeur": "complete [1,2]"
+  },
+  {
+   "profil": "ordinaire",
+   "moteur": "firefox",
+   "version": "159.0",
+   "passage": 1,
+   "cas": "doublon-puis-valide-sans-commit",
+   "valeur": "abort [1]"
+  },
+  {
+   "profil": "ordinaire",
+   "moteur": "firefox",
+   "version": "159.0",
+   "passage": 1,
+   "cas": "valide-puis-doublon-commit",
+   "valeur": "abort [1]"
+  },
+  {
+   "profil": "ordinaire",
+   "moteur": "firefox",
+   "version": "159.0",
+   "passage": 1,
+   "cas": "morceau-de-blob",
+   "valeur": "taille 3, contenu 234"
+  },
+  {
+   "profil": "ordinaire",
+   "moteur": "firefox",
+   "version": "159.0",
+   "passage": 1,
+   "cas": "morceau-copie",
+   "valeur": "taille 3, contenu 234"
+  },
+  {
+   "profil": "ordinaire",
+   "moteur": "firefox",
+   "version": "159.0",
+   "passage": 1,
+   "cas": "curseur-reecriture",
+   "valeur": "1,2,3"
+  },
+  {
+   "profil": "ordinaire",
+   "moteur": "firefox",
+   "version": "159.0",
+   "passage": 1,
+   "cas": "curseur-ajout-en-fin",
+   "valeur": "1,2,3,4,5"
+  },
+  {
+   "profil": "ordinaire",
+   "moteur": "firefox",
+   "version": "159.0",
+   "passage": 2,
+   "cas": "doublon-puis-valide-commit",
+   "valeur": "complete [1,2]"
+  },
+  {
+   "profil": "ordinaire",
+   "moteur": "firefox",
+   "version": "159.0",
+   "passage": 2,
+   "cas": "doublon-puis-valide-sans-commit",
+   "valeur": "abort [1]"
+  },
+  {
+   "profil": "ordinaire",
+   "moteur": "firefox",
+   "version": "159.0",
+   "passage": 2,
+   "cas": "valide-puis-doublon-commit",
+   "valeur": "abort [1]"
+  },
+  {
+   "profil": "ordinaire",
+   "moteur": "firefox",
+   "version": "159.0",
+   "passage": 2,
+   "cas": "morceau-de-blob",
+   "valeur": "taille 3, contenu 234"
+  },
+  {
+   "profil": "ordinaire",
+   "moteur": "firefox",
+   "version": "159.0",
+   "passage": 2,
+   "cas": "morceau-copie",
+   "valeur": "taille 3, contenu 234"
+  },
+  {
+   "profil": "ordinaire",
+   "moteur": "firefox",
+   "version": "159.0",
+   "passage": 2,
+   "cas": "curseur-reecriture",
+   "valeur": "1,2,3"
+  },
+  {
+   "profil": "ordinaire",
+   "moteur": "firefox",
+   "version": "159.0",
+   "passage": 2,
+   "cas": "curseur-ajout-en-fin",
+   "valeur": "1,2,3,4,5"
+  },
+  {
+   "profil": "ordinaire",
+   "moteur": "firefox",
+   "version": "159.0",
+   "passage": 3,
+   "cas": "doublon-puis-valide-commit",
+   "valeur": "complete [1,2]"
+  },
+  {
+   "profil": "ordinaire",
+   "moteur": "firefox",
+   "version": "159.0",
+   "passage": 3,
+   "cas": "doublon-puis-valide-sans-commit",
+   "valeur": "abort [1]"
+  },
+  {
+   "profil": "ordinaire",
+   "moteur": "firefox",
+   "version": "159.0",
+   "passage": 3,
+   "cas": "valide-puis-doublon-commit",
+   "valeur": "abort [1]"
+  },
+  {
+   "profil": "ordinaire",
+   "moteur": "firefox",
+   "version": "159.0",
+   "passage": 3,
+   "cas": "morceau-de-blob",
+   "valeur": "taille 3, contenu 234"
+  },
+  {
+   "profil": "ordinaire",
+   "moteur": "firefox",
+   "version": "159.0",
+   "passage": 3,
+   "cas": "morceau-copie",
+   "valeur": "taille 3, contenu 234"
+  },
+  {
+   "profil": "ordinaire",
+   "moteur": "firefox",
+   "version": "159.0",
+   "passage": 3,
+   "cas": "curseur-reecriture",
+   "valeur": "1,2,3"
+  },
+  {
+   "profil": "ordinaire",
+   "moteur": "firefox",
+   "version": "159.0",
+   "passage": 3,
+   "cas": "curseur-ajout-en-fin",
+   "valeur": "1,2,3,4,5"
+  },
+  {
+   "profil": "ordinaire",
+   "moteur": "firefox",
+   "version": "159.0",
+   "passage": 4,
+   "cas": "doublon-puis-valide-commit",
+   "valeur": "complete [1,2]"
+  },
+  {
+   "profil": "ordinaire",
+   "moteur": "firefox",
+   "version": "159.0",
+   "passage": 4,
+   "cas": "doublon-puis-valide-sans-commit",
+   "valeur": "abort [1]"
+  },
+  {
+   "profil": "ordinaire",
+   "moteur": "firefox",
+   "version": "159.0",
+   "passage": 4,
+   "cas": "valide-puis-doublon-commit",
+   "valeur": "abort [1]"
+  },
+  {
+   "profil": "ordinaire",
+   "moteur": "firefox",
+   "version": "159.0",
+   "passage": 4,
+   "cas": "morceau-de-blob",
+   "valeur": "taille 3, contenu 234"
+  },
+  {
+   "profil": "ordinaire",
+   "moteur": "firefox",
+   "version": "159.0",
+   "passage": 4,
+   "cas": "morceau-copie",
+   "valeur": "taille 3, contenu 234"
+  },
+  {
+   "profil": "ordinaire",
+   "moteur": "firefox",
+   "version": "159.0",
+   "passage": 4,
+   "cas": "curseur-reecriture",
+   "valeur": "1,2,3"
+  },
+  {
+   "profil": "ordinaire",
+   "moteur": "firefox",
+   "version": "159.0",
+   "passage": 4,
+   "cas": "curseur-ajout-en-fin",
+   "valeur": "1,2,3,4,5"
+  },
+  {
+   "profil": "ordinaire",
+   "moteur": "firefox",
+   "version": "159.0",
+   "passage": 5,
+   "cas": "doublon-puis-valide-commit",
+   "valeur": "complete [1,2]"
+  },
+  {
+   "profil": "ordinaire",
+   "moteur": "firefox",
+   "version": "159.0",
+   "passage": 5,
+   "cas": "doublon-puis-valide-sans-commit",
+   "valeur": "abort [1]"
+  },
+  {
+   "profil": "ordinaire",
+   "moteur": "firefox",
+   "version": "159.0",
+   "passage": 5,
+   "cas": "valide-puis-doublon-commit",
+   "valeur": "abort [1]"
+  },
+  {
+   "profil": "ordinaire",
+   "moteur": "firefox",
+   "version": "159.0",
+   "passage": 5,
+   "cas": "morceau-de-blob",
+   "valeur": "taille 3, contenu 234"
+  },
+  {
+   "profil": "ordinaire",
+   "moteur": "firefox",
+   "version": "159.0",
+   "passage": 5,
+   "cas": "morceau-copie",
+   "valeur": "taille 3, contenu 234"
+  },
+  {
+   "profil": "ordinaire",
+   "moteur": "firefox",
+   "version": "159.0",
+   "passage": 5,
+   "cas": "curseur-reecriture",
+   "valeur": "1,2,3"
+  },
+  {
+   "profil": "ordinaire",
+   "moteur": "firefox",
+   "version": "159.0",
+   "passage": 5,
+   "cas": "curseur-ajout-en-fin",
+   "valeur": "1,2,3,4,5"
+  },
+  {
+   "profil": "ordinaire",
+   "moteur": "webkit",
+   "version": "27.2",
+   "passage": 1,
+   "cas": "doublon-puis-valide-commit",
+   "valeur": "abort [1]"
+  },
+  {
+   "profil": "ordinaire",
+   "moteur": "webkit",
+   "version": "27.2",
+   "passage": 1,
+   "cas": "doublon-puis-valide-sans-commit",
+   "valeur": "abort [1]"
+  },
+  {
+   "profil": "ordinaire",
+   "moteur": "webkit",
+   "version": "27.2",
+   "passage": 1,
+   "cas": "valide-puis-doublon-commit",
+   "valeur": "abort [1]"
+  },
+  {
+   "profil": "ordinaire",
+   "moteur": "webkit",
+   "version": "27.2",
+   "passage": 1,
+   "cas": "morceau-de-blob",
+   "valeur": "sans réponse"
+  },
+  {
+   "profil": "ordinaire",
+   "moteur": "webkit",
+   "version": "27.2",
+   "passage": 1,
+   "cas": "morceau-copie",
+   "valeur": "sans réponse"
+  },
+  {
+   "profil": "ordinaire",
+   "moteur": "webkit",
+   "version": "27.2",
+   "passage": 1,
+   "cas": "curseur-reecriture",
+   "valeur": "1,2,3"
+  },
+  {
+   "profil": "ordinaire",
+   "moteur": "webkit",
+   "version": "27.2",
+   "passage": 1,
+   "cas": "curseur-ajout-en-fin",
+   "valeur": "1,2,3,4,5"
+  },
+  {
+   "profil": "ordinaire",
+   "moteur": "webkit",
+   "version": "27.2",
+   "passage": 2,
+   "cas": "doublon-puis-valide-commit",
+   "valeur": "abort [1]"
+  },
+  {
+   "profil": "ordinaire",
+   "moteur": "webkit",
+   "version": "27.2",
+   "passage": 2,
+   "cas": "doublon-puis-valide-sans-commit",
+   "valeur": "abort [1]"
+  },
+  {
+   "profil": "ordinaire",
+   "moteur": "webkit",
+   "version": "27.2",
+   "passage": 2,
+   "cas": "valide-puis-doublon-commit",
+   "valeur": "abort [1]"
+  },
+  {
+   "profil": "ordinaire",
+   "moteur": "webkit",
+   "version": "27.2",
+   "passage": 2,
+   "cas": "morceau-de-blob",
+   "valeur": "sans réponse"
+  },
+  {
+   "profil": "ordinaire",
+   "moteur": "webkit",
+   "version": "27.2",
+   "passage": 2,
+   "cas": "morceau-copie",
+   "valeur": "sans réponse"
+  },
+  {
+   "profil": "ordinaire",
+   "moteur": "webkit",
+   "version": "27.2",
+   "passage": 2,
+   "cas": "curseur-reecriture",
+   "valeur": "1,2,3"
+  },
+  {
+   "profil": "ordinaire",
+   "moteur": "webkit",
+   "version": "27.2",
+   "passage": 2,
+   "cas": "curseur-ajout-en-fin",
+   "valeur": "1,2,3,4,5"
+  },
+  {
+   "profil": "ordinaire",
+   "moteur": "webkit",
+   "version": "27.2",
+   "passage": 3,
+   "cas": "doublon-puis-valide-commit",
+   "valeur": "abort [1]"
+  },
+  {
+   "profil": "ordinaire",
+   "moteur": "webkit",
+   "version": "27.2",
+   "passage": 3,
+   "cas": "doublon-puis-valide-sans-commit",
+   "valeur": "abort [1]"
+  },
+  {
+   "profil": "ordinaire",
+   "moteur": "webkit",
+   "version": "27.2",
+   "passage": 3,
+   "cas": "valide-puis-doublon-commit",
+   "valeur": "abort [1]"
+  },
+  {
+   "profil": "ordinaire",
+   "moteur": "webkit",
+   "version": "27.2",
+   "passage": 3,
+   "cas": "morceau-de-blob",
+   "valeur": "sans réponse"
+  },
+  {
+   "profil": "ordinaire",
+   "moteur": "webkit",
+   "version": "27.2",
+   "passage": 3,
+   "cas": "morceau-copie",
+   "valeur": "sans réponse"
+  },
+  {
+   "profil": "ordinaire",
+   "moteur": "webkit",
+   "version": "27.2",
+   "passage": 3,
+   "cas": "curseur-reecriture",
+   "valeur": "1,2,3"
+  },
+  {
+   "profil": "ordinaire",
+   "moteur": "webkit",
+   "version": "27.2",
+   "passage": 3,
+   "cas": "curseur-ajout-en-fin",
+   "valeur": "1,2,3,4,5"
+  },
+  {
+   "profil": "ordinaire",
+   "moteur": "webkit",
+   "version": "27.2",
+   "passage": 4,
+   "cas": "doublon-puis-valide-commit",
+   "valeur": "abort [1]"
+  },
+  {
+   "profil": "ordinaire",
+   "moteur": "webkit",
+   "version": "27.2",
+   "passage": 4,
+   "cas": "doublon-puis-valide-sans-commit",
+   "valeur": "abort [1]"
+  },
+  {
+   "profil": "ordinaire",
+   "moteur": "webkit",
+   "version": "27.2",
+   "passage": 4,
+   "cas": "valide-puis-doublon-commit",
+   "valeur": "abort [1]"
+  },
+  {
+   "profil": "ordinaire",
+   "moteur": "webkit",
+   "version": "27.2",
+   "passage": 4,
+   "cas": "morceau-de-blob",
+   "valeur": "sans réponse"
+  },
+  {
+   "profil": "ordinaire",
+   "moteur": "webkit",
+   "version": "27.2",
+   "passage": 4,
+   "cas": "morceau-copie",
+   "valeur": "sans réponse"
+  },
+  {
+   "profil": "ordinaire",
+   "moteur": "webkit",
+   "version": "27.2",
+   "passage": 4,
+   "cas": "curseur-reecriture",
+   "valeur": "1,2,3"
+  },
+  {
+   "profil": "ordinaire",
+   "moteur": "webkit",
+   "version": "27.2",
+   "passage": 4,
+   "cas": "curseur-ajout-en-fin",
+   "valeur": "1,2,3,4,5"
+  },
+  {
+   "profil": "ordinaire",
+   "moteur": "webkit",
+   "version": "27.2",
+   "passage": 5,
+   "cas": "doublon-puis-valide-commit",
+   "valeur": "abort [1]"
+  },
+  {
+   "profil": "ordinaire",
+   "moteur": "webkit",
+   "version": "27.2",
+   "passage": 5,
+   "cas": "doublon-puis-valide-sans-commit",
+   "valeur": "abort [1]"
+  },
+  {
+   "profil": "ordinaire",
+   "moteur": "webkit",
+   "version": "27.2",
+   "passage": 5,
+   "cas": "valide-puis-doublon-commit",
+   "valeur": "abort [1]"
+  },
+  {
+   "profil": "ordinaire",
+   "moteur": "webkit",
+   "version": "27.2",
+   "passage": 5,
+   "cas": "morceau-de-blob",
+   "valeur": "sans réponse"
+  },
+  {
+   "profil": "ordinaire",
+   "moteur": "webkit",
+   "version": "27.2",
+   "passage": 5,
+   "cas": "morceau-copie",
+   "valeur": "sans réponse"
+  },
+  {
+   "profil": "ordinaire",
+   "moteur": "webkit",
+   "version": "27.2",
+   "passage": 5,
+   "cas": "curseur-reecriture",
+   "valeur": "1,2,3"
+  },
+  {
+   "profil": "ordinaire",
+   "moteur": "webkit",
+   "version": "27.2",
+   "passage": 5,
+   "cas": "curseur-ajout-en-fin",
+   "valeur": "1,2,3,4,5"
+  }
+ ]
+}

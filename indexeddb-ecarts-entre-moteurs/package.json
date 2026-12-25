@@ -1,0 +1,11 @@
+{
+  "name": "banc-indexeddb-ecarts-entre-moteurs",
+  "version": "1.0.0",
+  "description": "Banc : IndexedDB dans Chrome, Firefox et WebKit (annulation après commit(), morceau de Blob, curseurs), profil sur disque contre contexte ordinaire de Playwright",
+  "scripts": { "banc": "bash run.sh" },
+  "license": "MIT",
+  "type": "module",
+  "repository": { "type": "git", "url": "https://github.com/Eroan/bancs-webperf.git", "directory": "indexeddb-ecarts-entre-moteurs" },
+  "author": "Eroan Boyer (Agence Web Performance)",
+  "dependencies": { "playwright": "1.65.0" }
+}
