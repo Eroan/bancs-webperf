@@ -1,0 +1,1108 @@
+{
+ "date": "2026-12-25T07:45:43.895Z",
+ "passages": 5,
+ "chrome": "159.0.8154.113",
+ "playwright": "1.65.0",
+ "mesures": [
+  {
+   "passage": 1,
+   "cas": "temoin/bas",
+   "titreVisible": true,
+   "entrees": [
+    {
+     "t": 3239.800000190735,
+     "valeur": 0.22982029439866752,
+     "entreeRecente": false,
+     "sources": [
+      {
+       "noeud": "produits",
+       "avant": 190.875,
+       "apres": 467.375
+      },
+      {
+       "noeud": "apres",
+       "avant": 446.875,
+       "apres": 723.375
+      }
+     ]
+    }
+   ],
+   "image": 3239.0999999046326,
+   "images": 1,
+   "ratio": "auto",
+   "hauteurBloc": 269
+  },
+  {
+   "passage": 1,
+   "cas": "ecourte/bas",
+   "titreVisible": true,
+   "entrees": [],
+   "image": null,
+   "images": 0,
+   "ratio": "auto",
+   "hauteurBloc": 0
+  },
+  {
+   "passage": 1,
+   "cas": "tardif/bas",
+   "titreVisible": true,
+   "entrees": [
+    {
+     "t": 2232,
+     "valeur": 0.22982029439866752,
+     "entreeRecente": false,
+     "sources": [
+      {
+       "noeud": "produits",
+       "avant": 190.875,
+       "apres": 467.375
+      },
+      {
+       "noeud": "apres",
+       "avant": 446.875,
+       "apres": 723.375
+      }
+     ]
+    }
+   ],
+   "image": 3240.5,
+   "images": 1,
+   "ratio": "4 / 3",
+   "hauteurBloc": 269
+  },
+  {
+   "passage": 1,
+   "cas": "apres-load/bas",
+   "titreVisible": true,
+   "entrees": [],
+   "image": 3256.9000000953674,
+   "images": 1,
+   "ratio": "4 / 3",
+   "hauteurBloc": 269
+  },
+  {
+   "passage": 1,
+   "cas": "initialisation/bas",
+   "titreVisible": true,
+   "entrees": [],
+   "image": 3238.4000000953674,
+   "images": 1,
+   "ratio": "4 / 3",
+   "hauteurBloc": 269
+  },
+  {
+   "passage": 1,
+   "cas": "feuille-construite/bas",
+   "titreVisible": true,
+   "entrees": [],
+   "image": 3244.300000190735,
+   "images": 1,
+   "ratio": "4 / 3",
+   "hauteurBloc": 269
+  },
+  {
+   "passage": 1,
+   "cas": "feuille/bas",
+   "titreVisible": true,
+   "entrees": [],
+   "image": 3260.800000190735,
+   "images": 1,
+   "ratio": "4 / 3",
+   "hauteurBloc": 269
+  },
+  {
+   "passage": 1,
+   "cas": "min-height/bas",
+   "titreVisible": true,
+   "entrees": [
+    {
+     "t": 3254.7000002861023,
+     "valeur": 0.05303099185691108,
+     "entreeRecente": false,
+     "sources": [
+      {
+       "noeud": "produits",
+       "avant": 378.875,
+       "apres": 467.375
+      },
+      {
+       "noeud": "apres",
+       "avant": 634.875,
+       "apres": 723.375
+      }
+     ]
+    }
+   ],
+   "image": 3253.5,
+   "images": 1,
+   "ratio": "auto",
+   "hauteurBloc": 269
+  },
+  {
+   "passage": 1,
+   "cas": "temoin/haut",
+   "titreVisible": true,
+   "entrees": [
+    {
+     "t": 2071.5999999046326,
+     "valeur": 0.25119892643575287,
+     "entreeRecente": false,
+     "sources": [
+      {
+       "noeud": "produits",
+       "avant": 130.875,
+       "apres": 407.375
+      },
+      {
+       "noeud": "apres",
+       "avant": 386.875,
+       "apres": 663.375
+      }
+     ]
+    }
+   ],
+   "image": 2070.800000190735,
+   "images": 1,
+   "ratio": "auto",
+   "hauteurBloc": 269
+  },
+  {
+   "passage": 1,
+   "cas": "apres-load/haut",
+   "titreVisible": true,
+   "entrees": [
+    {
+     "t": 74.59999990463257,
+     "valeur": 0.25119892643575287,
+     "entreeRecente": false,
+     "sources": [
+      {
+       "noeud": "produits",
+       "avant": 130.875,
+       "apres": 407.375
+      },
+      {
+       "noeud": "apres",
+       "avant": 386.875,
+       "apres": 663.375
+      }
+     ]
+    }
+   ],
+   "image": 2064.5999999046326,
+   "images": 1,
+   "ratio": "4 / 3",
+   "hauteurBloc": 269
+  },
+  {
+   "passage": 1,
+   "cas": "initialisation/haut",
+   "titreVisible": true,
+   "entrees": [],
+   "image": 2048.5,
+   "images": 1,
+   "ratio": "4 / 3",
+   "hauteurBloc": 269
+  },
+  {
+   "passage": 1,
+   "cas": "feuille-construite/haut",
+   "titreVisible": true,
+   "entrees": [],
+   "image": 2075.2000002861023,
+   "images": 1,
+   "ratio": "4 / 3",
+   "hauteurBloc": 269
+  },
+  {
+   "passage": 1,
+   "cas": "feuille/haut",
+   "titreVisible": true,
+   "entrees": [],
+   "image": 2070.7000002861023,
+   "images": 1,
+   "ratio": "4 / 3",
+   "hauteurBloc": 269
+  },
+  {
+   "passage": 2,
+   "cas": "temoin/bas",
+   "titreVisible": true,
+   "entrees": [
+    {
+     "t": 3252.9000000953674,
+     "valeur": 0.22982029439866752,
+     "entreeRecente": false,
+     "sources": [
+      {
+       "noeud": "produits",
+       "avant": 190.875,
+       "apres": 467.375
+      },
+      {
+       "noeud": "apres",
+       "avant": 446.875,
+       "apres": 723.375
+      }
+     ]
+    }
+   ],
+   "image": 3252.5999999046326,
+   "images": 1,
+   "ratio": "auto",
+   "hauteurBloc": 269
+  },
+  {
+   "passage": 2,
+   "cas": "ecourte/bas",
+   "titreVisible": true,
+   "entrees": [],
+   "image": null,
+   "images": 0,
+   "ratio": "auto",
+   "hauteurBloc": 0
+  },
+  {
+   "passage": 2,
+   "cas": "tardif/bas",
+   "titreVisible": true,
+   "entrees": [
+    {
+     "t": 2235.0999999046326,
+     "valeur": 0.22982029439866752,
+     "entreeRecente": false,
+     "sources": [
+      {
+       "noeud": "produits",
+       "avant": 190.875,
+       "apres": 467.375
+      },
+      {
+       "noeud": "apres",
+       "avant": 446.875,
+       "apres": 723.375
+      }
+     ]
+    }
+   ],
+   "image": 3238.7999997138977,
+   "images": 1,
+   "ratio": "4 / 3",
+   "hauteurBloc": 269
+  },
+  {
+   "passage": 2,
+   "cas": "apres-load/bas",
+   "titreVisible": true,
+   "entrees": [],
+   "image": 3235.5999999046326,
+   "images": 1,
+   "ratio": "4 / 3",
+   "hauteurBloc": 269
+  },
+  {
+   "passage": 2,
+   "cas": "initialisation/bas",
+   "titreVisible": true,
+   "entrees": [],
+   "image": 3233.0999999046326,
+   "images": 1,
+   "ratio": "4 / 3",
+   "hauteurBloc": 269
+  },
+  {
+   "passage": 2,
+   "cas": "feuille-construite/bas",
+   "titreVisible": true,
+   "entrees": [],
+   "image": 3250,
+   "images": 1,
+   "ratio": "4 / 3",
+   "hauteurBloc": 269
+  },
+  {
+   "passage": 2,
+   "cas": "feuille/bas",
+   "titreVisible": true,
+   "entrees": [],
+   "image": 3236.5,
+   "images": 1,
+   "ratio": "4 / 3",
+   "hauteurBloc": 269
+  },
+  {
+   "passage": 2,
+   "cas": "min-height/bas",
+   "titreVisible": true,
+   "entrees": [
+    {
+     "t": 3257,
+     "valeur": 0.05303099185691108,
+     "entreeRecente": false,
+     "sources": [
+      {
+       "noeud": "produits",
+       "avant": 378.875,
+       "apres": 467.375
+      },
+      {
+       "noeud": "apres",
+       "avant": 634.875,
+       "apres": 723.375
+      }
+     ]
+    }
+   ],
+   "image": 3256.800000190735,
+   "images": 1,
+   "ratio": "auto",
+   "hauteurBloc": 269
+  },
+  {
+   "passage": 2,
+   "cas": "temoin/haut",
+   "titreVisible": true,
+   "entrees": [
+    {
+     "t": 2081.4000000953674,
+     "valeur": 0.25119892643575287,
+     "entreeRecente": false,
+     "sources": [
+      {
+       "noeud": "produits",
+       "avant": 130.875,
+       "apres": 407.375
+      },
+      {
+       "noeud": "apres",
+       "avant": 386.875,
+       "apres": 663.375
+      }
+     ]
+    }
+   ],
+   "image": 2081.1000003814697,
+   "images": 1,
+   "ratio": "auto",
+   "hauteurBloc": 269
+  },
+  {
+   "passage": 2,
+   "cas": "apres-load/haut",
+   "titreVisible": true,
+   "entrees": [
+    {
+     "t": 69.2999997138977,
+     "valeur": 0.25119892643575287,
+     "entreeRecente": false,
+     "sources": [
+      {
+       "noeud": "produits",
+       "avant": 130.875,
+       "apres": 407.375
+      },
+      {
+       "noeud": "apres",
+       "avant": 386.875,
+       "apres": 663.375
+      }
+     ]
+    }
+   ],
+   "image": 2059.5999999046326,
+   "images": 1,
+   "ratio": "4 / 3",
+   "hauteurBloc": 269
+  },
+  {
+   "passage": 2,
+   "cas": "initialisation/haut",
+   "titreVisible": true,
+   "entrees": [],
+   "image": 2067.199999809265,
+   "images": 1,
+   "ratio": "4 / 3",
+   "hauteurBloc": 269
+  },
+  {
+   "passage": 2,
+   "cas": "feuille-construite/haut",
+   "titreVisible": true,
+   "entrees": [],
+   "image": 2063.199999809265,
+   "images": 1,
+   "ratio": "4 / 3",
+   "hauteurBloc": 269
+  },
+  {
+   "passage": 2,
+   "cas": "feuille/haut",
+   "titreVisible": true,
+   "entrees": [],
+   "image": 2076,
+   "images": 1,
+   "ratio": "4 / 3",
+   "hauteurBloc": 269
+  },
+  {
+   "passage": 3,
+   "cas": "temoin/bas",
+   "titreVisible": true,
+   "entrees": [
+    {
+     "t": 3251.8999996185303,
+     "valeur": 0.22982029439866752,
+     "entreeRecente": false,
+     "sources": [
+      {
+       "noeud": "produits",
+       "avant": 190.875,
+       "apres": 467.375
+      },
+      {
+       "noeud": "apres",
+       "avant": 446.875,
+       "apres": 723.375
+      }
+     ]
+    }
+   ],
+   "image": 3251.5999999046326,
+   "images": 1,
+   "ratio": "auto",
+   "hauteurBloc": 269
+  },
+  {
+   "passage": 3,
+   "cas": "ecourte/bas",
+   "titreVisible": true,
+   "entrees": [],
+   "image": null,
+   "images": 0,
+   "ratio": "auto",
+   "hauteurBloc": 0
+  },
+  {
+   "passage": 3,
+   "cas": "tardif/bas",
+   "titreVisible": true,
+   "entrees": [
+    {
+     "t": 2238.300000190735,
+     "valeur": 0.22982029439866752,
+     "entreeRecente": false,
+     "sources": [
+      {
+       "noeud": "produits",
+       "avant": 190.875,
+       "apres": 467.375
+      },
+      {
+       "noeud": "apres",
+       "avant": 446.875,
+       "apres": 723.375
+      }
+     ]
+    }
+   ],
+   "image": 3240.800000190735,
+   "images": 1,
+   "ratio": "4 / 3",
+   "hauteurBloc": 269
+  },
+  {
+   "passage": 3,
+   "cas": "apres-load/bas",
+   "titreVisible": true,
+   "entrees": [],
+   "image": 3242.4000000953674,
+   "images": 1,
+   "ratio": "4 / 3",
+   "hauteurBloc": 269
+  },
+  {
+   "passage": 3,
+   "cas": "initialisation/bas",
+   "titreVisible": true,
+   "entrees": [],
+   "image": 3245.6000003814697,
+   "images": 1,
+   "ratio": "4 / 3",
+   "hauteurBloc": 269
+  },
+  {
+   "passage": 3,
+   "cas": "feuille-construite/bas",
+   "titreVisible": true,
+   "entrees": [],
+   "image": 3219.699999809265,
+   "images": 1,
+   "ratio": "4 / 3",
+   "hauteurBloc": 269
+  },
+  {
+   "passage": 3,
+   "cas": "feuille/bas",
+   "titreVisible": true,
+   "entrees": [],
+   "image": 3233.9000000953674,
+   "images": 1,
+   "ratio": "4 / 3",
+   "hauteurBloc": 269
+  },
+  {
+   "passage": 3,
+   "cas": "min-height/bas",
+   "titreVisible": true,
+   "entrees": [
+    {
+     "t": 3236.699999809265,
+     "valeur": 0.05303099185691108,
+     "entreeRecente": false,
+     "sources": [
+      {
+       "noeud": "produits",
+       "avant": 378.875,
+       "apres": 467.375
+      },
+      {
+       "noeud": "apres",
+       "avant": 634.875,
+       "apres": 723.375
+      }
+     ]
+    }
+   ],
+   "image": 3236.4000000953674,
+   "images": 1,
+   "ratio": "auto",
+   "hauteurBloc": 269
+  },
+  {
+   "passage": 3,
+   "cas": "temoin/haut",
+   "titreVisible": true,
+   "entrees": [
+    {
+     "t": 2067.9000000953674,
+     "valeur": 0.25119892643575287,
+     "entreeRecente": false,
+     "sources": [
+      {
+       "noeud": "produits",
+       "avant": 130.875,
+       "apres": 407.375
+      },
+      {
+       "noeud": "apres",
+       "avant": 386.875,
+       "apres": 663.375
+      }
+     ]
+    }
+   ],
+   "image": 2067,
+   "images": 1,
+   "ratio": "auto",
+   "hauteurBloc": 269
+  },
+  {
+   "passage": 3,
+   "cas": "apres-load/haut",
+   "titreVisible": true,
+   "entrees": [
+    {
+     "t": 70,
+     "valeur": 0.25119892643575287,
+     "entreeRecente": false,
+     "sources": [
+      {
+       "noeud": "produits",
+       "avant": 130.875,
+       "apres": 407.375
+      },
+      {
+       "noeud": "apres",
+       "avant": 386.875,
+       "apres": 663.375
+      }
+     ]
+    }
+   ],
+   "image": 2064,
+   "images": 1,
+   "ratio": "4 / 3",
+   "hauteurBloc": 269
+  },
+  {
+   "passage": 3,
+   "cas": "initialisation/haut",
+   "titreVisible": true,
+   "entrees": [],
+   "image": 2073.7000002861023,
+   "images": 1,
+   "ratio": "4 / 3",
+   "hauteurBloc": 269
+  },
+  {
+   "passage": 3,
+   "cas": "feuille-construite/haut",
+   "titreVisible": true,
+   "entrees": [],
+   "image": 2050.800000190735,
+   "images": 1,
+   "ratio": "4 / 3",
+   "hauteurBloc": 269
+  },
+  {
+   "passage": 3,
+   "cas": "feuille/haut",
+   "titreVisible": true,
+   "entrees": [],
+   "image": 2058.5999999046326,
+   "images": 1,
+   "ratio": "4 / 3",
+   "hauteurBloc": 269
+  },
+  {
+   "passage": 4,
+   "cas": "temoin/bas",
+   "titreVisible": true,
+   "entrees": [
+    {
+     "t": 3238.8999996185303,
+     "valeur": 0.22982029439866752,
+     "entreeRecente": false,
+     "sources": [
+      {
+       "noeud": "produits",
+       "avant": 190.875,
+       "apres": 467.375
+      },
+      {
+       "noeud": "apres",
+       "avant": 446.875,
+       "apres": 723.375
+      }
+     ]
+    }
+   ],
+   "image": 3237.7999997138977,
+   "images": 1,
+   "ratio": "auto",
+   "hauteurBloc": 269
+  },
+  {
+   "passage": 4,
+   "cas": "ecourte/bas",
+   "titreVisible": true,
+   "entrees": [],
+   "image": null,
+   "images": 0,
+   "ratio": "auto",
+   "hauteurBloc": 0
+  },
+  {
+   "passage": 4,
+   "cas": "tardif/bas",
+   "titreVisible": true,
+   "entrees": [
+    {
+     "t": 2249.699999809265,
+     "valeur": 0.22982029439866752,
+     "entreeRecente": false,
+     "sources": [
+      {
+       "noeud": "produits",
+       "avant": 190.875,
+       "apres": 467.375
+      },
+      {
+       "noeud": "apres",
+       "avant": 446.875,
+       "apres": 723.375
+      }
+     ]
+    }
+   ],
+   "image": 3254.0999999046326,
+   "images": 1,
+   "ratio": "4 / 3",
+   "hauteurBloc": 269
+  },
+  {
+   "passage": 4,
+   "cas": "apres-load/bas",
+   "titreVisible": true,
+   "entrees": [],
+   "image": 3242,
+   "images": 1,
+   "ratio": "4 / 3",
+   "hauteurBloc": 269
+  },
+  {
+   "passage": 4,
+   "cas": "initialisation/bas",
+   "titreVisible": true,
+   "entrees": [],
+   "image": 3259.1000003814697,
+   "images": 1,
+   "ratio": "4 / 3",
+   "hauteurBloc": 269
+  },
+  {
+   "passage": 4,
+   "cas": "feuille-construite/bas",
+   "titreVisible": true,
+   "entrees": [],
+   "image": 3280,
+   "images": 1,
+   "ratio": "4 / 3",
+   "hauteurBloc": 269
+  },
+  {
+   "passage": 4,
+   "cas": "feuille/bas",
+   "titreVisible": true,
+   "entrees": [],
+   "image": 3259.8999996185303,
+   "images": 1,
+   "ratio": "4 / 3",
+   "hauteurBloc": 269
+  },
+  {
+   "passage": 4,
+   "cas": "min-height/bas",
+   "titreVisible": true,
+   "entrees": [
+    {
+     "t": 3262.800000190735,
+     "valeur": 0.05303099185691108,
+     "entreeRecente": false,
+     "sources": [
+      {
+       "noeud": "produits",
+       "avant": 378.875,
+       "apres": 467.375
+      },
+      {
+       "noeud": "apres",
+       "avant": 634.875,
+       "apres": 723.375
+      }
+     ]
+    }
+   ],
+   "image": 3262.1000003814697,
+   "images": 1,
+   "ratio": "auto",
+   "hauteurBloc": 269
+  },
+  {
+   "passage": 4,
+   "cas": "temoin/haut",
+   "titreVisible": true,
+   "entrees": [
+    {
+     "t": 2061.5,
+     "valeur": 0.25119892643575287,
+     "entreeRecente": false,
+     "sources": [
+      {
+       "noeud": "produits",
+       "avant": 130.875,
+       "apres": 407.375
+      },
+      {
+       "noeud": "apres",
+       "avant": 386.875,
+       "apres": 663.375
+      }
+     ]
+    }
+   ],
+   "image": 2061.199999809265,
+   "images": 1,
+   "ratio": "auto",
+   "hauteurBloc": 269
+  },
+  {
+   "passage": 4,
+   "cas": "apres-load/haut",
+   "titreVisible": true,
+   "entrees": [
+    {
+     "t": 64.30000019073486,
+     "valeur": 0.25119892643575287,
+     "entreeRecente": false,
+     "sources": [
+      {
+       "noeud": "produits",
+       "avant": 130.875,
+       "apres": 407.375
+      },
+      {
+       "noeud": "apres",
+       "avant": 386.875,
+       "apres": 663.375
+      }
+     ]
+    }
+   ],
+   "image": 2053.2000002861023,
+   "images": 1,
+   "ratio": "4 / 3",
+   "hauteurBloc": 269
+  },
+  {
+   "passage": 4,
+   "cas": "initialisation/haut",
+   "titreVisible": true,
+   "entrees": [],
+   "image": 2053.5,
+   "images": 1,
+   "ratio": "4 / 3",
+   "hauteurBloc": 269
+  },
+  {
+   "passage": 4,
+   "cas": "feuille-construite/haut",
+   "titreVisible": true,
+   "entrees": [],
+   "image": 2050.5,
+   "images": 1,
+   "ratio": "4 / 3",
+   "hauteurBloc": 269
+  },
+  {
+   "passage": 4,
+   "cas": "feuille/haut",
+   "titreVisible": true,
+   "entrees": [],
+   "image": 2075.5,
+   "images": 1,
+   "ratio": "4 / 3",
+   "hauteurBloc": 269
+  },
+  {
+   "passage": 5,
+   "cas": "temoin/bas",
+   "titreVisible": true,
+   "entrees": [
+    {
+     "t": 3225.4000000953674,
+     "valeur": 0.22982029439866752,
+     "entreeRecente": false,
+     "sources": [
+      {
+       "noeud": "produits",
+       "avant": 190.875,
+       "apres": 467.375
+      },
+      {
+       "noeud": "apres",
+       "avant": 446.875,
+       "apres": 723.375
+      }
+     ]
+    }
+   ],
+   "image": 3225.0999999046326,
+   "images": 1,
+   "ratio": "auto",
+   "hauteurBloc": 269
+  },
+  {
+   "passage": 5,
+   "cas": "ecourte/bas",
+   "titreVisible": true,
+   "entrees": [],
+   "image": null,
+   "images": 0,
+   "ratio": "auto",
+   "hauteurBloc": 0
+  },
+  {
+   "passage": 5,
+   "cas": "tardif/bas",
+   "titreVisible": true,
+   "entrees": [
+    {
+     "t": 2238.5,
+     "valeur": 0.22982029439866752,
+     "entreeRecente": false,
+     "sources": [
+      {
+       "noeud": "produits",
+       "avant": 190.875,
+       "apres": 467.375
+      },
+      {
+       "noeud": "apres",
+       "avant": 446.875,
+       "apres": 723.375
+      }
+     ]
+    }
+   ],
+   "image": 3247.5999999046326,
+   "images": 1,
+   "ratio": "4 / 3",
+   "hauteurBloc": 269
+  },
+  {
+   "passage": 5,
+   "cas": "apres-load/bas",
+   "titreVisible": true,
+   "entrees": [],
+   "image": 3251.699999809265,
+   "images": 1,
+   "ratio": "4 / 3",
+   "hauteurBloc": 269
+  },
+  {
+   "passage": 5,
+   "cas": "initialisation/bas",
+   "titreVisible": true,
+   "entrees": [],
+   "image": 3237.5,
+   "images": 1,
+   "ratio": "4 / 3",
+   "hauteurBloc": 269
+  },
+  {
+   "passage": 5,
+   "cas": "feuille-construite/bas",
+   "titreVisible": true,
+   "entrees": [],
+   "image": 3252.5,
+   "images": 1,
+   "ratio": "4 / 3",
+   "hauteurBloc": 269
+  },
+  {
+   "passage": 5,
+   "cas": "feuille/bas",
+   "titreVisible": true,
+   "entrees": [],
+   "image": 3266.9000000953674,
+   "images": 1,
+   "ratio": "4 / 3",
+   "hauteurBloc": 269
+  },
+  {
+   "passage": 5,
+   "cas": "min-height/bas",
+   "titreVisible": true,
+   "entrees": [
+    {
+     "t": 3220.800000190735,
+     "valeur": 0.05303099185691108,
+     "entreeRecente": false,
+     "sources": [
+      {
+       "noeud": "produits",
+       "avant": 378.875,
+       "apres": 467.375
+      },
+      {
+       "noeud": "apres",
+       "avant": 634.875,
+       "apres": 723.375
+      }
+     ]
+    }
+   ],
+   "image": 3220.5,
+   "images": 1,
+   "ratio": "auto",
+   "hauteurBloc": 269
+  },
+  {
+   "passage": 5,
+   "cas": "temoin/haut",
+   "titreVisible": true,
+   "entrees": [
+    {
+     "t": 2075.0999999046326,
+     "valeur": 0.25119892643575287,
+     "entreeRecente": false,
+     "sources": [
+      {
+       "noeud": "produits",
+       "avant": 130.875,
+       "apres": 407.375
+      },
+      {
+       "noeud": "apres",
+       "avant": 386.875,
+       "apres": 663.375
+      }
+     ]
+    }
+   ],
+   "image": 2074.5,
+   "images": 1,
+   "ratio": "auto",
+   "hauteurBloc": 269
+  },
+  {
+   "passage": 5,
+   "cas": "apres-load/haut",
+   "titreVisible": true,
+   "entrees": [
+    {
+     "t": 68.09999990463257,
+     "valeur": 0.25119892643575287,
+     "entreeRecente": false,
+     "sources": [
+      {
+       "noeud": "produits",
+       "avant": 130.875,
+       "apres": 407.375
+      },
+      {
+       "noeud": "apres",
+       "avant": 386.875,
+       "apres": 663.375
+      }
+     ]
+    }
+   ],
+   "image": 2059.9000000953674,
+   "images": 1,
+   "ratio": "4 / 3",
+   "hauteurBloc": 269
+  },
+  {
+   "passage": 5,
+   "cas": "initialisation/haut",
+   "titreVisible": true,
+   "entrees": [],
+   "image": 2076.300000190735,
+   "images": 1,
+   "ratio": "4 / 3",
+   "hauteurBloc": 269
+  },
+  {
+   "passage": 5,
+   "cas": "feuille-construite/haut",
+   "titreVisible": true,
+   "entrees": [],
+   "image": 2071.2999997138977,
+   "images": 1,
+   "ratio": "4 / 3",
+   "hauteurBloc": 269
+  },
+  {
+   "passage": 5,
+   "cas": "feuille/haut",
+   "titreVisible": true,
+   "entrees": [],
+   "image": 2088.0999999046326,
+   "images": 1,
+   "ratio": "4 / 3",
+   "hauteurBloc": 269
+  }
+ ]
+}

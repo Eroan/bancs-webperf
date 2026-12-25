@@ -1,0 +1,11 @@
+{
+  "name": "banc-correctif-cls-moment-d-arrivee",
+  "version": "1.0.0",
+  "description": "Banc : un correctif de décalage (aspect-ratio) selon le moment où la règle arrive, réserve trop courte, relevé écourté, Chrome",
+  "scripts": { "banc": "bash run.sh" },
+  "license": "MIT",
+  "type": "module",
+  "repository": { "type": "git", "url": "https://github.com/Eroan/bancs-webperf.git", "directory": "correctif-cls-moment-d-arrivee" },
+  "author": "Eroan Boyer (Agence Web Performance)",
+  "dependencies": { "playwright": "1.65.0" }
+}
