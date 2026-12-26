@@ -249,6 +249,7 @@ qui en tire chaque chiffre.
 | [`tls-certificat-et-reprise/`](tls-certificat-et-reprise/) | Certificat RSA ou ECDSA, TLS 1.2 ou 1.3, reprise et 0-RTT : processeur du serveur, octets et délai |
 | [`mysql-mariadb-journal-lent-cout/`](mysql-mariadb-journal-lent-cout/) | Journal des requêtes lentes selon le seuil, journal général et `performance_schema` : débit perdu et volume écrit |
 | [`mysql-mariadb-export-pendant-le-trafic/`](mysql-mariadb-export-pendant-le-trafic/) | Export de la base sous trafic : options d’usine, `--single-transaction`, gzip, zstd, `mariadb-backup` |
+| [`repli-surcharges-verticales/`](repli-surcharges-verticales/) | Surcharges verticales d'un repli de police calibré (`ascent-override`, `descent-override`, `line-gap-override`) : reprises de la face de bureau ou tirées de la police, déplacement à l'arrivée de la police en `line-height: normal` et 1,5 (Poppins, Arial, Roboto, Chrome 159) |
 
 ## Principes communs
 

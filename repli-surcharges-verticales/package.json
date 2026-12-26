@@ -1,0 +1,21 @@
+{
+  "name": "banc-repli-surcharges-verticales",
+  "version": "1.0.0",
+  "description": "Banc : surcharges verticales d'un repli calibré, reprises de la face de bureau ou tirées de la police, déplacement à l'arrivée de la police en line-height normal et 1,5 (Chrome)",
+  "scripts": {
+    "banc": "bash run.sh"
+  },
+  "license": "MIT",
+  "type": "module",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/Eroan/bancs-webperf.git",
+    "directory": "repli-surcharges-verticales"
+  },
+  "author": "Eroan Boyer (Agence Web Performance)",
+  "dependencies": {
+    "@fontsource-variable/roboto": "6.0.0",
+    "@fontsource/poppins": "6.0.0",
+    "playwright": "1.65.0"
+  }
+}
