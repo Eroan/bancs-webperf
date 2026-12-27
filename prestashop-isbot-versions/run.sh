@@ -7,4 +7,5 @@ cd "$(dirname "$0")"
 mkdir -p brut
 H=$(date -u +%Y-%m-%dT%H-%M)
 php isbot.php > "brut/serie-$H.jsonl"
+for v in 8.2.9 9.2.2; do php surcharge.php $v; done > brut/surcharge.jsonl
 python3 synthese.py "brut/serie-$H.jsonl"

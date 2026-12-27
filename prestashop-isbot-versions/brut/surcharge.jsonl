@@ -1,0 +1,46 @@
+{"version":"8.2.9","nom":"Chrome 159 ordinaire (témoin négatif)","coeur":false,"surcharge":false}
+{"version":"8.2.9","nom":"Safari d'iPhone (témoin négatif)","coeur":false,"surcharge":false}
+{"version":"8.2.9","nom":"Googlebot (témoin positif)","coeur":true,"surcharge":true}
+{"version":"8.2.9","nom":"HTC Desire, Chrome 120","coeur":true,"surcharge":false}
+{"version":"8.2.9","nom":"Motorola, navigateur intégré à Facebook","coeur":true,"surcharge":false}
+{"version":"8.2.9","nom":"PageSpeed Insights mobile (agent publié par Google)","coeur":false,"surcharge":false}
+{"version":"8.2.9","nom":"PageSpeed Insights bureau (agent publié par Google)","coeur":false,"surcharge":false}
+{"version":"8.2.9","nom":"Lighthouse 13 en ligne de commande, mobile","coeur":false,"surcharge":false}
+{"version":"8.2.9","nom":"Chrome sans interface (HeadlessChrome)","coeur":false,"surcharge":false}
+{"version":"8.2.9","nom":"WebPageTest (PTST)","coeur":false,"surcharge":false}
+{"version":"8.2.9","nom":"GTmetrix","coeur":false,"surcharge":false}
+{"version":"8.2.9","nom":"GPTBot","coeur":false,"surcharge":false}
+{"version":"8.2.9","nom":"ClaudeBot","coeur":false,"surcharge":false}
+{"version":"8.2.9","nom":"OAI-SearchBot","coeur":false,"surcharge":false}
+{"version":"8.2.9","nom":"ChatGPT-User","coeur":false,"surcharge":false}
+{"version":"8.2.9","nom":"Claude-User","coeur":false,"surcharge":false}
+{"version":"8.2.9","nom":"Meta-ExternalAgent","coeur":false,"surcharge":false}
+{"version":"8.2.9","nom":"bingbot","coeur":false,"surcharge":false}
+{"version":"8.2.9","nom":"curl","coeur":false,"surcharge":false}
+{"version":"8.2.9","nom":"Sonde nommée (forme conseillée par Cloudflare)","coeur":false,"surcharge":false}
+{"version":"8.2.9","nom":"WeChat, navigateur intégré","coeur":true,"surcharge":false}
+{"version":"8.2.9","nom":"Robot qui se dit motorola","coeur":true,"surcharge":true}
+{"version":"8.2.9","nom":"Aucun agent","coeur":false,"surcharge":false}
+{"version":"9.2.2","nom":"Chrome 159 ordinaire (témoin négatif)","coeur":false,"surcharge":false}
+{"version":"9.2.2","nom":"Safari d'iPhone (témoin négatif)","coeur":false,"surcharge":false}
+{"version":"9.2.2","nom":"Googlebot (témoin positif)","coeur":true,"surcharge":true}
+{"version":"9.2.2","nom":"HTC Desire, Chrome 120","coeur":true,"surcharge":false}
+{"version":"9.2.2","nom":"Motorola, navigateur intégré à Facebook","coeur":true,"surcharge":false}
+{"version":"9.2.2","nom":"PageSpeed Insights mobile (agent publié par Google)","coeur":true,"surcharge":true}
+{"version":"9.2.2","nom":"PageSpeed Insights bureau (agent publié par Google)","coeur":true,"surcharge":true}
+{"version":"9.2.2","nom":"Lighthouse 13 en ligne de commande, mobile","coeur":false,"surcharge":false}
+{"version":"9.2.2","nom":"Chrome sans interface (HeadlessChrome)","coeur":false,"surcharge":false}
+{"version":"9.2.2","nom":"WebPageTest (PTST)","coeur":false,"surcharge":false}
+{"version":"9.2.2","nom":"GTmetrix","coeur":false,"surcharge":false}
+{"version":"9.2.2","nom":"GPTBot","coeur":true,"surcharge":true}
+{"version":"9.2.2","nom":"ClaudeBot","coeur":true,"surcharge":true}
+{"version":"9.2.2","nom":"OAI-SearchBot","coeur":false,"surcharge":false}
+{"version":"9.2.2","nom":"ChatGPT-User","coeur":false,"surcharge":false}
+{"version":"9.2.2","nom":"Claude-User","coeur":false,"surcharge":false}
+{"version":"9.2.2","nom":"Meta-ExternalAgent","coeur":false,"surcharge":false}
+{"version":"9.2.2","nom":"bingbot","coeur":true,"surcharge":true}
+{"version":"9.2.2","nom":"curl","coeur":false,"surcharge":false}
+{"version":"9.2.2","nom":"Sonde nommée (forme conseillée par Cloudflare)","coeur":false,"surcharge":false}
+{"version":"9.2.2","nom":"WeChat, navigateur intégré","coeur":true,"surcharge":false}
+{"version":"9.2.2","nom":"Robot qui se dit motorola","coeur":true,"surcharge":true}
+{"version":"9.2.2","nom":"Aucun agent","coeur":false,"surcharge":false}

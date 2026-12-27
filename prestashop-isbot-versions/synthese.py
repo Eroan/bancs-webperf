@@ -19,6 +19,11 @@ for c in cas:
     L.append(f"| {c['nom']} | " + " | ".join(mot[c["obtenu"][v]] for v in V) + f" | {'oui' if c['obtenu'] == c['attendu'] else 'NON'} |")
 n = sum(c["obtenu"][v] == c["attendu"][v] for c in cas for v in V)
 L.append(f"\n{n}/{len(cas) * 3} verdicts conformes à l'attendu écrit avant la série.\n")
+S = [json.loads(l) for l in open("brut/surcharge.jsonl")]
+L += ["## Surcharge de classe (`surcharge/Connection.php`), fonction seule\n", "Verdicts que la surcharge change ; tous les autres agents gardent celui du cœur.\n",
+      "| Version | Agent | Cœur | Surcharge |", "|---|---|---|---|"]
+L += [f"| {s['version']} | {s['nom']} | {'robot' if s['coeur'] else 'visiteur'} | {'robot' if s['surcharge'] else 'visiteur'} |" for s in S if s["coeur"] != s["surcharge"]]
+L.append(f"\nAgents joués par version : {len(S) // 2}, dont un robot qui se dit « motorola » (reste robot : {'oui' if all(s['surcharge'] for s in S if s['nom'].startswith('Robot qui')) else 'NON'}).\n")
 L += ["## Agents utilisés\n"] + [f"- {c['nom']} : `{c['agent']}`" for c in cas]
 open("RESULTATS.md", "w").write("\n".join(L) + "\n")
 print("\n".join(L))

@@ -20,6 +20,12 @@ publié par Google, les robots d'IA absents de la liste de la 9.2.
   d'après la lecture des trois expressions.
 - `synthese.py` imprime `RESULTATS.md`.
 
+## Surcharge
+
+`surcharge/Connection.php` rend le panier aux téléphones et applications que les listes prennent pour des robots. Elle est
+jouée sur la fonction des versions 8.2.9 et 9.2.2, avec trois cas de plus : WeChat, un robot qui se dit « motorola »
+(attendu : robot), aucun agent (attendu : visiteur). Elle n'est pas installée dans une boutique.
+
 ## Témoins
 
 - Positif : Googlebot classé robot par les trois versions.

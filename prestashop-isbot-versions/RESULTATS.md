@@ -1,6 +1,6 @@
 # Résultats : `Connection::isBot()` de PrestaShop 8.2.9, 9.2.2 et 9.3 (non publiée) face aux mêmes agents
 
-Série `serie-2026-12-27T23-04.jsonl`, PHP 8.6.0 ; 9.3 lue au commit `b2385f7` de `develop`. Protocole : `PROTOCOLE.md`.
+Série `serie-2026-12-27T23-05.jsonl`, PHP 8.6.0 ; 9.3 lue au commit `b2385f7` de `develop`. Protocole : `PROTOCOLE.md`.
 
 ## Témoins
 
@@ -34,6 +34,21 @@ Série `serie-2026-12-27T23-04.jsonl`, PHP 8.6.0 ; 9.3 lue au commit `b2385f7` d
 | Sonde nommée (forme conseillée par Cloudflare) | visiteur | visiteur | robot | oui |
 
 60/60 verdicts conformes à l'attendu écrit avant la série.
+
+## Surcharge de classe (`surcharge/Connection.php`), fonction seule
+
+Verdicts que la surcharge change ; tous les autres agents gardent celui du cœur.
+
+| Version | Agent | Cœur | Surcharge |
+|---|---|---|---|
+| 8.2.9 | HTC Desire, Chrome 120 | robot | visiteur |
+| 8.2.9 | Motorola, navigateur intégré à Facebook | robot | visiteur |
+| 8.2.9 | WeChat, navigateur intégré | robot | visiteur |
+| 9.2.2 | HTC Desire, Chrome 120 | robot | visiteur |
+| 9.2.2 | Motorola, navigateur intégré à Facebook | robot | visiteur |
+| 9.2.2 | WeChat, navigateur intégré | robot | visiteur |
+
+Agents joués par version : 23, dont un robot qui se dit « motorola » (reste robot : oui).
 
 ## Agents utilisés
 
