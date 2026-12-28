@@ -1,0 +1,4 @@
+lent35 : mtu 1500, qdisc netem 8237: root refcnt 11 limit 1000 delay 150ms rate 1600Kbit
+lent30 : mtu 1500, qdisc netem 8238: root refcnt 11 limit 1000 delay 150ms rate 1600Kbit
+rapide35 : mtu 1500, qdisc netem 8239: root refcnt 11 limit 1000 delay 60ms rate 9Mbit
+rapide30 : mtu 1500, qdisc netem 823a: root refcnt 11 limit 1000 delay 60ms rate 9Mbit

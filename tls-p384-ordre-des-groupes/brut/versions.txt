@@ -1,0 +1,9 @@
+nginx version: nginx/1.30.9
+built with OpenSSL 3.5.7 9 Jun 2026 (running with OpenSSL 3.5.10 1 Dec 2026)
+OpenSSL 3.5.10 1 Dec 2026 (Library: OpenSSL 3.5.10 1 Dec 2026)
+nginx version: nginx/1.30.9
+built with OpenSSL 3.0.13 30 Jan 2024
+OpenSSL 3.0.13 30 Jan 2024 (Library: OpenSSL 3.0.13 30 Jan 2024)
+Server version: Apache/2.4.71 (Unix)
+OpenSSL 3.5.9 29 Sep 2026 (Library: OpenSSL 3.5.9 29 Sep 2026)
+client : OpenSSL 4.1.1 1 Dec 2026 (Library: OpenSSL 4.1.1 1 Dec 2026)

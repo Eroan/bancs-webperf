@@ -1,0 +1,2 @@
+14:38  up 42 days, 16:24, 1 user, load averages: 11.00 8.51 7.63
+14:42  up 42 days, 16:28, 1 user, load averages: 5.76 7.10 7.20
