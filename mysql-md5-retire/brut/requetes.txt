@@ -1,0 +1,20 @@
+# cas requetes
+temoin 8.4 : select md5('a') | OK | 8.4.13 0cc175b9c0f1b6a831c399e269772661 
+detection avant montee | OK | vue banc v  declencheur banc tr t routine banc p PROCEDURE 
+demarrage apres montee | OK | 9.7.4
+sans composant : select md5(email) from t where id = 1 | ERREUR | ERROR 1305 (42000) at line 1: FUNCTION banc.md5 does not exist 
+sans composant : update u set user_pass = md5('essai') where id = 1 | ERREUR | ERROR 1305 (42000) at line 1: FUNCTION banc.md5 does not exist 
+sans composant : select h from v where id = 1 | ERREUR | ERROR 1356 (HY000) at line 1: View 'banc.v' references invalid table(s) or column(s) or function(s) or definer/invoker of view lack rights to use them 
+sans composant : insert into t (id, email) values (3,'c@exemple.fr') | ERREUR | ERROR 1305 (42000) at line 1: FUNCTION banc.md5 does not exist 
+sans composant : delete from t where id = 3 | OK |  
+sans composant : call p() | ERREUR | ERROR 1305 (42000) at line 1: FUNCTION banc.sha1 does not exist 
+sans composant : select sha2(email,256) from t where id = 1 | OK | 3b10b8e9a2ed3efbf7dc69b0d80f2dce9ed5ef3c47953cf6c37549afd36b9e8d 
+installation du composant | OK |  
+avec composant : select md5(email) from t where id = 1 | OK | 9c4d3e686b27465d1bf78ee0f631b1fc 
+avec composant : update u set user_pass = md5('essai') where id = 1 | OK |  
+avec composant : select h from v where id = 1 | OK | 9c4d3e686b27465d1bf78ee0f631b1fc 
+avec composant : insert into t (id, email) values (3,'c@exemple.fr') | OK |  
+avec composant : delete from t where id = 3 | OK |  
+avec composant : call p() | OK | 2f49eab3eefddda73b9e995f69375319c8f8f3fc 
+avec composant : select sha2(email,256) from t where id = 1 | OK | 3b10b8e9a2ed3efbf7dc69b0d80f2dce9ed5ef3c47953cf6c37549afd36b9e8d 
+apres redemarrage : select md5('a') | OK | 0cc175b9c0f1b6a831c399e269772661 86f7e437faa5a7fce15d1ddcb9eaeaea377667b8 

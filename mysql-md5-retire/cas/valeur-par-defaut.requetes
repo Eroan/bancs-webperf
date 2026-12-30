@@ -1,0 +1,4 @@
+select id, email from t
+insert into t (id, email) values (3,'c@exemple.fr')
+alter table t alter column h drop default
+drop table t

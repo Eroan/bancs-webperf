@@ -1,0 +1,4 @@
+# cas import-et-mariadb
+import de l'export 8.4, sans composant | ERREUR | ERROR 3763 (HY000) at line 25: Expression of generated column 'h' contains a disallowed function: `md5`.
+import de l'export 8.4, avec composant | ERREUR | ERROR 3763 (HY000) at line 25: Expression of generated column 'h' contains a disallowed function: md5.
+temoin MariaDB : select md5('a') | OK | 12.3.3-MariaDB-ubu2404	0cc175b9c0f1b6a831c399e269772661

@@ -1,0 +1,5 @@
+# cas index-fonctionnel
+temoin 8.4 : select md5('a') | OK | 8.4.13 0cc175b9c0f1b6a831c399e269772661 
+detection avant montee | OK | index banc t k 
+demarrage apres montee | ERREUR | [ERROR] [MY-013135] [Server] Incorrect information in file: './banc/t.frm' 
+retour en 8.4 sur les memes donnees | OK | 8.4.13 2 

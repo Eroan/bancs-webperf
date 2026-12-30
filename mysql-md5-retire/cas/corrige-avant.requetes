@@ -1,0 +1,4 @@
+select h = left(sha2(email,256),32) from t where id = 1
+insert into t (id, email) values (3,'c@exemple.fr')
+select h = left(sha2(email,256),32) from t where id = 3
+delete from t where id = 3

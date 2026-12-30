@@ -1,0 +1,28 @@
+broken-link-checker-seo	broken-link-checker-seo/app/Main/Migrations/Definitions/AddLinkStatusCheckUrlColumns.php	68	 SET check_url = url, check_url_hash = SHA1( url ) WHERE check_url_hash IS NULL
+broken-link-checker-seo	broken-link-checker-seo/app/Main/Migrations/Definitions/MergeDuplicateLinkStatuses.php	135	 WHERE id > %d AND url_hash <> SHA1( url ) ORDER BY id ASC LIMIT %d
+broken-link-checker-seo	broken-link-checker-seo/app/Main/Migrations/Definitions/MergeDuplicateLinkStatuses.php	167	SELECT SHA1( url ) FROM 
+broken-link-checker-seo	broken-link-checker-seo/app/Main/Migrations/Definitions/MergeDuplicateLinkStatuses.php	167	 GROUP BY SHA1( url ) HAVING COUNT(*) > 1 LIMIT 1
+broken-link-checker	broken-link-checker/legacy/includes/admin/db-upgrade.php	155	blc_links SET url_hash = MD5(url) WHERE url_hash = ''
+duplicator	duplicator/installer/dup-installer/classes/database/class.db.functions.php	684	'SET `user_pass` = MD5("'
+duplicator	duplicator/installer/dup-installer/ctrls/classes/class.ctrl.s3.funcs.php	660	', MD5('
+elementskit-lite	elementskit-lite/compatibility/data-migration/nav-menu.php	405	 SET meta_value = %s WHERE post_id = %d AND meta_key = '_elementor_data' AND MD5(meta_value) = %s
+formidable	formidable/classes/models/FrmEntryMeta.php	353	'SELECT field_id, MD5(meta_value) AS meta_hash FROM %i WHERE item_id = %d AND field_id != 0'
+mailpoet	mailpoet/lib/Cron/Workers/SubscriberLinkTokens.php	65	 SET link_token = MD5(CONCAT(:secret, id)) WHERE link_token IS NULL LIMIT :limit
+mailpoet	mailpoet/lib/Cron/Workers/SubscriberLinkTokens.php	92	 SET link_token = CONCAT(link_token, :separator, SUBSTRING(MD5(CONCAT(:secret, id)), 1, :suffixLength)) WHERE id > :lastSubscriberId AND id <= :nextSubscriberId AND CHAR_LENGTH(link_token) = :obsolete
+mailpoet	mailpoet/lib/Cron/Workers/UnsubscribeTokens.php	55	 SET unsubscribe_token = SUBSTRING(MD5(CONCAT(:authKey, :salt, id)), 1, :tokenLength) WHERE unsubscribe_token IS NULL LIMIT :limit
+mailpoet	mailpoet/vendor-prefixed/doctrine/dbal/src/Platforms/AbstractPlatform.php	321	'MD5('
+the-events-calendar	the-events-calendar/common/src/Tribe/DB_Lock.php	158	'SELECT IS_FREE_LOCK( SHA1( %s ) )'
+the-events-calendar	the-events-calendar/common/src/Tribe/DB_Lock.php	166	'SELECT GET_LOCK( SHA1( %s ),%d )'
+the-events-calendar	the-events-calendar/common/src/Tribe/DB_Lock.php	294	"SELECT RELEASE_LOCK( SHA1( %s ) )"
+translatepress-multilingual	translatepress-multilingual/includes/queries/class-gettext-normalization.php	154	, MD5(CONCAT(CONVERT(CONVERT(BINARY t1.original USING 
+translatepress-multilingual	translatepress-multilingual/includes/queries/class-query.php	658	, MD5( CONVERT( CONVERT( BINARY t1.original USING 
+translatepress-multilingual	translatepress-multilingual/includes/upgrade/tasks/class-dictionary-tables-optimization.php	582	SELECT *, SHA1(original) AS identity FROM `
+translatepress-multilingual	translatepress-multilingual/includes/upgrade/tasks/class-dictionary-tables-optimization.php	583	SELECT *, SHA1(original) AS identity FROM `
+translatepress-multilingual	translatepress-multilingual/includes/upgrade/tasks/class-dictionary-tables-optimization.php	866	SELECT SHA1(original) AS identity, MIN(id) AS id, COUNT(*) AS row_count FROM `
+translatepress-multilingual	translatepress-multilingual/includes/upgrade/tasks/class-dictionary-tables-optimization.php	904	` SET original_hash = NULL WHERE original_hash = %s AND SHA1(original) = %s
+translatepress-multilingual	translatepress-multilingual/includes/upgrade/tasks/class-dictionary-tables-optimization.php	947	SELECT id, SHA1(original) AS identity, MD5(CONVERT(original USING utf8mb4)) AS stored_hash FROM `
+translatepress-multilingual	translatepress-multilingual/includes/upgrade/tasks/class-dictionary-tables-optimization.php	966	SELECT original_hash, SHA1(original) AS identity FROM `
+translatepress-multilingual	translatepress-multilingual/includes/upgrade/tasks/class-dictionary-tables-optimization.php	982	` SET original_hash = %s WHERE original_hash = %s AND SHA1(original) = %s
+translatepress-multilingual	translatepress-multilingual/includes/upgrade/tasks/class-dictionary-tables-optimization.php	1045	, original_hash, SHA1(original) AS identity FROM `
+ultimate-member	ultimate-member/includes/core/class-member-directory.php	294	 WHERE SUBSTRING( MD5( ID ), 11, 5 ) = %s AND post_type='um_directory' AND post_status = 'publish'
+wp-optimize	wp-optimize/includes/class-wp-optimize-404-detector.php	222	SELECT `url`, SUM(request_count) AS total_count, '' AS referrer, MIN(request_timestamp) AS first_access, MAX(request_timestamp) AS last_access, COUNT(1) AS occurrences, (COUNT(DISTINCT(IF(%d < request

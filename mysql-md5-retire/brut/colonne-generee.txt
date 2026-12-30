@@ -1,0 +1,14 @@
+# cas colonne-generee
+temoin 8.4 : select md5('a') | OK | 8.4.13 0cc175b9c0f1b6a831c399e269772661 
+detection avant montee | OK | colonne banc t h 
+demarrage apres montee | OK | 9.7.4
+sans composant : select id, email from t | ERREUR | ERROR 1305 (42000) at line 1: FUNCTION banc.md5 does not exist 
+sans composant : insert into t (id, email) values (3,'c@exemple.fr') | ERREUR | ERROR 1305 (42000) at line 1: FUNCTION banc.md5 does not exist 
+sans composant : alter table t drop column h | ERREUR | ERROR 1305 (42000) at line 1: FUNCTION banc.md5 does not exist 
+sans composant : drop table t | ERREUR | ERROR 1305 (42000) at line 1: FUNCTION banc.md5 does not exist 
+installation du composant | OK |  
+avec composant : select id, email from t | ERREUR | ERROR 3763 (HY000) at line 1: Expression of generated column 'h' contains a disallowed function: md5. 
+avec composant : insert into t (id, email) values (3,'c@exemple.fr') | ERREUR | ERROR 3763 (HY000) at line 1: Expression of generated column 'h' contains a disallowed function: md5. 
+avec composant : alter table t drop column h | ERREUR | ERROR 3763 (HY000) at line 1: Expression of generated column 'h' contains a disallowed function: md5. 
+avec composant : drop table t | ERREUR | ERROR 3763 (HY000) at line 1: Expression of generated column 'h' contains a disallowed function: md5. 
+apres redemarrage : select md5('a') | OK | 0cc175b9c0f1b6a831c399e269772661 86f7e437faa5a7fce15d1ddcb9eaeaea377667b8 

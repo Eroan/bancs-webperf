@@ -1,0 +1,14 @@
+# cas corrige-avant
+temoin 8.4 : select md5('a') | OK | 8.4.13 0cc175b9c0f1b6a831c399e269772661 
+detection avant montee | OK |  
+demarrage apres montee | OK | 9.7.4
+sans composant : select h = left(sha2(email,256),32) from t where id = 1 | OK | 1 
+sans composant : insert into t (id, email) values (3,'c@exemple.fr') | OK |  
+sans composant : select h = left(sha2(email,256),32) from t where id = 3 | OK | 1 
+sans composant : delete from t where id = 3 | OK |  
+installation du composant | OK |  
+avec composant : select h = left(sha2(email,256),32) from t where id = 1 | OK | 1 
+avec composant : insert into t (id, email) values (3,'c@exemple.fr') | OK |  
+avec composant : select h = left(sha2(email,256),32) from t where id = 3 | OK | 1 
+avec composant : delete from t where id = 3 | OK |  
+apres redemarrage : select md5('a') | OK | 0cc175b9c0f1b6a831c399e269772661 86f7e437faa5a7fce15d1ddcb9eaeaea377667b8 
