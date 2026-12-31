@@ -1,0 +1,12 @@
+{
+  "name": "banc-lighthouse-premiere-image-retenue",
+  "private": true,
+  "type": "module",
+  "description": "Première image retenue d'une ou deux secondes sous Lighthouse sans fenêtre : Chrome 157 contre 159, chrome-launcher 1.2.2 contre 1.2.3",
+  "dependencies": {
+    "lighthouse": "13.6.0",
+    "chrome-launcher": "1.2.2",
+    "launcher123": "npm:chrome-launcher@1.2.3",
+    "puppeteer-core": "25.16.0"
+  }
+}

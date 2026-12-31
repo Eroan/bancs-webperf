@@ -1,0 +1,12 @@
+inactivité médiane 76.2 %
+inactivité médiane 69.5 %
+inactivité médiane 81.3 %
+inactivité médiane 87.6 %
+ProductName:		macOS
+ProductVersion:		27.2.1
+BuildVersion:		26B131
+Apple M4 Max
+v26.13.0
+départ 2026-12-31 18:25:01
+load averages: 3.66 6.46 7.00
+fin 2026-12-31 19:07:09
