@@ -1,0 +1,19 @@
+{
+  "name": "banc-repli-plusieurs-faces",
+  "version": "1.0.0",
+  "description": "Banc : plusieurs règles @font-face à source local() sous un même nom de repli, Chrome, Firefox, WebKit",
+  "type": "module",
+  "license": "MIT",
+  "author": "Eroan Boyer (Agence Web Performance)",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/Eroan/bancs-webperf.git",
+    "directory": "repli-plusieurs-faces"
+  },
+  "scripts": {
+    "banc": "bash run.sh"
+  },
+  "dependencies": {
+    "playwright": "1.65.0"
+  }
+}
