@@ -1,0 +1,5842 @@
+{
+ "date": "2027-01-01T11:27:43.095Z",
+ "chrome": "159.0.8154.113",
+ "node": "v26.13.0",
+ "res": [
+  {
+   "cc": "1",
+   "bots": "defaut",
+   "page": "lente",
+   "agent": "chrome",
+   "n": 1,
+   "statut": 200,
+   "premierMs": 16,
+   "totalMs": 2026,
+   "finHead": 590,
+   "places": {
+    "titre": [
+     "body"
+    ],
+    "description": [
+     "body"
+    ],
+    "robots": [
+     "body"
+    ],
+    "canonique": [
+     "body"
+    ]
+   }
+  },
+  {
+   "cc": "1",
+   "bots": "defaut",
+   "page": "lente",
+   "agent": "chrome",
+   "n": 2,
+   "statut": 200,
+   "premierMs": 3,
+   "totalMs": 2007,
+   "finHead": 590,
+   "places": {
+    "titre": [
+     "body"
+    ],
+    "description": [
+     "body"
+    ],
+    "robots": [
+     "body"
+    ],
+    "canonique": [
+     "body"
+    ]
+   }
+  },
+  {
+   "cc": "1",
+   "bots": "defaut",
+   "page": "lente",
+   "agent": "chrome",
+   "n": 3,
+   "statut": 200,
+   "premierMs": 3,
+   "totalMs": 2009,
+   "finHead": 590,
+   "places": {
+    "titre": [
+     "body"
+    ],
+    "description": [
+     "body"
+    ],
+    "robots": [
+     "body"
+    ],
+    "canonique": [
+     "body"
+    ]
+   }
+  },
+  {
+   "cc": "1",
+   "bots": "defaut",
+   "page": "lente",
+   "agent": "googlebot",
+   "n": 1,
+   "statut": 200,
+   "premierMs": 5,
+   "totalMs": 2008,
+   "finHead": 590,
+   "places": {
+    "titre": [
+     "body"
+    ],
+    "description": [
+     "body"
+    ],
+    "robots": [
+     "body"
+    ],
+    "canonique": [
+     "body"
+    ]
+   }
+  },
+  {
+   "cc": "1",
+   "bots": "defaut",
+   "page": "lente",
+   "agent": "googlebot",
+   "n": 2,
+   "statut": 200,
+   "premierMs": 3,
+   "totalMs": 2007,
+   "finHead": 590,
+   "places": {
+    "titre": [
+     "body"
+    ],
+    "description": [
+     "body"
+    ],
+    "robots": [
+     "body"
+    ],
+    "canonique": [
+     "body"
+    ]
+   }
+  },
+  {
+   "cc": "1",
+   "bots": "defaut",
+   "page": "lente",
+   "agent": "googlebot",
+   "n": 3,
+   "statut": 200,
+   "premierMs": 3,
+   "totalMs": 2008,
+   "finHead": 590,
+   "places": {
+    "titre": [
+     "body"
+    ],
+    "description": [
+     "body"
+    ],
+    "robots": [
+     "body"
+    ],
+    "canonique": [
+     "body"
+    ]
+   }
+  },
+  {
+   "cc": "1",
+   "bots": "defaut",
+   "page": "lente",
+   "agent": "inspection",
+   "n": 1,
+   "statut": 200,
+   "premierMs": 2014,
+   "totalMs": 2014,
+   "finHead": 765,
+   "places": {
+    "titre": [
+     "head"
+    ],
+    "description": [
+     "head"
+    ],
+    "robots": [
+     "head"
+    ],
+    "canonique": [
+     "head"
+    ]
+   }
+  },
+  {
+   "cc": "1",
+   "bots": "defaut",
+   "page": "lente",
+   "agent": "inspection",
+   "n": 2,
+   "statut": 200,
+   "premierMs": 2013,
+   "totalMs": 2014,
+   "finHead": 765,
+   "places": {
+    "titre": [
+     "head"
+    ],
+    "description": [
+     "head"
+    ],
+    "robots": [
+     "head"
+    ],
+    "canonique": [
+     "head"
+    ]
+   }
+  },
+  {
+   "cc": "1",
+   "bots": "defaut",
+   "page": "lente",
+   "agent": "inspection",
+   "n": 3,
+   "statut": 200,
+   "premierMs": 2011,
+   "totalMs": 2012,
+   "finHead": 765,
+   "places": {
+    "titre": [
+     "head"
+    ],
+    "description": [
+     "head"
+    ],
+    "robots": [
+     "head"
+    ],
+    "canonique": [
+     "head"
+    ]
+   }
+  },
+  {
+   "cc": "1",
+   "bots": "defaut",
+   "page": "lente",
+   "agent": "bingbot",
+   "n": 1,
+   "statut": 200,
+   "premierMs": 2007,
+   "totalMs": 2007,
+   "finHead": 765,
+   "places": {
+    "titre": [
+     "head"
+    ],
+    "description": [
+     "head"
+    ],
+    "robots": [
+     "head"
+    ],
+    "canonique": [
+     "head"
+    ]
+   }
+  },
+  {
+   "cc": "1",
+   "bots": "defaut",
+   "page": "lente",
+   "agent": "bingbot",
+   "n": 2,
+   "statut": 200,
+   "premierMs": 2007,
+   "totalMs": 2007,
+   "finHead": 765,
+   "places": {
+    "titre": [
+     "head"
+    ],
+    "description": [
+     "head"
+    ],
+    "robots": [
+     "head"
+    ],
+    "canonique": [
+     "head"
+    ]
+   }
+  },
+  {
+   "cc": "1",
+   "bots": "defaut",
+   "page": "lente",
+   "agent": "bingbot",
+   "n": 3,
+   "statut": 200,
+   "premierMs": 2009,
+   "totalMs": 2009,
+   "finHead": 765,
+   "places": {
+    "titre": [
+     "head"
+    ],
+    "description": [
+     "head"
+    ],
+    "robots": [
+     "head"
+    ],
+    "canonique": [
+     "head"
+    ]
+   }
+  },
+  {
+   "cc": "1",
+   "bots": "defaut",
+   "page": "lente",
+   "agent": "twitterbot",
+   "n": 1,
+   "statut": 200,
+   "premierMs": 2012,
+   "totalMs": 2012,
+   "finHead": 765,
+   "places": {
+    "titre": [
+     "head"
+    ],
+    "description": [
+     "head"
+    ],
+    "robots": [
+     "head"
+    ],
+    "canonique": [
+     "head"
+    ]
+   }
+  },
+  {
+   "cc": "1",
+   "bots": "defaut",
+   "page": "lente",
+   "agent": "twitterbot",
+   "n": 2,
+   "statut": 200,
+   "premierMs": 2009,
+   "totalMs": 2009,
+   "finHead": 765,
+   "places": {
+    "titre": [
+     "head"
+    ],
+    "description": [
+     "head"
+    ],
+    "robots": [
+     "head"
+    ],
+    "canonique": [
+     "head"
+    ]
+   }
+  },
+  {
+   "cc": "1",
+   "bots": "defaut",
+   "page": "lente",
+   "agent": "twitterbot",
+   "n": 3,
+   "statut": 200,
+   "premierMs": 2012,
+   "totalMs": 2014,
+   "finHead": 765,
+   "places": {
+    "titre": [
+     "head"
+    ],
+    "description": [
+     "head"
+    ],
+    "robots": [
+     "head"
+    ],
+    "canonique": [
+     "head"
+    ]
+   }
+  },
+  {
+   "cc": "1",
+   "bots": "defaut",
+   "page": "lente",
+   "agent": "googlebot",
+   "dom": {
+    "titre": [
+     "body"
+    ],
+    "canonique": [
+     "body"
+    ]
+   }
+  },
+  {
+   "cc": "1",
+   "bots": "defaut",
+   "page": "cache",
+   "agent": "chrome",
+   "n": 1,
+   "statut": 200,
+   "premierMs": 25,
+   "totalMs": 27,
+   "finHead": 765,
+   "places": {
+    "titre": [
+     "head"
+    ],
+    "description": [
+     "head"
+    ],
+    "robots": [
+     "head"
+    ],
+    "canonique": [
+     "head"
+    ]
+   }
+  },
+  {
+   "cc": "1",
+   "bots": "defaut",
+   "page": "cache",
+   "agent": "chrome",
+   "n": 2,
+   "statut": 200,
+   "premierMs": 1,
+   "totalMs": 5,
+   "finHead": 765,
+   "places": {
+    "titre": [
+     "head"
+    ],
+    "description": [
+     "head"
+    ],
+    "robots": [
+     "head"
+    ],
+    "canonique": [
+     "head"
+    ]
+   }
+  },
+  {
+   "cc": "1",
+   "bots": "defaut",
+   "page": "cache",
+   "agent": "chrome",
+   "n": 3,
+   "statut": 200,
+   "premierMs": 1,
+   "totalMs": 5,
+   "finHead": 765,
+   "places": {
+    "titre": [
+     "head"
+    ],
+    "description": [
+     "head"
+    ],
+    "robots": [
+     "head"
+    ],
+    "canonique": [
+     "head"
+    ]
+   }
+  },
+  {
+   "cc": "1",
+   "bots": "defaut",
+   "page": "cache",
+   "agent": "googlebot",
+   "n": 1,
+   "statut": 200,
+   "premierMs": 1,
+   "totalMs": 4,
+   "finHead": 765,
+   "places": {
+    "titre": [
+     "head"
+    ],
+    "description": [
+     "head"
+    ],
+    "robots": [
+     "head"
+    ],
+    "canonique": [
+     "head"
+    ]
+   }
+  },
+  {
+   "cc": "1",
+   "bots": "defaut",
+   "page": "cache",
+   "agent": "googlebot",
+   "n": 2,
+   "statut": 200,
+   "premierMs": 1,
+   "totalMs": 4,
+   "finHead": 765,
+   "places": {
+    "titre": [
+     "head"
+    ],
+    "description": [
+     "head"
+    ],
+    "robots": [
+     "head"
+    ],
+    "canonique": [
+     "head"
+    ]
+   }
+  },
+  {
+   "cc": "1",
+   "bots": "defaut",
+   "page": "cache",
+   "agent": "googlebot",
+   "n": 3,
+   "statut": 200,
+   "premierMs": 1,
+   "totalMs": 5,
+   "finHead": 765,
+   "places": {
+    "titre": [
+     "head"
+    ],
+    "description": [
+     "head"
+    ],
+    "robots": [
+     "head"
+    ],
+    "canonique": [
+     "head"
+    ]
+   }
+  },
+  {
+   "cc": "1",
+   "bots": "defaut",
+   "page": "cache",
+   "agent": "inspection",
+   "n": 1,
+   "statut": 200,
+   "premierMs": 2007,
+   "totalMs": 2007,
+   "finHead": 765,
+   "places": {
+    "titre": [
+     "head"
+    ],
+    "description": [
+     "head"
+    ],
+    "robots": [
+     "head"
+    ],
+    "canonique": [
+     "head"
+    ]
+   }
+  },
+  {
+   "cc": "1",
+   "bots": "defaut",
+   "page": "cache",
+   "agent": "inspection",
+   "n": 2,
+   "statut": 200,
+   "premierMs": 4,
+   "totalMs": 4,
+   "finHead": 765,
+   "places": {
+    "titre": [
+     "head"
+    ],
+    "description": [
+     "head"
+    ],
+    "robots": [
+     "head"
+    ],
+    "canonique": [
+     "head"
+    ]
+   }
+  },
+  {
+   "cc": "1",
+   "bots": "defaut",
+   "page": "cache",
+   "agent": "inspection",
+   "n": 3,
+   "statut": 200,
+   "premierMs": 4,
+   "totalMs": 4,
+   "finHead": 765,
+   "places": {
+    "titre": [
+     "head"
+    ],
+    "description": [
+     "head"
+    ],
+    "robots": [
+     "head"
+    ],
+    "canonique": [
+     "head"
+    ]
+   }
+  },
+  {
+   "cc": "1",
+   "bots": "defaut",
+   "page": "cache",
+   "agent": "bingbot",
+   "n": 1,
+   "statut": 200,
+   "premierMs": 4,
+   "totalMs": 4,
+   "finHead": 765,
+   "places": {
+    "titre": [
+     "head"
+    ],
+    "description": [
+     "head"
+    ],
+    "robots": [
+     "head"
+    ],
+    "canonique": [
+     "head"
+    ]
+   }
+  },
+  {
+   "cc": "1",
+   "bots": "defaut",
+   "page": "cache",
+   "agent": "bingbot",
+   "n": 2,
+   "statut": 200,
+   "premierMs": 3,
+   "totalMs": 4,
+   "finHead": 765,
+   "places": {
+    "titre": [
+     "head"
+    ],
+    "description": [
+     "head"
+    ],
+    "robots": [
+     "head"
+    ],
+    "canonique": [
+     "head"
+    ]
+   }
+  },
+  {
+   "cc": "1",
+   "bots": "defaut",
+   "page": "cache",
+   "agent": "bingbot",
+   "n": 3,
+   "statut": 200,
+   "premierMs": 4,
+   "totalMs": 4,
+   "finHead": 765,
+   "places": {
+    "titre": [
+     "head"
+    ],
+    "description": [
+     "head"
+    ],
+    "robots": [
+     "head"
+    ],
+    "canonique": [
+     "head"
+    ]
+   }
+  },
+  {
+   "cc": "1",
+   "bots": "defaut",
+   "page": "cache",
+   "agent": "twitterbot",
+   "n": 1,
+   "statut": 200,
+   "premierMs": 3,
+   "totalMs": 4,
+   "finHead": 765,
+   "places": {
+    "titre": [
+     "head"
+    ],
+    "description": [
+     "head"
+    ],
+    "robots": [
+     "head"
+    ],
+    "canonique": [
+     "head"
+    ]
+   }
+  },
+  {
+   "cc": "1",
+   "bots": "defaut",
+   "page": "cache",
+   "agent": "twitterbot",
+   "n": 2,
+   "statut": 200,
+   "premierMs": 3,
+   "totalMs": 4,
+   "finHead": 765,
+   "places": {
+    "titre": [
+     "head"
+    ],
+    "description": [
+     "head"
+    ],
+    "robots": [
+     "head"
+    ],
+    "canonique": [
+     "head"
+    ]
+   }
+  },
+  {
+   "cc": "1",
+   "bots": "defaut",
+   "page": "cache",
+   "agent": "twitterbot",
+   "n": 3,
+   "statut": 200,
+   "premierMs": 4,
+   "totalMs": 4,
+   "finHead": 765,
+   "places": {
+    "titre": [
+     "head"
+    ],
+    "description": [
+     "head"
+    ],
+    "robots": [
+     "head"
+    ],
+    "canonique": [
+     "head"
+    ]
+   }
+  },
+  {
+   "cc": "1",
+   "bots": "defaut",
+   "page": "cache",
+   "agent": "googlebot",
+   "dom": {
+    "titre": [
+     "head"
+    ],
+    "canonique": [
+     "head"
+    ]
+   }
+  },
+  {
+   "cc": "1",
+   "bots": "defaut",
+   "page": "statique",
+   "agent": "chrome",
+   "n": 1,
+   "statut": 200,
+   "premierMs": 2,
+   "totalMs": 2,
+   "finHead": 765,
+   "places": {
+    "titre": [
+     "head"
+    ],
+    "description": [
+     "head"
+    ],
+    "robots": [
+     "head"
+    ],
+    "canonique": [
+     "head"
+    ]
+   }
+  },
+  {
+   "cc": "1",
+   "bots": "defaut",
+   "page": "statique",
+   "agent": "chrome",
+   "n": 2,
+   "statut": 200,
+   "premierMs": 2,
+   "totalMs": 2,
+   "finHead": 765,
+   "places": {
+    "titre": [
+     "head"
+    ],
+    "description": [
+     "head"
+    ],
+    "robots": [
+     "head"
+    ],
+    "canonique": [
+     "head"
+    ]
+   }
+  },
+  {
+   "cc": "1",
+   "bots": "defaut",
+   "page": "statique",
+   "agent": "chrome",
+   "n": 3,
+   "statut": 200,
+   "premierMs": 1,
+   "totalMs": 1,
+   "finHead": 765,
+   "places": {
+    "titre": [
+     "head"
+    ],
+    "description": [
+     "head"
+    ],
+    "robots": [
+     "head"
+    ],
+    "canonique": [
+     "head"
+    ]
+   }
+  },
+  {
+   "cc": "1",
+   "bots": "defaut",
+   "page": "statique",
+   "agent": "googlebot",
+   "n": 1,
+   "statut": 200,
+   "premierMs": 1,
+   "totalMs": 1,
+   "finHead": 765,
+   "places": {
+    "titre": [
+     "head"
+    ],
+    "description": [
+     "head"
+    ],
+    "robots": [
+     "head"
+    ],
+    "canonique": [
+     "head"
+    ]
+   }
+  },
+  {
+   "cc": "1",
+   "bots": "defaut",
+   "page": "statique",
+   "agent": "googlebot",
+   "n": 2,
+   "statut": 200,
+   "premierMs": 1,
+   "totalMs": 1,
+   "finHead": 765,
+   "places": {
+    "titre": [
+     "head"
+    ],
+    "description": [
+     "head"
+    ],
+    "robots": [
+     "head"
+    ],
+    "canonique": [
+     "head"
+    ]
+   }
+  },
+  {
+   "cc": "1",
+   "bots": "defaut",
+   "page": "statique",
+   "agent": "googlebot",
+   "n": 3,
+   "statut": 200,
+   "premierMs": 1,
+   "totalMs": 1,
+   "finHead": 765,
+   "places": {
+    "titre": [
+     "head"
+    ],
+    "description": [
+     "head"
+    ],
+    "robots": [
+     "head"
+    ],
+    "canonique": [
+     "head"
+    ]
+   }
+  },
+  {
+   "cc": "1",
+   "bots": "defaut",
+   "page": "statique",
+   "agent": "inspection",
+   "n": 1,
+   "statut": 200,
+   "premierMs": 4,
+   "totalMs": 4,
+   "finHead": 765,
+   "places": {
+    "titre": [
+     "head"
+    ],
+    "description": [
+     "head"
+    ],
+    "robots": [
+     "head"
+    ],
+    "canonique": [
+     "head"
+    ]
+   }
+  },
+  {
+   "cc": "1",
+   "bots": "defaut",
+   "page": "statique",
+   "agent": "inspection",
+   "n": 2,
+   "statut": 200,
+   "premierMs": 4,
+   "totalMs": 4,
+   "finHead": 765,
+   "places": {
+    "titre": [
+     "head"
+    ],
+    "description": [
+     "head"
+    ],
+    "robots": [
+     "head"
+    ],
+    "canonique": [
+     "head"
+    ]
+   }
+  },
+  {
+   "cc": "1",
+   "bots": "defaut",
+   "page": "statique",
+   "agent": "inspection",
+   "n": 3,
+   "statut": 200,
+   "premierMs": 4,
+   "totalMs": 4,
+   "finHead": 765,
+   "places": {
+    "titre": [
+     "head"
+    ],
+    "description": [
+     "head"
+    ],
+    "robots": [
+     "head"
+    ],
+    "canonique": [
+     "head"
+    ]
+   }
+  },
+  {
+   "cc": "1",
+   "bots": "defaut",
+   "page": "statique",
+   "agent": "bingbot",
+   "n": 1,
+   "statut": 200,
+   "premierMs": 4,
+   "totalMs": 4,
+   "finHead": 765,
+   "places": {
+    "titre": [
+     "head"
+    ],
+    "description": [
+     "head"
+    ],
+    "robots": [
+     "head"
+    ],
+    "canonique": [
+     "head"
+    ]
+   }
+  },
+  {
+   "cc": "1",
+   "bots": "defaut",
+   "page": "statique",
+   "agent": "bingbot",
+   "n": 2,
+   "statut": 200,
+   "premierMs": 4,
+   "totalMs": 4,
+   "finHead": 765,
+   "places": {
+    "titre": [
+     "head"
+    ],
+    "description": [
+     "head"
+    ],
+    "robots": [
+     "head"
+    ],
+    "canonique": [
+     "head"
+    ]
+   }
+  },
+  {
+   "cc": "1",
+   "bots": "defaut",
+   "page": "statique",
+   "agent": "bingbot",
+   "n": 3,
+   "statut": 200,
+   "premierMs": 4,
+   "totalMs": 4,
+   "finHead": 765,
+   "places": {
+    "titre": [
+     "head"
+    ],
+    "description": [
+     "head"
+    ],
+    "robots": [
+     "head"
+    ],
+    "canonique": [
+     "head"
+    ]
+   }
+  },
+  {
+   "cc": "1",
+   "bots": "defaut",
+   "page": "statique",
+   "agent": "twitterbot",
+   "n": 1,
+   "statut": 200,
+   "premierMs": 4,
+   "totalMs": 5,
+   "finHead": 765,
+   "places": {
+    "titre": [
+     "head"
+    ],
+    "description": [
+     "head"
+    ],
+    "robots": [
+     "head"
+    ],
+    "canonique": [
+     "head"
+    ]
+   }
+  },
+  {
+   "cc": "1",
+   "bots": "defaut",
+   "page": "statique",
+   "agent": "twitterbot",
+   "n": 2,
+   "statut": 200,
+   "premierMs": 5,
+   "totalMs": 5,
+   "finHead": 765,
+   "places": {
+    "titre": [
+     "head"
+    ],
+    "description": [
+     "head"
+    ],
+    "robots": [
+     "head"
+    ],
+    "canonique": [
+     "head"
+    ]
+   }
+  },
+  {
+   "cc": "1",
+   "bots": "defaut",
+   "page": "statique",
+   "agent": "twitterbot",
+   "n": 3,
+   "statut": 200,
+   "premierMs": 3,
+   "totalMs": 3,
+   "finHead": 765,
+   "places": {
+    "titre": [
+     "head"
+    ],
+    "description": [
+     "head"
+    ],
+    "robots": [
+     "head"
+    ],
+    "canonique": [
+     "head"
+    ]
+   }
+  },
+  {
+   "cc": "1",
+   "bots": "defaut",
+   "page": "statique",
+   "agent": "googlebot",
+   "dom": {
+    "titre": [
+     "head"
+    ],
+    "canonique": [
+     "head"
+    ]
+   }
+  },
+  {
+   "cc": "1",
+   "bots": "remplace",
+   "page": "lente",
+   "agent": "chrome",
+   "n": 1,
+   "statut": 200,
+   "premierMs": 12,
+   "totalMs": 2023,
+   "finHead": 590,
+   "places": {
+    "titre": [
+     "body"
+    ],
+    "description": [
+     "body"
+    ],
+    "robots": [
+     "body"
+    ],
+    "canonique": [
+     "body"
+    ]
+   }
+  },
+  {
+   "cc": "1",
+   "bots": "remplace",
+   "page": "lente",
+   "agent": "chrome",
+   "n": 2,
+   "statut": 200,
+   "premierMs": 4,
+   "totalMs": 2010,
+   "finHead": 590,
+   "places": {
+    "titre": [
+     "body"
+    ],
+    "description": [
+     "body"
+    ],
+    "robots": [
+     "body"
+    ],
+    "canonique": [
+     "body"
+    ]
+   }
+  },
+  {
+   "cc": "1",
+   "bots": "remplace",
+   "page": "lente",
+   "agent": "chrome",
+   "n": 3,
+   "statut": 200,
+   "premierMs": 3,
+   "totalMs": 2008,
+   "finHead": 590,
+   "places": {
+    "titre": [
+     "body"
+    ],
+    "description": [
+     "body"
+    ],
+    "robots": [
+     "body"
+    ],
+    "canonique": [
+     "body"
+    ]
+   }
+  },
+  {
+   "cc": "1",
+   "bots": "remplace",
+   "page": "lente",
+   "agent": "googlebot",
+   "n": 1,
+   "statut": 200,
+   "premierMs": 2008,
+   "totalMs": 2009,
+   "finHead": 765,
+   "places": {
+    "titre": [
+     "head"
+    ],
+    "description": [
+     "head"
+    ],
+    "robots": [
+     "head"
+    ],
+    "canonique": [
+     "head"
+    ]
+   }
+  },
+  {
+   "cc": "1",
+   "bots": "remplace",
+   "page": "lente",
+   "agent": "googlebot",
+   "n": 2,
+   "statut": 200,
+   "premierMs": 2008,
+   "totalMs": 2008,
+   "finHead": 765,
+   "places": {
+    "titre": [
+     "head"
+    ],
+    "description": [
+     "head"
+    ],
+    "robots": [
+     "head"
+    ],
+    "canonique": [
+     "head"
+    ]
+   }
+  },
+  {
+   "cc": "1",
+   "bots": "remplace",
+   "page": "lente",
+   "agent": "googlebot",
+   "n": 3,
+   "statut": 200,
+   "premierMs": 2009,
+   "totalMs": 2009,
+   "finHead": 765,
+   "places": {
+    "titre": [
+     "head"
+    ],
+    "description": [
+     "head"
+    ],
+    "robots": [
+     "head"
+    ],
+    "canonique": [
+     "head"
+    ]
+   }
+  },
+  {
+   "cc": "1",
+   "bots": "remplace",
+   "page": "lente",
+   "agent": "inspection",
+   "n": 1,
+   "statut": 200,
+   "premierMs": 3,
+   "totalMs": 2009,
+   "finHead": 590,
+   "places": {
+    "titre": [
+     "body"
+    ],
+    "description": [
+     "body"
+    ],
+    "robots": [
+     "body"
+    ],
+    "canonique": [
+     "body"
+    ]
+   }
+  },
+  {
+   "cc": "1",
+   "bots": "remplace",
+   "page": "lente",
+   "agent": "inspection",
+   "n": 2,
+   "statut": 200,
+   "premierMs": 5,
+   "totalMs": 2010,
+   "finHead": 590,
+   "places": {
+    "titre": [
+     "body"
+    ],
+    "description": [
+     "body"
+    ],
+    "robots": [
+     "body"
+    ],
+    "canonique": [
+     "body"
+    ]
+   }
+  },
+  {
+   "cc": "1",
+   "bots": "remplace",
+   "page": "lente",
+   "agent": "inspection",
+   "n": 3,
+   "statut": 200,
+   "premierMs": 4,
+   "totalMs": 2012,
+   "finHead": 590,
+   "places": {
+    "titre": [
+     "body"
+    ],
+    "description": [
+     "body"
+    ],
+    "robots": [
+     "body"
+    ],
+    "canonique": [
+     "body"
+    ]
+   }
+  },
+  {
+   "cc": "1",
+   "bots": "remplace",
+   "page": "lente",
+   "agent": "bingbot",
+   "n": 1,
+   "statut": 200,
+   "premierMs": 4,
+   "totalMs": 2008,
+   "finHead": 590,
+   "places": {
+    "titre": [
+     "body"
+    ],
+    "description": [
+     "body"
+    ],
+    "robots": [
+     "body"
+    ],
+    "canonique": [
+     "body"
+    ]
+   }
+  },
+  {
+   "cc": "1",
+   "bots": "remplace",
+   "page": "lente",
+   "agent": "bingbot",
+   "n": 2,
+   "statut": 200,
+   "premierMs": 3,
+   "totalMs": 2008,
+   "finHead": 590,
+   "places": {
+    "titre": [
+     "body"
+    ],
+    "description": [
+     "body"
+    ],
+    "robots": [
+     "body"
+    ],
+    "canonique": [
+     "body"
+    ]
+   }
+  },
+  {
+   "cc": "1",
+   "bots": "remplace",
+   "page": "lente",
+   "agent": "bingbot",
+   "n": 3,
+   "statut": 200,
+   "premierMs": 7,
+   "totalMs": 2009,
+   "finHead": 590,
+   "places": {
+    "titre": [
+     "body"
+    ],
+    "description": [
+     "body"
+    ],
+    "robots": [
+     "body"
+    ],
+    "canonique": [
+     "body"
+    ]
+   }
+  },
+  {
+   "cc": "1",
+   "bots": "remplace",
+   "page": "lente",
+   "agent": "twitterbot",
+   "n": 1,
+   "statut": 200,
+   "premierMs": 2,
+   "totalMs": 2007,
+   "finHead": 590,
+   "places": {
+    "titre": [
+     "body"
+    ],
+    "description": [
+     "body"
+    ],
+    "robots": [
+     "body"
+    ],
+    "canonique": [
+     "body"
+    ]
+   }
+  },
+  {
+   "cc": "1",
+   "bots": "remplace",
+   "page": "lente",
+   "agent": "twitterbot",
+   "n": 2,
+   "statut": 200,
+   "premierMs": 3,
+   "totalMs": 2010,
+   "finHead": 590,
+   "places": {
+    "titre": [
+     "body"
+    ],
+    "description": [
+     "body"
+    ],
+    "robots": [
+     "body"
+    ],
+    "canonique": [
+     "body"
+    ]
+   }
+  },
+  {
+   "cc": "1",
+   "bots": "remplace",
+   "page": "lente",
+   "agent": "twitterbot",
+   "n": 3,
+   "statut": 200,
+   "premierMs": 4,
+   "totalMs": 2007,
+   "finHead": 590,
+   "places": {
+    "titre": [
+     "body"
+    ],
+    "description": [
+     "body"
+    ],
+    "robots": [
+     "body"
+    ],
+    "canonique": [
+     "body"
+    ]
+   }
+  },
+  {
+   "cc": "1",
+   "bots": "remplace",
+   "page": "lente",
+   "agent": "googlebot",
+   "dom": {
+    "titre": [
+     "head"
+    ],
+    "canonique": [
+     "head"
+    ]
+   }
+  },
+  {
+   "cc": "1",
+   "bots": "remplace",
+   "page": "cache",
+   "agent": "chrome",
+   "n": 1,
+   "statut": 200,
+   "premierMs": 12,
+   "totalMs": 14,
+   "finHead": 765,
+   "places": {
+    "titre": [
+     "head"
+    ],
+    "description": [
+     "head"
+    ],
+    "robots": [
+     "head"
+    ],
+    "canonique": [
+     "head"
+    ]
+   }
+  },
+  {
+   "cc": "1",
+   "bots": "remplace",
+   "page": "cache",
+   "agent": "chrome",
+   "n": 2,
+   "statut": 200,
+   "premierMs": 2,
+   "totalMs": 5,
+   "finHead": 765,
+   "places": {
+    "titre": [
+     "head"
+    ],
+    "description": [
+     "head"
+    ],
+    "robots": [
+     "head"
+    ],
+    "canonique": [
+     "head"
+    ]
+   }
+  },
+  {
+   "cc": "1",
+   "bots": "remplace",
+   "page": "cache",
+   "agent": "chrome",
+   "n": 3,
+   "statut": 200,
+   "premierMs": 1,
+   "totalMs": 4,
+   "finHead": 765,
+   "places": {
+    "titre": [
+     "head"
+    ],
+    "description": [
+     "head"
+    ],
+    "robots": [
+     "head"
+    ],
+    "canonique": [
+     "head"
+    ]
+   }
+  },
+  {
+   "cc": "1",
+   "bots": "remplace",
+   "page": "cache",
+   "agent": "googlebot",
+   "n": 1,
+   "statut": 200,
+   "premierMs": 2013,
+   "totalMs": 2013,
+   "finHead": 765,
+   "places": {
+    "titre": [
+     "head"
+    ],
+    "description": [
+     "head"
+    ],
+    "robots": [
+     "head"
+    ],
+    "canonique": [
+     "head"
+    ]
+   }
+  },
+  {
+   "cc": "1",
+   "bots": "remplace",
+   "page": "cache",
+   "agent": "googlebot",
+   "n": 2,
+   "statut": 200,
+   "premierMs": 7,
+   "totalMs": 8,
+   "finHead": 765,
+   "places": {
+    "titre": [
+     "head"
+    ],
+    "description": [
+     "head"
+    ],
+    "robots": [
+     "head"
+    ],
+    "canonique": [
+     "head"
+    ]
+   }
+  },
+  {
+   "cc": "1",
+   "bots": "remplace",
+   "page": "cache",
+   "agent": "googlebot",
+   "n": 3,
+   "statut": 200,
+   "premierMs": 6,
+   "totalMs": 6,
+   "finHead": 765,
+   "places": {
+    "titre": [
+     "head"
+    ],
+    "description": [
+     "head"
+    ],
+    "robots": [
+     "head"
+    ],
+    "canonique": [
+     "head"
+    ]
+   }
+  },
+  {
+   "cc": "1",
+   "bots": "remplace",
+   "page": "cache",
+   "agent": "inspection",
+   "n": 1,
+   "statut": 200,
+   "premierMs": 2,
+   "totalMs": 6,
+   "finHead": 765,
+   "places": {
+    "titre": [
+     "head"
+    ],
+    "description": [
+     "head"
+    ],
+    "robots": [
+     "head"
+    ],
+    "canonique": [
+     "head"
+    ]
+   }
+  },
+  {
+   "cc": "1",
+   "bots": "remplace",
+   "page": "cache",
+   "agent": "inspection",
+   "n": 2,
+   "statut": 200,
+   "premierMs": 1,
+   "totalMs": 5,
+   "finHead": 765,
+   "places": {
+    "titre": [
+     "head"
+    ],
+    "description": [
+     "head"
+    ],
+    "robots": [
+     "head"
+    ],
+    "canonique": [
+     "head"
+    ]
+   }
+  },
+  {
+   "cc": "1",
+   "bots": "remplace",
+   "page": "cache",
+   "agent": "inspection",
+   "n": 3,
+   "statut": 200,
+   "premierMs": 3,
+   "totalMs": 5,
+   "finHead": 765,
+   "places": {
+    "titre": [
+     "head"
+    ],
+    "description": [
+     "head"
+    ],
+    "robots": [
+     "head"
+    ],
+    "canonique": [
+     "head"
+    ]
+   }
+  },
+  {
+   "cc": "1",
+   "bots": "remplace",
+   "page": "cache",
+   "agent": "bingbot",
+   "n": 1,
+   "statut": 200,
+   "premierMs": 2,
+   "totalMs": 4,
+   "finHead": 765,
+   "places": {
+    "titre": [
+     "head"
+    ],
+    "description": [
+     "head"
+    ],
+    "robots": [
+     "head"
+    ],
+    "canonique": [
+     "head"
+    ]
+   }
+  },
+  {
+   "cc": "1",
+   "bots": "remplace",
+   "page": "cache",
+   "agent": "bingbot",
+   "n": 2,
+   "statut": 200,
+   "premierMs": 1,
+   "totalMs": 5,
+   "finHead": 765,
+   "places": {
+    "titre": [
+     "head"
+    ],
+    "description": [
+     "head"
+    ],
+    "robots": [
+     "head"
+    ],
+    "canonique": [
+     "head"
+    ]
+   }
+  },
+  {
+   "cc": "1",
+   "bots": "remplace",
+   "page": "cache",
+   "agent": "bingbot",
+   "n": 3,
+   "statut": 200,
+   "premierMs": 1,
+   "totalMs": 5,
+   "finHead": 765,
+   "places": {
+    "titre": [
+     "head"
+    ],
+    "description": [
+     "head"
+    ],
+    "robots": [
+     "head"
+    ],
+    "canonique": [
+     "head"
+    ]
+   }
+  },
+  {
+   "cc": "1",
+   "bots": "remplace",
+   "page": "cache",
+   "agent": "twitterbot",
+   "n": 1,
+   "statut": 200,
+   "premierMs": 1,
+   "totalMs": 5,
+   "finHead": 765,
+   "places": {
+    "titre": [
+     "head"
+    ],
+    "description": [
+     "head"
+    ],
+    "robots": [
+     "head"
+    ],
+    "canonique": [
+     "head"
+    ]
+   }
+  },
+  {
+   "cc": "1",
+   "bots": "remplace",
+   "page": "cache",
+   "agent": "twitterbot",
+   "n": 2,
+   "statut": 200,
+   "premierMs": 1,
+   "totalMs": 4,
+   "finHead": 765,
+   "places": {
+    "titre": [
+     "head"
+    ],
+    "description": [
+     "head"
+    ],
+    "robots": [
+     "head"
+    ],
+    "canonique": [
+     "head"
+    ]
+   }
+  },
+  {
+   "cc": "1",
+   "bots": "remplace",
+   "page": "cache",
+   "agent": "twitterbot",
+   "n": 3,
+   "statut": 200,
+   "premierMs": 2,
+   "totalMs": 3,
+   "finHead": 765,
+   "places": {
+    "titre": [
+     "head"
+    ],
+    "description": [
+     "head"
+    ],
+    "robots": [
+     "head"
+    ],
+    "canonique": [
+     "head"
+    ]
+   }
+  },
+  {
+   "cc": "1",
+   "bots": "remplace",
+   "page": "cache",
+   "agent": "googlebot",
+   "dom": {
+    "titre": [
+     "head"
+    ],
+    "canonique": [
+     "head"
+    ]
+   }
+  },
+  {
+   "cc": "1",
+   "bots": "remplace",
+   "page": "statique",
+   "agent": "chrome",
+   "n": 1,
+   "statut": 200,
+   "premierMs": 2,
+   "totalMs": 2,
+   "finHead": 765,
+   "places": {
+    "titre": [
+     "head"
+    ],
+    "description": [
+     "head"
+    ],
+    "robots": [
+     "head"
+    ],
+    "canonique": [
+     "head"
+    ]
+   }
+  },
+  {
+   "cc": "1",
+   "bots": "remplace",
+   "page": "statique",
+   "agent": "chrome",
+   "n": 2,
+   "statut": 200,
+   "premierMs": 1,
+   "totalMs": 1,
+   "finHead": 765,
+   "places": {
+    "titre": [
+     "head"
+    ],
+    "description": [
+     "head"
+    ],
+    "robots": [
+     "head"
+    ],
+    "canonique": [
+     "head"
+    ]
+   }
+  },
+  {
+   "cc": "1",
+   "bots": "remplace",
+   "page": "statique",
+   "agent": "chrome",
+   "n": 3,
+   "statut": 200,
+   "premierMs": 1,
+   "totalMs": 1,
+   "finHead": 765,
+   "places": {
+    "titre": [
+     "head"
+    ],
+    "description": [
+     "head"
+    ],
+    "robots": [
+     "head"
+    ],
+    "canonique": [
+     "head"
+    ]
+   }
+  },
+  {
+   "cc": "1",
+   "bots": "remplace",
+   "page": "statique",
+   "agent": "googlebot",
+   "n": 1,
+   "statut": 200,
+   "premierMs": 5,
+   "totalMs": 5,
+   "finHead": 765,
+   "places": {
+    "titre": [
+     "head"
+    ],
+    "description": [
+     "head"
+    ],
+    "robots": [
+     "head"
+    ],
+    "canonique": [
+     "head"
+    ]
+   }
+  },
+  {
+   "cc": "1",
+   "bots": "remplace",
+   "page": "statique",
+   "agent": "googlebot",
+   "n": 2,
+   "statut": 200,
+   "premierMs": 4,
+   "totalMs": 4,
+   "finHead": 765,
+   "places": {
+    "titre": [
+     "head"
+    ],
+    "description": [
+     "head"
+    ],
+    "robots": [
+     "head"
+    ],
+    "canonique": [
+     "head"
+    ]
+   }
+  },
+  {
+   "cc": "1",
+   "bots": "remplace",
+   "page": "statique",
+   "agent": "googlebot",
+   "n": 3,
+   "statut": 200,
+   "premierMs": 4,
+   "totalMs": 4,
+   "finHead": 765,
+   "places": {
+    "titre": [
+     "head"
+    ],
+    "description": [
+     "head"
+    ],
+    "robots": [
+     "head"
+    ],
+    "canonique": [
+     "head"
+    ]
+   }
+  },
+  {
+   "cc": "1",
+   "bots": "remplace",
+   "page": "statique",
+   "agent": "inspection",
+   "n": 1,
+   "statut": 200,
+   "premierMs": 1,
+   "totalMs": 1,
+   "finHead": 765,
+   "places": {
+    "titre": [
+     "head"
+    ],
+    "description": [
+     "head"
+    ],
+    "robots": [
+     "head"
+    ],
+    "canonique": [
+     "head"
+    ]
+   }
+  },
+  {
+   "cc": "1",
+   "bots": "remplace",
+   "page": "statique",
+   "agent": "inspection",
+   "n": 2,
+   "statut": 200,
+   "premierMs": 1,
+   "totalMs": 1,
+   "finHead": 765,
+   "places": {
+    "titre": [
+     "head"
+    ],
+    "description": [
+     "head"
+    ],
+    "robots": [
+     "head"
+    ],
+    "canonique": [
+     "head"
+    ]
+   }
+  },
+  {
+   "cc": "1",
+   "bots": "remplace",
+   "page": "statique",
+   "agent": "inspection",
+   "n": 3,
+   "statut": 200,
+   "premierMs": 1,
+   "totalMs": 1,
+   "finHead": 765,
+   "places": {
+    "titre": [
+     "head"
+    ],
+    "description": [
+     "head"
+    ],
+    "robots": [
+     "head"
+    ],
+    "canonique": [
+     "head"
+    ]
+   }
+  },
+  {
+   "cc": "1",
+   "bots": "remplace",
+   "page": "statique",
+   "agent": "bingbot",
+   "n": 1,
+   "statut": 200,
+   "premierMs": 1,
+   "totalMs": 1,
+   "finHead": 765,
+   "places": {
+    "titre": [
+     "head"
+    ],
+    "description": [
+     "head"
+    ],
+    "robots": [
+     "head"
+    ],
+    "canonique": [
+     "head"
+    ]
+   }
+  },
+  {
+   "cc": "1",
+   "bots": "remplace",
+   "page": "statique",
+   "agent": "bingbot",
+   "n": 2,
+   "statut": 200,
+   "premierMs": 1,
+   "totalMs": 1,
+   "finHead": 765,
+   "places": {
+    "titre": [
+     "head"
+    ],
+    "description": [
+     "head"
+    ],
+    "robots": [
+     "head"
+    ],
+    "canonique": [
+     "head"
+    ]
+   }
+  },
+  {
+   "cc": "1",
+   "bots": "remplace",
+   "page": "statique",
+   "agent": "bingbot",
+   "n": 3,
+   "statut": 200,
+   "premierMs": 2,
+   "totalMs": 2,
+   "finHead": 765,
+   "places": {
+    "titre": [
+     "head"
+    ],
+    "description": [
+     "head"
+    ],
+    "robots": [
+     "head"
+    ],
+    "canonique": [
+     "head"
+    ]
+   }
+  },
+  {
+   "cc": "1",
+   "bots": "remplace",
+   "page": "statique",
+   "agent": "twitterbot",
+   "n": 1,
+   "statut": 200,
+   "premierMs": 1,
+   "totalMs": 1,
+   "finHead": 765,
+   "places": {
+    "titre": [
+     "head"
+    ],
+    "description": [
+     "head"
+    ],
+    "robots": [
+     "head"
+    ],
+    "canonique": [
+     "head"
+    ]
+   }
+  },
+  {
+   "cc": "1",
+   "bots": "remplace",
+   "page": "statique",
+   "agent": "twitterbot",
+   "n": 2,
+   "statut": 200,
+   "premierMs": 1,
+   "totalMs": 1,
+   "finHead": 765,
+   "places": {
+    "titre": [
+     "head"
+    ],
+    "description": [
+     "head"
+    ],
+    "robots": [
+     "head"
+    ],
+    "canonique": [
+     "head"
+    ]
+   }
+  },
+  {
+   "cc": "1",
+   "bots": "remplace",
+   "page": "statique",
+   "agent": "twitterbot",
+   "n": 3,
+   "statut": 200,
+   "premierMs": 1,
+   "totalMs": 1,
+   "finHead": 765,
+   "places": {
+    "titre": [
+     "head"
+    ],
+    "description": [
+     "head"
+    ],
+    "robots": [
+     "head"
+    ],
+    "canonique": [
+     "head"
+    ]
+   }
+  },
+  {
+   "cc": "1",
+   "bots": "remplace",
+   "page": "statique",
+   "agent": "googlebot",
+   "dom": {
+    "titre": [
+     "head"
+    ],
+    "canonique": [
+     "head"
+    ]
+   }
+  },
+  {
+   "cc": "1",
+   "bots": "complete",
+   "page": "lente",
+   "agent": "chrome",
+   "n": 1,
+   "statut": 200,
+   "premierMs": 13,
+   "totalMs": 2024,
+   "finHead": 590,
+   "places": {
+    "titre": [
+     "body"
+    ],
+    "description": [
+     "body"
+    ],
+    "robots": [
+     "body"
+    ],
+    "canonique": [
+     "body"
+    ]
+   }
+  },
+  {
+   "cc": "1",
+   "bots": "complete",
+   "page": "lente",
+   "agent": "chrome",
+   "n": 2,
+   "statut": 200,
+   "premierMs": 3,
+   "totalMs": 2008,
+   "finHead": 590,
+   "places": {
+    "titre": [
+     "body"
+    ],
+    "description": [
+     "body"
+    ],
+    "robots": [
+     "body"
+    ],
+    "canonique": [
+     "body"
+    ]
+   }
+  },
+  {
+   "cc": "1",
+   "bots": "complete",
+   "page": "lente",
+   "agent": "chrome",
+   "n": 3,
+   "statut": 200,
+   "premierMs": 3,
+   "totalMs": 2008,
+   "finHead": 590,
+   "places": {
+    "titre": [
+     "body"
+    ],
+    "description": [
+     "body"
+    ],
+    "robots": [
+     "body"
+    ],
+    "canonique": [
+     "body"
+    ]
+   }
+  },
+  {
+   "cc": "1",
+   "bots": "complete",
+   "page": "lente",
+   "agent": "googlebot",
+   "n": 1,
+   "statut": 200,
+   "premierMs": 2006,
+   "totalMs": 2006,
+   "finHead": 765,
+   "places": {
+    "titre": [
+     "head"
+    ],
+    "description": [
+     "head"
+    ],
+    "robots": [
+     "head"
+    ],
+    "canonique": [
+     "head"
+    ]
+   }
+  },
+  {
+   "cc": "1",
+   "bots": "complete",
+   "page": "lente",
+   "agent": "googlebot",
+   "n": 2,
+   "statut": 200,
+   "premierMs": 2005,
+   "totalMs": 2005,
+   "finHead": 765,
+   "places": {
+    "titre": [
+     "head"
+    ],
+    "description": [
+     "head"
+    ],
+    "robots": [
+     "head"
+    ],
+    "canonique": [
+     "head"
+    ]
+   }
+  },
+  {
+   "cc": "1",
+   "bots": "complete",
+   "page": "lente",
+   "agent": "googlebot",
+   "n": 3,
+   "statut": 200,
+   "premierMs": 2007,
+   "totalMs": 2007,
+   "finHead": 765,
+   "places": {
+    "titre": [
+     "head"
+    ],
+    "description": [
+     "head"
+    ],
+    "robots": [
+     "head"
+    ],
+    "canonique": [
+     "head"
+    ]
+   }
+  },
+  {
+   "cc": "1",
+   "bots": "complete",
+   "page": "lente",
+   "agent": "inspection",
+   "n": 1,
+   "statut": 200,
+   "premierMs": 2006,
+   "totalMs": 2006,
+   "finHead": 765,
+   "places": {
+    "titre": [
+     "head"
+    ],
+    "description": [
+     "head"
+    ],
+    "robots": [
+     "head"
+    ],
+    "canonique": [
+     "head"
+    ]
+   }
+  },
+  {
+   "cc": "1",
+   "bots": "complete",
+   "page": "lente",
+   "agent": "inspection",
+   "n": 2,
+   "statut": 200,
+   "premierMs": 2006,
+   "totalMs": 2006,
+   "finHead": 765,
+   "places": {
+    "titre": [
+     "head"
+    ],
+    "description": [
+     "head"
+    ],
+    "robots": [
+     "head"
+    ],
+    "canonique": [
+     "head"
+    ]
+   }
+  },
+  {
+   "cc": "1",
+   "bots": "complete",
+   "page": "lente",
+   "agent": "inspection",
+   "n": 3,
+   "statut": 200,
+   "premierMs": 2006,
+   "totalMs": 2006,
+   "finHead": 765,
+   "places": {
+    "titre": [
+     "head"
+    ],
+    "description": [
+     "head"
+    ],
+    "robots": [
+     "head"
+    ],
+    "canonique": [
+     "head"
+    ]
+   }
+  },
+  {
+   "cc": "1",
+   "bots": "complete",
+   "page": "lente",
+   "agent": "bingbot",
+   "n": 1,
+   "statut": 200,
+   "premierMs": 2012,
+   "totalMs": 2013,
+   "finHead": 765,
+   "places": {
+    "titre": [
+     "head"
+    ],
+    "description": [
+     "head"
+    ],
+    "robots": [
+     "head"
+    ],
+    "canonique": [
+     "head"
+    ]
+   }
+  },
+  {
+   "cc": "1",
+   "bots": "complete",
+   "page": "lente",
+   "agent": "bingbot",
+   "n": 2,
+   "statut": 200,
+   "premierMs": 2011,
+   "totalMs": 2011,
+   "finHead": 765,
+   "places": {
+    "titre": [
+     "head"
+    ],
+    "description": [
+     "head"
+    ],
+    "robots": [
+     "head"
+    ],
+    "canonique": [
+     "head"
+    ]
+   }
+  },
+  {
+   "cc": "1",
+   "bots": "complete",
+   "page": "lente",
+   "agent": "bingbot",
+   "n": 3,
+   "statut": 200,
+   "premierMs": 2011,
+   "totalMs": 2018,
+   "finHead": 765,
+   "places": {
+    "titre": [
+     "head"
+    ],
+    "description": [
+     "head"
+    ],
+    "robots": [
+     "head"
+    ],
+    "canonique": [
+     "head"
+    ]
+   }
+  },
+  {
+   "cc": "1",
+   "bots": "complete",
+   "page": "lente",
+   "agent": "twitterbot",
+   "n": 1,
+   "statut": 200,
+   "premierMs": 2008,
+   "totalMs": 2008,
+   "finHead": 765,
+   "places": {
+    "titre": [
+     "head"
+    ],
+    "description": [
+     "head"
+    ],
+    "robots": [
+     "head"
+    ],
+    "canonique": [
+     "head"
+    ]
+   }
+  },
+  {
+   "cc": "1",
+   "bots": "complete",
+   "page": "lente",
+   "agent": "twitterbot",
+   "n": 2,
+   "statut": 200,
+   "premierMs": 2005,
+   "totalMs": 2005,
+   "finHead": 765,
+   "places": {
+    "titre": [
+     "head"
+    ],
+    "description": [
+     "head"
+    ],
+    "robots": [
+     "head"
+    ],
+    "canonique": [
+     "head"
+    ]
+   }
+  },
+  {
+   "cc": "1",
+   "bots": "complete",
+   "page": "lente",
+   "agent": "twitterbot",
+   "n": 3,
+   "statut": 200,
+   "premierMs": 2009,
+   "totalMs": 2009,
+   "finHead": 765,
+   "places": {
+    "titre": [
+     "head"
+    ],
+    "description": [
+     "head"
+    ],
+    "robots": [
+     "head"
+    ],
+    "canonique": [
+     "head"
+    ]
+   }
+  },
+  {
+   "cc": "1",
+   "bots": "complete",
+   "page": "lente",
+   "agent": "googlebot",
+   "dom": {
+    "titre": [
+     "head"
+    ],
+    "canonique": [
+     "head"
+    ]
+   }
+  },
+  {
+   "cc": "1",
+   "bots": "complete",
+   "page": "cache",
+   "agent": "chrome",
+   "n": 1,
+   "statut": 200,
+   "premierMs": 11,
+   "totalMs": 17,
+   "finHead": 765,
+   "places": {
+    "titre": [
+     "head"
+    ],
+    "description": [
+     "head"
+    ],
+    "robots": [
+     "head"
+    ],
+    "canonique": [
+     "head"
+    ]
+   }
+  },
+  {
+   "cc": "1",
+   "bots": "complete",
+   "page": "cache",
+   "agent": "chrome",
+   "n": 2,
+   "statut": 200,
+   "premierMs": 2,
+   "totalMs": 5,
+   "finHead": 765,
+   "places": {
+    "titre": [
+     "head"
+    ],
+    "description": [
+     "head"
+    ],
+    "robots": [
+     "head"
+    ],
+    "canonique": [
+     "head"
+    ]
+   }
+  },
+  {
+   "cc": "1",
+   "bots": "complete",
+   "page": "cache",
+   "agent": "chrome",
+   "n": 3,
+   "statut": 200,
+   "premierMs": 1,
+   "totalMs": 5,
+   "finHead": 765,
+   "places": {
+    "titre": [
+     "head"
+    ],
+    "description": [
+     "head"
+    ],
+    "robots": [
+     "head"
+    ],
+    "canonique": [
+     "head"
+    ]
+   }
+  },
+  {
+   "cc": "1",
+   "bots": "complete",
+   "page": "cache",
+   "agent": "googlebot",
+   "n": 1,
+   "statut": 200,
+   "premierMs": 2008,
+   "totalMs": 2009,
+   "finHead": 765,
+   "places": {
+    "titre": [
+     "head"
+    ],
+    "description": [
+     "head"
+    ],
+    "robots": [
+     "head"
+    ],
+    "canonique": [
+     "head"
+    ]
+   }
+  },
+  {
+   "cc": "1",
+   "bots": "complete",
+   "page": "cache",
+   "agent": "googlebot",
+   "n": 2,
+   "statut": 200,
+   "premierMs": 5,
+   "totalMs": 5,
+   "finHead": 765,
+   "places": {
+    "titre": [
+     "head"
+    ],
+    "description": [
+     "head"
+    ],
+    "robots": [
+     "head"
+    ],
+    "canonique": [
+     "head"
+    ]
+   }
+  },
+  {
+   "cc": "1",
+   "bots": "complete",
+   "page": "cache",
+   "agent": "googlebot",
+   "n": 3,
+   "statut": 200,
+   "premierMs": 4,
+   "totalMs": 5,
+   "finHead": 765,
+   "places": {
+    "titre": [
+     "head"
+    ],
+    "description": [
+     "head"
+    ],
+    "robots": [
+     "head"
+    ],
+    "canonique": [
+     "head"
+    ]
+   }
+  },
+  {
+   "cc": "1",
+   "bots": "complete",
+   "page": "cache",
+   "agent": "inspection",
+   "n": 1,
+   "statut": 200,
+   "premierMs": 4,
+   "totalMs": 4,
+   "finHead": 765,
+   "places": {
+    "titre": [
+     "head"
+    ],
+    "description": [
+     "head"
+    ],
+    "robots": [
+     "head"
+    ],
+    "canonique": [
+     "head"
+    ]
+   }
+  },
+  {
+   "cc": "1",
+   "bots": "complete",
+   "page": "cache",
+   "agent": "inspection",
+   "n": 2,
+   "statut": 200,
+   "premierMs": 3,
+   "totalMs": 3,
+   "finHead": 765,
+   "places": {
+    "titre": [
+     "head"
+    ],
+    "description": [
+     "head"
+    ],
+    "robots": [
+     "head"
+    ],
+    "canonique": [
+     "head"
+    ]
+   }
+  },
+  {
+   "cc": "1",
+   "bots": "complete",
+   "page": "cache",
+   "agent": "inspection",
+   "n": 3,
+   "statut": 200,
+   "premierMs": 4,
+   "totalMs": 5,
+   "finHead": 765,
+   "places": {
+    "titre": [
+     "head"
+    ],
+    "description": [
+     "head"
+    ],
+    "robots": [
+     "head"
+    ],
+    "canonique": [
+     "head"
+    ]
+   }
+  },
+  {
+   "cc": "1",
+   "bots": "complete",
+   "page": "cache",
+   "agent": "bingbot",
+   "n": 1,
+   "statut": 200,
+   "premierMs": 4,
+   "totalMs": 4,
+   "finHead": 765,
+   "places": {
+    "titre": [
+     "head"
+    ],
+    "description": [
+     "head"
+    ],
+    "robots": [
+     "head"
+    ],
+    "canonique": [
+     "head"
+    ]
+   }
+  },
+  {
+   "cc": "1",
+   "bots": "complete",
+   "page": "cache",
+   "agent": "bingbot",
+   "n": 2,
+   "statut": 200,
+   "premierMs": 4,
+   "totalMs": 4,
+   "finHead": 765,
+   "places": {
+    "titre": [
+     "head"
+    ],
+    "description": [
+     "head"
+    ],
+    "robots": [
+     "head"
+    ],
+    "canonique": [
+     "head"
+    ]
+   }
+  },
+  {
+   "cc": "1",
+   "bots": "complete",
+   "page": "cache",
+   "agent": "bingbot",
+   "n": 3,
+   "statut": 200,
+   "premierMs": 3,
+   "totalMs": 4,
+   "finHead": 765,
+   "places": {
+    "titre": [
+     "head"
+    ],
+    "description": [
+     "head"
+    ],
+    "robots": [
+     "head"
+    ],
+    "canonique": [
+     "head"
+    ]
+   }
+  },
+  {
+   "cc": "1",
+   "bots": "complete",
+   "page": "cache",
+   "agent": "twitterbot",
+   "n": 1,
+   "statut": 200,
+   "premierMs": 4,
+   "totalMs": 4,
+   "finHead": 765,
+   "places": {
+    "titre": [
+     "head"
+    ],
+    "description": [
+     "head"
+    ],
+    "robots": [
+     "head"
+    ],
+    "canonique": [
+     "head"
+    ]
+   }
+  },
+  {
+   "cc": "1",
+   "bots": "complete",
+   "page": "cache",
+   "agent": "twitterbot",
+   "n": 2,
+   "statut": 200,
+   "premierMs": 3,
+   "totalMs": 3,
+   "finHead": 765,
+   "places": {
+    "titre": [
+     "head"
+    ],
+    "description": [
+     "head"
+    ],
+    "robots": [
+     "head"
+    ],
+    "canonique": [
+     "head"
+    ]
+   }
+  },
+  {
+   "cc": "1",
+   "bots": "complete",
+   "page": "cache",
+   "agent": "twitterbot",
+   "n": 3,
+   "statut": 200,
+   "premierMs": 3,
+   "totalMs": 3,
+   "finHead": 765,
+   "places": {
+    "titre": [
+     "head"
+    ],
+    "description": [
+     "head"
+    ],
+    "robots": [
+     "head"
+    ],
+    "canonique": [
+     "head"
+    ]
+   }
+  },
+  {
+   "cc": "1",
+   "bots": "complete",
+   "page": "cache",
+   "agent": "googlebot",
+   "dom": {
+    "titre": [
+     "head"
+    ],
+    "canonique": [
+     "head"
+    ]
+   }
+  },
+  {
+   "cc": "1",
+   "bots": "complete",
+   "page": "statique",
+   "agent": "chrome",
+   "n": 1,
+   "statut": 200,
+   "premierMs": 6,
+   "totalMs": 6,
+   "finHead": 765,
+   "places": {
+    "titre": [
+     "head"
+    ],
+    "description": [
+     "head"
+    ],
+    "robots": [
+     "head"
+    ],
+    "canonique": [
+     "head"
+    ]
+   }
+  },
+  {
+   "cc": "1",
+   "bots": "complete",
+   "page": "statique",
+   "agent": "chrome",
+   "n": 2,
+   "statut": 200,
+   "premierMs": 1,
+   "totalMs": 1,
+   "finHead": 765,
+   "places": {
+    "titre": [
+     "head"
+    ],
+    "description": [
+     "head"
+    ],
+    "robots": [
+     "head"
+    ],
+    "canonique": [
+     "head"
+    ]
+   }
+  },
+  {
+   "cc": "1",
+   "bots": "complete",
+   "page": "statique",
+   "agent": "chrome",
+   "n": 3,
+   "statut": 200,
+   "premierMs": 1,
+   "totalMs": 1,
+   "finHead": 765,
+   "places": {
+    "titre": [
+     "head"
+    ],
+    "description": [
+     "head"
+    ],
+    "robots": [
+     "head"
+    ],
+    "canonique": [
+     "head"
+    ]
+   }
+  },
+  {
+   "cc": "1",
+   "bots": "complete",
+   "page": "statique",
+   "agent": "googlebot",
+   "n": 1,
+   "statut": 200,
+   "premierMs": 4,
+   "totalMs": 4,
+   "finHead": 765,
+   "places": {
+    "titre": [
+     "head"
+    ],
+    "description": [
+     "head"
+    ],
+    "robots": [
+     "head"
+    ],
+    "canonique": [
+     "head"
+    ]
+   }
+  },
+  {
+   "cc": "1",
+   "bots": "complete",
+   "page": "statique",
+   "agent": "googlebot",
+   "n": 2,
+   "statut": 200,
+   "premierMs": 4,
+   "totalMs": 4,
+   "finHead": 765,
+   "places": {
+    "titre": [
+     "head"
+    ],
+    "description": [
+     "head"
+    ],
+    "robots": [
+     "head"
+    ],
+    "canonique": [
+     "head"
+    ]
+   }
+  },
+  {
+   "cc": "1",
+   "bots": "complete",
+   "page": "statique",
+   "agent": "googlebot",
+   "n": 3,
+   "statut": 200,
+   "premierMs": 4,
+   "totalMs": 4,
+   "finHead": 765,
+   "places": {
+    "titre": [
+     "head"
+    ],
+    "description": [
+     "head"
+    ],
+    "robots": [
+     "head"
+    ],
+    "canonique": [
+     "head"
+    ]
+   }
+  },
+  {
+   "cc": "1",
+   "bots": "complete",
+   "page": "statique",
+   "agent": "inspection",
+   "n": 1,
+   "statut": 200,
+   "premierMs": 4,
+   "totalMs": 4,
+   "finHead": 765,
+   "places": {
+    "titre": [
+     "head"
+    ],
+    "description": [
+     "head"
+    ],
+    "robots": [
+     "head"
+    ],
+    "canonique": [
+     "head"
+    ]
+   }
+  },
+  {
+   "cc": "1",
+   "bots": "complete",
+   "page": "statique",
+   "agent": "inspection",
+   "n": 2,
+   "statut": 200,
+   "premierMs": 3,
+   "totalMs": 4,
+   "finHead": 765,
+   "places": {
+    "titre": [
+     "head"
+    ],
+    "description": [
+     "head"
+    ],
+    "robots": [
+     "head"
+    ],
+    "canonique": [
+     "head"
+    ]
+   }
+  },
+  {
+   "cc": "1",
+   "bots": "complete",
+   "page": "statique",
+   "agent": "inspection",
+   "n": 3,
+   "statut": 200,
+   "premierMs": 3,
+   "totalMs": 3,
+   "finHead": 765,
+   "places": {
+    "titre": [
+     "head"
+    ],
+    "description": [
+     "head"
+    ],
+    "robots": [
+     "head"
+    ],
+    "canonique": [
+     "head"
+    ]
+   }
+  },
+  {
+   "cc": "1",
+   "bots": "complete",
+   "page": "statique",
+   "agent": "bingbot",
+   "n": 1,
+   "statut": 200,
+   "premierMs": 3,
+   "totalMs": 3,
+   "finHead": 765,
+   "places": {
+    "titre": [
+     "head"
+    ],
+    "description": [
+     "head"
+    ],
+    "robots": [
+     "head"
+    ],
+    "canonique": [
+     "head"
+    ]
+   }
+  },
+  {
+   "cc": "1",
+   "bots": "complete",
+   "page": "statique",
+   "agent": "bingbot",
+   "n": 2,
+   "statut": 200,
+   "premierMs": 4,
+   "totalMs": 4,
+   "finHead": 765,
+   "places": {
+    "titre": [
+     "head"
+    ],
+    "description": [
+     "head"
+    ],
+    "robots": [
+     "head"
+    ],
+    "canonique": [
+     "head"
+    ]
+   }
+  },
+  {
+   "cc": "1",
+   "bots": "complete",
+   "page": "statique",
+   "agent": "bingbot",
+   "n": 3,
+   "statut": 200,
+   "premierMs": 3,
+   "totalMs": 3,
+   "finHead": 765,
+   "places": {
+    "titre": [
+     "head"
+    ],
+    "description": [
+     "head"
+    ],
+    "robots": [
+     "head"
+    ],
+    "canonique": [
+     "head"
+    ]
+   }
+  },
+  {
+   "cc": "1",
+   "bots": "complete",
+   "page": "statique",
+   "agent": "twitterbot",
+   "n": 1,
+   "statut": 200,
+   "premierMs": 3,
+   "totalMs": 3,
+   "finHead": 765,
+   "places": {
+    "titre": [
+     "head"
+    ],
+    "description": [
+     "head"
+    ],
+    "robots": [
+     "head"
+    ],
+    "canonique": [
+     "head"
+    ]
+   }
+  },
+  {
+   "cc": "1",
+   "bots": "complete",
+   "page": "statique",
+   "agent": "twitterbot",
+   "n": 2,
+   "statut": 200,
+   "premierMs": 3,
+   "totalMs": 3,
+   "finHead": 765,
+   "places": {
+    "titre": [
+     "head"
+    ],
+    "description": [
+     "head"
+    ],
+    "robots": [
+     "head"
+    ],
+    "canonique": [
+     "head"
+    ]
+   }
+  },
+  {
+   "cc": "1",
+   "bots": "complete",
+   "page": "statique",
+   "agent": "twitterbot",
+   "n": 3,
+   "statut": 200,
+   "premierMs": 3,
+   "totalMs": 3,
+   "finHead": 765,
+   "places": {
+    "titre": [
+     "head"
+    ],
+    "description": [
+     "head"
+    ],
+    "robots": [
+     "head"
+    ],
+    "canonique": [
+     "head"
+    ]
+   }
+  },
+  {
+   "cc": "1",
+   "bots": "complete",
+   "page": "statique",
+   "agent": "googlebot",
+   "dom": {
+    "titre": [
+     "head"
+    ],
+    "canonique": [
+     "head"
+    ]
+   }
+  },
+  {
+   "cc": "0",
+   "bots": "defaut",
+   "page": "lente",
+   "agent": "chrome",
+   "n": 1,
+   "statut": 200,
+   "premierMs": 22,
+   "totalMs": 2016,
+   "finHead": 590,
+   "places": {
+    "titre": [
+     "body"
+    ],
+    "description": [
+     "body"
+    ],
+    "robots": [
+     "body"
+    ],
+    "canonique": [
+     "body"
+    ]
+   }
+  },
+  {
+   "cc": "0",
+   "bots": "defaut",
+   "page": "lente",
+   "agent": "chrome",
+   "n": 2,
+   "statut": 200,
+   "premierMs": 5,
+   "totalMs": 2005,
+   "finHead": 590,
+   "places": {
+    "titre": [
+     "body"
+    ],
+    "description": [
+     "body"
+    ],
+    "robots": [
+     "body"
+    ],
+    "canonique": [
+     "body"
+    ]
+   }
+  },
+  {
+   "cc": "0",
+   "bots": "defaut",
+   "page": "lente",
+   "agent": "chrome",
+   "n": 3,
+   "statut": 200,
+   "premierMs": 4,
+   "totalMs": 2006,
+   "finHead": 590,
+   "places": {
+    "titre": [
+     "body"
+    ],
+    "description": [
+     "body"
+    ],
+    "robots": [
+     "body"
+    ],
+    "canonique": [
+     "body"
+    ]
+   }
+  },
+  {
+   "cc": "0",
+   "bots": "defaut",
+   "page": "lente",
+   "agent": "googlebot",
+   "n": 1,
+   "statut": 200,
+   "premierMs": 8,
+   "totalMs": 2009,
+   "finHead": 590,
+   "places": {
+    "titre": [
+     "body"
+    ],
+    "description": [
+     "body"
+    ],
+    "robots": [
+     "body"
+    ],
+    "canonique": [
+     "body"
+    ]
+   }
+  },
+  {
+   "cc": "0",
+   "bots": "defaut",
+   "page": "lente",
+   "agent": "googlebot",
+   "n": 2,
+   "statut": 200,
+   "premierMs": 6,
+   "totalMs": 2024,
+   "finHead": 590,
+   "places": {
+    "titre": [
+     "body"
+    ],
+    "description": [
+     "body"
+    ],
+    "robots": [
+     "body"
+    ],
+    "canonique": [
+     "body"
+    ]
+   }
+  },
+  {
+   "cc": "0",
+   "bots": "defaut",
+   "page": "lente",
+   "agent": "googlebot",
+   "n": 3,
+   "statut": 200,
+   "premierMs": 17,
+   "totalMs": 2013,
+   "finHead": 590,
+   "places": {
+    "titre": [
+     "body"
+    ],
+    "description": [
+     "body"
+    ],
+    "robots": [
+     "body"
+    ],
+    "canonique": [
+     "body"
+    ]
+   }
+  },
+  {
+   "cc": "0",
+   "bots": "defaut",
+   "page": "lente",
+   "agent": "inspection",
+   "n": 1,
+   "statut": 200,
+   "premierMs": 2007,
+   "totalMs": 2008,
+   "finHead": 765,
+   "places": {
+    "titre": [
+     "head"
+    ],
+    "description": [
+     "head"
+    ],
+    "robots": [
+     "head"
+    ],
+    "canonique": [
+     "head"
+    ]
+   }
+  },
+  {
+   "cc": "0",
+   "bots": "defaut",
+   "page": "lente",
+   "agent": "inspection",
+   "n": 2,
+   "statut": 200,
+   "premierMs": 2006,
+   "totalMs": 2007,
+   "finHead": 765,
+   "places": {
+    "titre": [
+     "head"
+    ],
+    "description": [
+     "head"
+    ],
+    "robots": [
+     "head"
+    ],
+    "canonique": [
+     "head"
+    ]
+   }
+  },
+  {
+   "cc": "0",
+   "bots": "defaut",
+   "page": "lente",
+   "agent": "inspection",
+   "n": 3,
+   "statut": 200,
+   "premierMs": 2006,
+   "totalMs": 2006,
+   "finHead": 765,
+   "places": {
+    "titre": [
+     "head"
+    ],
+    "description": [
+     "head"
+    ],
+    "robots": [
+     "head"
+    ],
+    "canonique": [
+     "head"
+    ]
+   }
+  },
+  {
+   "cc": "0",
+   "bots": "defaut",
+   "page": "lente",
+   "agent": "bingbot",
+   "n": 1,
+   "statut": 200,
+   "premierMs": 2010,
+   "totalMs": 2011,
+   "finHead": 765,
+   "places": {
+    "titre": [
+     "head"
+    ],
+    "description": [
+     "head"
+    ],
+    "robots": [
+     "head"
+    ],
+    "canonique": [
+     "head"
+    ]
+   }
+  },
+  {
+   "cc": "0",
+   "bots": "defaut",
+   "page": "lente",
+   "agent": "bingbot",
+   "n": 2,
+   "statut": 200,
+   "premierMs": 2008,
+   "totalMs": 2009,
+   "finHead": 765,
+   "places": {
+    "titre": [
+     "head"
+    ],
+    "description": [
+     "head"
+    ],
+    "robots": [
+     "head"
+    ],
+    "canonique": [
+     "head"
+    ]
+   }
+  },
+  {
+   "cc": "0",
+   "bots": "defaut",
+   "page": "lente",
+   "agent": "bingbot",
+   "n": 3,
+   "statut": 200,
+   "premierMs": 2008,
+   "totalMs": 2009,
+   "finHead": 765,
+   "places": {
+    "titre": [
+     "head"
+    ],
+    "description": [
+     "head"
+    ],
+    "robots": [
+     "head"
+    ],
+    "canonique": [
+     "head"
+    ]
+   }
+  },
+  {
+   "cc": "0",
+   "bots": "defaut",
+   "page": "lente",
+   "agent": "twitterbot",
+   "n": 1,
+   "statut": 200,
+   "premierMs": 2008,
+   "totalMs": 2009,
+   "finHead": 765,
+   "places": {
+    "titre": [
+     "head"
+    ],
+    "description": [
+     "head"
+    ],
+    "robots": [
+     "head"
+    ],
+    "canonique": [
+     "head"
+    ]
+   }
+  },
+  {
+   "cc": "0",
+   "bots": "defaut",
+   "page": "lente",
+   "agent": "twitterbot",
+   "n": 2,
+   "statut": 200,
+   "premierMs": 2008,
+   "totalMs": 2008,
+   "finHead": 765,
+   "places": {
+    "titre": [
+     "head"
+    ],
+    "description": [
+     "head"
+    ],
+    "robots": [
+     "head"
+    ],
+    "canonique": [
+     "head"
+    ]
+   }
+  },
+  {
+   "cc": "0",
+   "bots": "defaut",
+   "page": "lente",
+   "agent": "twitterbot",
+   "n": 3,
+   "statut": 200,
+   "premierMs": 2024,
+   "totalMs": 2025,
+   "finHead": 765,
+   "places": {
+    "titre": [
+     "head"
+    ],
+    "description": [
+     "head"
+    ],
+    "robots": [
+     "head"
+    ],
+    "canonique": [
+     "head"
+    ]
+   }
+  },
+  {
+   "cc": "0",
+   "bots": "defaut",
+   "page": "lente",
+   "agent": "googlebot",
+   "dom": {
+    "titre": [
+     "body"
+    ],
+    "canonique": [
+     "body"
+    ]
+   }
+  },
+  {
+   "cc": "0",
+   "bots": "defaut",
+   "page": "statique",
+   "agent": "chrome",
+   "n": 1,
+   "statut": 200,
+   "premierMs": 4,
+   "totalMs": 4,
+   "finHead": 765,
+   "places": {
+    "titre": [
+     "head"
+    ],
+    "description": [
+     "head"
+    ],
+    "robots": [
+     "head"
+    ],
+    "canonique": [
+     "head"
+    ]
+   }
+  },
+  {
+   "cc": "0",
+   "bots": "defaut",
+   "page": "statique",
+   "agent": "chrome",
+   "n": 2,
+   "statut": 200,
+   "premierMs": 2,
+   "totalMs": 2,
+   "finHead": 765,
+   "places": {
+    "titre": [
+     "head"
+    ],
+    "description": [
+     "head"
+    ],
+    "robots": [
+     "head"
+    ],
+    "canonique": [
+     "head"
+    ]
+   }
+  },
+  {
+   "cc": "0",
+   "bots": "defaut",
+   "page": "statique",
+   "agent": "chrome",
+   "n": 3,
+   "statut": 200,
+   "premierMs": 1,
+   "totalMs": 1,
+   "finHead": 765,
+   "places": {
+    "titre": [
+     "head"
+    ],
+    "description": [
+     "head"
+    ],
+    "robots": [
+     "head"
+    ],
+    "canonique": [
+     "head"
+    ]
+   }
+  },
+  {
+   "cc": "0",
+   "bots": "defaut",
+   "page": "statique",
+   "agent": "googlebot",
+   "n": 1,
+   "statut": 200,
+   "premierMs": 1,
+   "totalMs": 1,
+   "finHead": 765,
+   "places": {
+    "titre": [
+     "head"
+    ],
+    "description": [
+     "head"
+    ],
+    "robots": [
+     "head"
+    ],
+    "canonique": [
+     "head"
+    ]
+   }
+  },
+  {
+   "cc": "0",
+   "bots": "defaut",
+   "page": "statique",
+   "agent": "googlebot",
+   "n": 2,
+   "statut": 200,
+   "premierMs": 1,
+   "totalMs": 1,
+   "finHead": 765,
+   "places": {
+    "titre": [
+     "head"
+    ],
+    "description": [
+     "head"
+    ],
+    "robots": [
+     "head"
+    ],
+    "canonique": [
+     "head"
+    ]
+   }
+  },
+  {
+   "cc": "0",
+   "bots": "defaut",
+   "page": "statique",
+   "agent": "googlebot",
+   "n": 3,
+   "statut": 200,
+   "premierMs": 1,
+   "totalMs": 1,
+   "finHead": 765,
+   "places": {
+    "titre": [
+     "head"
+    ],
+    "description": [
+     "head"
+    ],
+    "robots": [
+     "head"
+    ],
+    "canonique": [
+     "head"
+    ]
+   }
+  },
+  {
+   "cc": "0",
+   "bots": "defaut",
+   "page": "statique",
+   "agent": "inspection",
+   "n": 1,
+   "statut": 200,
+   "premierMs": 1,
+   "totalMs": 1,
+   "finHead": 765,
+   "places": {
+    "titre": [
+     "head"
+    ],
+    "description": [
+     "head"
+    ],
+    "robots": [
+     "head"
+    ],
+    "canonique": [
+     "head"
+    ]
+   }
+  },
+  {
+   "cc": "0",
+   "bots": "defaut",
+   "page": "statique",
+   "agent": "inspection",
+   "n": 2,
+   "statut": 200,
+   "premierMs": 1,
+   "totalMs": 1,
+   "finHead": 765,
+   "places": {
+    "titre": [
+     "head"
+    ],
+    "description": [
+     "head"
+    ],
+    "robots": [
+     "head"
+    ],
+    "canonique": [
+     "head"
+    ]
+   }
+  },
+  {
+   "cc": "0",
+   "bots": "defaut",
+   "page": "statique",
+   "agent": "inspection",
+   "n": 3,
+   "statut": 200,
+   "premierMs": 1,
+   "totalMs": 1,
+   "finHead": 765,
+   "places": {
+    "titre": [
+     "head"
+    ],
+    "description": [
+     "head"
+    ],
+    "robots": [
+     "head"
+    ],
+    "canonique": [
+     "head"
+    ]
+   }
+  },
+  {
+   "cc": "0",
+   "bots": "defaut",
+   "page": "statique",
+   "agent": "bingbot",
+   "n": 1,
+   "statut": 200,
+   "premierMs": 1,
+   "totalMs": 1,
+   "finHead": 765,
+   "places": {
+    "titre": [
+     "head"
+    ],
+    "description": [
+     "head"
+    ],
+    "robots": [
+     "head"
+    ],
+    "canonique": [
+     "head"
+    ]
+   }
+  },
+  {
+   "cc": "0",
+   "bots": "defaut",
+   "page": "statique",
+   "agent": "bingbot",
+   "n": 2,
+   "statut": 200,
+   "premierMs": 1,
+   "totalMs": 1,
+   "finHead": 765,
+   "places": {
+    "titre": [
+     "head"
+    ],
+    "description": [
+     "head"
+    ],
+    "robots": [
+     "head"
+    ],
+    "canonique": [
+     "head"
+    ]
+   }
+  },
+  {
+   "cc": "0",
+   "bots": "defaut",
+   "page": "statique",
+   "agent": "bingbot",
+   "n": 3,
+   "statut": 200,
+   "premierMs": 1,
+   "totalMs": 1,
+   "finHead": 765,
+   "places": {
+    "titre": [
+     "head"
+    ],
+    "description": [
+     "head"
+    ],
+    "robots": [
+     "head"
+    ],
+    "canonique": [
+     "head"
+    ]
+   }
+  },
+  {
+   "cc": "0",
+   "bots": "defaut",
+   "page": "statique",
+   "agent": "twitterbot",
+   "n": 1,
+   "statut": 200,
+   "premierMs": 1,
+   "totalMs": 1,
+   "finHead": 765,
+   "places": {
+    "titre": [
+     "head"
+    ],
+    "description": [
+     "head"
+    ],
+    "robots": [
+     "head"
+    ],
+    "canonique": [
+     "head"
+    ]
+   }
+  },
+  {
+   "cc": "0",
+   "bots": "defaut",
+   "page": "statique",
+   "agent": "twitterbot",
+   "n": 2,
+   "statut": 200,
+   "premierMs": 1,
+   "totalMs": 1,
+   "finHead": 765,
+   "places": {
+    "titre": [
+     "head"
+    ],
+    "description": [
+     "head"
+    ],
+    "robots": [
+     "head"
+    ],
+    "canonique": [
+     "head"
+    ]
+   }
+  },
+  {
+   "cc": "0",
+   "bots": "defaut",
+   "page": "statique",
+   "agent": "twitterbot",
+   "n": 3,
+   "statut": 200,
+   "premierMs": 1,
+   "totalMs": 1,
+   "finHead": 765,
+   "places": {
+    "titre": [
+     "head"
+    ],
+    "description": [
+     "head"
+    ],
+    "robots": [
+     "head"
+    ],
+    "canonique": [
+     "head"
+    ]
+   }
+  },
+  {
+   "cc": "0",
+   "bots": "defaut",
+   "page": "statique",
+   "agent": "googlebot",
+   "dom": {
+    "titre": [
+     "head"
+    ],
+    "canonique": [
+     "head"
+    ]
+   }
+  },
+  {
+   "cc": "0",
+   "bots": "remplace",
+   "page": "lente",
+   "agent": "chrome",
+   "n": 1,
+   "statut": 200,
+   "premierMs": 21,
+   "totalMs": 2014,
+   "finHead": 590,
+   "places": {
+    "titre": [
+     "body"
+    ],
+    "description": [
+     "body"
+    ],
+    "robots": [
+     "body"
+    ],
+    "canonique": [
+     "body"
+    ]
+   }
+  },
+  {
+   "cc": "0",
+   "bots": "remplace",
+   "page": "lente",
+   "agent": "chrome",
+   "n": 2,
+   "statut": 200,
+   "premierMs": 4,
+   "totalMs": 2007,
+   "finHead": 590,
+   "places": {
+    "titre": [
+     "body"
+    ],
+    "description": [
+     "body"
+    ],
+    "robots": [
+     "body"
+    ],
+    "canonique": [
+     "body"
+    ]
+   }
+  },
+  {
+   "cc": "0",
+   "bots": "remplace",
+   "page": "lente",
+   "agent": "chrome",
+   "n": 3,
+   "statut": 200,
+   "premierMs": 5,
+   "totalMs": 2005,
+   "finHead": 590,
+   "places": {
+    "titre": [
+     "body"
+    ],
+    "description": [
+     "body"
+    ],
+    "robots": [
+     "body"
+    ],
+    "canonique": [
+     "body"
+    ]
+   }
+  },
+  {
+   "cc": "0",
+   "bots": "remplace",
+   "page": "lente",
+   "agent": "googlebot",
+   "n": 1,
+   "statut": 200,
+   "premierMs": 2006,
+   "totalMs": 2007,
+   "finHead": 765,
+   "places": {
+    "titre": [
+     "head"
+    ],
+    "description": [
+     "head"
+    ],
+    "robots": [
+     "head"
+    ],
+    "canonique": [
+     "head"
+    ]
+   }
+  },
+  {
+   "cc": "0",
+   "bots": "remplace",
+   "page": "lente",
+   "agent": "googlebot",
+   "n": 2,
+   "statut": 200,
+   "premierMs": 2008,
+   "totalMs": 2008,
+   "finHead": 765,
+   "places": {
+    "titre": [
+     "head"
+    ],
+    "description": [
+     "head"
+    ],
+    "robots": [
+     "head"
+    ],
+    "canonique": [
+     "head"
+    ]
+   }
+  },
+  {
+   "cc": "0",
+   "bots": "remplace",
+   "page": "lente",
+   "agent": "googlebot",
+   "n": 3,
+   "statut": 200,
+   "premierMs": 2009,
+   "totalMs": 2009,
+   "finHead": 765,
+   "places": {
+    "titre": [
+     "head"
+    ],
+    "description": [
+     "head"
+    ],
+    "robots": [
+     "head"
+    ],
+    "canonique": [
+     "head"
+    ]
+   }
+  },
+  {
+   "cc": "0",
+   "bots": "remplace",
+   "page": "lente",
+   "agent": "inspection",
+   "n": 1,
+   "statut": 200,
+   "premierMs": 4,
+   "totalMs": 2006,
+   "finHead": 590,
+   "places": {
+    "titre": [
+     "body"
+    ],
+    "description": [
+     "body"
+    ],
+    "robots": [
+     "body"
+    ],
+    "canonique": [
+     "body"
+    ]
+   }
+  },
+  {
+   "cc": "0",
+   "bots": "remplace",
+   "page": "lente",
+   "agent": "inspection",
+   "n": 2,
+   "statut": 200,
+   "premierMs": 5,
+   "totalMs": 2005,
+   "finHead": 590,
+   "places": {
+    "titre": [
+     "body"
+    ],
+    "description": [
+     "body"
+    ],
+    "robots": [
+     "body"
+    ],
+    "canonique": [
+     "body"
+    ]
+   }
+  },
+  {
+   "cc": "0",
+   "bots": "remplace",
+   "page": "lente",
+   "agent": "inspection",
+   "n": 3,
+   "statut": 200,
+   "premierMs": 4,
+   "totalMs": 2006,
+   "finHead": 590,
+   "places": {
+    "titre": [
+     "body"
+    ],
+    "description": [
+     "body"
+    ],
+    "robots": [
+     "body"
+    ],
+    "canonique": [
+     "body"
+    ]
+   }
+  },
+  {
+   "cc": "0",
+   "bots": "remplace",
+   "page": "lente",
+   "agent": "bingbot",
+   "n": 1,
+   "statut": 200,
+   "premierMs": 3,
+   "totalMs": 2008,
+   "finHead": 590,
+   "places": {
+    "titre": [
+     "body"
+    ],
+    "description": [
+     "body"
+    ],
+    "robots": [
+     "body"
+    ],
+    "canonique": [
+     "body"
+    ]
+   }
+  },
+  {
+   "cc": "0",
+   "bots": "remplace",
+   "page": "lente",
+   "agent": "bingbot",
+   "n": 2,
+   "statut": 200,
+   "premierMs": 6,
+   "totalMs": 2007,
+   "finHead": 590,
+   "places": {
+    "titre": [
+     "body"
+    ],
+    "description": [
+     "body"
+    ],
+    "robots": [
+     "body"
+    ],
+    "canonique": [
+     "body"
+    ]
+   }
+  },
+  {
+   "cc": "0",
+   "bots": "remplace",
+   "page": "lente",
+   "agent": "bingbot",
+   "n": 3,
+   "statut": 200,
+   "premierMs": 5,
+   "totalMs": 2004,
+   "finHead": 590,
+   "places": {
+    "titre": [
+     "body"
+    ],
+    "description": [
+     "body"
+    ],
+    "robots": [
+     "body"
+    ],
+    "canonique": [
+     "body"
+    ]
+   }
+  },
+  {
+   "cc": "0",
+   "bots": "remplace",
+   "page": "lente",
+   "agent": "twitterbot",
+   "n": 1,
+   "statut": 200,
+   "premierMs": 3,
+   "totalMs": 2006,
+   "finHead": 590,
+   "places": {
+    "titre": [
+     "body"
+    ],
+    "description": [
+     "body"
+    ],
+    "robots": [
+     "body"
+    ],
+    "canonique": [
+     "body"
+    ]
+   }
+  },
+  {
+   "cc": "0",
+   "bots": "remplace",
+   "page": "lente",
+   "agent": "twitterbot",
+   "n": 2,
+   "statut": 200,
+   "premierMs": 5,
+   "totalMs": 2006,
+   "finHead": 590,
+   "places": {
+    "titre": [
+     "body"
+    ],
+    "description": [
+     "body"
+    ],
+    "robots": [
+     "body"
+    ],
+    "canonique": [
+     "body"
+    ]
+   }
+  },
+  {
+   "cc": "0",
+   "bots": "remplace",
+   "page": "lente",
+   "agent": "twitterbot",
+   "n": 3,
+   "statut": 200,
+   "premierMs": 4,
+   "totalMs": 2006,
+   "finHead": 590,
+   "places": {
+    "titre": [
+     "body"
+    ],
+    "description": [
+     "body"
+    ],
+    "robots": [
+     "body"
+    ],
+    "canonique": [
+     "body"
+    ]
+   }
+  },
+  {
+   "cc": "0",
+   "bots": "remplace",
+   "page": "lente",
+   "agent": "googlebot",
+   "dom": {
+    "titre": [
+     "head"
+    ],
+    "canonique": [
+     "head"
+    ]
+   }
+  },
+  {
+   "cc": "0",
+   "bots": "remplace",
+   "page": "statique",
+   "agent": "chrome",
+   "n": 1,
+   "statut": 200,
+   "premierMs": 5,
+   "totalMs": 5,
+   "finHead": 765,
+   "places": {
+    "titre": [
+     "head"
+    ],
+    "description": [
+     "head"
+    ],
+    "robots": [
+     "head"
+    ],
+    "canonique": [
+     "head"
+    ]
+   }
+  },
+  {
+   "cc": "0",
+   "bots": "remplace",
+   "page": "statique",
+   "agent": "chrome",
+   "n": 2,
+   "statut": 200,
+   "premierMs": 1,
+   "totalMs": 1,
+   "finHead": 765,
+   "places": {
+    "titre": [
+     "head"
+    ],
+    "description": [
+     "head"
+    ],
+    "robots": [
+     "head"
+    ],
+    "canonique": [
+     "head"
+    ]
+   }
+  },
+  {
+   "cc": "0",
+   "bots": "remplace",
+   "page": "statique",
+   "agent": "chrome",
+   "n": 3,
+   "statut": 200,
+   "premierMs": 1,
+   "totalMs": 1,
+   "finHead": 765,
+   "places": {
+    "titre": [
+     "head"
+    ],
+    "description": [
+     "head"
+    ],
+    "robots": [
+     "head"
+    ],
+    "canonique": [
+     "head"
+    ]
+   }
+  },
+  {
+   "cc": "0",
+   "bots": "remplace",
+   "page": "statique",
+   "agent": "googlebot",
+   "n": 1,
+   "statut": 200,
+   "premierMs": 1,
+   "totalMs": 1,
+   "finHead": 765,
+   "places": {
+    "titre": [
+     "head"
+    ],
+    "description": [
+     "head"
+    ],
+    "robots": [
+     "head"
+    ],
+    "canonique": [
+     "head"
+    ]
+   }
+  },
+  {
+   "cc": "0",
+   "bots": "remplace",
+   "page": "statique",
+   "agent": "googlebot",
+   "n": 2,
+   "statut": 200,
+   "premierMs": 1,
+   "totalMs": 1,
+   "finHead": 765,
+   "places": {
+    "titre": [
+     "head"
+    ],
+    "description": [
+     "head"
+    ],
+    "robots": [
+     "head"
+    ],
+    "canonique": [
+     "head"
+    ]
+   }
+  },
+  {
+   "cc": "0",
+   "bots": "remplace",
+   "page": "statique",
+   "agent": "googlebot",
+   "n": 3,
+   "statut": 200,
+   "premierMs": 2,
+   "totalMs": 2,
+   "finHead": 765,
+   "places": {
+    "titre": [
+     "head"
+    ],
+    "description": [
+     "head"
+    ],
+    "robots": [
+     "head"
+    ],
+    "canonique": [
+     "head"
+    ]
+   }
+  },
+  {
+   "cc": "0",
+   "bots": "remplace",
+   "page": "statique",
+   "agent": "inspection",
+   "n": 1,
+   "statut": 200,
+   "premierMs": 1,
+   "totalMs": 1,
+   "finHead": 765,
+   "places": {
+    "titre": [
+     "head"
+    ],
+    "description": [
+     "head"
+    ],
+    "robots": [
+     "head"
+    ],
+    "canonique": [
+     "head"
+    ]
+   }
+  },
+  {
+   "cc": "0",
+   "bots": "remplace",
+   "page": "statique",
+   "agent": "inspection",
+   "n": 2,
+   "statut": 200,
+   "premierMs": 1,
+   "totalMs": 1,
+   "finHead": 765,
+   "places": {
+    "titre": [
+     "head"
+    ],
+    "description": [
+     "head"
+    ],
+    "robots": [
+     "head"
+    ],
+    "canonique": [
+     "head"
+    ]
+   }
+  },
+  {
+   "cc": "0",
+   "bots": "remplace",
+   "page": "statique",
+   "agent": "inspection",
+   "n": 3,
+   "statut": 200,
+   "premierMs": 1,
+   "totalMs": 1,
+   "finHead": 765,
+   "places": {
+    "titre": [
+     "head"
+    ],
+    "description": [
+     "head"
+    ],
+    "robots": [
+     "head"
+    ],
+    "canonique": [
+     "head"
+    ]
+   }
+  },
+  {
+   "cc": "0",
+   "bots": "remplace",
+   "page": "statique",
+   "agent": "bingbot",
+   "n": 1,
+   "statut": 200,
+   "premierMs": 1,
+   "totalMs": 1,
+   "finHead": 765,
+   "places": {
+    "titre": [
+     "head"
+    ],
+    "description": [
+     "head"
+    ],
+    "robots": [
+     "head"
+    ],
+    "canonique": [
+     "head"
+    ]
+   }
+  },
+  {
+   "cc": "0",
+   "bots": "remplace",
+   "page": "statique",
+   "agent": "bingbot",
+   "n": 2,
+   "statut": 200,
+   "premierMs": 1,
+   "totalMs": 1,
+   "finHead": 765,
+   "places": {
+    "titre": [
+     "head"
+    ],
+    "description": [
+     "head"
+    ],
+    "robots": [
+     "head"
+    ],
+    "canonique": [
+     "head"
+    ]
+   }
+  },
+  {
+   "cc": "0",
+   "bots": "remplace",
+   "page": "statique",
+   "agent": "bingbot",
+   "n": 3,
+   "statut": 200,
+   "premierMs": 1,
+   "totalMs": 1,
+   "finHead": 765,
+   "places": {
+    "titre": [
+     "head"
+    ],
+    "description": [
+     "head"
+    ],
+    "robots": [
+     "head"
+    ],
+    "canonique": [
+     "head"
+    ]
+   }
+  },
+  {
+   "cc": "0",
+   "bots": "remplace",
+   "page": "statique",
+   "agent": "twitterbot",
+   "n": 1,
+   "statut": 200,
+   "premierMs": 1,
+   "totalMs": 1,
+   "finHead": 765,
+   "places": {
+    "titre": [
+     "head"
+    ],
+    "description": [
+     "head"
+    ],
+    "robots": [
+     "head"
+    ],
+    "canonique": [
+     "head"
+    ]
+   }
+  },
+  {
+   "cc": "0",
+   "bots": "remplace",
+   "page": "statique",
+   "agent": "twitterbot",
+   "n": 2,
+   "statut": 200,
+   "premierMs": 1,
+   "totalMs": 1,
+   "finHead": 765,
+   "places": {
+    "titre": [
+     "head"
+    ],
+    "description": [
+     "head"
+    ],
+    "robots": [
+     "head"
+    ],
+    "canonique": [
+     "head"
+    ]
+   }
+  },
+  {
+   "cc": "0",
+   "bots": "remplace",
+   "page": "statique",
+   "agent": "twitterbot",
+   "n": 3,
+   "statut": 200,
+   "premierMs": 1,
+   "totalMs": 1,
+   "finHead": 765,
+   "places": {
+    "titre": [
+     "head"
+    ],
+    "description": [
+     "head"
+    ],
+    "robots": [
+     "head"
+    ],
+    "canonique": [
+     "head"
+    ]
+   }
+  },
+  {
+   "cc": "0",
+   "bots": "remplace",
+   "page": "statique",
+   "agent": "googlebot",
+   "dom": {
+    "titre": [
+     "head"
+    ],
+    "canonique": [
+     "head"
+    ]
+   }
+  },
+  {
+   "cc": "0",
+   "bots": "complete",
+   "page": "lente",
+   "agent": "chrome",
+   "n": 1,
+   "statut": 200,
+   "premierMs": 22,
+   "totalMs": 2017,
+   "finHead": 590,
+   "places": {
+    "titre": [
+     "body"
+    ],
+    "description": [
+     "body"
+    ],
+    "robots": [
+     "body"
+    ],
+    "canonique": [
+     "body"
+    ]
+   }
+  },
+  {
+   "cc": "0",
+   "bots": "complete",
+   "page": "lente",
+   "agent": "chrome",
+   "n": 2,
+   "statut": 200,
+   "premierMs": 7,
+   "totalMs": 2008,
+   "finHead": 590,
+   "places": {
+    "titre": [
+     "body"
+    ],
+    "description": [
+     "body"
+    ],
+    "robots": [
+     "body"
+    ],
+    "canonique": [
+     "body"
+    ]
+   }
+  },
+  {
+   "cc": "0",
+   "bots": "complete",
+   "page": "lente",
+   "agent": "chrome",
+   "n": 3,
+   "statut": 200,
+   "premierMs": 4,
+   "totalMs": 2005,
+   "finHead": 590,
+   "places": {
+    "titre": [
+     "body"
+    ],
+    "description": [
+     "body"
+    ],
+    "robots": [
+     "body"
+    ],
+    "canonique": [
+     "body"
+    ]
+   }
+  },
+  {
+   "cc": "0",
+   "bots": "complete",
+   "page": "lente",
+   "agent": "googlebot",
+   "n": 1,
+   "statut": 200,
+   "premierMs": 2009,
+   "totalMs": 2009,
+   "finHead": 765,
+   "places": {
+    "titre": [
+     "head"
+    ],
+    "description": [
+     "head"
+    ],
+    "robots": [
+     "head"
+    ],
+    "canonique": [
+     "head"
+    ]
+   }
+  },
+  {
+   "cc": "0",
+   "bots": "complete",
+   "page": "lente",
+   "agent": "googlebot",
+   "n": 2,
+   "statut": 200,
+   "premierMs": 2008,
+   "totalMs": 2008,
+   "finHead": 765,
+   "places": {
+    "titre": [
+     "head"
+    ],
+    "description": [
+     "head"
+    ],
+    "robots": [
+     "head"
+    ],
+    "canonique": [
+     "head"
+    ]
+   }
+  },
+  {
+   "cc": "0",
+   "bots": "complete",
+   "page": "lente",
+   "agent": "googlebot",
+   "n": 3,
+   "statut": 200,
+   "premierMs": 2010,
+   "totalMs": 2010,
+   "finHead": 765,
+   "places": {
+    "titre": [
+     "head"
+    ],
+    "description": [
+     "head"
+    ],
+    "robots": [
+     "head"
+    ],
+    "canonique": [
+     "head"
+    ]
+   }
+  },
+  {
+   "cc": "0",
+   "bots": "complete",
+   "page": "lente",
+   "agent": "inspection",
+   "n": 1,
+   "statut": 200,
+   "premierMs": 2011,
+   "totalMs": 2011,
+   "finHead": 765,
+   "places": {
+    "titre": [
+     "head"
+    ],
+    "description": [
+     "head"
+    ],
+    "robots": [
+     "head"
+    ],
+    "canonique": [
+     "head"
+    ]
+   }
+  },
+  {
+   "cc": "0",
+   "bots": "complete",
+   "page": "lente",
+   "agent": "inspection",
+   "n": 2,
+   "statut": 200,
+   "premierMs": 2008,
+   "totalMs": 2009,
+   "finHead": 765,
+   "places": {
+    "titre": [
+     "head"
+    ],
+    "description": [
+     "head"
+    ],
+    "robots": [
+     "head"
+    ],
+    "canonique": [
+     "head"
+    ]
+   }
+  },
+  {
+   "cc": "0",
+   "bots": "complete",
+   "page": "lente",
+   "agent": "inspection",
+   "n": 3,
+   "statut": 200,
+   "premierMs": 2010,
+   "totalMs": 2011,
+   "finHead": 765,
+   "places": {
+    "titre": [
+     "head"
+    ],
+    "description": [
+     "head"
+    ],
+    "robots": [
+     "head"
+    ],
+    "canonique": [
+     "head"
+    ]
+   }
+  },
+  {
+   "cc": "0",
+   "bots": "complete",
+   "page": "lente",
+   "agent": "bingbot",
+   "n": 1,
+   "statut": 200,
+   "premierMs": 2015,
+   "totalMs": 2015,
+   "finHead": 765,
+   "places": {
+    "titre": [
+     "head"
+    ],
+    "description": [
+     "head"
+    ],
+    "robots": [
+     "head"
+    ],
+    "canonique": [
+     "head"
+    ]
+   }
+  },
+  {
+   "cc": "0",
+   "bots": "complete",
+   "page": "lente",
+   "agent": "bingbot",
+   "n": 2,
+   "statut": 200,
+   "premierMs": 2008,
+   "totalMs": 2009,
+   "finHead": 765,
+   "places": {
+    "titre": [
+     "head"
+    ],
+    "description": [
+     "head"
+    ],
+    "robots": [
+     "head"
+    ],
+    "canonique": [
+     "head"
+    ]
+   }
+  },
+  {
+   "cc": "0",
+   "bots": "complete",
+   "page": "lente",
+   "agent": "bingbot",
+   "n": 3,
+   "statut": 200,
+   "premierMs": 2008,
+   "totalMs": 2009,
+   "finHead": 765,
+   "places": {
+    "titre": [
+     "head"
+    ],
+    "description": [
+     "head"
+    ],
+    "robots": [
+     "head"
+    ],
+    "canonique": [
+     "head"
+    ]
+   }
+  },
+  {
+   "cc": "0",
+   "bots": "complete",
+   "page": "lente",
+   "agent": "twitterbot",
+   "n": 1,
+   "statut": 200,
+   "premierMs": 2007,
+   "totalMs": 2008,
+   "finHead": 765,
+   "places": {
+    "titre": [
+     "head"
+    ],
+    "description": [
+     "head"
+    ],
+    "robots": [
+     "head"
+    ],
+    "canonique": [
+     "head"
+    ]
+   }
+  },
+  {
+   "cc": "0",
+   "bots": "complete",
+   "page": "lente",
+   "agent": "twitterbot",
+   "n": 2,
+   "statut": 200,
+   "premierMs": 2008,
+   "totalMs": 2008,
+   "finHead": 765,
+   "places": {
+    "titre": [
+     "head"
+    ],
+    "description": [
+     "head"
+    ],
+    "robots": [
+     "head"
+    ],
+    "canonique": [
+     "head"
+    ]
+   }
+  },
+  {
+   "cc": "0",
+   "bots": "complete",
+   "page": "lente",
+   "agent": "twitterbot",
+   "n": 3,
+   "statut": 200,
+   "premierMs": 2010,
+   "totalMs": 2010,
+   "finHead": 765,
+   "places": {
+    "titre": [
+     "head"
+    ],
+    "description": [
+     "head"
+    ],
+    "robots": [
+     "head"
+    ],
+    "canonique": [
+     "head"
+    ]
+   }
+  },
+  {
+   "cc": "0",
+   "bots": "complete",
+   "page": "lente",
+   "agent": "googlebot",
+   "dom": {
+    "titre": [
+     "head"
+    ],
+    "canonique": [
+     "head"
+    ]
+   }
+  },
+  {
+   "cc": "0",
+   "bots": "complete",
+   "page": "statique",
+   "agent": "chrome",
+   "n": 1,
+   "statut": 200,
+   "premierMs": 3,
+   "totalMs": 3,
+   "finHead": 765,
+   "places": {
+    "titre": [
+     "head"
+    ],
+    "description": [
+     "head"
+    ],
+    "robots": [
+     "head"
+    ],
+    "canonique": [
+     "head"
+    ]
+   }
+  },
+  {
+   "cc": "0",
+   "bots": "complete",
+   "page": "statique",
+   "agent": "chrome",
+   "n": 2,
+   "statut": 200,
+   "premierMs": 1,
+   "totalMs": 1,
+   "finHead": 765,
+   "places": {
+    "titre": [
+     "head"
+    ],
+    "description": [
+     "head"
+    ],
+    "robots": [
+     "head"
+    ],
+    "canonique": [
+     "head"
+    ]
+   }
+  },
+  {
+   "cc": "0",
+   "bots": "complete",
+   "page": "statique",
+   "agent": "chrome",
+   "n": 3,
+   "statut": 200,
+   "premierMs": 1,
+   "totalMs": 1,
+   "finHead": 765,
+   "places": {
+    "titre": [
+     "head"
+    ],
+    "description": [
+     "head"
+    ],
+    "robots": [
+     "head"
+    ],
+    "canonique": [
+     "head"
+    ]
+   }
+  },
+  {
+   "cc": "0",
+   "bots": "complete",
+   "page": "statique",
+   "agent": "googlebot",
+   "n": 1,
+   "statut": 200,
+   "premierMs": 1,
+   "totalMs": 1,
+   "finHead": 765,
+   "places": {
+    "titre": [
+     "head"
+    ],
+    "description": [
+     "head"
+    ],
+    "robots": [
+     "head"
+    ],
+    "canonique": [
+     "head"
+    ]
+   }
+  },
+  {
+   "cc": "0",
+   "bots": "complete",
+   "page": "statique",
+   "agent": "googlebot",
+   "n": 2,
+   "statut": 200,
+   "premierMs": 1,
+   "totalMs": 1,
+   "finHead": 765,
+   "places": {
+    "titre": [
+     "head"
+    ],
+    "description": [
+     "head"
+    ],
+    "robots": [
+     "head"
+    ],
+    "canonique": [
+     "head"
+    ]
+   }
+  },
+  {
+   "cc": "0",
+   "bots": "complete",
+   "page": "statique",
+   "agent": "googlebot",
+   "n": 3,
+   "statut": 200,
+   "premierMs": 1,
+   "totalMs": 1,
+   "finHead": 765,
+   "places": {
+    "titre": [
+     "head"
+    ],
+    "description": [
+     "head"
+    ],
+    "robots": [
+     "head"
+    ],
+    "canonique": [
+     "head"
+    ]
+   }
+  },
+  {
+   "cc": "0",
+   "bots": "complete",
+   "page": "statique",
+   "agent": "inspection",
+   "n": 1,
+   "statut": 200,
+   "premierMs": 1,
+   "totalMs": 1,
+   "finHead": 765,
+   "places": {
+    "titre": [
+     "head"
+    ],
+    "description": [
+     "head"
+    ],
+    "robots": [
+     "head"
+    ],
+    "canonique": [
+     "head"
+    ]
+   }
+  },
+  {
+   "cc": "0",
+   "bots": "complete",
+   "page": "statique",
+   "agent": "inspection",
+   "n": 2,
+   "statut": 200,
+   "premierMs": 1,
+   "totalMs": 1,
+   "finHead": 765,
+   "places": {
+    "titre": [
+     "head"
+    ],
+    "description": [
+     "head"
+    ],
+    "robots": [
+     "head"
+    ],
+    "canonique": [
+     "head"
+    ]
+   }
+  },
+  {
+   "cc": "0",
+   "bots": "complete",
+   "page": "statique",
+   "agent": "inspection",
+   "n": 3,
+   "statut": 200,
+   "premierMs": 1,
+   "totalMs": 1,
+   "finHead": 765,
+   "places": {
+    "titre": [
+     "head"
+    ],
+    "description": [
+     "head"
+    ],
+    "robots": [
+     "head"
+    ],
+    "canonique": [
+     "head"
+    ]
+   }
+  },
+  {
+   "cc": "0",
+   "bots": "complete",
+   "page": "statique",
+   "agent": "bingbot",
+   "n": 1,
+   "statut": 200,
+   "premierMs": 1,
+   "totalMs": 1,
+   "finHead": 765,
+   "places": {
+    "titre": [
+     "head"
+    ],
+    "description": [
+     "head"
+    ],
+    "robots": [
+     "head"
+    ],
+    "canonique": [
+     "head"
+    ]
+   }
+  },
+  {
+   "cc": "0",
+   "bots": "complete",
+   "page": "statique",
+   "agent": "bingbot",
+   "n": 2,
+   "statut": 200,
+   "premierMs": 1,
+   "totalMs": 1,
+   "finHead": 765,
+   "places": {
+    "titre": [
+     "head"
+    ],
+    "description": [
+     "head"
+    ],
+    "robots": [
+     "head"
+    ],
+    "canonique": [
+     "head"
+    ]
+   }
+  },
+  {
+   "cc": "0",
+   "bots": "complete",
+   "page": "statique",
+   "agent": "bingbot",
+   "n": 3,
+   "statut": 200,
+   "premierMs": 1,
+   "totalMs": 1,
+   "finHead": 765,
+   "places": {
+    "titre": [
+     "head"
+    ],
+    "description": [
+     "head"
+    ],
+    "robots": [
+     "head"
+    ],
+    "canonique": [
+     "head"
+    ]
+   }
+  },
+  {
+   "cc": "0",
+   "bots": "complete",
+   "page": "statique",
+   "agent": "twitterbot",
+   "n": 1,
+   "statut": 200,
+   "premierMs": 1,
+   "totalMs": 1,
+   "finHead": 765,
+   "places": {
+    "titre": [
+     "head"
+    ],
+    "description": [
+     "head"
+    ],
+    "robots": [
+     "head"
+    ],
+    "canonique": [
+     "head"
+    ]
+   }
+  },
+  {
+   "cc": "0",
+   "bots": "complete",
+   "page": "statique",
+   "agent": "twitterbot",
+   "n": 2,
+   "statut": 200,
+   "premierMs": 1,
+   "totalMs": 1,
+   "finHead": 765,
+   "places": {
+    "titre": [
+     "head"
+    ],
+    "description": [
+     "head"
+    ],
+    "robots": [
+     "head"
+    ],
+    "canonique": [
+     "head"
+    ]
+   }
+  },
+  {
+   "cc": "0",
+   "bots": "complete",
+   "page": "statique",
+   "agent": "twitterbot",
+   "n": 3,
+   "statut": 200,
+   "premierMs": 1,
+   "totalMs": 1,
+   "finHead": 765,
+   "places": {
+    "titre": [
+     "head"
+    ],
+    "description": [
+     "head"
+    ],
+    "robots": [
+     "head"
+    ],
+    "canonique": [
+     "head"
+    ]
+   }
+  },
+  {
+   "cc": "0",
+   "bots": "complete",
+   "page": "statique",
+   "agent": "googlebot",
+   "dom": {
+    "titre": [
+     "head"
+    ],
+    "canonique": [
+     "head"
+    ]
+   }
+  }
+ ]
+}
