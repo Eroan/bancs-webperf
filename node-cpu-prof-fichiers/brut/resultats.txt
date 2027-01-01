@@ -1,0 +1,27 @@
+== node v22.24.0
+-- option : sortie 0, /tmp/c/CPU.DATE.PID.0.001.cpuprofile /tmp/c/CPU.DATE.PID.1.002.cpuprofile 
+-- options_env : sortie 0, /tmp/c/CPU.DATE.PID.0.001.cpuprofile /tmp/c/CPU.DATE.PID.1.002.cpuprofile /tmp/c/sous/CPU.DATE.PID.0.001.cpuprofile 
+-- dir_relatif_env : sortie 0, /tmp/c/p/CPU.DATE.PID.0.001.cpuprofile /tmp/c/p/CPU.DATE.PID.1.002.cpuprofile /tmp/c/sous/p/CPU.DATE.PID.0.001.cpuprofile 
+-- dir_absolu_env : sortie 0, /tmp/abs/CPU.DATE.PID.0.001.cpuprofile /tmp/abs/CPU.DATE.PID.0.001.cpuprofile /tmp/abs/CPU.DATE.PID.1.002.cpuprofile 
+-- nom_pid : sortie 0, /tmp/c/P.131.cpuprofile 
+-- nom_fixe_env : sortie 0, /tmp/c/fixe.cpuprofile /tmp/c/sous/fixe.cpuprofile 
+-- sigterm : sortie 143, Terminated 
+-- sigint : sortie 0, /tmp/c/CPU.DATE.PID.0.001.cpuprofile 
+== node v24.24.0
+-- option : sortie 0, /tmp/c/CPU.DATE.PID.0.001.cpuprofile /tmp/c/CPU.DATE.PID.1.002.cpuprofile 
+-- options_env : sortie 0, /tmp/c/CPU.DATE.PID.0.001.cpuprofile /tmp/c/CPU.DATE.PID.1.002.cpuprofile /tmp/c/sous/CPU.DATE.PID.0.001.cpuprofile 
+-- dir_relatif_env : sortie 0, /tmp/c/p/CPU.DATE.PID.0.001.cpuprofile /tmp/c/p/CPU.DATE.PID.1.002.cpuprofile /tmp/c/sous/p/CPU.DATE.PID.0.001.cpuprofile 
+-- dir_absolu_env : sortie 0, /tmp/abs/CPU.DATE.PID.0.001.cpuprofile /tmp/abs/CPU.DATE.PID.0.001.cpuprofile /tmp/abs/CPU.DATE.PID.1.002.cpuprofile 
+-- nom_pid : sortie 0, /tmp/c/P.132.cpuprofile 
+-- nom_fixe_env : sortie 0, /tmp/c/fixe.cpuprofile /tmp/c/sous/fixe.cpuprofile 
+-- sigterm : sortie 143, Terminated 
+-- sigint : sortie 0, /tmp/c/CPU.DATE.PID.0.001.cpuprofile 
+== node v26.15.1
+-- option : sortie 0, /tmp/c/CPU.DATE.PID.0.001.cpuprofile /tmp/c/CPU.DATE.PID.1.002.cpuprofile 
+-- options_env : sortie 0, /tmp/c/CPU.DATE.PID.0.001.cpuprofile /tmp/c/CPU.DATE.PID.1.002.cpuprofile /tmp/c/sous/CPU.DATE.PID.0.001.cpuprofile 
+-- dir_relatif_env : sortie 0, /tmp/c/p/CPU.DATE.PID.0.001.cpuprofile /tmp/c/p/CPU.DATE.PID.1.002.cpuprofile /tmp/c/sous/p/CPU.DATE.PID.0.001.cpuprofile 
+-- dir_absolu_env : sortie 0, /tmp/abs/CPU.DATE.PID.0.001.cpuprofile /tmp/abs/CPU.DATE.PID.0.001.cpuprofile /tmp/abs/CPU.DATE.PID.1.002.cpuprofile 
+-- nom_pid : sortie 0, /tmp/c/P.131.cpuprofile 
+-- nom_fixe_env : sortie 0, /tmp/c/fixe.cpuprofile /tmp/c/sous/fixe.cpuprofile 
+-- sigterm : sortie 143, Terminated 
+-- sigint : sortie 0, /tmp/c/CPU.DATE.PID.0.001.cpuprofile 

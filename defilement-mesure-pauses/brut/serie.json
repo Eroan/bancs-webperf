@@ -1,0 +1,111 @@
+{
+ "date": "2027-01-01T12:05:32.330Z",
+ "chrome": "159.0.8154.113",
+ "res": [
+  {
+   "n": 1,
+   "cas": "continu",
+   "fps": 39,
+   "partLongues": "49 %",
+   "y": 11520
+  },
+  {
+   "n": 1,
+   "cas": "pauses",
+   "fps": 49,
+   "partLongues": "21 %",
+   "y": 6300
+  },
+  {
+   "n": 1,
+   "cas": "immobile",
+   "fps": 60,
+   "partLongues": "0 %",
+   "y": 0
+  },
+  {
+   "n": 2,
+   "cas": "immobile",
+   "fps": 60,
+   "partLongues": "0 %",
+   "y": 0
+  },
+  {
+   "n": 2,
+   "cas": "pauses",
+   "fps": 50,
+   "partLongues": "21 %",
+   "y": 6300
+  },
+  {
+   "n": 2,
+   "cas": "continu",
+   "fps": 40,
+   "partLongues": "49 %",
+   "y": 11820
+  },
+  {
+   "n": 3,
+   "cas": "continu",
+   "fps": 40,
+   "partLongues": "49 %",
+   "y": 11820
+  },
+  {
+   "n": 3,
+   "cas": "pauses",
+   "fps": 50,
+   "partLongues": "21 %",
+   "y": 6300
+  },
+  {
+   "n": 3,
+   "cas": "immobile",
+   "fps": 60,
+   "partLongues": "0 %",
+   "y": 0
+  },
+  {
+   "n": 4,
+   "cas": "immobile",
+   "fps": 60,
+   "partLongues": "0 %",
+   "y": 0
+  },
+  {
+   "n": 4,
+   "cas": "pauses",
+   "fps": 50,
+   "partLongues": "21 %",
+   "y": 6300
+  },
+  {
+   "n": 4,
+   "cas": "continu",
+   "fps": 40,
+   "partLongues": "49 %",
+   "y": 11820
+  },
+  {
+   "n": 5,
+   "cas": "continu",
+   "fps": 40,
+   "partLongues": "49 %",
+   "y": 11820
+  },
+  {
+   "n": 5,
+   "cas": "pauses",
+   "fps": 50,
+   "partLongues": "21 %",
+   "y": 6300
+  },
+  {
+   "n": 5,
+   "cas": "immobile",
+   "fps": 60,
+   "partLongues": "0 %",
+   "y": 0
+  }
+ ]
+}
