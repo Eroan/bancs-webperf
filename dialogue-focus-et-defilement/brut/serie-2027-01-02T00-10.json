@@ -1,0 +1,170 @@
+[
+ {
+  "moteur": "chrome",
+  "version": "159.0.8154.113",
+  "focus": {
+   "clic, echap": {
+    "dedans": "ferme",
+    "ferme": true,
+    "apres": "ouvre"
+   },
+   "clic, bouton": {
+    "dedans": "ferme",
+    "ferme": true,
+    "apres": "ouvre"
+   },
+   "clavier, echap": {
+    "dedans": "ferme",
+    "ferme": true,
+    "apres": "ouvre"
+   },
+   "clavier, bouton": {
+    "dedans": "ferme",
+    "ferme": true,
+    "apres": "ouvre"
+   },
+   "script, clic, echap": {
+    "dedans": "ferme",
+    "ferme": true,
+    "apres": "ouvre"
+   },
+   "script, clic, bouton": {
+    "dedans": "ferme",
+    "ferme": true,
+    "apres": "ouvre"
+   },
+   "script, clavier, echap": {
+    "dedans": "ferme",
+    "ferme": true,
+    "apres": "ouvre"
+   },
+   "script, clavier, bouton": {
+    "dedans": "ferme",
+    "ferme": true,
+    "apres": "ouvre"
+   }
+  },
+  "defilement": {
+   "temoin": {
+    "molette": 600,
+    "clavier": 1360
+   },
+   "regle": {
+    "molette": 0,
+    "clavier": 0
+   }
+  }
+ },
+ {
+  "moteur": "firefox",
+  "version": "159.0",
+  "focus": {
+   "clic, echap": {
+    "dedans": "ferme",
+    "ferme": true,
+    "apres": "ouvre"
+   },
+   "clic, bouton": {
+    "dedans": "ferme",
+    "ferme": true,
+    "apres": "ouvre"
+   },
+   "clavier, echap": {
+    "dedans": "ferme",
+    "ferme": true,
+    "apres": "ouvre"
+   },
+   "clavier, bouton": {
+    "dedans": "ferme",
+    "ferme": true,
+    "apres": "ouvre"
+   },
+   "script, clic, echap": {
+    "dedans": "ferme",
+    "ferme": true,
+    "apres": "ouvre"
+   },
+   "script, clic, bouton": {
+    "dedans": "ferme",
+    "ferme": true,
+    "apres": "ouvre"
+   },
+   "script, clavier, echap": {
+    "dedans": "ferme",
+    "ferme": true,
+    "apres": "ouvre"
+   },
+   "script, clavier, bouton": {
+    "dedans": "ferme",
+    "ferme": true,
+    "apres": "ouvre"
+   }
+  },
+  "defilement": {
+   "temoin": {
+    "molette": 600,
+    "clavier": 1368
+   },
+   "regle": {
+    "molette": 0,
+    "clavier": 0
+   }
+  }
+ },
+ {
+  "moteur": "webkit",
+  "version": "27.2",
+  "focus": {
+   "clic, echap": {
+    "dedans": "ferme",
+    "ferme": true,
+    "apres": "body"
+   },
+   "clic, bouton": {
+    "dedans": "ferme",
+    "ferme": true,
+    "apres": "body"
+   },
+   "clavier, echap": {
+    "dedans": "ferme",
+    "ferme": true,
+    "apres": "ouvre"
+   },
+   "clavier, bouton": {
+    "dedans": "ferme",
+    "ferme": true,
+    "apres": "ouvre"
+   },
+   "script, clic, echap": {
+    "dedans": "ferme",
+    "ferme": true,
+    "apres": "ouvre"
+   },
+   "script, clic, bouton": {
+    "dedans": "ferme",
+    "ferme": true,
+    "apres": "ouvre"
+   },
+   "script, clavier, echap": {
+    "dedans": "ferme",
+    "ferme": true,
+    "apres": "ouvre"
+   },
+   "script, clavier, bouton": {
+    "dedans": "ferme",
+    "ferme": true,
+    "apres": "ouvre"
+   }
+  },
+  "defilement": {
+   "temoin": {
+    "molette": 600,
+    "clavier": 1240
+   },
+   "regle": {
+    "molette": 0,
+    "clavier": 0
+   }
+  }
+ }
+]

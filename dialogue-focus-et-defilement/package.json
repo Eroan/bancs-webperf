@@ -1,0 +1,19 @@
+{
+  "name": "banc-dialogue-focus-et-defilement",
+  "version": "1.0.0",
+  "description": "Banc : retour du focus et défilement de la page sous un dialog modal, Chrome, Firefox, WebKit",
+  "type": "module",
+  "license": "MIT",
+  "author": "Eroan Boyer (Agence Web Performance)",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/Eroan/bancs-webperf.git",
+    "directory": "dialogue-focus-et-defilement"
+  },
+  "scripts": {
+    "banc": "bash run.sh"
+  },
+  "dependencies": {
+    "playwright": "1.65.0"
+  }
+}
