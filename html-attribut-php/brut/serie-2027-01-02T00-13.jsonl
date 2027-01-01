@@ -1,0 +1,22 @@
+{"type":"methode","nom":"DOMDocument, options par défaut","ms":[0.503838125,0.503954585,0.50655604,0.50752729,0.567030625],"octets":43113,"entree":28910,"identique_hors_attribut":false,"doctype":true,"body":true,"accents":false,"entites":2007,"legende":true,"attribut":true}
+{"type":"methode","nom":"DOMDocument, sans DOCTYPE ni html","ms":[0.32968,0.337572915,0.350902915,0.35150041499999995,0.3520175],"octets":43015,"entree":28910,"identique_hors_attribut":false,"doctype":false,"body":false,"accents":false,"entites":2007,"legende":true,"attribut":true}
+{"type":"methode","nom":"Dom\\HTMLDocument (PHP 8.4)","ms":[0.1250575,0.129799165,0.13073625,0.133951665,0.134283545],"octets":28931,"entree":28910,"identique_hors_attribut":false,"doctype":false,"body":false,"accents":true,"entites":0,"legende":true,"attribut":true}
+{"type":"methode","nom":"WP_HTML_Tag_Processor","ms":[0.012101875,0.01217771,0.012438125,0.012458125,0.015278545],"octets":28931,"entree":28910,"identique_hors_attribut":true,"doctype":false,"body":false,"accents":true,"entites":0,"legende":true,"attribut":true}
+{"type":"methode","nom":"WP_HTML_Processor","ms":[0.091232295,0.091365625,0.091841875,0.09235021,0.094220625],"octets":28931,"entree":28910,"identique_hors_attribut":true,"doctype":false,"body":false,"accents":true,"entites":0,"legende":true,"attribut":true}
+{"type":"cas","nom":"image dans une cellule de tableau","html":"<table><tbody><tr><td><img src=\"a.jpg\"></td></tr></tbody></table>","classe":"WP_HTML_Tag_Processor","trouve":true,"erreur":null,"motif":null}
+{"type":"cas","nom":"image dans une cellule de tableau","html":"<table><tbody><tr><td><img src=\"a.jpg\"></td></tr></tbody></table>","classe":"WP_HTML_Processor","trouve":true,"erreur":null,"motif":null}
+{"type":"cas","nom":"image après un tableau","html":"<table><tr><td>x</td></tr></table><p><img src=\"a.jpg\"></p>","classe":"WP_HTML_Tag_Processor","trouve":true,"erreur":null,"motif":null}
+{"type":"cas","nom":"image après un tableau","html":"<table><tr><td>x</td></tr></table><p><img src=\"a.jpg\"></p>","classe":"WP_HTML_Processor","trouve":true,"erreur":null,"motif":null}
+{"type":"cas","nom":"image après un SVG en ligne","html":"<svg viewBox=\"0 0 1 1\"><path d=\"M0 0\"/></svg><p><img src=\"a.jpg\"></p>","classe":"WP_HTML_Tag_Processor","trouve":true,"erreur":null,"motif":null}
+{"type":"cas","nom":"image après un SVG en ligne","html":"<svg viewBox=\"0 0 1 1\"><path d=\"M0 0\"/></svg><p><img src=\"a.jpg\"></p>","classe":"WP_HTML_Processor","trouve":true,"erreur":null,"motif":null}
+{"type":"cas","nom":"image après une vidéo et un iframe","html":"<video src=\"a.mp4\"></video><iframe src=\"/x\"></iframe><img src=\"a.jpg\">","classe":"WP_HTML_Tag_Processor","trouve":true,"erreur":null,"motif":null}
+{"type":"cas","nom":"image après une vidéo et un iframe","html":"<video src=\"a.mp4\"></video><iframe src=\"/x\"></iframe><img src=\"a.jpg\">","classe":"WP_HTML_Processor","trouve":true,"erreur":null,"motif":null}
+{"type":"cas","nom":"image après un div mal placé dans un tableau","html":"<table><div>x</div><tr><td>y</td></tr></table><img src=\"a.jpg\">","classe":"WP_HTML_Tag_Processor","trouve":true,"erreur":null,"motif":null}
+{"type":"cas","nom":"image après un div mal placé dans un tableau","html":"<table><div>x</div><tr><td>y</td></tr></table><img src=\"a.jpg\">","classe":"WP_HTML_Processor","trouve":false,"erreur":"unsupported","motif":"Foster parenting is not supported."}
+{"type":"cas","nom":"image après des balises de mise en forme croisées","html":"<p><b><i>x</b>y</i></p><img src=\"a.jpg\">","classe":"WP_HTML_Tag_Processor","trouve":true,"erreur":null,"motif":null}
+{"type":"cas","nom":"image après des balises de mise en forme croisées","html":"<p><b><i>x</b>y</i></p><img src=\"a.jpg\">","classe":"WP_HTML_Processor","trouve":false,"erreur":"unsupported","motif":"Cannot reconstruct active formatting elements when advancing and rewinding is required."}
+{"type":"cas","nom":"image après un formulaire à liste","html":"<form><select><option>1</select></form><img src=\"a.jpg\">","classe":"WP_HTML_Tag_Processor","trouve":true,"erreur":null,"motif":null}
+{"type":"cas","nom":"image après un formulaire à liste","html":"<form><select><option>1</select></form><img src=\"a.jpg\">","classe":"WP_HTML_Processor","trouve":true,"erreur":null,"motif":null}
+{"type":"texte","ok":true,"sortie":"<p>Ancien <b>5 &lt; 6 &amp; &quot;été&quot;</b></p>"}
+{"type":"meta","php":"8.6.0","libxml":"2.9.13","iterations":200}
+{"type":"contexte","wordpress":"7.2.0","repos":"82.61"}

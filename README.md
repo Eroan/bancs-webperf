@@ -98,6 +98,7 @@ qui en tire chaque chiffre.
 | [`joomla-cache-de-page/`](joomla-cache-de-page/) | Cache de page de Joomla : en-têtes d'un site neuf, plugin « Page Cache », délai avant qu'un article modifié apparaisse, ressources du thème par défaut |
 | [`hydratation-ecarts-react-vue/`](hydratation-ecarts-react-vue/) | Écart entre le HTML du serveur et le rendu du client en React et Vue : DOM gardé, corrigé ou reconstruit, signalement en production, temps ajouté à l'hydratation |
 | [`dialogue-focus-et-defilement/`](dialogue-focus-et-defilement/) | `<dialog>` modal : élément qui reçoit le focus à la fermeture selon une ouverture à la souris ou au clavier, et blocage du défilement de la page par `:has(dialog:modal)`, trois moteurs |
+| [`html-attribut-php/`](html-attribut-php/) | Poser un attribut sur une image en PHP : `DOMDocument`, `Dom\HTMLDocument` de PHP 8.4, `WP_HTML_Tag_Processor` et `WP_HTML_Processor` de WordPress 7.2 : durée, HTML modifié, balisage qui arrête l'analyseur |
 | [`repli-plusieurs-faces/`](repli-plusieurs-faces/) | Plusieurs `@font-face` à source `local()` sous un même nom de repli : face absente, dernière déclarée, faces par graisse, trois moteurs |
 | [`smarty-fonctions-php-gabarits/`](smarty-fonctions-php-gabarits/) | Fonctions PHP appelées dans un gabarit Smarty 4 ou 5 : avis levés avec et sans enregistrement de la fonction |
 | [`prestashop-update-assistant/`](prestashop-update-assistant/) | Mise à jour d'une boutique PrestaShop 8.2.6 vers 8.2.9 puis 9.2.2 par Update Assistant 7.6.7 : sort des gabarits et modules retouchés, restauration |
