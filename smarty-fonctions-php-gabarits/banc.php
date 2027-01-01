@@ -3,6 +3,7 @@
 error_reporting(E_ALL);
 $v = $argv[1];
 require __DIR__ . "/vendor/smarty-$v/libs/Smarty.class.php";
+$classe = class_exists('Smarty\\Smarty') ? 'Smarty\\Smarty' : 'Smarty';
 $avis = [];
 set_error_handler(function ($n, $m) use (&$avis) {
     if (!str_contains($m, 'Implicitly') && !str_contains($m, 'nullable')) {
@@ -21,7 +22,7 @@ $cas = [
 foreach ([false, true] as $enregistrees) {
     foreach ($cas as $nom => $gabarit) {
         $avis = [];
-        $s = new Smarty();
+        $s = new $classe();
         $s->setCompileDir(sys_get_temp_dir() . "/banc-smarty-$v-" . (int) $enregistrees);
         $s->force_compile = true;
         $s->assign('s', 'abc');
@@ -43,4 +44,4 @@ foreach ([false, true] as $enregistrees) {
         echo json_encode(['version' => $v, 'cas' => $nom, 'gabarit' => $gabarit, 'enregistrees' => $enregistrees, 'sortie' => $sortie, 'erreur' => $erreur, 'avis' => $avis], JSON_UNESCAPED_UNICODE | JSON_UNESCAPED_SLASHES), "\n";
     }
 }
-echo json_encode(['meta' => true, 'version' => $v, 'smarty' => Smarty::SMARTY_VERSION, 'php' => PHP_VERSION]), "\n";
+echo json_encode(['meta' => true, 'version' => $v, 'smarty' => $classe::SMARTY_VERSION, 'php' => PHP_VERSION]), "\n";
